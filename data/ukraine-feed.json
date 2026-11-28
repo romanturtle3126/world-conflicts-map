@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastUpdated": "2026-11-28T18:21:08+00:00",
+  "lastUpdated": "2026-11-28T22:33:00+00:00",
   "note": "Auto-pulled headlines. Unverified until reviewed.",
   "feeds": [
    {
@@ -20,8 +20,8 @@
    },
    {
     "source": "Euronews",
-    "ok": false,
-    "error": "HTTP 406"
+    "ok": true,
+    "count": 7
    },
    {
     "source": "BBC News Europe",
@@ -36,7 +36,7 @@
    {
     "source": "Al Jazeera",
     "ok": true,
-    "count": 1
+    "count": 2
    },
    {
     "source": "UK Ministry of Defence (GOV.UK)",
@@ -46,16 +46,136 @@
    {
     "source": "General Staff of Ukraine (Telegram)",
     "ok": true,
-    "count": 17
+    "count": 18
    },
    {
     "source": "Russian Defence Ministry (Telegram)",
     "ok": true,
-    "count": 20
+    "count": 5
    }
   ]
  },
  "items": [
+  {
+   "headline": "Russian serviceman charged in absentia with killing two civilians in Kharkiv region",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-crime/4189466-russian-serviceman-charged-in-absentia-with-killing-two-civilians-in-kharkiv-region.html",
+   "date": "2026-11-28T21:34:00.000Z"
+  },
+  {
+   "headline": "Первая трещина в плане «Барбаросса»: итоги битвы за Ростов-на-Дону в декабре 1941-го 📊 4 декабря 1941 года наступательная операция завершилась. Врага отбросили на 60-80 км на запад. Потери вермахта оказались тяжёлыми: до 30 тысяч солдат, более 270 танков и свыше 350 орудий.…",
+   "source": "Russian Defence Ministry (Telegram)",
+   "official": "Russia",
+   "link": "https://t.me/mod_russia/69431",
+   "date": "2026-11-28T21:13:43.000Z"
+  },
+  {
+   "headline": "«Кровавая неделя» Восемь дней хозяйничали гитлеровцы в донской столице. Этот период вошел в историю как «Кровавая неделя»: за считанные дни оккупанты успели учинить массовые расправы над мирным населением. Символом той трагедии стал 16-летний ростовчанин Витя Черевичкин.…",
+   "source": "Russian Defence Ministry (Telegram)",
+   "official": "Russia",
+   "link": "https://t.me/mod_russia/69426",
+   "date": "2026-11-28T21:11:30.000Z"
+  },
+  {
+   "headline": "Бросок по льду в центр города: как разведчики лейтенанта Письменского штурмовали город 📑 Среди рассекреченных наградных материалов сохранился и документ на командира 402-й мотострелковой разведывательной роты 343-й стрелковой дивизии лейтенанта Георгия Письменского, который…",
+   "source": "Russian Defence Ministry (Telegram)",
+   "official": "Russia",
+   "link": "https://t.me/mod_russia/69424",
+   "date": "2026-11-28T21:09:28.000Z"
+  },
+  {
+   "headline": "Посадка на линии огня: как лётчик Фадеев помог нашим войскам занять стратегическую высоту ✈️ Не менее яростная битва кипела и в небе над Доном. Рассекреченный наградной лист пилота 446-го истребительного авиаполка сержанта Вадима Фадеева показывает, как работали советские…",
+   "source": "Russian Defence Ministry (Telegram)",
+   "official": "Russia",
+   "link": "https://t.me/mod_russia/69421",
+   "date": "2026-11-28T21:07:43.000Z"
+  },
+  {
+   "headline": "24 против стальной лавины: как батарея лейтенанта Оганова остановила немецкие танки 📆 18 ноября 1941 года, разгар немецкого наступления. У села Большие Салы артиллерийской батарее под командованием лейтенанта Оганова и комиссара Вавилова приказали любой ценой удержать рубеж…",
+   "source": "Russian Defence Ministry (Telegram)",
+   "official": "Russia",
+   "link": "https://t.me/mod_russia/69418",
+   "date": "2026-11-28T21:05:48.000Z"
+  },
+  {
+   "headline": "Russian drone attack seriously injures two teenagers in Synelnykove",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-ato/4189666-russian-drone-attack-seriously-injures-two-teenagers-in-synelnykove.html",
+   "date": "2026-11-28T21:02:00.000Z"
+  },
+  {
+   "headline": "Russian attack on Kyiv kills woman, injures child and damages office building and kindergarten",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/11/28/8065135/",
+   "date": "2026-11-28T20:33:00.000Z"
+  },
+  {
+   "headline": "Russia attacks Odesa infrastructure, destroying Ukrainian grain on Holodomor Remembrance Day",
+   "source": "Kyiv Independent",
+   "link": "https://kyivindependent.com/russia-attacks-odesa-infrastructure-destroying-ukrainian-grain-on-holodomor-remembrance-day/",
+   "date": "2026-11-28T20:30:41.000Z"
+  },
+  {
+   "headline": "Russian forces strike Hatne in Kyiv region",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-ato/4189650-russian-forces-strike-hatne-in-kyiv-region.html",
+   "date": "2026-11-28T20:26:00.000Z"
+  },
+  {
+   "headline": "Оперативна інформація станом на 22:00 28.11.2026 щодо відбиття російського вторгнення Загалом від початку цієї доби відбулося 115 бойових зіткнень. Противник завдав 46 авіаційних ударів, скинув 154 керовані авіабомби. Крім того, залучив для ураження 5036 дронів-камікадзе та…",
+   "source": "General Staff of Ukraine (Telegram)",
+   "official": "Ukraine",
+   "link": "https://t.me/GeneralStaffZSU/43020",
+   "date": "2026-11-28T20:02:24.000Z"
+  },
+  {
+   "headline": "Attack damages eight houses in Bila Tserkva",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-ato/4189649-attack-damages-eight-houses-in-bila-tserkva.html",
+   "date": "2026-11-28T19:59:00.000Z"
+  },
+  {
+   "headline": "Death toll in Kyiv attack rises to one, with five injured",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-ato/4189640-death-toll-in-kyiv-attack-rises-to-one-with-five-injured.html",
+   "date": "2026-11-28T19:28:00.000Z"
+  },
+  {
+   "headline": "Russian strike hits grain storage facility in Odesa region",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-ato/4189638-russian-strike-hits-grain-storage-facility-in-odesa-region.html",
+   "date": "2026-11-28T18:58:00.000Z"
+  },
+  {
+   "headline": "Russians strike Kremenchuk: woman killed and six people injured",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/11/28/8065153/",
+   "date": "2026-11-28T18:35:00.000Z"
+  },
+  {
+   "headline": "Defence Forces confirm neutralisation of Russian Rubicon group leadership in Berdiansk",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-ato/4189633-defence-forces-confirm-neutralisation-of-russian-rubicon-group-leadership-in-berdiansk.html",
+   "date": "2026-11-28T18:30:00.000Z"
+  },
+  {
+   "headline": "'Over 30 killed' — Ukraine hits Russia's elite 'Rubicon' drone unit base in occupied Zaporizhzhia Oblast",
+   "source": "Kyiv Independent",
+   "link": "https://kyivindependent.com/over-30-killed-ukraine-hits-russias-elite-rubicon-drone-unit-base-in-occupied-zaporizhzhia-oblast/",
+   "date": "2026-11-28T18:29:30.000Z"
+  },
+  {
+   "headline": "Mykhailo Tkach speaks about pressure on Ukrainska Pravda investigative journalists",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/11/28/8065150/",
+   "date": "2026-11-28T18:21:00.000Z"
+  },
+  {
+   "headline": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
+   "source": "Al Jazeera",
+   "link": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
+   "date": "2026-11-28T18:06:10.000Z"
+  },
   {
    "headline": "SSU confirms strikes on Novoshakhtinsk refinery and Samara region oil terminal",
    "source": "Ukrinform",
@@ -138,7 +258,7 @@
    "date": "2026-11-28T16:19:17.000Z"
   },
   {
-   "headline": "Finance Ministry warns Ukraine risks missing out on \"financial visa-free access\"",
+   "headline": "Finance Ministry warns Ukraine risks missing out on joining European payments network",
    "source": "Ukrainska Pravda",
    "link": "https://www.pravda.com.ua/eng/news/2026/11/28/8065144/",
    "date": "2026-11-28T16:15:00.000Z"
@@ -154,12 +274,6 @@
    "source": "Ukrainska Pravda",
    "link": "https://www.pravda.com.ua/eng/news/2026/11/28/8065141/",
    "date": "2026-11-28T15:46:00.000Z"
-  },
-  {
-   "headline": "Russian attack on Kyiv kills woman, injures child and damages office building and kindergarten",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/11/28/8065135/",
-   "date": "2026-11-28T15:42:00.000Z"
   },
   {
    "headline": "Zelensky meets Council of Europe chief to discuss special tribunal and Russian reparations",
@@ -231,7 +345,7 @@
    "date": "2026-11-28T14:22:22.000Z"
   },
   {
-   "headline": "Russian drones strike Kyiv in daytime, killing 1, hit residential building in Kharkiv",
+   "headline": "Russian drones strike Kyiv in daytime, killing 1, injuring 5",
    "source": "Kyiv Independent",
    "link": "https://kyivindependent.com/russian-drones-target-critical-infrastructure-in-kyiv-residential-building-in-kharkiv/",
    "date": "2026-11-28T14:21:30.000Z"
@@ -361,22 +475,16 @@
    "date": "2026-11-28T11:30:00.000Z"
   },
   {
-   "headline": "German and Ukrainian companies plan to develop seeker head for Neptune missile",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/11/28/8065102/",
-   "date": "2026-11-28T11:14:00.000Z"
+   "headline": "US military denied any issues with computing platform after hack reported",
+   "source": "Euronews",
+   "link": "https://www.euronews.com/2026/11/28/us-military-denied-any-issues-with-computing-platform-after-hack-reported",
+   "date": "2026-11-28T11:06:45.000Z"
   },
   {
    "headline": "Ukraine commemorates victims of Holodomor famine",
    "source": "Kyiv Independent",
    "link": "https://kyivindependent.com/ukraine-commemorates-victims-of-holodomor-famine/",
    "date": "2026-11-28T11:05:28.000Z"
-  },
-  {
-   "headline": "Ukraine calls for US envoy Kushner to be removed from peace talks, Politico says",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/11/28/8065099/",
-   "date": "2026-11-28T10:55:00.000Z"
   },
   {
    "headline": "Russian forces attack railway infrastructure in Zhytomyr region, fires break out",
@@ -429,12 +537,6 @@
    "date": "2026-11-28T09:01:46.000Z"
   },
   {
-   "headline": "Two women injured in Russian attacks on Sumy region over past day",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-ato/4189505-two-women-injured-in-russian-attacks-on-sumy-region-over-past-day.html",
-   "date": "2026-11-28T08:58:00.000Z"
-  },
-  {
    "headline": "🕯️Запаліть свічку пам'яті о 16.00 Щороку у четверту суботу листопада в Україні вшановують пам’ять жертв голодоморів. Голодомор-геноцид 1932–1933 років та масові штучні голоди 1921–1923 і 1946–1947 років забрали мільйони життів. У 2006 році Закон України визнав Голодомор…",
    "source": "General Staff of Ukraine (Telegram)",
    "official": "Ukraine",
@@ -449,28 +551,10 @@
    "date": "2026-11-28T08:44:47.000Z"
   },
   {
-   "headline": "Four civilians killed, eight injured in Russian attacks on Donetsk region over past day",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-ato/4189502-four-civilians-killed-eight-injured-in-russian-attacks-on-donetsk-region-over-past-day.html",
-   "date": "2026-11-28T08:37:00.000Z"
-  },
-  {
-   "headline": "Russian forces launch missile strike on Kharkiv",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-ato/4189500-russian-forces-launch-missile-strike-on-kharkiv.html",
-   "date": "2026-11-28T08:20:00.000Z"
-  },
-  {
-   "headline": "Seven killed as rescue operation concludes after Russian attack on Nizhyn",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-ato/4189499-seven-killed-as-rescue-operation-concludes-after-russian-attack-on-nizhyn.html",
-   "date": "2026-11-28T08:07:00.000Z"
-  },
-  {
-   "headline": "Novoshakhtinsk oil refinery, oil pumping station in Samara region targeted for second time this week",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-ato/4189486-novoshakhtinsk-oil-refinery-oil-pumping-station-in-samara-region-targeted-for-second-time-this-week.html",
-   "date": "2026-11-28T07:43:00.000Z"
+   "headline": "Putin unveils Russia's newest nuclear-powered submarine",
+   "source": "Euronews",
+   "link": "https://www.euronews.com/video/2026/11/28/putin-unveils-russias-newest-nuclear-powered-submarine",
+   "date": "2026-11-28T08:40:27.000Z"
   },
   {
    "headline": "Сожгли на подступах 💥 Операторы ударных БПЛА группировки «Восток» раскатали вражеские резервы в Днепропетровской области. #ВойскаБПС 🔹 Минобороны России",
@@ -480,22 +564,16 @@
    "date": "2026-11-28T07:41:18.000Z"
   },
   {
-   "headline": "War update: 146 clashes over past day, heaviest fighting on Kostiantynivka, Huliaipole axes",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-ato/4189484-war-update-146-clashes-over-past-day-heaviest-fighting-on-kostiantynivka-huliaipole-axes.html",
-   "date": "2026-11-28T07:21:00.000Z"
+   "headline": "Russia says it downed hundreds of drones as Ukraine reports first laser interception of a jet drone",
+   "source": "Euronews",
+   "link": "https://www.euronews.com/2026/11/28/russia-says-it-downed-hundreds-of-drones-as-ukraine-reports-first-laser-interception-of-a-",
+   "date": "2026-11-28T07:35:12.000Z"
   },
   {
    "headline": "General Staff: Russia has lost 1,650,986 troops in Ukraine since Feb. 24, 2022",
    "source": "Kyiv Independent",
    "link": "https://kyivindependent.com/general-staff-russia-has-lost-1-650-986-troops-in-ukraine-since-feb-24-2022/",
    "date": "2026-11-28T07:04:19.000Z"
-  },
-  {
-   "headline": "Air defenses down 141 of 162 Russian drones launched against Ukraine overnight",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-ato/4189482-air-defenses-down-141-of-162-russian-drones-launched-against-ukraine-overnight.html",
-   "date": "2026-11-28T07:00:00.000Z"
   },
   {
    "headline": "Закрыли лавочку крупным калибром 💥 Расчёты самоходных орудий «Мста-С» группировки «Восток» разнесли опорные пункты ВСУ в Запорожской области. 🔹 Канал Минобороны России в MAКС – боевая работа 24/7",
@@ -510,6 +588,12 @@
    "official": "Ukraine",
    "link": "https://t.me/GeneralStaffZSU/43015",
    "date": "2026-11-28T06:03:26.000Z"
+  },
+  {
+   "headline": "Russia charges air force deputy chief with taking large bribe",
+   "source": "Euronews",
+   "link": "https://www.euronews.com/2026/11/28/russia-charges-air-force-deputy-chief-with-taking-large-bribe",
+   "date": "2026-11-28T06:00:07.000Z"
   },
   {
    "headline": "⚡️ В течение прошедшей ночи дежурными силами ПВО перехвачены и уничтожены 1 246 украинских беспилотных летательных аппаратов самолетного типа над территориями Брянской, Белгородской, Курской, Орловской, Смоленской, Воронежской, Калужской, Тульской, Ростовской, Волгоградской,…",
@@ -533,7 +617,7 @@
    "date": "2026-11-28T04:26:06.000Z"
   },
   {
-   "headline": "Fire reported near oil refinery in Russia's Rostov Oblast amid Ukrainian drone attack",
+   "headline": "Ukraine strikes oil refinery in Rostov Oblast, key pipeline hub over 1,300 km from front lines, Defense Ministry says",
    "source": "Kyiv Independent",
    "link": "https://kyivindependent.com/fire-reported-near-oil-refinery-in-russias-rostov-oblast-amid-ukrainian-drone-attack/",
    "date": "2026-11-28T04:06:01.000Z"
@@ -559,18 +643,6 @@
    "date": "2026-11-28T02:06:51.000Z"
   },
   {
-   "headline": "Russian soldier who was 13 when Russia launched full-scale invasion killed in Ukraine, media reports",
-   "source": "Kyiv Independent",
-   "link": "https://kyivindependent.com/russian-soldier-who-was-13-when-full-scale-invasion-began-killed-in-ukraine-media-reports/",
-   "date": "2026-11-28T00:23:30.000Z"
-  },
-  {
-   "headline": "Russian drone attack on Kremenchuk injures 4, including 3 children",
-   "source": "Kyiv Independent",
-   "link": "https://kyivindependent.com/russian-drone-attack-on-kremenchuk-injures-4-including-3-children/",
-   "date": "2026-11-27T22:13:00.000Z"
-  },
-  {
    "headline": "Оперативна інформація станом на 22:00 27.11.2026 щодо російського вторгнення Загалом від початку цієї доби відбулося 134 бойових зіткнення. Противник завдав 47 авіаційних ударів, скинув 143 керовані авіабомби. Крім того, залучив для ураження 4940 дронів-камікадзе та здійснив…",
    "source": "General Staff of Ukraine (Telegram)",
    "official": "Ukraine",
@@ -583,6 +655,12 @@
    "official": "Russia",
    "link": "https://t.me/mod_russia/69394",
    "date": "2026-11-27T19:03:58.000Z"
+  },
+  {
+   "headline": "Estonia will close border with Russia 'to secure Europe,' foreign minister says during Baku visit",
+   "source": "Euronews",
+   "link": "https://www.euronews.com/2026/11/27/estonia-will-close-border-with-russia-to-secure-europe-foreign-minister-says-during-baku-v",
+   "date": "2026-11-27T18:48:22.000Z"
   },
   {
    "headline": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
@@ -646,6 +724,12 @@
    "date": "2026-11-27T16:16:22.000Z"
   },
   {
+   "headline": "By Putin's logic, Russia should be returned to Mongolia, Belarus' Lukashenka says",
+   "source": "Euronews",
+   "link": "https://www.euronews.com/2026/11/27/by-putins-logic-russia-should-go-back-to-mongolia-belarus-lukashenka-says",
+   "date": "2026-11-27T15:37:01.000Z"
+  },
+  {
    "headline": "❗️ Сегодня днем Вооруженными Силами Российской Федерации нанесены удары беспилотными летательными аппаратами по объектам транспорта и морским судам, задействованным в интересах ВСУ. 💥 В результате ударов в районах населенных пунктов Першотравенск, Каменское и Морозовское…",
    "source": "Russian Defence Ministry (Telegram)",
    "official": "Russia",
@@ -658,6 +742,12 @@
    "official": "Ukraine",
    "link": "https://t.me/GeneralStaffZSU/43011",
    "date": "2026-11-27T15:30:43.000Z"
+  },
+  {
+   "headline": "Russian drone strikes hit Ukraine's energy, rail and civilian infrastructure, causing deaths",
+   "source": "Euronews",
+   "link": "https://www.euronews.com/2026/11/27/russian-drone-strikes-hit-ukraines-energy-rail-and-civilian-infrastructure-causing-deaths",
+   "date": "2026-11-27T15:16:17.000Z"
   },
   {
    "headline": "Мінус паливо для «Іскандерів» і резервуари на Новошахтинському НПЗ В ніч на 27 листопада в Тульській області пролунали вибухи. Сили оборони України, у взаємодії з повстанським рухом на території рф «Черная Искра», уразили «Єфремовський завод синтетичного каучуку» —…",
@@ -1055,27 +1145,6 @@
    "official": "Russia",
    "link": "https://t.me/mod_russia/69330",
    "date": "2026-11-26T02:00:37.000Z"
-  },
-  {
-   "headline": "Оперативна інформація станом на 22:00 25.11.2026 щодо відбиття російського вторгнення Загалом від початку цієї доби відбулося 151 бойове зіткнення. Противник завдав 47 авіаційних ударів, скинув 156 керованих авіабомб. Крім того, залучив для ураження 3870 дронів-камікадзе та…",
-   "source": "General Staff of Ukraine (Telegram)",
-   "official": "Ukraine",
-   "link": "https://t.me/GeneralStaffZSU/42997",
-   "date": "2026-11-25T20:00:22.000Z"
-  },
-  {
-   "headline": "«Ёлки» на позициях – к зиме готовы ▫️ 🔹 MAКС – территория СВОих",
-   "source": "Russian Defence Ministry (Telegram)",
-   "official": "Russia",
-   "link": "https://t.me/mod_russia/69329",
-   "date": "2026-11-25T19:12:47.000Z"
-  },
-  {
-   "headline": "📆 Главное за день 🤝 Новая страница героической летописи: замминистра обороны РФ генерал-полковник Валерий Солодчук вручил орден Жукова Военной академии МТО имени генерала армии А.В.Хрулева. 🔥 Точно и методично: продолжаем наносить удары по объектам транспортной…",
-   "source": "Russian Defence Ministry (Telegram)",
-   "official": "Russia",
-   "link": "https://t.me/mod_russia/69328",
-   "date": "2026-11-25T18:41:35.000Z"
   },
   {
    "headline": "Watch: How the Russia-Ukraine war tore my family apart",
