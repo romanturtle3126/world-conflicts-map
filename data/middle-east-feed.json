@@ -1,12 +1,12 @@
 {
  "meta": {
-  "lastUpdated": "2026-11-28T18:21:11+00:00",
+  "lastUpdated": "2026-11-28T22:33:03+00:00",
   "note": "Auto-pulled headlines. Unverified until reviewed.",
   "feeds": [
    {
     "source": "Al Jazeera",
     "ok": true,
-    "count": 7
+    "count": 6
    },
    {
     "source": "BBC News Middle East",
@@ -20,8 +20,8 @@
    },
    {
     "source": "Euronews",
-    "ok": false,
-    "error": "HTTP 406"
+    "ok": true,
+    "count": 2
    },
    {
     "source": "France 24 Middle East",
@@ -66,12 +66,12 @@
    {
     "source": "Houthi military spokesman (Telegram)",
     "ok": true,
-    "count": 15
+    "count": 18
    },
    {
     "source": "Tasnim English (Telegram)",
     "ok": true,
-    "count": 7
+    "count": 10
    },
    {
     "source": "IRNA English (Telegram)",
@@ -81,6 +81,179 @@
   ]
  },
  "items": [
+  {
+   "headline": "▪️ News sources report that Yemeni armed forces attacked Saudi Arabia’s Eastern Province @TasnimNews",
+   "source": "Tasnim English (Telegram)",
+   "official": "Iran (IRGC-affiliated Tasnim)",
+   "link": "https://t.me/Tasnimnews_en/50052",
+   "date": "2026-11-28T22:15:34.000Z"
+  },
+  {
+   "headline": "‘GTA: West Bank Edition’ shows reality of life for Palestinians",
+   "source": "Al Jazeera",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/gta-west-bank-edition-shows-reality-of-life-for-palestinians?traffic_source=rss",
+   "date": "2026-11-28T22:01:23.000Z"
+  },
+  {
+   "headline": "Iran’s use of Starlink against U.S. positions 🔹 In an exclusive report, The Washington Post claimed that in the initial days of the conflict, Iran utilized satellite internet services owned by Elon Musk to plan and execute attacks against U.S. and Israeli positions. 🔹 The…",
+   "source": "Tasnim English (Telegram)",
+   "official": "Iran (IRGC-affiliated Tasnim)",
+   "link": "https://t.me/Tasnimnews_en/50050",
+   "date": "2026-11-28T21:46:40.000Z"
+  },
+  {
+   "headline": "Fire breaks out on a rogue oil tanker east of the Strait of Hormuz ▪️ Two other oil tankers changed course Navy Public Relations: 🔹 At 11 p.m. on Saturday, three rogue oil tankers, having disabled their identification and navigation systems, entered a prohibited zone east of…",
+   "source": "Tasnim English (Telegram)",
+   "official": "Iran (IRGC-affiliated Tasnim)",
+   "link": "https://t.me/Tasnimnews_en/50049",
+   "date": "2026-11-28T21:37:18.000Z"
+  },
+  {
+   "headline": "IDF: Earlier this evening (Saturday), during an operational activity conducted by IDF soldiers in the Madama area, IDF soldiers entered a suspicious structure from which stones were hurled at the soldiers. A physical confrontation ensued in the area, during which the…",
+   "source": "IDF (Telegram)",
+   "official": "Israel (IDF)",
+   "link": "https://t.me/idfofficial/19542",
+   "date": "2026-11-28T20:32:20.000Z"
+  },
+  {
+   "headline": "Israeli soldiers kill Palestinian man near Nablus, occupied West Bank",
+   "source": "Middle East Eye",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-soldiers-kill-palestinian-man-near-nablus-occupied-west-bank",
+   "date": "2026-11-28T20:25:43.000Z"
+  },
+  {
+   "headline": "Yemeni Army: We targeted Riyadh and Khamis Mushait airports Yemeni Armed Forces spokesperson: 🔹In their first operation, the Yemeni Armed Forces targeted Riyadh’s King Khalid Airport. 🔹In another operation, the Yemeni Armed Forces targeted radars in the Abha and Khamis…",
+   "source": "Tasnim English (Telegram)",
+   "official": "Iran (IRGC-affiliated Tasnim)",
+   "link": "https://t.me/Tasnimnews_en/50045",
+   "date": "2026-11-28T20:05:32.000Z"
+  },
+  {
+   "headline": "Houthis say they attacked Riyadh airport, Jazan refinery and two power stations in Saudi Arabia",
+   "source": "Middle East Eye",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-they-attacked-riyadh-airport-jazan-refinery-and-two-power",
+   "date": "2026-11-28T19:52:26.000Z"
+  },
+  {
+   "headline": "Flying the flags of Iran and Palestine at a Japanese people’s rally in Tokyo 🔹A peace rally for Iran was held this evening in Shibuya Crossing—one of the busiest intersections in the world—organized by the “Our Iran Association.” 🔹At this peaceful gathering, participants…",
+   "source": "Tasnim English (Telegram)",
+   "official": "Iran (IRGC-affiliated Tasnim)",
+   "link": "https://t.me/Tasnimnews_en/50043",
+   "date": "2026-11-28T19:47:33.000Z"
+  },
+  {
+   "headline": "Eight countries urge Palestinian Authority to hold elections by early 2027",
+   "source": "Al-Monitor",
+   "link": "https://www.al-monitor.com/originals/2026/11/eight-countries-urge-palestinian-authority-hold-elections-early-2027",
+   "date": "2026-11-28T19:46:28.000Z"
+  },
+  {
+   "headline": "Photos of Iran’s martyr scientist in the field of defense, Mohsen Fakhrizadeh, alongside the late Leader of the Revolution. 🔹December 29, 2020; the anniversary of the martyrdom of Mohsen Fakhrizadeh @TasnimNews",
+   "source": "Tasnim English (Telegram)",
+   "official": "Iran (IRGC-affiliated Tasnim)",
+   "link": "https://t.me/Tasnimnews_en/50042",
+   "date": "2026-11-28T19:45:39.000Z"
+  },
+  {
+   "headline": "UAE and US extort money from ships passing through the Strait of Hormuz ⛓️ Border of Reality – War Interpretation by Tasnim News Agency 🔹Some Gulf countries offer a $37 discount per barrel of oil passing through the Strait of Hormuz; others, like Saudi Arabia, offer a $25…",
+   "source": "Tasnim English (Telegram)",
+   "official": "Iran (IRGC-affiliated Tasnim)",
+   "link": "https://t.me/Tasnimnews_en/50040",
+   "date": "2026-11-28T19:44:39.000Z"
+  },
+  {
+   "headline": "بيان القوات المسلحة اليمنية http://t.me/army21ye",
+   "source": "Houthi military spokesman (Telegram)",
+   "official": "Houthis (Yemeni Armed Forces)",
+   "link": "https://t.me/army21ye/4178",
+   "date": "2026-11-28T19:41:53.000Z"
+  },
+  {
+   "headline": "بيان القوات المسلحة اليمنية بشأن تنفيذ خمس عمليات عسكرية نوعية استهدفت الأولى مطار خالد الدولي بالرياض، والثانية استهدفت رادارين في منطقتي أبها وخميس مشيط، والثالثة استهدفت مصفاة جيزان، والرابعة استهدفت معمل غاز الحوية في المنطقة الشرقية، أما العملية الخامسة فقد استهدفت محطتي…",
+   "source": "Houthi military spokesman (Telegram)",
+   "official": "Houthis (Yemeni Armed Forces)",
+   "link": "https://t.me/army21ye/4177",
+   "date": "2026-11-28T19:41:32.000Z"
+  },
+  {
+   "headline": "بيان القوات المسلحة اليمنية بشأن تنفيذ خمس عمليات عسكرية نوعية استهدفت الأولى مطار خالد الدولي بالرياض، والثانية استهدفت رادارين في منطقتي أبها وخميس مشيط، والثالثة استهدفت مصفاة جيزان، والرابعة استهدفت معمل غاز الحوية في المنطقة الشرقية، أما العملية الخامسة فقد استهدفت محطتي…",
+   "source": "Houthi military spokesman (Telegram)",
+   "official": "Houthis (Yemeni Armed Forces)",
+   "link": "https://t.me/army21ye/4176",
+   "date": "2026-11-28T19:40:01.000Z"
+  },
+  {
+   "headline": "In response to the brutal Saudi aggression against our country and its heinous crimes against our people, including the targeting of power stations and civilian infrastructure in the capital, Sana'a, and several other governorates, The Yemeni Armed Forces, with Allah's help,…",
+   "source": "Houthi military spokesman (Telegram)",
+   "official": "Houthis (Yemeni Armed Forces)",
+   "link": "https://t.me/army21ye/4175",
+   "date": "2026-11-28T19:40:01.000Z"
+  },
+  {
+   "headline": "بيانٌ صادرٌ عن القواتِ المسلحةِ اليمنيةِ بسمِ اللهِ الرحمنِ الرحيمِ قالَ تعالى: {فَمَنِ اعْتَدَى عَلَيْكُمْ فَاعْتَدُوا عَلَيْهِ بِمِثْلِ مَا اعْتَدَى عَلَيْكُمْ} صدقَ اللهُ العظيم في إطارِ الردِّ على العدوانِ السعوديِّ الغاشمِ على بلدِنا وردًّا على جرائمِهِ الوحشيةِ بحقِّ…",
+   "source": "Houthi military spokesman (Telegram)",
+   "official": "Houthis (Yemeni Armed Forces)",
+   "link": "https://t.me/army21ye/4174",
+   "date": "2026-11-28T19:40:01.000Z"
+  },
+  {
+   "headline": "Iran rial falls to near 3 million to US dollar as sanctions, blockade weigh",
+   "source": "Middle East Eye",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-rial-falls-near-3-million-us-dollar-sanctions-blockade-weigh",
+   "date": "2026-11-28T19:33:37.000Z"
+  },
+  {
+   "headline": "Eisenkot and Netanyahu to hold coalition talks Sunday after rotating PM offer",
+   "source": "Al-Monitor",
+   "link": "https://www.al-monitor.com/originals/2026/11/eisenkot-and-netanyahu-hold-coalition-talks-sunday-after-rotating-pm-offer",
+   "date": "2026-11-28T19:30:26.000Z"
+  },
+  {
+   "headline": "Message from General Karami on the occasion of Navy Day Commander of the Strategic Navy of the Iranian Army: 🔹December 28th marks Navy Day of the Strategic Navy of the Islamic Republic of Iran, a day to honor the historic bravery, heroism, and self-sacrifices of the valiant…",
+   "source": "Tasnim English (Telegram)",
+   "official": "Iran (IRGC-affiliated Tasnim)",
+   "link": "https://t.me/Tasnimnews_en/50038",
+   "date": "2026-11-28T19:17:29.000Z"
+  },
+  {
+   "headline": "Iraqchi’s message on Navy Day Foreign Minister on Navy Day: 🔹46 years ago, on this very day, the brave sailors of the Peykan frigate stood firm in Operation Pearl, proving that Iran’s maritime security is safeguarded at the cost of their lives. This year, the commemoration…",
+   "source": "Tasnim English (Telegram)",
+   "official": "Iran (IRGC-affiliated Tasnim)",
+   "link": "https://t.me/Tasnimnews_en/50037",
+   "date": "2026-11-28T19:10:08.000Z"
+  },
+  {
+   "headline": "بيان مهم للقوات المسلحة اليمنية للإعلان عن عدد من العمليات العسكرية النوعية داخل العمق السعودي في تمام الساعة 10:40م، بعد قليل. http://t.me/army21ye",
+   "source": "Houthi military spokesman (Telegram)",
+   "official": "Houthis (Yemeni Armed Forces)",
+   "link": "https://t.me/army21ye/4173",
+   "date": "2026-11-28T19:05:53.000Z"
+  },
+  {
+   "headline": "Saudi-led coalition forces carried out 86 air strikes in 24 hours, Houthis say",
+   "source": "Middle East Eye",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-forces-carried-out-86-air-strikes-24-hours-houthis",
+   "date": "2026-11-28T18:59:35.000Z"
+  },
+  {
+   "headline": "Iran became the Asian beach soccer champion for the fifth time ⚽️ The final match of the AFC Beach Soccer Championship in Thailand took place between Iran and Japan. Ultimately, Iran’s beach soccer team triumphed, defeating Japan 3-1 to claim the championship…",
+   "source": "Tasnim English (Telegram)",
+   "official": "Iran (IRGC-affiliated Tasnim)",
+   "link": "https://t.me/Tasnimnews_en/50036",
+   "date": "2026-11-28T18:55:52.000Z"
+  },
+  {
+   "headline": "Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot",
+   "source": "Al Jazeera",
+   "link": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss",
+   "date": "2026-11-28T18:48:52.000Z"
+  },
+  {
+   "headline": "UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry",
+   "source": "Al-Monitor",
+   "link": "https://www.al-monitor.com/originals/2026/11/un-rapporteur-albanese-arrives-mexico-after-costa-rica-barred-her-entry",
+   "date": "2026-11-28T18:46:28.000Z"
+  },
   {
    "headline": "Most Americans want an immediate end to a war with Iran 🔹A new University of Maryland and Ipsos poll shows that 55% of Americans want an immediate end to a war with Iran, even if it means accepting less favorable terms for the U.S. 🔹The poll also reflects public skepticism…",
    "source": "Tasnim English (Telegram)",
@@ -109,9 +282,9 @@
    "date": "2026-11-28T18:10:32.000Z"
   },
   {
-   "headline": "At risk of losing power, Netanyahu makes long-shot unity appeal to rival Eisenkot",
+   "headline": "At risk of losing power, Netanyahu makes unity appeal to rival Eisenkot",
    "source": "Al-Monitor",
-   "link": "https://www.al-monitor.com/originals/2026/11/risk-losing-power-netanyahu-makes-long-shot-unity-appeal-rival-eisenkot",
+   "link": "https://www.al-monitor.com/originals/2026/11/risk-losing-power-netanyahu-makes-unity-appeal-rival-eisenkot",
    "date": "2026-11-28T17:46:29.000Z"
   },
   {
@@ -461,18 +634,6 @@
    "date": "2026-11-28T11:57:06.000Z"
   },
   {
-   "headline": "Security tries to remove Palestinian flag at Selfridges on Black Friday",
-   "source": "Al Jazeera",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/security-tries-to-remove-palestinian-flag-at-selfridges-on-black-friday?traffic_source=rss",
-   "date": "2026-11-28T11:30:07.000Z"
-  },
-  {
-   "headline": "Israel unity government talks stall: What happens now?",
-   "source": "Al Jazeera",
-   "link": "https://www.aljazeera.com/news/2026/11/28/israel-unity-government-talks-stall-what-happens-now?traffic_source=rss",
-   "date": "2026-11-28T11:29:21.000Z"
-  },
-  {
    "headline": "Israeli strike kills two Doctors Without Borders staff in Gaza",
    "source": "France 24 Middle East",
    "link": "https://www.france24.com/en/israeli-strike-kills-two-doctors-without-borders-staff-in-gaza",
@@ -551,18 +712,6 @@
    "date": "2026-11-28T10:39:04.000Z"
   },
   {
-   "headline": "Why is Trump backing Iraq’s anti-smuggling campaign?",
-   "source": "Al Jazeera",
-   "link": "https://www.aljazeera.com/news/2026/11/28/why-is-trump-backing-iraqs-anti-smuggling-campaign?traffic_source=rss",
-   "date": "2026-11-28T10:32:42.000Z"
-  },
-  {
-   "headline": "How Ceuta and migration are defining Spain's snap election",
-   "source": "Middle East Eye",
-   "link": "https://www.middleeasteye.net/opinion/how-ceuta-defining-spains-snap-election",
-   "date": "2026-11-28T10:31:01.000Z"
-  },
-  {
    "headline": "Rain in Tehran starting Monday afternoon 🔹The Tehran Provincial Meteorological Office announced that there will be rain and temporary strong winds in the province from Monday afternoon (9 Azar) to Wednesday (11 Azar). @TasnimNews",
    "source": "Tasnim English (Telegram)",
    "official": "Iran (IRGC-affiliated Tasnim)",
@@ -589,18 +738,6 @@
    "official": "Iran (state agency IRNA)",
    "link": "https://t.me/Irna_en/42685",
    "date": "2026-11-28T10:08:12.000Z"
-  },
-  {
-   "headline": "Saudi coalition reports Houthi ballistic missile launch towards kingdom’s south",
-   "source": "Middle East Eye",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-coalition-says-it-intercepts-houthi-ballistic-missile-targeting",
-   "date": "2026-11-28T10:08:03.000Z"
-  },
-  {
-   "headline": "South Africa accused of hypocrisy over Israeli offshore oil project",
-   "source": "Middle East Eye",
-   "link": "https://www.middleeasteye.net/news/south-africa-accused-hypocrisy-over-israeli-offshore-oil-project",
-   "date": "2026-11-28T09:31:34.000Z"
   },
   {
    "headline": "🔊 US aggression on Iran bankrupts another European airline 📌 Tehran, IRNA — The sharp increase in fuel costs resulting from US and Israeli regime war of aggression against Iran has driven Norwegian airline Atlantic Airways into bankruptcy proceedings. Budget carrier Norse…",
@@ -651,12 +788,6 @@
    "date": "2026-11-28T08:02:57.000Z"
   },
   {
-   "headline": "Morning update",
-   "source": "Middle East Eye",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-update-683",
-   "date": "2026-11-28T07:58:45.000Z"
-  },
-  {
    "headline": "🔊 Iran launches 10 natural gas industry projects with $350m investment 📌 Tehran, IRNA — Iran has commissioned 10 natural gas industry projects under five development plans, backed by $350 million in investment, to increase daily production capacity by 32 million cubic…",
    "source": "IRNA English (Telegram)",
    "official": "Iran (state agency IRNA)",
@@ -668,6 +799,12 @@
    "source": "Al-Monitor",
    "link": "https://www.al-monitor.com/originals/2026/11/irans-flogging-singer-was-warning-anxious-hardliners-insiders-say",
    "date": "2026-11-28T07:46:25.000Z"
+  },
+  {
+   "headline": "US military fires at a ship that violated blockade of Iranian ports",
+   "source": "Euronews",
+   "link": "https://www.euronews.com/2026/11/28/us-military-fires-at-a-ship-that-violated-blockade-of-iranian-ports",
+   "date": "2026-11-28T06:55:55.000Z"
   },
   {
    "headline": "US military repelled drones at UK airbase this month, FT reports",
@@ -787,9 +924,9 @@
    "date": "2026-11-27T21:44:12.000Z"
   },
   {
-   "headline": "UN rapporteur heads to Mexico after being barred from Costa Rica",
+   "headline": "UN rapporteur arrives in Mexico after being barred from Costa Rica",
    "source": "Al-Monitor",
-   "link": "https://www.al-monitor.com/originals/2026/11/un-rapporteur-heads-mexico-after-being-barred-costa-rica",
+   "link": "https://www.al-monitor.com/originals/2026/11/un-rapporteur-arrives-mexico-after-being-barred-costa-rica",
    "date": "2026-11-27T21:30:26.000Z"
   },
   {
@@ -874,6 +1011,12 @@
    "date": "2026-11-27T18:46:30.000Z"
   },
   {
+   "headline": "Relatives say jailed Iranian twins beaten and tortured, one faces execution",
+   "source": "Euronews",
+   "link": "https://www.euronews.com/2026/11/27/relatives-say-jailed-iranian-twins-beaten-and-tortured-one-faces-execution",
+   "date": "2026-11-27T18:32:04.000Z"
+  },
+  {
    "headline": "'From bad to catastrophic: Iran's justice system was already unfair for many decades'",
    "source": "France 24 Middle East",
    "link": "https://www.france24.com/en/from-bad-to-catastrophic-iran-s-justice-system-was-already-unfair-for-many-decades",
@@ -905,12 +1048,6 @@
    "source": "Al-Monitor",
    "link": "https://www.al-monitor.com/originals/2026/11/how-foreign-navies-could-reshape-irans-grip-hormuz-after-war",
    "date": "2026-11-27T17:17:57.000Z"
-  },
-  {
-   "headline": "Tunisia NGO slams 'inhumane' prison conditions after dozens of detainee deaths",
-   "source": "Al-Monitor",
-   "link": "https://www.al-monitor.com/originals/2026/11/tunisia-ngo-slams-inhumane-prison-conditions-after-dozens-detainee-deaths",
-   "date": "2026-11-27T16:30:24.000Z"
   },
   {
    "headline": "U.S. Forces Disable Commercial Vessel During Blockade Enforcement Against Iran",
@@ -1121,121 +1258,16 @@
    "date": "2026-11-27T09:14:08.000Z"
   },
   {
-   "headline": "Zionist military forces penetrate outskirts of Syria’s Quneitra 🔹Syrian media reported that four military vehicles belonging to the Israeli regime’s army advanced along the “Ofania-Hurriya” road in the outskirts of Quneitra. They set up a temporary checkpoint, stopping and…",
-   "source": "Tasnim English (Telegram)",
-   "official": "Iran (IRGC-affiliated Tasnim)",
-   "link": "https://t.me/Tasnimnews_en/49729",
-   "date": "2026-11-27T09:06:19.000Z"
-  },
-  {
-   "headline": "General Abdullahi: The Army Navy will deliver a resolute, effective, and deterrent response to any threat or aggression by the enemy Chief of Staff of the Armed Forces and Commander of the Khatam al-Anbia Central Headquarters: 🔹The Persian Gulf and Strait of Hormuz have…",
-   "source": "Tasnim English (Telegram)",
-   "official": "Iran (IRGC-affiliated Tasnim)",
-   "link": "https://t.me/Tasnimnews_en/49728",
-   "date": "2026-11-27T09:02:31.000Z"
-  },
-  {
-   "headline": "🖥 Army ground force ready to defend Iran’s borders: Deputy cmdr. 📌 Tehran, IRNA – Brigadier General Sirous Amanollahi, deputy commander of the Iranian Army’s Ground Force for operations, says the force is at its highest level of combat readiness and had prepared plans to…",
-   "source": "IRNA English (Telegram)",
-   "official": "Iran (state agency IRNA)",
-   "link": "https://t.me/Irna_en/42665",
-   "date": "2026-11-27T08:40:08.000Z"
-  },
-  {
-   "headline": "IDF: The IDF eliminated operatives in Hamas’ military wing, including a terrorist who infiltrated Israeli territory during the October 7th Massacre and took part in the hostage handover “ceremony” Last week (Friday), the IDF struck in the central Gaza Strip and eliminated…",
-   "source": "IDF (Telegram)",
-   "official": "Israel (IDF)",
-   "link": "https://t.me/idfofficial/19531",
-   "date": "2026-11-27T08:17:59.000Z"
-  },
-  {
-   "headline": "📄 Iran’s security chief: Basij force is a major national asset 📌 Tehran, IRNA – Secretary of the Supreme National Security Council (SNSC) Major General Mohsen Rezaei has described Iran’s Basij force as a major national asset, saying its roots in the country’s history,…",
-   "source": "IRNA English (Telegram)",
-   "official": "Iran (state agency IRNA)",
-   "link": "https://t.me/Irna_en/42664",
-   "date": "2026-11-27T07:57:05.000Z"
-  },
-  {
-   "headline": "🔊 Iran neither forgives nor forgets Minab massacre 📲 @Irna_en",
-   "source": "IRNA English (Telegram)",
-   "official": "Iran (state agency IRNA)",
-   "link": "https://t.me/Irna_en/42663",
-   "date": "2026-11-27T07:02:01.000Z"
-  },
-  {
    "headline": "Israel's Eisenkot agrees to coalition deal with left-wing Democrats",
    "source": "France 24 Middle East",
    "link": "https://www.france24.com/en/middle-east/20261127-israel-s-eisenkot-agrees-to-coalition-deal-with-left-wing-democrats",
    "date": "2026-11-27T06:46:42.000Z"
   },
   {
-   "headline": "💬 Iran’s Italy embassy warns against efforts to draw Europe into regional crisis following Kuwait attack 📌 Tehran, IRNA – Iran’s embassy in Rome has rejected allegations that Iran was responsible for a drone attack on a military facility in Kuwait that killed two Italian…",
-   "source": "IRNA English (Telegram)",
-   "official": "Iran (state agency IRNA)",
-   "link": "https://t.me/Irna_en/42662",
-   "date": "2026-11-27T06:39:56.000Z"
-  },
-  {
    "headline": "Inside Saudi Arabia, Houthi attacks test kingdom's image of security",
    "source": "BBC News Middle East",
    "link": "https://www.bbc.co.uk/news/articles/c6ly7jgv7jzdo?at_medium=RSS&at_campaign=rss",
    "date": "2026-11-27T06:04:51.000Z"
-  },
-  {
-   "headline": "📄 Iran ready for joint probe into Kuwait attack: Araghchi 📌 Tehran, IRNA – Iranian Foreign Minister Abbas Araghchi has firmly rejected allegations that Iran was involved in a drone attack in Kuwait and expressed Tehran’s readiness to conduct a joint investigation with…",
-   "source": "IRNA English (Telegram)",
-   "official": "Iran (state agency IRNA)",
-   "link": "https://t.me/Irna_en/42661",
-   "date": "2026-11-27T05:44:50.000Z"
-  },
-  {
-   "headline": "Downing of a hostile drone in Yemeni skies 🔹 Yemeni local media report that a hostile drone was shot down in the skies over Al-Jawf province. @TasnimNews",
-   "source": "Tasnim English (Telegram)",
-   "official": "Iran (IRGC-affiliated Tasnim)",
-   "link": "https://t.me/Tasnimnews_en/49690",
-   "date": "2026-11-26T23:36:13.000Z"
-  },
-  {
-   "headline": "Trump and the recurring, nonsensical rhetoric against Iran 🔹 In his latest remarks, U.S. President Donald Trump claimed that Iran would never obtain nuclear weapons and that he could guarantee this. 🔹 Trump, noting that the United States is trying to act…",
-   "source": "Tasnim English (Telegram)",
-   "official": "Iran (IRGC-affiliated Tasnim)",
-   "link": "https://t.me/Tasnimnews_en/49689",
-   "date": "2026-11-26T23:34:07.000Z"
-  },
-  {
-   "headline": "Trump and the recurring, nonsensical rhetoric against Iran 🔹 In his latest remarks, U.S. President Donald Trump claimed that Iran would never obtain nuclear weapons and that he could guarantee this. 🔹 Trump, noting that the United States is trying to act with restraint and…",
-   "source": "Tasnim English (Telegram)",
-   "official": "Iran (IRGC-affiliated Tasnim)",
-   "link": "https://t.me/Tasnimnews_en/49687",
-   "date": "2026-11-26T23:19:12.000Z"
-  },
-  {
-   "headline": "Yemeni sources reported that Yemeni armed forces launched attacks on the Saudi cities of Abha and Khamis Mushait in southern Saudi Arabia, resulting in reports of air raid sirens and explosions in both cities. @TasnimNews",
-   "source": "Tasnim English (Telegram)",
-   "official": "Iran (IRGC-affiliated Tasnim)",
-   "link": "https://t.me/Tasnimnews_en/49685",
-   "date": "2026-11-26T22:44:58.000Z"
-  },
-  {
-   "headline": "Protests in Aden against Saudi Arabia 🔹 Thousands of people from Aden (the seat of the Riyadh-backed government) in southern Yemen took to the streets, chanting anti-Saudi slogans. 🔹 They called for Saudi Arabia to withdraw from Yemen and refrain from interfering in the…",
-   "source": "Tasnim English (Telegram)",
-   "official": "Iran (IRGC-affiliated Tasnim)",
-   "link": "https://t.me/Tasnimnews_en/49684",
-   "date": "2026-11-26T21:54:30.000Z"
-  },
-  {
-   "headline": "Satellite images of a fire at Saudi Arabia’s largest refinery 🔹 Satellite images of Saudi Arabia’s Ras Tanura Refinery—one of the world’s largest oil facilities with a daily refining capacity of 550,000 barrels—show an incident occurring there, with thick black smoke…",
-   "source": "Tasnim English (Telegram)",
-   "official": "Iran (IRGC-affiliated Tasnim)",
-   "link": "https://t.me/Tasnimnews_en/49683",
-   "date": "2026-11-26T21:43:17.000Z"
-  },
-  {
-   "headline": "Saudi airstrikes in Yemen 🔹 Al-Masirah reported that following two airstrikes by Saudi warplanes on a residential house in Al-Qaflah district, one Yemeni civilian was killed and another injured. The warplanes also attacked Al-Taizeh district in Taiz province. @TasnimNews",
-   "source": "Tasnim English (Telegram)",
-   "official": "Iran (IRGC-affiliated Tasnim)",
-   "link": "https://t.me/Tasnimnews_en/49681",
-   "date": "2026-11-26T21:43:09.000Z"
   },
   {
    "headline": "Two Italians killed in strike in Kuwait, as Iran denies responsibility",
@@ -1248,20 +1280,6 @@
    "source": "France 24 Middle East",
    "link": "https://www.france24.com/en/hamas-weighs-response-after-israel-kills-10-people-in-gaza",
    "date": "2026-11-26T20:35:23.000Z"
-  },
-  {
-   "headline": "Saudi regime attacks a residential house in Sanaa Al-Masirah News: 🔹 Saudi warplanes targeted a civilian’s house in the “Azlat Al-Hajla” area, located in the “Al-Haymah Al-Kharijiyah” district to the west of Sanaa. Reports indicate that civilians are trapped under the…",
-   "source": "Tasnim English (Telegram)",
-   "official": "Iran (IRGC-affiliated Tasnim)",
-   "link": "https://t.me/Tasnimnews_en/49675",
-   "date": "2026-11-26T20:27:25.000Z"
-  },
-  {
-   "headline": "🎥 Martyr Leader of the Revolution: Whatever conspiracies the US hatched against the Iranian people have backfired on itself. @TasnimNews",
-   "source": "Tasnim English (Telegram)",
-   "official": "Iran (IRGC-affiliated Tasnim)",
-   "link": "https://t.me/Tasnimnews_en/49674",
-   "date": "2026-11-26T19:58:22.000Z"
   },
   {
    "headline": "Israel threatens to displace one million Palestinians in Gaza unless Hamas disarms",
