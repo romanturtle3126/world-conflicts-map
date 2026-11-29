@@ -2,6 +2,32 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-11-29 06:42 Toronto — Middle East — OK
+- Lanes: 2 updated
+- Totals: 168 events, 18 stats, 280 sources; coverage 2026-10-06 to 2026-11-29
+
+## 2026-11-29 06:42 Toronto — Middle East — OK (partial — 2 quarantined)
+- Added 12 event(s):
+  - `rafah-1129` 2026-11-29 [ONE_PARTY] IDF and ISA say they killed three Hamas military-wing members in an air strike in Rafah over the weekend
+  - `khan-younis-1129` 2026-11-29 [ONE_PARTY] Palestinian dies of wounds from Israeli air strike in al-Mawasi, Khan Younis; two more shot in Deir al-Balah
+  - `khasab-1129` 2026-11-29 [ONE_PARTY] Iran's Army Navy and IRGC Navy say two tankers hit mines in and east of Hormuz; one carried 2 million barrels
+  - `sirik-1129` 2026-11-29 [ONE_PARTY] Iran's army says a US drone struck a fishing boat off Sirik; owner missing
+  - `riyadh-1128-2` 2026-11-28 [DISPUTED] Houthis claim five strikes in Saudi Arabia including Riyadh airport; coalition reports interceptions only
+  - `riyadh-1129` 2026-11-29 [ONE_PARTY] Coalition says it destroyed three Houthi ballistic missiles aimed at Riyadh and the Eastern Province; launch platform in Saada hit
+  - `hodeidah-1129` 2026-11-29 [ONE_PARTY] Houthi-affiliated media report Saudi strike on Ras Isa port; Houthis say Jeddah and all Saudi Red Sea ports are now targets
+  - `riyadh-1129-2` 2026-11-29 [CONFIRMED] Pakistan sends troops to Saudi Arabia to bolster defences against Houthi attacks
+  - `aden-1129` 2026-11-29 [ONE_PARTY] Coalition spokesman says Yemen war could end 'tomorrow' if Houthis join UN plan; Riyadh draws 'red line' around Aden
+  - `hebron-1129` 2026-11-28 [ONE_PARTY] Palestinian media report settlers burned cars in Surif and attacked homes near Ramallah; Israeli forces fired tear gas at residents
+  - `ramallah-1128` 2026-11-28 [ONE_PARTY] IDF condemns attack by masked individuals on Israelis doing electrical work near al-Mughayyir; two Israelis and two Palestinians hurt
+  - `nablus-1128` 2026-11-28 [ONE_PARTY] IDF says a Palestinian tried to seize an officer's weapon in Madama and was shot; an officer moderately wounded
+- Updated 1 event(s):
+  - `gaza-city-1127-2` changed caption, sources, claims
+- Quarantined 2 item(s) — NOT merged:
+  - lane "hormuz-lane": missing text
+  - lane "red-sea-lane": missing text
+- 22 new source link(s)
+- Totals: 168 events, 18 stats, 280 sources; coverage 2026-10-06 to 2026-11-29
+
 ## 2026-11-29 06:05 Toronto — Ukraine — OK
 - Added 8 event(s):
   - `kyiv-1128` 2026-11-28 [ONE_PARTY] Russian drones hit Kyiv: critical infrastructure damaged, one woman killed, five injured
