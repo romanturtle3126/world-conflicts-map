@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastUpdated": "2026-11-29T11:06:00+00:00",
+  "lastUpdated": "2026-11-29T11:43:33+00:00",
   "note": "Auto-pulled headlines. Unverified until reviewed.",
   "feeds": [
    {
@@ -20,8 +20,8 @@
    },
    {
     "source": "Euronews",
-    "ok": true,
-    "count": 6
+    "ok": false,
+    "error": "HTTP 406"
    },
    {
     "source": "BBC News Europe",
@@ -51,11 +51,30 @@
    {
     "source": "Russian Defence Ministry (Telegram)",
     "ok": true,
-    "count": 11
+    "count": 12
    }
   ]
  },
  "items": [
+  {
+   "headline": "Russian strike hits industrial zone in Kharkiv, three injured, including child",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-ato/4189762-russian-strike-hits-industrial-zone-in-kharkiv-three-injured-including-child.html",
+   "date": "2026-11-29T11:37:00.000Z"
+  },
+  {
+   "headline": "Моменты, от которых замирает сердце. ❤️ Самые долгожданные встречи, цветы и крепкие объятия с теми, кто ждал и верил больше всех на свете. Мамы, с праздником! Спасибо за вашу бесконечную любовь. 💐 🔹 MAКС – территория СВОих",
+   "source": "Russian Defence Ministry (Telegram)",
+   "official": "Russia",
+   "link": "https://t.me/mod_russia/69448",
+   "date": "2026-11-29T11:32:16.000Z"
+  },
+  {
+   "headline": "Cleanup operations underway in two Kyiv districts following Russian strikes",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-ato/4189760-cleanup-operations-underway-in-two-kyiv-districts-following-russian-strikes.html",
+   "date": "2026-11-29T11:20:00.000Z"
+  },
   {
    "headline": "'I screamed, everyone screamed' — Kyiv Oblast town still in shock a week after devastating Russian drone strike",
    "source": "Kyiv Independent",
@@ -67,6 +86,18 @@
    "source": "Ukrinform",
    "link": "https://www.ukrinform.net/rubric-ato/4189754-drone-attack-sparks-fires-at-two-enterprises-in-volyn-region.html",
    "date": "2026-11-29T10:57:00.000Z"
+  },
+  {
+   "headline": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
+   "source": "Al Jazeera",
+   "link": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village?traffic_source=rss",
+   "date": "2026-11-29T10:50:38.000Z"
+  },
+  {
+   "headline": "Russia strikes Kharkiv, injuring nine people, including one-year-old child",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/11/29/8065201/",
+   "date": "2026-11-29T10:50:00.000Z"
   },
   {
    "headline": "Пальне не доїхало: Сили оборони уразили паливозаправники на Брянщині та склади окупантів на Донбасі 28-го та в ніч на 29 листопада Сили оборони України продовжили бити по логістиці армії рф. У Брянській області уражено три паливозаправники противника. Саме такі машини везуть…",
@@ -174,7 +205,7 @@
    "date": "2026-11-29T07:51:00.000Z"
   },
   {
-   "headline": "Zelenskyy: Ceasefire along front line is a major compromise, but we are ready",
+   "headline": "Zelenskyy: Ceasefire along front line is a major compromise, but we are ready – video",
    "source": "Ukrainska Pravda",
    "link": "https://www.pravda.com.ua/eng/news/2026/11/29/8065182/",
    "date": "2026-11-29T07:43:00.000Z"
@@ -215,12 +246,6 @@
    "source": "Ukrinform",
    "link": "https://www.ukrinform.net/rubric-ato/4189678-alpha-special-forces-confirm-4932-russian-soldiers-killed-over-past-week.html",
    "date": "2026-11-29T06:41:00.000Z"
-  },
-  {
-   "headline": "Russia says shot down 1,000 Ukrainian drones overnight",
-   "source": "Euronews",
-   "link": "https://www.euronews.com/2026/11/29/russia-says-shot-down-1000-ukrainian-drones-overnight",
-   "date": "2026-11-29T06:36:27.000Z"
   },
   {
    "headline": "Cars catch fire in Vinnytsia following Russian strike",
@@ -344,12 +369,6 @@
    "date": "2026-11-29T03:21:01.000Z"
   },
   {
-   "headline": "Zelenskyy rejects Trump’s deal that ‘makes Ukraine pay for war’",
-   "source": "Al Jazeera",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/zelenskyy-rejects-trumps-deal-that-makes-ukraine-pay-for?traffic_source=rss",
-   "date": "2026-11-29T03:03:48.000Z"
-  },
-  {
    "headline": "Russian attack on Zaporizhzhia kills 1, injures 2, including child",
    "source": "Kyiv Independent",
    "link": "https://kyivindependent.com/russian-attack-on-zaporizhzhia-kills-1-injures-2-including-child/",
@@ -441,12 +460,6 @@
    "date": "2026-11-28T21:37:00.000Z"
   },
   {
-   "headline": "Russian serviceman charged in absentia with killing two civilians in Kharkiv region",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-crime/4189466-russian-serviceman-charged-in-absentia-with-killing-two-civilians-in-kharkiv-region.html",
-   "date": "2026-11-28T21:34:00.000Z"
-  },
-  {
    "headline": "Первая трещина в плане «Барбаросса»: итоги битвы за Ростов-на-Дону в декабре 1941-го 📊 4 декабря 1941 года наступательная операция завершилась. Врага отбросили на 60-80 км на запад. Потери вермахта оказались тяжёлыми: до 30 тысяч солдат, более 270 танков и свыше 350 орудий.…",
    "source": "Russian Defence Ministry (Telegram)",
    "official": "Russia",
@@ -480,12 +493,6 @@
    "official": "Russia",
    "link": "https://t.me/mod_russia/69418",
    "date": "2026-11-28T21:05:48.000Z"
-  },
-  {
-   "headline": "Russian drone attack seriously injures two teenagers in Synelnykove",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-ato/4189666-russian-drone-attack-seriously-injures-two-teenagers-in-synelnykove.html",
-   "date": "2026-11-28T21:02:00.000Z"
   },
   {
    "headline": "Russian attack on Kyiv kills woman and injures 5 people, including 2 children – photos",
@@ -530,12 +537,6 @@
    "official": "Russia",
    "link": "https://t.me/mod_russia/69412",
    "date": "2026-11-28T17:52:03.000Z"
-  },
-  {
-   "headline": "Zelenskyy orders ban on media coverage of damage to critical infrastructure",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/11/28/8065147/",
-   "date": "2026-11-28T17:32:00.000Z"
   },
   {
    "headline": "Zelensky restricts media coverage of critical infrastructure targeted by Russian attacks",
@@ -625,12 +626,6 @@
    "date": "2026-11-28T11:50:50.000Z"
   },
   {
-   "headline": "US military denied any issues with computing platform after hack reported",
-   "source": "Euronews",
-   "link": "https://www.euronews.com/2026/11/28/us-military-denied-any-issues-with-computing-platform-after-hack-reported",
-   "date": "2026-11-28T11:06:45.000Z"
-  },
-  {
    "headline": "Нелётная погода для ВСУ 💥 Расчёты FPV-перехватчиков Псковского гвардейского соединения ВДВ группировки «Центр» уничтожили четыре ударных БПЛА «Hornet» и дрон «Рубака». 📍 Днепропетровское направление #ВойскаБПС 🔹 Курс на MAКС!",
    "source": "Russian Defence Ministry (Telegram)",
    "official": "Russia",
@@ -659,23 +654,11 @@
    "date": "2026-11-28T08:44:47.000Z"
   },
   {
-   "headline": "Putin unveils Russia's newest nuclear-powered submarine",
-   "source": "Euronews",
-   "link": "https://www.euronews.com/video/2026/11/28/putin-unveils-russias-newest-nuclear-powered-submarine",
-   "date": "2026-11-28T08:40:27.000Z"
-  },
-  {
    "headline": "Сожгли на подступах 💥 Операторы ударных БПЛА группировки «Восток» раскатали вражеские резервы в Днепропетровской области. #ВойскаБПС 🔹 Минобороны России",
    "source": "Russian Defence Ministry (Telegram)",
    "official": "Russia",
    "link": "https://t.me/mod_russia/69400",
    "date": "2026-11-28T07:41:18.000Z"
-  },
-  {
-   "headline": "Russia says it downed hundreds of drones as Ukraine reports first laser interception of a jet drone",
-   "source": "Euronews",
-   "link": "https://www.euronews.com/2026/11/28/russia-says-it-downed-hundreds-of-drones-as-ukraine-reports-first-laser-interception-of-a-",
-   "date": "2026-11-28T07:35:12.000Z"
   },
   {
    "headline": "Закрыли лавочку крупным калибром 💥 Расчёты самоходных орудий «Мста-С» группировки «Восток» разнесли опорные пункты ВСУ в Запорожской области. 🔹 Канал Минобороны России в MAКС – боевая работа 24/7",
@@ -690,12 +673,6 @@
    "official": "Ukraine",
    "link": "https://t.me/GeneralStaffZSU/43015",
    "date": "2026-11-28T06:03:26.000Z"
-  },
-  {
-   "headline": "Russia charges air force deputy chief with taking large bribe",
-   "source": "Euronews",
-   "link": "https://www.euronews.com/2026/11/28/russia-charges-air-force-deputy-chief-with-taking-large-bribe",
-   "date": "2026-11-28T06:00:07.000Z"
   },
   {
    "headline": "⚡️ В течение прошедшей ночи дежурными силами ПВО перехвачены и уничтожены 1 246 украинских беспилотных летательных аппаратов самолетного типа над территориями Брянской, Белгородской, Курской, Орловской, Смоленской, Воронежской, Калужской, Тульской, Ростовской, Волгоградской,…",
@@ -751,12 +728,6 @@
    "official": "Russia",
    "link": "https://t.me/mod_russia/69394",
    "date": "2026-11-27T19:03:58.000Z"
-  },
-  {
-   "headline": "Estonia will close border with Russia 'to secure Europe,' foreign minister says during Baku visit",
-   "source": "Euronews",
-   "link": "https://www.euronews.com/2026/11/27/estonia-will-close-border-with-russia-to-secure-europe-foreign-minister-says-during-baku-v",
-   "date": "2026-11-27T18:48:22.000Z"
   },
   {
    "headline": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
@@ -1125,20 +1096,6 @@
    "official": "Ukraine",
    "link": "https://t.me/GeneralStaffZSU/43003",
    "date": "2026-11-26T12:48:39.000Z"
-  },
-  {
-   "headline": "Сили оборони за одну ніч уразили аеродром «Мариновка» і нафтову станцію «Транснефти» за понад 1 000 км від кордону. Далі буде 💥 Ніч на 26 листопада видалася для армії рф довгою і гарячою. Сили оборони України одночасно уразили два важливі об'єкти противника, на Волзі та в…",
-   "source": "General Staff of Ukraine (Telegram)",
-   "official": "Ukraine",
-   "link": "https://t.me/GeneralStaffZSU/43002",
-   "date": "2026-11-26T11:30:37.000Z"
-  },
-  {
-   "headline": "✈️ Оперативно-тактической авиацией, ударными беспилотными летательными аппаратами, ракетными войсками и артиллерией группировок войск ВС РФ нанесено поражение объектам энергетической инфраструктуры, используемым в интересах ВСУ, местам производства, хранения БПЛА и наземных…",
-   "source": "Russian Defence Ministry (Telegram)",
-   "official": "Russia",
-   "link": "https://t.me/mod_russia/69339",
-   "date": "2026-11-26T11:23:50.000Z"
   },
   {
    "headline": "Watch: How the Russia-Ukraine war tore my family apart",
