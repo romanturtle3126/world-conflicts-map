@@ -2,12 +2,10 @@
  "schemaVersion": 1,
  "map": "middle-east",
  "meta": {
-  "lastUpdated": "2026-11-28T06:42:38-05:00",
-  "coverage": "2026-10-06 to 2026-11-28",
+  "lastUpdated": "2026-11-29T06:42:53-05:00",
+  "coverage": "2026-10-06 to 2026-11-29",
   "notes": [
-   "Refreshed 2026-11-28 (about 12:00 UTC, 07:00 Toronto) from the headline leads file, IDF and Gaza MoH Telegram posts, Tasnim and IRNA Telegram posts, CENTCOM (DVIDS release and X post read through the embed service), MSF on X (embed service), Al Jazeera, Al-Monitor (Reuters), Middle East Eye, UN OCHA oPt situation report of Nov 26 and the Critical Threats/ISW Iran Update of Nov 27.",
-   "Not read: UKMTO site (blocked by Cloudflare; weekly figures come from Middle East Eye), understandingwar.org (blocked), Euronews and France 24 feeds (HTTP errors), CENTCOM Nov 28 (no new item). The Houthi spokesman posted nothing new on Nov 28 in the Telegram preview, so the Houthi side of the Saudi missile events is missing. Brent and Lebanon MoPH totals not refreshed (no new figure found).",
-   "Marker positions are approximate (see coordPrecision)."
+   "Lane refresh for Nov 29 (lanes were rejected on text length in the first pass; events had merged)."
   ]
  },
  "events": [
@@ -5142,7 +5140,7 @@
    "type": "airstrike",
    "status": "DISPUTED",
    "title": "MSF says Israeli strike killed two watchmen at its Gaza clinic; IDF says they were Hamas militants",
-   "caption": "Doctors Without Borders (MSF) said two of its watchmen were killed on Friday night in a \"direct hit\" on one of its clinics in Gaza City, bringing the number of its staff killed in Gaza to 17, and said the premises were clearly marked and known to the Israeli military. The IDF confirmed the strike and named Ahmed Sufyan Muhammad Ali Abu Hasira and Moaz Yousef Alitsbach, saying both were Hamas military-wing members working as guards, and that the strike was not aimed at a hospital and did not damage medical infrastructure. I found no independent check of the IDF's claim about the two men. Marker is at Gaza city; the exact clinic location is not given.",
+   "caption": "Doctors Without Borders (MSF) said two of its watchmen were killed on Friday night in a \"direct hit\" on one of its clinics in Gaza City, bringing the number of its staff killed in Gaza to 17, and said the premises were clearly marked and known to the Israeli military. The IDF confirmed the strike and named Ahmed Sufyan Muhammad Ali Abu Hasira and Moaz Yousef Alitsbach, saying both were Hamas military-wing members working as guards, and that the strike was not aimed at a hospital and did not damage medical infrastructure. I found no independent check of the IDF's claim about the two men. On Nov 29 the Gaza health ministry condemned the strike and called for an independent international inquiry, while Israel's foreign ministry posted that MSF 'allowed Hamas terrorists to guard its clinic'. Marker is at Gaza city; the exact clinic location is not given.",
    "lat": 31.5016,
    "lon": 34.4667,
    "coordPrecision": "approx",
@@ -5167,6 +5165,16 @@
      "id": "mee_1128_msfidf",
      "title": "Middle East Eye live blog, Israeli army acknowledges Gaza strike that killed two MSF workers, Nov 28",
      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-army-acknowledges-gaza-strike-killed-two-msf-workers"
+    },
+    {
+     "id": "tg_mohgaza_7767",
+     "title": "Gaza Ministry of Health Telegram (English), condemns bombing of MSF Belgium clinic, Nov 29",
+     "url": "https://t.me/MOHMediaGaza/7767"
+    },
+    {
+     "id": "tg_israelmfa_6380",
+     "title": "State of Israel Telegram, MFA: MSF allowed Hamas terrorists to guard its clinic, Nov 29",
+     "url": "https://t.me/StateofIsraelOfficial/6380"
     }
    ],
    "claims": [
@@ -5179,6 +5187,16 @@
      "who": "IDF",
      "says": "Struck two Hamas military-wing operatives who worked as clinic guards; not aimed at a hospital, no damage to medical infrastructure.",
      "source": "tg_idf_19538"
+    },
+    {
+     "who": "Gaza health ministry",
+     "says": "Condemns the bombing of the MSF Belgium clinic and the killing of two staff; calls for an independent international inquiry.",
+     "source": "tg_mohgaza_7767"
+    },
+    {
+     "who": "Israel's foreign ministry",
+     "says": "MSF allowed Hamas terrorists to guard its clinic.",
+     "source": "tg_israelmfa_6380"
     }
    ],
    "read": "full"
@@ -5346,6 +5364,356 @@
     }
    ],
    "read": "full"
+  },
+  {
+   "id": "riyadh-1128-2",
+   "date": "2026-11-28",
+   "region": "gulf",
+   "oblast": "Saudi Arabia (Riyadh, Asir, Jazan, Eastern Province)",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "missile",
+   "status": "DISPUTED",
+   "title": "Houthis claim five strikes in Saudi Arabia including Riyadh airport; coalition reports interceptions only",
+   "caption": "The Houthi military spokesman says that in 48 hours its forces hit Riyadh's King Khalid airport (a 'direct hit'), radars at Abha and Khamis Mushait, the Jizan refinery, the Hawiyah gas plant in the Eastern Province and the Shuqaiq and Jizan power stations, causing fires and damage. The Saudi-led coalition spokesman reported interceptions on Nov 28 of ballistic missiles toward Shuqaiq and the south, with debris and no civilian injuries; Critical Threats notes the Houthis did not explicitly claim the Shuqaiq missile in their media. I found no independent report of damage at any of the named sites. Marker is at Riyadh.",
+   "lat": 24.6877,
+   "lon": 46.7219,
+   "coordPrecision": "city",
+   "place": "Riyadh",
+   "sources": [
+    {
+     "id": "tg_army21ye_4175",
+     "title": "Houthi military spokesman Telegram (English), five operations in Saudi Arabia, Nov 28",
+     "url": "https://t.me/army21ye/4175"
+    },
+    {
+     "id": "x_cjfc_shuqaiq_1128",
+     "title": "Saudi-led coalition spokesman on X, ballistic missile intercepted toward al-Shuqaiq, Nov 28",
+     "url": "https://x.com/CJFCSpox/status/2126679731965661340"
+    },
+    {
+     "id": "ctp_1128",
+     "title": "Critical Threats / ISW, Iran Update, Nov 28, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-november-28-2026"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Houthi military spokesman",
+     "says": "Five operations hit Riyadh's King Khalid airport, two radars, the Jizan refinery, the Hawiyah gas plant and two power stations, with fires and damage.",
+     "source": "tg_army21ye_4175"
+    },
+    {
+     "who": "Saudi-led coalition",
+     "says": "Air defences intercepted a ballistic missile toward Shuqaiq and others toward the south, with debris and no civilian injuries.",
+     "source": "x_cjfc_shuqaiq_1128"
+    }
+   ]
+  },
+  {
+   "id": "hebron-1129",
+   "date": "2026-11-28",
+   "region": "westbank",
+   "oblast": "West Bank (Hebron, Ramallah)",
+   "front": "Gaza & West Bank",
+   "type": "unrest",
+   "status": "ONE_PARTY",
+   "title": "Palestinian media report settlers burned cars in Surif and attacked homes near Ramallah; Israeli forces fired tear gas at residents",
+   "caption": "Wafa and Palestine Post, relayed by Middle East Eye, report settlers set several vehicles on fire in Surif north of Hebron and attacked a home in Umm Safa northeast of Ramallah, assaulting the owner's sons. In Kharbatha Bani Harith, Israeli forces fired live rounds, stun grenades and tear gas at residents who confronted settlers; two young men were hurt. There is no Israeli comment in the report. Marker is at Hebron; the incidents span several villages.",
+   "lat": 31.5294,
+   "lon": 35.0938,
+   "coordPrecision": "approx",
+   "place": "Hebron",
+   "sources": [
+    {
+     "id": "mee_1129_settlers",
+     "title": "Middle East Eye live blog, Several Palestinians injured, properties damaged in West Bank settler violence, Nov 29",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/several-palestinians-injured-properties-damaged-west-bank-settler"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "ramallah-1128",
+   "date": "2026-11-28",
+   "region": "westbank",
+   "oblast": "West Bank (Ramallah)",
+   "front": "Gaza & West Bank",
+   "type": "unrest",
+   "status": "ONE_PARTY",
+   "title": "IDF condemns attack by masked individuals on Israelis doing electrical work near al-Mughayyir; two Israelis and two Palestinians hurt",
+   "caption": "The IDF said it received footage of a serious, deliberate attack by masked individuals on Israelis doing electrical work near al-Mughayyir, that the suspects fled before forces arrived, and that the work was coordinated with only some authorities. It later said that, contrary to its first report, the injured were two Israeli civilians and two Palestinians, in vehicles with Israeli plates. The IDF is investigating and did not say who the attackers were. I found no Palestinian or independent account. Marker is at Ramallah, about 15 km away.",
+   "lat": 31.8996,
+   "lon": 35.2042,
+   "coordPrecision": "approx",
+   "place": "Ramallah",
+   "sources": [
+    {
+     "id": "tg_idf_19540",
+     "title": "IDF Telegram, attack by masked individuals near al-Mughayyir, Nov 28",
+     "url": "https://t.me/idfofficial/19540"
+    },
+    {
+     "id": "tg_idf_19541",
+     "title": "IDF Telegram, clarification on those injured near al-Mughayyir, Nov 28",
+     "url": "https://t.me/idfofficial/19541"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "nablus-1128",
+   "date": "2026-11-28",
+   "region": "westbank",
+   "oblast": "West Bank (Nablus)",
+   "front": "Gaza & West Bank",
+   "type": "ground",
+   "status": "ONE_PARTY",
+   "title": "IDF says a Palestinian tried to seize an officer's weapon in Madama and was shot; an officer moderately wounded",
+   "caption": "The IDF said soldiers on an operation in Madama entered a suspicious structure, stones were thrown, and a Palestinian tried to seize an officer's weapon; an officer fired, the man redirected the weapon and a second officer was moderately wounded, and troops then 'neutralized' the man. Additional suspects are being questioned. The IDF does not say whether the man was killed; I found no Palestinian account. Marker is at Nablus.",
+   "lat": 32.2211,
+   "lon": 35.2544,
+   "coordPrecision": "approx",
+   "place": "Nablus",
+   "sources": [
+    {
+     "id": "tg_idf_19542",
+     "title": "IDF Telegram, confrontation in the Madama area, Nov 28",
+     "url": "https://t.me/idfofficial/19542"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "rafah-1129",
+   "date": "2026-11-29",
+   "region": "gaza",
+   "oblast": "Gaza Strip (Rafah)",
+   "front": "Gaza & West Bank",
+   "type": "airstrike",
+   "status": "ONE_PARTY",
+   "title": "IDF and ISA say they killed three Hamas military-wing members in an air strike in Rafah over the weekend",
+   "caption": "A joint IDF and Shin Bet statement names Osama Musa Hamad Mashouqi and Ismail Hamad Ismail Abu Jazar (Hamas naval array) and Imad al-Din Mahmoud Ismail Abu Jazar, saying they were advancing attacks on troops and civilians and rebuilding Hamas capabilities in violation of the ceasefire, and that precautions were taken to limit harm to civilians. I found no Hamas or Gaza health ministry statement on the strike or independent confirmation of who was killed. Marker is at Rafah.",
+   "lat": 31.2972,
+   "lon": 34.2436,
+   "coordPrecision": "city",
+   "place": "Rafah",
+   "sources": [
+    {
+     "id": "tg_idf_19543",
+     "title": "IDF Telegram, joint IDF and ISA announcement on three Hamas members struck in Rafah, Nov 29",
+     "url": "https://t.me/idfofficial/19543"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "khan-younis-1129",
+   "date": "2026-11-29",
+   "region": "gaza",
+   "oblast": "Gaza Strip (Khan Younis)",
+   "front": "Gaza & West Bank",
+   "type": "airstrike",
+   "status": "ONE_PARTY",
+   "title": "Palestinian dies of wounds from Israeli air strike in al-Mawasi, Khan Younis; two more shot in Deir al-Balah",
+   "caption": "Middle East Eye, citing Quds News Network and Nasser Medical Complex, reports a Palestinian died of wounds from an Israeli air strike on al-Mawasi in Khan Younis on Sunday morning. Al Jazeera, citing Al-Aqsa Martyrs Hospital, reports two people wounded by Israeli gunfire outside Israeli-controlled areas in Deir al-Balah, and QNN reports a child hurt by gunfire near Hamad City. No Israeli comment is given in the report I read. Marker is at Khan Younis.",
+   "lat": 31.3402,
+   "lon": 34.3063,
+   "coordPrecision": "approx",
+   "place": "Khan Younis",
+   "sources": [
+    {
+     "id": "mee_1129_mawasi",
+     "title": "Middle East Eye live blog, Palestinian killed, three others wounded in Israeli attacks on Gaza, Nov 29",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-killed-three-others-wounded-israeli-strike-gaza"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "khasab-1129",
+   "date": "2026-11-29",
+   "region": "gulf",
+   "oblast": "Strait of Hormuz",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "naval",
+   "status": "ONE_PARTY",
+   "title": "Iran's Army Navy and IRGC Navy say two tankers hit mines in and east of Hormuz; one carried 2 million barrels",
+   "caption": "Iran's Army Navy said that at 23:00 on Nov 28 three tankers with identification systems off entered a prohibited zone east of the strait; one hit a mine, caught fire and stopped, and two turned back. On Nov 29 the IRGC Navy said two more tankers tried to pass the southern route: per Tasnim via Middle East Eye, one with more than 2 million barrels hit a mine north of Khasab and the second in the eastern strait while leaving. Iran says Hormuz stays closed until its demands are met. I found no UKMTO, shipping-source or US report of these incidents. Marker is at Khasab, not the sites.",
+   "lat": 26.1799,
+   "lon": 56.2477,
+   "coordPrecision": "oblast",
+   "place": "Khasab",
+   "sources": [
+    {
+     "id": "tg_irna_42720",
+     "title": "IRNA English Telegram, Army Navy says a tanker hit a mine east of Hormuz as two others turned back, Nov 29",
+     "url": "https://t.me/Irna_en/42720"
+    },
+    {
+     "id": "tg_tasnim_50144",
+     "title": "Tasnim English Telegram, IRGC Navy: explosion of two tankers on the southern route of Hormuz, Nov 29",
+     "url": "https://t.me/Tasnimnews_en/50144"
+    },
+    {
+     "id": "mee_1129_mine1",
+     "title": "Middle East Eye live blog, Iran says tanker catches fire after hitting mine, enemy drone downed, Nov 29",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-tanker-catches-fire-after-hitting-mine-enemy-drone-downed"
+    },
+    {
+     "id": "mee_1129_mine2",
+     "title": "Middle East Eye live blog, Iran says two tankers hit naval mines in Strait of Hormuz, Nov 29",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-two-tankers-hit-naval-mines-strait-hormuz"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "sirik-1129",
+   "date": "2026-11-29",
+   "region": "iran-war",
+   "oblast": "Iran (Hormozgan)",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "drone",
+   "status": "ONE_PARTY",
+   "title": "Iran's army says a US drone struck a fishing boat off Sirik; owner missing",
+   "caption": "IRNA, citing an army statement, says a drone struck a boat with three people off Sirik county in Hormozgan at 03:30 on Sunday; two were taken to hospital and the owner is missing. IRNA calls it a US drone; Middle East Eye's version says only 'hostile'. I found no US or CENTCOM comment, and no independent confirmation of the boat's use or of who fired. Marker is at Minab, the nearest listed town; Sirik is further east.",
+   "lat": 27.131,
+   "lon": 57.0872,
+   "coordPrecision": "oblast",
+   "place": "Minab",
+   "sources": [
+    {
+     "id": "tg_irna_42722",
+     "title": "IRNA English Telegram, one missing after US drone strike on fishing boat in southern Iran: Army, Nov 29",
+     "url": "https://t.me/Irna_en/42722"
+    },
+    {
+     "id": "mee_1129_sirik",
+     "title": "Middle East Eye live blog, Iranian army says 'hostile' drone strikes fishing boat in Sirik, owner missing, Nov 29",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iranian-army-says-hostile-drone-strikes-fishing-boat-sirik-owner-missing"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "riyadh-1129",
+   "date": "2026-11-29",
+   "region": "gulf",
+   "oblast": "Saudi Arabia (Riyadh, Eastern Province)",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "missile",
+   "status": "ONE_PARTY",
+   "title": "Coalition says it destroyed three Houthi ballistic missiles aimed at Riyadh and the Eastern Province; launch platform in Saada hit",
+   "caption": "Coalition spokesman Turki al-Maliki said on X that air defences destroyed two ballistic missiles fired toward the Eastern Province, with debris causing no civilian injuries, and then a third aimed at Riyadh, after Saudi Civil Defence issued and lifted a danger alert for the capital. He also said coalition forces destroyed a ballistic missile launch platform in Saada governorate used in an attack on Jazan. There is no Houthi statement on these launches in what I read. Marker is at Riyadh.",
+   "lat": 24.6877,
+   "lon": 46.7219,
+   "coordPrecision": "city",
+   "place": "Riyadh",
+   "sources": [
+    {
+     "id": "mee_1129_east",
+     "title": "Middle East Eye live blog, Coalition says Houthi missiles downed over Eastern Province, Yemen platform hit, Nov 29",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/coalition-says-two-houthi-missiles-downed-over-eastern-province-yemen"
+    },
+    {
+     "id": "mee_1129_riyadh",
+     "title": "Middle East Eye live blog, Saudi-led coalition says ballistic missile fired towards Riyadh destroyed, Nov 29",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-ballistic-missile-fired-towards-riyadh"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "hodeidah-1129",
+   "date": "2026-11-29",
+   "region": "yemen",
+   "oblast": "Yemen (Hodeidah)",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "airstrike",
+   "status": "ONE_PARTY",
+   "title": "Houthi-affiliated media report Saudi strike on Ras Isa port; Houthis say Jeddah and all Saudi Red Sea ports are now targets",
+   "caption": "Al Jazeera reports that Houthi-affiliated al-Masirah said Saudi forces attacked Ras Isa port, after the coalition had told civilians to evacuate it; coalition spokesman al-Maliki said forces were responding to Houthi targeting of civilians and civilian objects. The Houthi armed forces then said Jeddah and all Saudi Red Sea ports would be targets, and told staff and shipping companies to leave them. I found no independent damage or casualty report. Marker is at Hodeidah, about 50 km from Ras Isa.",
+   "lat": 14.7978,
+   "lon": 42.9545,
+   "coordPrecision": "oblast",
+   "place": "Al Hudaydah",
+   "sources": [
+    {
+     "id": "aj_1129_pakistan",
+     "title": "Al Jazeera, Pakistan sends troops to Saudi Arabia to boost defences against Houthis, Nov 29",
+     "url": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis"
+    },
+    {
+     "id": "tg_army21ye_4180",
+     "title": "Houthi military spokesman Telegram, Jeddah and all Saudi Red Sea ports will be targets after Ras Isa strike, Nov 29",
+     "url": "https://t.me/army21ye/4180"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Houthi-affiliated al-Masirah",
+     "says": "Saudi forces attacked Ras Isa port.",
+     "source": "aj_1129_pakistan"
+    },
+    {
+     "who": "Saudi-led coalition",
+     "says": "Responding militarily to Houthi targeting of civilians and civilian objects.",
+     "source": "aj_1129_pakistan"
+    },
+    {
+     "who": "Houthi armed forces",
+     "says": "Jeddah and all Saudi Red Sea ports will be targets; staff and ships should leave.",
+     "source": "tg_army21ye_4180"
+    }
+   ]
+  },
+  {
+   "id": "riyadh-1129-2",
+   "date": "2026-11-29",
+   "region": "gulf",
+   "oblast": "Saudi Arabia (Riyadh)",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "diplomacy",
+   "status": "CONFIRMED",
+   "title": "Pakistan sends troops to Saudi Arabia to bolster defences against Houthi attacks",
+   "caption": "Pakistan's military said it is deploying troops to Saudi Arabia under existing defence arrangements, after a send-off ceremony on Saturday attended by Defence Minister Khawaja Asif and the Saudi ambassador. It gave no numbers, mission or duration. Al Jazeera and AFP note Pakistan and Turkiye have said their support would focus on defending the kingdom, not attacking the Houthis, and cite the Mecca Joint Declaration. Marker is at Riyadh; the deployment site is not given.",
+   "lat": 24.6877,
+   "lon": 46.7219,
+   "coordPrecision": "oblast",
+   "place": "Riyadh",
+   "sources": [
+    {
+     "id": "aj_1129_pakistan",
+     "title": "Al Jazeera, Pakistan sends troops to Saudi Arabia to boost defences against Houthis, Nov 29",
+     "url": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "aden-1129",
+   "date": "2026-11-29",
+   "region": "yemen",
+   "oblast": "Yemen (Aden)",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "diplomacy",
+   "status": "ONE_PARTY",
+   "title": "Coalition spokesman says Yemen war could end 'tomorrow' if Houthis join UN plan; Riyadh draws 'red line' around Aden",
+   "caption": "In a Reuters interview relayed by Middle East Eye, coalition spokesman Turki al-Maliki said the war could end 'tomorrow' if the Houthis accept a UN-backed peace plan, that the coalition will keep up military pressure until then, and that Riyadh has drawn a 'red line' around Aden and will do 'whatever it takes' to protect it as Houthi fighters push within striking distance. There is no Houthi response in the report. Marker is at Aden.",
+   "lat": 12.7796,
+   "lon": 45.0385,
+   "coordPrecision": "city",
+   "place": "Aden",
+   "sources": [
+    {
+     "id": "mee_1129_aden",
+     "title": "Middle East Eye live blog (Reuters), Yemen war can end 'tomorrow' if Houthis come to the table, Nov 29",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemen-war-can-end-tomorrow-if-houthis-come-table-saudi-led-coalition"
+    }
+   ],
+   "read": "full"
   }
  ],
  "lanes": [
@@ -5353,7 +5721,7 @@
    "id": "hormuz-lane",
    "name": "Strait of Hormuz",
    "status": "DISPUTED",
-   "text": "Nov 25: the IRGC Navy says two more tankers hit mines off the southern and eastern coasts of the strait and Iran's army says it is tightening control, warning ships to coordinate passage; none of the tanker incidents is independently confirmed. Nov 23-24: the IRGC Navy says seven tankers in all hit mines in and east of the strait (three on Nov 23, two and a fourth on Nov 24) and that the strait stays shut until its conditions are met; none is independently confirmed. Nov 22: Iran's navy says two supertankers hit mines east of the strait and UKMTO reports a tanker incident with military forces in the Gulf of Oman (details unclear). Restricted since Feb 28. Nov 22: UKMTO reported two tankers hit by projectiles near Khasab, one in the engine room (via Critical Threats and France 24); Iran's army said a ship hit a mine after entering a restricted zone. Nov 22: Bahrain says Iran struck an industrial site; the IRGC says it hit US bases. Earlier: UKMTO weekly report (Nov 21) counted six attacks on merchant ships in the week; transits about 65% below pre-war. The US says routes are cleared and the strait is open; the UN says at least 25 seafarers have died since February.",
+   "text": "Nov 28-29: Iran's Army Navy and IRGC Navy say a tanker hit a mine east of the strait (two others turned back) and two more hit mines on Nov 29, one north of Khasab; none is independently confirmed. Iran says the strait stays shut until its demands are met. Nov 23-27: the IRGC Navy reports tankers hitting mines each day (seven on Nov 23-24, two on Nov 25, more on Nov 26-27), also unconfirmed. Nov 22: UKMTO reported two tankers hit by projectiles near Khasab. UKMTO's week to Nov 25: transits about 65% below pre-war, 10 incidents. The US says routes are cleared and the strait is open; the UN says at least 25 seafarers have died since February.",
    "sources": [
     {
      "id": "mee_1122_mines",
@@ -5424,6 +5792,21 @@
      "id": "tg_irna_42618",
      "title": "IRNA English Telegram, two violating oil tankers explode on unauthorized route in Hormuz, Nov 25",
      "url": "https://t.me/Irna_en/42618"
+    },
+    {
+     "id": "tg_irna_42720",
+     "title": "IRNA English Telegram, Army Navy says a tanker hit a mine east of Hormuz as two others turned back, Nov 29",
+     "url": "https://t.me/Irna_en/42720"
+    },
+    {
+     "id": "tg_tasnim_50144",
+     "title": "Tasnim English Telegram, IRGC Navy: explosion of two tankers on the southern route of Hormuz, Nov 29",
+     "url": "https://t.me/Tasnimnews_en/50144"
+    },
+    {
+     "id": "mee_1129_mine2",
+     "title": "Middle East Eye live blog, Iran says two tankers hit naval mines in Strait of Hormuz, Nov 29",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-two-tankers-hit-naval-mines-strait-hormuz"
     }
    ],
    "claims": [
@@ -5453,6 +5836,11 @@
      "who": "Iran (Araghchi, Nov 20)",
      "says": "Hormuz reopens only when seven conditions, including lifting the naval blockade, are met.",
      "source": "aj_1121_drone"
+    },
+    {
+     "who": "Iran (Army Navy / IRGC Navy, Nov 28-29)",
+     "says": "Tankers entered a prohibited zone east of Hormuz and hit mines; the strait stays shut until demands are met.",
+     "source": "tg_irna_42720"
     }
    ],
    "points": [
@@ -5491,7 +5879,7 @@
    "id": "red-sea-lane",
    "name": "Red Sea / Bab el-Mandeb",
    "status": "ONE_PARTY",
-   "text": "Nov 28: the coalition says it destroyed a Houthi cruise missile aimed at Riyadh and a ballistic missile fired toward southern Saudi Arabia; Yemeni government forces say they hit Houthi positions. Nov 24-25: the coalition says it struck Hodeidah port and targets in Saada and Amran; the Houthis warn Jeddah and Saudi Red Sea ports are targets and claim a Nov 25 strike on Ras Tanura (the coalition says it downed four drones). Nov 24-25: the coalition says it struck Hodeidah port and targets in Saada and Amran; the Houthis warn Jeddah and Saudi Red Sea ports are targets and claim a Nov 25 strike on Ras Tanura (the coalition says it downed four drones). Contested. Nov 22: the Houthis claimed strikes on the Rabigh refinery and a radar in Riyadh province, and Houthi-affiliated media say a Saudi strike on Hodeidah killed four. Contested. Houthi-Saudi fighting continues: the coalition hit Hodeidah port on Nov 19 and the Houthis fired at Riyadh and southern Saudi Arabia Nov 20-21 and threatened Jeddah and other Saudi Red Sea ports. UKMTO reports no ship attacks in the Red Sea since Aug 24, and Bab al-Mandab transits about 22% below levels before the Jul 22 Houthi blockade announcement (via Middle East Eye).",
+   "text": "Nov 29: Houthi-affiliated media report a Saudi strike on Ras Isa port after the coalition told civilians to leave it; the Houthi armed forces say Jeddah and all Saudi Red Sea ports will be targets and tell shipping to leave them. Nov 28: the Houthis claim five strikes in Saudi Arabia; the coalition reports interceptions only. Nov 24-25: the coalition says it struck Hodeidah port and targets in Saada and Amran; the Houthis claim Ras Tanura (the coalition says it downed four drones). Contested. UKMTO reports no Red Sea ship attacks since Aug 24; Bab al-Mandab transits about 22% below levels before the Jul 22 Houthi blockade announcement (via Middle East Eye).",
    "sources": [
     {
      "id": "tg_army21ye_4139",
@@ -5537,6 +5925,21 @@
      "id": "mee_1128_khamis",
      "title": "Middle East Eye live blog, Saudi coalition reports Houthi ballistic missile launch towards kingdom's south, Nov 28",
      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-coalition-says-it-intercepts-houthi-ballistic-missile-targeting"
+    },
+    {
+     "id": "tg_army21ye_4180",
+     "title": "Houthi military spokesman Telegram, Jeddah and all Saudi Red Sea ports will be targets after Ras Isa strike, Nov 29",
+     "url": "https://t.me/army21ye/4180"
+    },
+    {
+     "id": "aj_1129_pakistan",
+     "title": "Al Jazeera, Pakistan sends troops to Saudi Arabia to boost defences against Houthis, Nov 29",
+     "url": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis"
+    },
+    {
+     "id": "tg_army21ye_4175",
+     "title": "Houthi military spokesman Telegram (English), five operations in Saudi Arabia, Nov 28",
+     "url": "https://t.me/army21ye/4175"
     }
    ],
    "claims": [
@@ -5553,6 +5956,11 @@
      "who": "Houthi armed forces (Nov 20)",
      "says": "Jeddah and all Saudi Red Sea ports are targets if Hodeidah port is bombed.",
      "source": "tg_army21ye_4126"
+    },
+    {
+     "who": "Houthi armed forces (Nov 29)",
+     "says": "Jeddah and all Saudi Red Sea ports will be targets; ships and staff should leave.",
+     "source": "tg_army21ye_4180"
     }
    ],
    "points": [
@@ -7289,6 +7697,116 @@
    "id": "mee_1128_samra",
    "title": "Middle East Eye, Residents of Jordan Valley vow to remain after Israeli bulldozers raze homes, Nov 28",
    "url": "https://www.middleeasteye.net/news/khirbet-samra-palestinians-persist-staying-despite-israeli-attempts-displacement"
+  },
+  {
+   "id": "tg_idf_19543",
+   "title": "IDF Telegram, joint IDF and ISA announcement on three Hamas members struck in Rafah, Nov 29",
+   "url": "https://t.me/idfofficial/19543"
+  },
+  {
+   "id": "mee_1129_mawasi",
+   "title": "Middle East Eye live blog, Palestinian killed, three others wounded in Israeli attacks on Gaza, Nov 29",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-killed-three-others-wounded-israeli-strike-gaza"
+  },
+  {
+   "id": "tg_irna_42720",
+   "title": "IRNA English Telegram, Army Navy says a tanker hit a mine east of Hormuz as two others turned back, Nov 29",
+   "url": "https://t.me/Irna_en/42720"
+  },
+  {
+   "id": "tg_tasnim_50144",
+   "title": "Tasnim English Telegram, IRGC Navy: explosion of two tankers on the southern route of Hormuz, Nov 29",
+   "url": "https://t.me/Tasnimnews_en/50144"
+  },
+  {
+   "id": "mee_1129_mine1",
+   "title": "Middle East Eye live blog, Iran says tanker catches fire after hitting mine, enemy drone downed, Nov 29",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-tanker-catches-fire-after-hitting-mine-enemy-drone-downed"
+  },
+  {
+   "id": "mee_1129_mine2",
+   "title": "Middle East Eye live blog, Iran says two tankers hit naval mines in Strait of Hormuz, Nov 29",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-two-tankers-hit-naval-mines-strait-hormuz"
+  },
+  {
+   "id": "tg_irna_42722",
+   "title": "IRNA English Telegram, one missing after US drone strike on fishing boat in southern Iran: Army, Nov 29",
+   "url": "https://t.me/Irna_en/42722"
+  },
+  {
+   "id": "mee_1129_sirik",
+   "title": "Middle East Eye live blog, Iranian army says 'hostile' drone strikes fishing boat in Sirik, owner missing, Nov 29",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iranian-army-says-hostile-drone-strikes-fishing-boat-sirik-owner-missing"
+  },
+  {
+   "id": "tg_army21ye_4175",
+   "title": "Houthi military spokesman Telegram (English), five operations in Saudi Arabia, Nov 28",
+   "url": "https://t.me/army21ye/4175"
+  },
+  {
+   "id": "x_cjfc_shuqaiq_1128",
+   "title": "Saudi-led coalition spokesman on X, ballistic missile intercepted toward al-Shuqaiq, Nov 28",
+   "url": "https://x.com/CJFCSpox/status/2126679731965661340"
+  },
+  {
+   "id": "ctp_1128",
+   "title": "Critical Threats / ISW, Iran Update, Nov 28, 2026",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-november-28-2026"
+  },
+  {
+   "id": "mee_1129_east",
+   "title": "Middle East Eye live blog, Coalition says Houthi missiles downed over Eastern Province, Yemen platform hit, Nov 29",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/coalition-says-two-houthi-missiles-downed-over-eastern-province-yemen"
+  },
+  {
+   "id": "mee_1129_riyadh",
+   "title": "Middle East Eye live blog, Saudi-led coalition says ballistic missile fired towards Riyadh destroyed, Nov 29",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-ballistic-missile-fired-towards-riyadh"
+  },
+  {
+   "id": "aj_1129_pakistan",
+   "title": "Al Jazeera, Pakistan sends troops to Saudi Arabia to boost defences against Houthis, Nov 29",
+   "url": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis"
+  },
+  {
+   "id": "tg_army21ye_4180",
+   "title": "Houthi military spokesman Telegram, Jeddah and all Saudi Red Sea ports will be targets after Ras Isa strike, Nov 29",
+   "url": "https://t.me/army21ye/4180"
+  },
+  {
+   "id": "mee_1129_aden",
+   "title": "Middle East Eye live blog (Reuters), Yemen war can end 'tomorrow' if Houthis come to the table, Nov 29",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemen-war-can-end-tomorrow-if-houthis-come-table-saudi-led-coalition"
+  },
+  {
+   "id": "mee_1129_settlers",
+   "title": "Middle East Eye live blog, Several Palestinians injured, properties damaged in West Bank settler violence, Nov 29",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/several-palestinians-injured-properties-damaged-west-bank-settler"
+  },
+  {
+   "id": "tg_idf_19540",
+   "title": "IDF Telegram, attack by masked individuals near al-Mughayyir, Nov 28",
+   "url": "https://t.me/idfofficial/19540"
+  },
+  {
+   "id": "tg_idf_19541",
+   "title": "IDF Telegram, clarification on those injured near al-Mughayyir, Nov 28",
+   "url": "https://t.me/idfofficial/19541"
+  },
+  {
+   "id": "tg_idf_19542",
+   "title": "IDF Telegram, confrontation in the Madama area, Nov 28",
+   "url": "https://t.me/idfofficial/19542"
+  },
+  {
+   "id": "tg_mohgaza_7767",
+   "title": "Gaza Ministry of Health Telegram (English), condemns bombing of MSF Belgium clinic, Nov 29",
+   "url": "https://t.me/MOHMediaGaza/7767"
+  },
+  {
+   "id": "tg_israelmfa_6380",
+   "title": "State of Israel Telegram, MFA: MSF allowed Hamas terrorists to guard its clinic, Nov 29",
+   "url": "https://t.me/StateofIsraelOfficial/6380"
   }
  ]
 }
