@@ -2,6 +2,20 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-11-29 06:05 Toronto — Ukraine — OK
+- Added 8 event(s):
+  - `kyiv-1128` 2026-11-28 [ONE_PARTY] Russian drones hit Kyiv: critical infrastructure damaged, one woman killed, five injured
+  - `berdiansk-1128` 2026-11-28 [ONE_PARTY] Ukraine says it hit Russia's 'Rubicon' drone unit base in occupied Berdiansk, over 30 killed
+  - `odesa-1128` 2026-11-28 [ONE_PARTY] Russian strike on grain storage in Odesa Oblast destroys much of the stored grain
+  - `odesa-1129` 2026-11-29 [DISPUTED] Overnight strikes on Odesa region kill one, injure five; Russia claims logistics center and cargo ship
+  - `zaporizhzhia-1129` 2026-11-29 [DISPUTED] Guided bombs hit residential Zaporizhzhia: woman killed, four injured; Russia claims Dnipro bridge strike
+  - `kremenchuk-1128` 2026-11-28 [DISPUTED] Strike on residential area of Kremenchuk kills one, injures five; Russia claims munitions workshops
+  - `novoshakhtinsk-1128` 2026-11-28 [CONFIRMED] Novoshakhtinsk refinery hit again, second strike in five days
+  - `samara-1128` 2026-11-28 [ONE_PARTY] Ukraine says it hit Transneft's Samara LPDS and Nurlino pumping stations
+- Stats: 2 updated, 2 added
+- 16 new source link(s)
+- Totals: 226 events, 72 stats, 390 sources; coverage 2026-10-10 to 2026-11-29
+
 ## 2026-11-28 06:42 Toronto — Middle East — OK (partial — 1 quarantined)
 - Added 8 event(s):
   - `gaza-city-1127-2` 2026-11-27 [DISPUTED] MSF says Israeli strike killed two watchmen at its Gaza clinic; IDF says they were Hamas militants
