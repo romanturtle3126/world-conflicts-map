@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastUpdated": "2026-11-29T11:06:02+00:00",
+  "lastUpdated": "2026-11-29T11:43:36+00:00",
   "note": "Auto-pulled headlines. Unverified until reviewed.",
   "feeds": [
    {
@@ -20,8 +20,8 @@
    },
    {
     "source": "Euronews",
-    "ok": true,
-    "count": 2
+    "ok": false,
+    "error": "HTTP 406"
    },
    {
     "source": "France 24 Middle East",
@@ -71,7 +71,7 @@
    {
     "source": "Tasnim English (Telegram)",
     "ok": true,
-    "count": 11
+    "count": 6
    },
    {
     "source": "IRNA English (Telegram)",
@@ -81,6 +81,68 @@
   ]
  },
  "items": [
+  {
+   "headline": "Iranians’ identity helps preserve their language and attire Dr. Hossein Kachouyan in a detailed interview with Tasnim News Strategic Studies Center: 🔹Throughout the Islamic world, people have changed in terms of attire, language, and everything else. But…",
+   "source": "Tasnim English (Telegram)",
+   "official": "Iran (IRGC-affiliated Tasnim)",
+   "link": "https://t.me/Tasnimnews_en/50178",
+   "date": "2026-11-29T11:42:31.000Z"
+  },
+  {
+   "headline": "Navy commanders renew pledge to the ideals of Imam Khomeini 🔹On the occasion of the 7th of Azar, “Navy Day,” a ceremony was held this morning at the holy mausoleum of the Founder of the Islamic Revolution, where Navy commanders renewed their pledge to the ideals of Imam…",
+   "source": "Tasnim English (Telegram)",
+   "official": "Iran (IRGC-affiliated Tasnim)",
+   "link": "https://t.me/Tasnimnews_en/50177",
+   "date": "2026-11-29T11:35:32.000Z"
+  },
+  {
+   "headline": "IRGC spokesperson: People should know that Iran controls the Strait of Hormuz Major General Hossein Mohammadi, IRGC spokesperson, said in an interview with Tasnim News: 🔹Describing the meaning of “open” and “closed,” I declare that the Strait is closed. This means that the…",
+   "source": "Tasnim English (Telegram)",
+   "official": "Iran (IRGC-affiliated Tasnim)",
+   "link": "https://t.me/Tasnimnews_en/50167",
+   "date": "2026-11-29T11:34:45.000Z"
+  },
+  {
+   "headline": "📡 Pezeshkian: Iran pursues negotiations through logic, but will not bow to coercion 📌 Tehran, IRNA — President Masoud Pezeshkian says the Iranian government is pursuing diplomatic efforts and hopes they will yield results but stresses that the country will not submit to…",
+   "source": "IRNA English (Telegram)",
+   "official": "Iran (state agency IRNA)",
+   "link": "https://t.me/Irna_en/42733",
+   "date": "2026-11-29T11:32:12.000Z"
+  },
+  {
+   "headline": "Iranians’ identity helps preserve their language and attire Dr. Hossein Kachouyan in a detailed interview with Tasnim News Strategic Studies Center: 🔹Throughout the Islamic world, people have changed in terms of attire, language, and everything else. But we—even though we…",
+   "source": "Tasnim English (Telegram)",
+   "official": "Iran (IRGC-affiliated Tasnim)",
+   "link": "https://t.me/Tasnimnews_en/50165",
+   "date": "2026-11-29T11:30:29.000Z"
+  },
+  {
+   "headline": "The Competition Council confirmed Iran Khodro’s violation at Autoplaza “Tokeli”, spokesperson for the Competition Council: 🔹The issue of car sales by automakers (Iran Khodro) at Autoplaza, outside the guidelines set by the Competition Council, was examined.…",
+   "source": "Tasnim English (Telegram)",
+   "official": "Iran (IRGC-affiliated Tasnim)",
+   "link": "https://t.me/Tasnimnews_en/50164",
+   "date": "2026-11-29T11:28:57.000Z"
+  },
+  {
+   "headline": "Meeting between Jean Arno, UN Special Coordinator for Lebanon, and Iranian Foreign Minister Abbas Araghchi @TasnimNews",
+   "source": "Tasnim English (Telegram)",
+   "official": "Iran (IRGC-affiliated Tasnim)",
+   "link": "https://t.me/Tasnimnews_en/50163",
+   "date": "2026-11-29T11:21:53.000Z"
+  },
+  {
+   "headline": "Netanyahu and Eisenkot hold talks on unity government as both keep Arab parties out",
+   "source": "Middle East Eye",
+   "link": "https://www.middleeasteye.net/news/netanyahu-eisenkot-hold-talks-unity-government-both-keep-arab-parties-out",
+   "date": "2026-11-29T11:20:55.000Z"
+  },
+  {
+   "headline": "📄 Tim Anderson: Iranians are the great heroes of our time 📲 @Irna_en",
+   "source": "IRNA English (Telegram)",
+   "official": "Iran (state agency IRNA)",
+   "link": "https://t.me/Irna_en/42732",
+   "date": "2026-11-29T11:16:11.000Z"
+  },
   {
    "headline": "The inflation rate in Aban 1405 reached 74.5 percent According to the Central Bank’s analysis: 🔹The consumer price index for urban areas in Iran (inflation index) in Aban 1405 reached 875.5, reflecting a 4.6 percent increase from the previous month. 🔹The monthly inflation…",
    "source": "Tasnim English (Telegram)",
@@ -489,12 +551,6 @@
    "source": "Middle East Eye",
    "link": "https://www.middleeasteye.net/live-blog/live-blog-update/coalition-says-two-houthi-missiles-downed-over-eastern-province-yemen",
    "date": "2026-11-29T00:12:50.000Z"
-  },
-  {
-   "headline": "Joint letter urges Macron to veto Lana Nusseibeh’s bid to lead UN",
-   "source": "Middle East Eye",
-   "link": "https://www.middleeasteye.net/news/joint-letter-urges-macron-veto-un-bid-uaes-nusseibeh",
-   "date": "2026-11-28T23:27:47.000Z"
   },
   {
    "headline": "▪️ News sources report that Yemeni armed forces attacked Saudi Arabia’s Eastern Province @TasnimNews",
@@ -1060,12 +1116,6 @@
    "date": "2026-11-28T07:46:25.000Z"
   },
   {
-   "headline": "US military fires at a ship that violated blockade of Iranian ports",
-   "source": "Euronews",
-   "link": "https://www.euronews.com/2026/11/28/us-military-fires-at-a-ship-that-violated-blockade-of-iranian-ports",
-   "date": "2026-11-28T06:55:55.000Z"
-  },
-  {
    "headline": "US military repelled drones at UK airbase this month, FT reports",
    "source": "Al-Monitor",
    "link": "https://www.al-monitor.com/originals/2026/11/us-military-repelled-drones-uk-airbase-month-ft-reports",
@@ -1200,68 +1250,6 @@
    "official": "Iran (IRGC-affiliated Tasnim)",
    "link": "https://t.me/Tasnimnews_en/49827",
    "date": "2026-11-27T21:23:01.000Z"
-  },
-  {
-   "headline": "🎥 Navy Commander: The enemy truly has no idea how it gets harmed in the Strait of Hormuz, nor from where the damage originates @TasnimNews",
-   "source": "Tasnim English (Telegram)",
-   "official": "Iran (IRGC-affiliated Tasnim)",
-   "link": "https://t.me/Tasnimnews_en/49821",
-   "date": "2026-11-27T20:23:26.000Z"
-  },
-  {
-   "headline": "Possibility of hearing an explosion in Kermanshah city 🔹Kermanshah Province’s Islamic Revolutionary Guard Corps: Tomorrow, from 8 a.m. to 12 p.m., an operation to destroy unexploded ammunition from the Iran-Iraq War will be carried out in the northern part of Kermanshah…",
-   "source": "Tasnim English (Telegram)",
-   "official": "Iran (IRGC-affiliated Tasnim)",
-   "link": "https://t.me/Tasnimnews_en/49820",
-   "date": "2026-11-27T20:05:37.000Z"
-  },
-  {
-   "headline": "🎥 Amir Sartip, Iranian Navy commander, gives a meaningful laugh. @TasnimNews",
-   "source": "Tasnim English (Telegram)",
-   "official": "Iran (IRGC-affiliated Tasnim)",
-   "link": "https://t.me/Tasnimnews_en/49815",
-   "date": "2026-11-27T19:28:00.000Z"
-  },
-  {
-   "headline": "🎥 Iranian Brigadier General, Commander of the Army Navy: In case of an error, it won’t be just one operation but a series of operations against the enemy. @TasnimNews",
-   "source": "Tasnim English (Telegram)",
-   "official": "Iran (IRGC-affiliated Tasnim)",
-   "link": "https://t.me/Tasnimnews_en/49814",
-   "date": "2026-11-27T19:22:46.000Z"
-  },
-  {
-   "headline": "Renowned Iranian heroes 🔹What remained in the public mind regarding the Basij and its members [during the eight-year defense] was an image of faith, commitment, sincerity, devotion, insight, courage, perseverance, a sense of duty, selflessness, and sacrifice…",
-   "source": "Tasnim English (Telegram)",
-   "official": "Iran (IRGC-affiliated Tasnim)",
-   "link": "https://t.me/Tasnimnews_en/49811",
-   "date": "2026-11-27T19:04:41.000Z"
-  },
-  {
-   "headline": "Naval Commander: Naval blockade makes no sense 🔹Iranian Rear Admiral: Naval blockades are carried out before a war; when a blockade is imposed during a war, it means the war has been lost. @TasnimNews",
-   "source": "Tasnim English (Telegram)",
-   "official": "Iran (IRGC-affiliated Tasnim)",
-   "link": "https://t.me/Tasnimnews_en/49810",
-   "date": "2026-11-27T19:02:00.000Z"
-  },
-  {
-   "headline": "🎥 Iranian Brigadier General; Commander of the Navy: On the second day of the Ramadan War, we targeted the USS Abraham Lincoln aircraft carrier with a missile whose live test was conducted on the same day. @TasnimNews",
-   "source": "Tasnim English (Telegram)",
-   "official": "Iran (IRGC-affiliated Tasnim)",
-   "link": "https://t.me/Tasnimnews_en/49809",
-   "date": "2026-11-27T19:01:09.000Z"
-  },
-  {
-   "headline": "🎥 Iranian Brigadier General, Commander of the Army Navy: The enemy will definitely be pushed back in the future @TasnimNews",
-   "source": "Tasnim English (Telegram)",
-   "official": "Iran (IRGC-affiliated Tasnim)",
-   "link": "https://t.me/Tasnimnews_en/49807",
-   "date": "2026-11-27T18:46:57.000Z"
-  },
-  {
-   "headline": "Relatives say jailed Iranian twins beaten and tortured, one faces execution",
-   "source": "Euronews",
-   "link": "https://www.euronews.com/2026/11/27/relatives-say-jailed-iranian-twins-beaten-and-tortured-one-faces-execution",
-   "date": "2026-11-27T18:32:04.000Z"
   },
   {
    "headline": "'From bad to catastrophic: Iran's justice system was already unfair for many decades'",
