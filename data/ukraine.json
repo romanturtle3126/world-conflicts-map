@@ -2,11 +2,11 @@
  "schemaVersion": 1,
  "map": "ukraine",
  "meta": {
-  "lastUpdated": "2026-11-28T06:04:38-05:00",
-  "coverage": "2026-10-10 to 2026-11-28",
+  "lastUpdated": "2026-11-29T06:05:26-05:00",
+  "coverage": "2026-10-10 to 2026-11-29",
   "notes": [
-   "Refreshed Nov 28, 2026 (UTC, ~13:00) from Telegram channels GeneralStaffZSU, mod_russia and kpszsu (alert posts only), Kyiv Independent and Ukrinform articles, and the headline leads file (pulled Nov 28 ~00:10 UTC).",
-   "Not read this run: ISW assessment (none found for Nov 27), X posts (two searches returned no x.com results; the embed service returned no post text), Reuters/AP, Russian MoD's own wording on the Moscow Oblast attack, Ukraine's comment on it (none published at time of writing).",
+   "Refreshed Nov 29, 2026 (UTC, ~11:30) from Telegram channels GeneralStaffZSU, mod_russia and kpszsu, Kyiv Independent, Ukrinform and Al Jazeera articles, ISW/Critical Threats assessment for Nov 28, and the headline leads file (pulled Nov 28 ~22:30 UTC).",
+   "Not read this run: ISW assessment for Nov 29 (not yet published), X posts (embed service returned no post text for the status tried), Reuters/AP directly, Ukrainska Pravda (blocked), the Air Force's final overnight tally (Telegram preview showed only alert posts).",
    "Coordinates are city-level or approximate (see coordPrecision); markers flagged 'oblast' are not geolocated.",
    "Casualty figures are as reported by the cited outlet at time of writing and may have been revised."
   ]
@@ -6235,17 +6235,337 @@
     }
    ],
    "read": "full"
+  },
+  {
+   "id": "kyiv-1128",
+   "date": "2026-11-28",
+   "region": "rear",
+   "oblast": "Kyiv",
+   "front": "Rear (Kyiv)",
+   "type": "drone",
+   "status": "ONE_PARTY",
+   "title": "Russian drones hit Kyiv: critical infrastructure damaged, one woman killed, five injured",
+   "caption": "Kyiv Mayor Vitali Klitschko says a critical infrastructure facility was hit in daytime Russian drone attacks on Nov 28, warning of possible power and water disruptions; he did not say which facility. Ukraine's National Police says a 47-year-old woman was killed and five people were injured, including a child, after drone debris fell on an administrative building and homes. Russia's MoD said it hit a substation in Kyiv and a thermal power station in Kyiv region. No independent confirmation of what was hit was read.",
+   "lat": 50.4547,
+   "lon": 30.5238,
+   "coordPrecision": "city",
+   "place": "Kyiv",
+   "sources": [
+    {
+     "id": "ki_kyiv_1128",
+     "title": "Kyiv Independent: Russian drones strike Kyiv in daytime, killing 1, injuring 5 (Nov 28)",
+     "url": "https://kyivindependent.com/russian-drones-target-critical-infrastructure-in-kyiv-residential-building-in-kharkiv/"
+    },
+    {
+     "id": "uinf_kyiv_1128",
+     "title": "Ukrinform: Death toll in Kyiv attack rises to one, with five injured (Nov 28)",
+     "url": "https://www.ukrinform.net/rubric-ato/4189640-death-toll-in-kyiv-attack-rises-to-one-with-five-injured.html"
+    },
+    {
+     "id": "aj_1128",
+     "title": "Al Jazeera: Russia and Ukraine strike energy infrastructure, as attacks kill 10 (Nov 28)",
+     "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Kyiv Mayor Vitali Klitschko / National Police",
+     "says": "Critical infrastructure facility hit; one woman killed, five injured.",
+     "source": "ki_kyiv_1128"
+    },
+    {
+     "who": "Russia's MoD",
+     "says": "Hit a substation in Kyiv and a thermal power station in Kyiv region.",
+     "source": "aj_1128"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "berdiansk-1128",
+   "date": "2026-11-28",
+   "region": "south",
+   "oblast": "Zaporizhzhia (occupied)",
+   "front": "Zaporizhzhia",
+   "type": "deep-strike",
+   "status": "ONE_PARTY",
+   "title": "Ukraine says it hit Russia's 'Rubicon' drone unit base in occupied Berdiansk, over 30 killed",
+   "caption": "Ukraine's Southern Forces say a joint operation with the Harpies drone unit, the Foreign Intelligence Service, the SBU's Alpha unit and Special Operations Forces destroyed a pilot training base, drone storage and personnel areas of Russia's 'Rubicon' unit in Berdiansk on Nov 28, hitting members of its leadership. Preliminary data cited by Ukraine suggests over 30 killed and up to 70 wounded. The Kyiv Independent could not verify the reports; no Russian statement was read.",
+   "lat": 46.7558,
+   "lon": 36.7882,
+   "coordPrecision": "city",
+   "place": "Berdiansk",
+   "sources": [
+    {
+     "id": "ki_rubicon_1128",
+     "title": "Kyiv Independent: 'Over 30 killed' — Ukraine hits Russia's elite 'Rubicon' drone unit base in occupied Zaporizhzhia Oblast (Nov 28)",
+     "url": "https://kyivindependent.com/over-30-killed-ukraine-hits-russias-elite-rubicon-drone-unit-base-in-occupied-zaporizhzhia-oblast/"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Ukraine's Southern Forces",
+     "says": "Rubicon base destroyed; preliminary data: over 30 Russian personnel killed, up to 70 injured; unit leadership hit.",
+     "source": "ki_rubicon_1128"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "odesa-1128",
+   "date": "2026-11-28",
+   "region": "south",
+   "oblast": "Odesa",
+   "front": "Odesa",
+   "type": "drone",
+   "status": "ONE_PARTY",
+   "title": "Russian strike on grain storage in Odesa Oblast destroys much of the stored grain",
+   "caption": "Odesa Governor Oleh Kiper says a Russian attack on a grain storage facility in Odesa Oblast on Nov 28, Holodomor Remembrance Day, damaged the roof and destroyed a significant part of the grain; no casualties. The exact location in the oblast was not given, so the marker sits at Odesa. No independent confirmation or Russian statement on this site was read.",
+   "lat": 46.4857,
+   "lon": 30.7438,
+   "coordPrecision": "oblast",
+   "place": "Odesa",
+   "sources": [
+    {
+     "id": "ki_odesa_1128",
+     "title": "Kyiv Independent: Russia attacks Odesa infrastructure, destroying Ukrainian grain on Holodomor Remembrance Day (Nov 28)",
+     "url": "https://kyivindependent.com/russia-attacks-odesa-infrastructure-destroying-ukrainian-grain-on-holodomor-remembrance-day/"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Odesa Governor Oleh Kiper",
+     "says": "Grain warehouse roof damaged and a significant part of the grain destroyed; no casualties.",
+     "source": "ki_odesa_1128"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "kremenchuk-1128",
+   "date": "2026-11-28",
+   "region": "rear",
+   "oblast": "Poltava",
+   "front": "Rear (Poltava)",
+   "type": "drone",
+   "status": "DISPUTED",
+   "title": "Strike on residential area of Kremenchuk kills one, injures five; Russia claims munitions workshops",
+   "caption": "Ukraine's State Emergency Service says shelling of a residential area of Kremenchuk killed one person and injured five (reported Nov 29). Russia's MoD says it hit workshops of the JTI Ukraine tobacco factory in Kremenchuk where it says ammunition was being made for Ukrainian forces. No independent confirmation of either description was read.",
+   "lat": 49.0625,
+   "lon": 33.4048,
+   "coordPrecision": "city",
+   "place": "Kremenchuk",
+   "sources": [
+    {
+     "id": "uinf_krem_1129",
+     "title": "Ukrinform: Russian shelling of residential area in Kremenchuk kills one, injures five (Nov 29)",
+     "url": "https://www.ukrinform.net/rubric-ato/4189677-russian-shelling-of-residential-area-in-kremenchuk-kills-one-injures-five.html"
+    },
+    {
+     "id": "mod_strikes_1129",
+     "title": "Russian MoD (Telegram): overnight strikes on Ukrainian targets (Nov 29)",
+     "url": "https://t.me/mod_russia/69442"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Ukraine's State Emergency Service",
+     "says": "One killed, five injured in shelling of a residential area.",
+     "source": "uinf_krem_1129"
+    },
+    {
+     "who": "Russia's MoD",
+     "says": "Hit JTI Ukraine factory workshops making ammunition for Ukraine's forces.",
+     "source": "mod_strikes_1129"
+    }
+   ],
+   "read": "snippet"
+  },
+  {
+   "id": "novoshakhtinsk-1128",
+   "date": "2026-11-28",
+   "region": "russia",
+   "oblast": "Rostov Oblast, Russia",
+   "front": "Russia (deep strikes)",
+   "type": "deep-strike",
+   "status": "CONFIRMED",
+   "title": "Novoshakhtinsk refinery hit again, second strike in five days",
+   "caption": "Ukraine's General Staff and Defence Ministry say forces hit the Novoshakhtinsk refinery in Rostov Oblast overnight on Nov 28, with explosions and a fire; damage is being assessed. ISW says footage posted on Nov 28 and other reports show a strike on the refinery, and Rostov Governor Yuri Slyusar acknowledged Ukraine targeted the oblast. Al Jazeera notes it was the refinery's second hit in five days.",
+   "lat": 47.7604,
+   "lon": 39.9334,
+   "coordPrecision": "city",
+   "place": "Novoshakhtinsk",
+   "sources": [
+    {
+     "id": "isw_1128",
+     "title": "ISW / Critical Threats: Russian Offensive Campaign Assessment, November 28, 2026",
+     "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-november-28-2026"
+    },
+    {
+     "id": "aj_1128",
+     "title": "Al Jazeera: Russia and Ukraine strike energy infrastructure, as attacks kill 10 (Nov 28)",
+     "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10"
+    },
+    {
+     "id": "gs_oil_1128",
+     "title": "General Staff of Ukraine (Telegram): strikes on Samara LPDS, Nurlino and Novoshakhtinsk refinery (Nov 28)",
+     "url": "https://t.me/GeneralStaffZSU/43019"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Ukraine's General Staff",
+     "says": "Refinery (up to 7.5 million tonnes a year) hit; explosions and fire recorded; damage being assessed.",
+     "source": "gs_oil_1128"
+    },
+    {
+     "who": "ISW",
+     "says": "Footage and reports indicate a strike; Rostov Governor Slyusar acknowledged Ukraine targeted the oblast.",
+     "source": "isw_1128"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "samara-1128",
+   "date": "2026-11-28",
+   "region": "russia",
+   "oblast": "Samara Oblast, Russia",
+   "front": "Russia (deep strikes)",
+   "type": "energy",
+   "status": "ONE_PARTY",
+   "title": "Ukraine says it hit Transneft's Samara LPDS and Nurlino pumping stations",
+   "caption": "Ukraine's General Staff says it hit the Samara linear production-dispatch station near Prosvet, where a tank farm caught fire and where it says Urals export blend is formed, and the Nurlino station in Bashkortostan, over 1,200 km from the border. ISW says footage posted Nov 28 shows a strike on the Samara facility and that Russia's MoD claimed drones were downed over Samara Oblast. The exact site is not geolocated here, so the marker sits at Samara; Russian authorities gave no damage figures.",
+   "lat": 53.2077,
+   "lon": 50.1355,
+   "coordPrecision": "oblast",
+   "place": "Samara",
+   "sources": [
+    {
+     "id": "isw_1128",
+     "title": "ISW / Critical Threats: Russian Offensive Campaign Assessment, November 28, 2026",
+     "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-november-28-2026"
+    },
+    {
+     "id": "gs_oil_1128",
+     "title": "General Staff of Ukraine (Telegram): strikes on Samara LPDS, Nurlino and Novoshakhtinsk refinery (Nov 28)",
+     "url": "https://t.me/GeneralStaffZSU/43019"
+    },
+    {
+     "id": "uinf_oil_1128",
+     "title": "Ukrinform: SSU confirms strikes on Novoshakhtinsk refinery and Samara region oil terminal (Nov 28)",
+     "url": "https://www.ukrinform.net/rubric-ato/4189624-ssu-confirms-strikes-on-novoshakhtinsk-refinery-and-samara-region-oil-terminal.html"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Ukraine's General Staff",
+     "says": "LPDS Samara and LPDS Nurlino hit; fire in the Samara tank farm; damage being assessed.",
+     "source": "gs_oil_1128"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "odesa-1129",
+   "date": "2026-11-29",
+   "region": "south",
+   "oblast": "Odesa",
+   "front": "Odesa",
+   "type": "drone",
+   "status": "DISPUTED",
+   "title": "Overnight strikes on Odesa region kill one, injure five; Russia claims logistics center and cargo ship",
+   "caption": "Odesa Governor Oleh Kiper says Russian strikes overnight into Nov 29 killed one person and injured five, hitting a residential building, warehouses holding children's toys and a farm; Zelensky says a drone hit an apartment block in Odesa and a woman was killed. Russia's MoD says it struck the 'Mirs' logistics center in Odesa, which it says served Ukrainian forces, and a dry-cargo ship 93 km south-west of Odesa. No independent confirmation of a military use was read.",
+   "lat": 46.4857,
+   "lon": 30.7438,
+   "coordPrecision": "city",
+   "place": "Odesa",
+   "sources": [
+    {
+     "id": "uinf_odesa_1129",
+     "title": "Ukrinform: Russian strikes on house, toy warehouse and farm in Odesa region kill one, injure five (Nov 29)",
+     "url": "https://www.ukrinform.net/rubric-ato/4189709-russian-strikes-on-house-toy-warehouse-and-farm-in-odesa-region-kill-one-injure-five.html"
+    },
+    {
+     "id": "zel_week_1129",
+     "title": "Ukrinform: Russia fired eight missiles, over 1,960 attack drones, over 1,600 bombs at Ukraine over past week – Zelensky (Nov 29)",
+     "url": "https://www.ukrinform.net/rubric-ato/4189744-russia-fired-eight-missiles-over-1960-attack-drones-over-1600-bombs-at-ukraine-over-past-week-zelensky.html"
+    },
+    {
+     "id": "mod_strikes_1129",
+     "title": "Russian MoD (Telegram): overnight strikes on Ukrainian targets (Nov 29)",
+     "url": "https://t.me/mod_russia/69442"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Odesa Governor Oleh Kiper",
+     "says": "One killed and five injured; a residential building, toy warehouses and a farm were hit.",
+     "source": "uinf_odesa_1129"
+    },
+    {
+     "who": "Russia's MoD",
+     "says": "Struck the 'Mirs' logistics center used for military cargo and a dry-cargo ship 93 km south-west of Odesa.",
+     "source": "mod_strikes_1129"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "zaporizhzhia-1129",
+   "date": "2026-11-29",
+   "region": "south",
+   "oblast": "Zaporizhzhia",
+   "front": "Zaporizhzhia",
+   "type": "airstrike",
+   "status": "DISPUTED",
+   "title": "Guided bombs hit residential Zaporizhzhia: woman killed, four injured; Russia claims Dnipro bridge strike",
+   "caption": "Zaporizhzhia's prosecutor's office says Russian guided aerial bombs struck the city overnight on Nov 29, killing a 40-year-old woman in a private house; the regional administration says four were injured, including a 14-year-old girl, and Zelensky says she was pulled alive from rubble. Russia's MoD says it hit the Preobrazhenskyi road-and-rail bridge over the Dnipro in Zaporizhzhia, which it says carried military cargo. No independent confirmation of the target was read.",
+   "lat": 47.8517,
+   "lon": 35.1171,
+   "coordPrecision": "city",
+   "place": "Zaporizhzhia",
+   "sources": [
+    {
+     "id": "uinf_zap_1129",
+     "title": "Ukrinform: Injury toll in Russian airstrike on Zaporizhzhia rises to four, one dead (Nov 29)",
+     "url": "https://www.ukrinform.net/rubric-ato/4189735-injury-toll-in-russian-airstrike-on-zaporizhzhia-rises-to-four-one-dead.html"
+    },
+    {
+     "id": "zel_week_1129",
+     "title": "Ukrinform: Russia fired eight missiles, over 1,960 attack drones, over 1,600 bombs at Ukraine over past week – Zelensky (Nov 29)",
+     "url": "https://www.ukrinform.net/rubric-ato/4189744-russia-fired-eight-missiles-over-1960-attack-drones-over-1600-bombs-at-ukraine-over-past-week-zelensky.html"
+    },
+    {
+     "id": "mod_strikes_1129",
+     "title": "Russian MoD (Telegram): overnight strikes on Ukrainian targets (Nov 29)",
+     "url": "https://t.me/mod_russia/69442"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Zaporizhzhia Regional Prosecutor's Office and Military Administration",
+     "says": "Guided bombs destroyed a private house and damaged an apartment block and schools; one killed, four injured.",
+     "source": "uinf_zap_1129"
+    },
+    {
+     "who": "Russia's MoD",
+     "says": "Hit the Preobrazhenskyi road-and-rail bridge over the Dnipro used for military cargo.",
+     "source": "mod_strikes_1129"
+    }
+   ],
+   "read": "full"
   }
  ],
  "stats": [
   {
    "label": "Russian military personnel losses (cumulative, since Feb 24, 2022)",
    "category": "casualties",
-   "asOf": "2026-11-28",
+   "asOf": "2026-11-29",
    "status": "ONE_PARTY",
    "ukraine": {
-    "value": "1,650,986 killed and wounded, including +2,825 over the past day (General Staff figures as relayed by Kyiv Independent, Nov 28)",
-    "source": "ki_losses_1128"
+    "value": "1,653,465 killed and wounded, including +2,479 over the past day (General Staff figures as relayed by Ukrinform, Nov 29)",
+    "source": "uinf_losses_1129"
    },
    "russia": {
     "value": "No official cumulative figure published",
@@ -6279,10 +6599,11 @@
   {
    "label": "Russian equipment losses (cumulative)",
    "category": "equipment",
-   "asOf": "2026-11-09",
+   "asOf": "2026-11-29",
+   "status": "ONE_PARTY",
    "ukraine": {
-    "value": "12,462 tanks; 25,683 AFVs; 52,112 artillery; 2,263 MLRS; 1,753 air defence; 452 aircraft; 356 helicopters (General Staff, Nov 9)",
-    "source": "ukrinform_gs_1109"
+    "value": "12,521 tanks; 26,047 AFVs; 52,943 artillery; 2,313 MLRS; 1,783 air defence; 456 aircraft; 356 helicopters; 625,223 operational-tactical UAVs (General Staff, Nov 29)",
+    "source": "uinf_losses_1129"
    },
    "russia": {
     "value": "No official figure published",
@@ -7424,6 +7745,36 @@
    "russia": {
     "value": "MoD claims 1,246 fixed-wing drones destroyed overnight over 14 regions, Bashkortostan and Crimea; Moscow Mayor Sobyanin says 460 drones targeted Moscow Oblast, 123 intercepted en route to Moscow",
     "source": "mod_pvo_1128"
+   },
+   "independent": []
+  },
+  {
+   "label": "Russian drones and missiles launched at Ukraine (night of Nov 28-29)",
+   "category": "shootdowns",
+   "asOf": "2026-11-29",
+   "status": "DISPUTED",
+   "ukraine": {
+    "value": "Air Force: 140 drones from 18:00 Nov 28 (93 jet-powered, plus Gerbera and decoys); 101 downed or neutralised as of 07:30; impacts at 27 locations, debris at 13; attack still ongoing at that time",
+    "source": "uinf_af_1129"
+   },
+   "russia": {
+    "value": "No launch count published; MoD says drones hit a Kremenchuk factory, Odesa logistics center, the Preobrazhenskyi bridge in Zaporizhzhia, a drone depot in Shostka and a cargo ship SW of Odesa",
+    "source": "mod_strikes_1129"
+   },
+   "independent": []
+  },
+  {
+   "label": "Ukrainian drones shot down over Russia (night of Nov 28-29)",
+   "category": "shootdowns",
+   "asOf": "2026-11-29",
+   "status": "ONE_PARTY",
+   "ukraine": {
+    "value": "No count published",
+    "source": null
+   },
+   "russia": {
+    "value": "MoD claims 1,017 fixed-wing drones destroyed overnight over 17 regions, Moscow region, Tatarstan and Crimea",
+    "source": "mod_pvo_1129"
    },
    "independent": []
   }
@@ -9298,6 +9649,86 @@
    "id": "ki_moscow_1128",
    "title": "Kyiv Independent: Ukraine reportedly launches massive attack on Moscow Oblast with 460 drones (Nov 28)",
    "url": "https://kyivindependent.com/ukraine-reportedly-launches-massive-attack-on-moscow-oblast-with-460-drones/"
+  },
+  {
+   "id": "ki_kyiv_1128",
+   "title": "Kyiv Independent: Russian drones strike Kyiv in daytime, killing 1, injuring 5 (Nov 28)",
+   "url": "https://kyivindependent.com/russian-drones-target-critical-infrastructure-in-kyiv-residential-building-in-kharkiv/"
+  },
+  {
+   "id": "uinf_kyiv_1128",
+   "title": "Ukrinform: Death toll in Kyiv attack rises to one, with five injured (Nov 28)",
+   "url": "https://www.ukrinform.net/rubric-ato/4189640-death-toll-in-kyiv-attack-rises-to-one-with-five-injured.html"
+  },
+  {
+   "id": "aj_1128",
+   "title": "Al Jazeera: Russia and Ukraine strike energy infrastructure, as attacks kill 10 (Nov 28)",
+   "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10"
+  },
+  {
+   "id": "ki_rubicon_1128",
+   "title": "Kyiv Independent: 'Over 30 killed' — Ukraine hits Russia's elite 'Rubicon' drone unit base in occupied Zaporizhzhia Oblast (Nov 28)",
+   "url": "https://kyivindependent.com/over-30-killed-ukraine-hits-russias-elite-rubicon-drone-unit-base-in-occupied-zaporizhzhia-oblast/"
+  },
+  {
+   "id": "ki_odesa_1128",
+   "title": "Kyiv Independent: Russia attacks Odesa infrastructure, destroying Ukrainian grain on Holodomor Remembrance Day (Nov 28)",
+   "url": "https://kyivindependent.com/russia-attacks-odesa-infrastructure-destroying-ukrainian-grain-on-holodomor-remembrance-day/"
+  },
+  {
+   "id": "uinf_odesa_1129",
+   "title": "Ukrinform: Russian strikes on house, toy warehouse and farm in Odesa region kill one, injure five (Nov 29)",
+   "url": "https://www.ukrinform.net/rubric-ato/4189709-russian-strikes-on-house-toy-warehouse-and-farm-in-odesa-region-kill-one-injure-five.html"
+  },
+  {
+   "id": "uinf_zap_1129",
+   "title": "Ukrinform: Injury toll in Russian airstrike on Zaporizhzhia rises to four, one dead (Nov 29)",
+   "url": "https://www.ukrinform.net/rubric-ato/4189735-injury-toll-in-russian-airstrike-on-zaporizhzhia-rises-to-four-one-dead.html"
+  },
+  {
+   "id": "uinf_krem_1129",
+   "title": "Ukrinform: Russian shelling of residential area in Kremenchuk kills one, injures five (Nov 29)",
+   "url": "https://www.ukrinform.net/rubric-ato/4189677-russian-shelling-of-residential-area-in-kremenchuk-kills-one-injures-five.html"
+  },
+  {
+   "id": "mod_strikes_1129",
+   "title": "Russian MoD (Telegram): overnight strikes on Ukrainian targets (Nov 29)",
+   "url": "https://t.me/mod_russia/69442"
+  },
+  {
+   "id": "mod_pvo_1129",
+   "title": "Russian MoD (Telegram): 1,017 Ukrainian drones destroyed overnight (Nov 29)",
+   "url": "https://t.me/mod_russia/69443"
+  },
+  {
+   "id": "gs_oil_1128",
+   "title": "General Staff of Ukraine (Telegram): strikes on Samara LPDS, Nurlino and Novoshakhtinsk refinery (Nov 28)",
+   "url": "https://t.me/GeneralStaffZSU/43019"
+  },
+  {
+   "id": "isw_1128",
+   "title": "ISW / Critical Threats: Russian Offensive Campaign Assessment, November 28, 2026",
+   "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-november-28-2026"
+  },
+  {
+   "id": "uinf_oil_1128",
+   "title": "Ukrinform: SSU confirms strikes on Novoshakhtinsk refinery and Samara region oil terminal (Nov 28)",
+   "url": "https://www.ukrinform.net/rubric-ato/4189624-ssu-confirms-strikes-on-novoshakhtinsk-refinery-and-samara-region-oil-terminal.html"
+  },
+  {
+   "id": "uinf_af_1129",
+   "title": "Ukrinform: Air defences down 101 of 140 Russian drones launched against Ukraine (Nov 29)",
+   "url": "https://www.ukrinform.net/rubric-ato/4189702-air-defences-down-101-of-140-russian-drones-launched-against-ukraine.html"
+  },
+  {
+   "id": "uinf_losses_1129",
+   "title": "Ukrinform: Russia loses another 2,479 soldiers in war against Ukraine (Nov 29)",
+   "url": "https://www.ukrinform.net/rubric-ato/4189703-russia-loses-another-2479-soldiers-in-war-against-ukraine.html"
+  },
+  {
+   "id": "zel_week_1129",
+   "title": "Ukrinform: Russia fired eight missiles, over 1,960 attack drones, over 1,600 bombs at Ukraine over past week – Zelensky (Nov 29)",
+   "url": "https://www.ukrinform.net/rubric-ato/4189744-russia-fired-eight-missiles-over-1960-attack-drones-over-1600-bombs-at-ukraine-over-past-week-zelensky.html"
   }
  ]
 }
