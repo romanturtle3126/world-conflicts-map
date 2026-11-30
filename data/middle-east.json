@@ -2,10 +2,12 @@
  "schemaVersion": 1,
  "map": "middle-east",
  "meta": {
-  "lastUpdated": "2026-11-29T06:42:53-05:00",
-  "coverage": "2026-10-06 to 2026-11-29",
+  "lastUpdated": "2026-11-30T06:42:10-05:00",
+  "coverage": "2026-10-06 to 2026-11-30",
   "notes": [
-   "Lane refresh for Nov 29 (lanes were rejected on text length in the first pass; events had merged)."
+   "Refreshed 2026-11-30 (UTC, scheduled run) from Al Jazeera, BBC, Middle East Eye, CENTCOM (DVIDS), and Telegram posts from the Houthi military spokesman, Tasnim, IDF, State of Israel and Gaza MoH.",
+   "Not read: UKMTO (site blocks automated access; the Muscat incident rests on Tasnim's relay), ISW/CTP Nov 29-30 update (not yet published; Nov 28 read, no new events taken), UN OCHA oPt (listing read, no new report since Nov 18), X searches (embed route not available for found posts). UN News report on the MSF clinic strike could not be parsed.",
+   "Marker positions are approximate (see coordPrecision)."
   ]
  },
  "events": [
@@ -5538,8 +5540,8 @@
    "front": "Iran war / Gulf / Yemen",
    "type": "naval",
    "status": "ONE_PARTY",
-   "title": "Iran's Army Navy and IRGC Navy say two tankers hit mines in and east of Hormuz; one carried 2 million barrels",
-   "caption": "Iran's Army Navy said that at 23:00 on Nov 28 three tankers with identification systems off entered a prohibited zone east of the strait; one hit a mine, caught fire and stopped, and two turned back. On Nov 29 the IRGC Navy said two more tankers tried to pass the southern route: per Tasnim via Middle East Eye, one with more than 2 million barrels hit a mine north of Khasab and the second in the eastern strait while leaving. Iran says Hormuz stays closed until its demands are met. I found no UKMTO, shipping-source or US report of these incidents. Marker is at Khasab, not the sites.",
+   "title": "Iran's Army Navy and IRGC Navy say three tankers hit mines in and near Hormuz on Nov 29; no independent confirmation",
+   "caption": "Iran's Army Navy said that at 23:00 on Nov 28 three tankers with identification systems off entered a prohibited zone east of the strait; one hit a mine, caught fire and stopped, and two turned back. On Nov 29 the IRGC Navy said two more tankers tried to pass the southern route: per Tasnim via Middle East Eye, one with more than 2 million barrels hit a mine north of Khasab and the second in the eastern strait while leaving. Iran says Hormuz stays closed until its demands are met. I found no UKMTO, shipping-source or US report of these incidents. Marker is at Khasab, not the sites. Al Jazeera, citing IRNA, reports the IRGC saying three tankers exploded after hitting mines on Sunday, the third 2 km off Gonom (Ghanam) Island, and the navy blaming 'unauthorised' routes and 'misleading assurances' from CENTCOM. CENTCOM says the main transit routes remain clear of mines. No independent monitor had confirmed the mine strikes.",
    "lat": 26.1799,
    "lon": 56.2477,
    "coordPrecision": "oblast",
@@ -5564,6 +5566,16 @@
      "id": "mee_1129_mine2",
      "title": "Middle East Eye live blog, Iran says two tankers hit naval mines in Strait of Hormuz, Nov 29",
      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-two-tankers-hit-naval-mines-strait-hormuz"
+    },
+    {
+     "id": "aj_1130_twoday",
+     "title": "Al Jazeera, Iran's 'two-day proposal' to open Strait of Hormuz on table, Araghchi says, Nov 30",
+     "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says"
+    },
+    {
+     "id": "tg_tasnim_50298",
+     "title": "Tasnim English Telegram, IRGC Navy: third tanker exploded 2 km off Gonom Island, Nov 29",
+     "url": "https://t.me/Tasnimnews_en/50298"
     }
    ],
    "read": "full"
@@ -5714,6 +5726,280 @@
     }
    ],
    "read": "full"
+  },
+  {
+   "id": "khasab-1129-2",
+   "date": "2026-11-29",
+   "region": "gulf",
+   "oblast": "Strait of Hormuz",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "naval",
+   "status": "ONE_PARTY",
+   "title": "CENTCOM says US aircraft destroyed an IRGC sea drone attempting to lay mines in Hormuz",
+   "caption": "CENTCOM said US forces observed the IRGC launch an unmanned surface vessel and that a US aircraft destroyed it with a precision munition before any mines were laid. It said primary transit routes remain clear of mines and that more than 4,000 commercial vessels have transited under US protection. Iran's side has not been found commenting on this specific incident.",
+   "place": "Khasab",
+   "lat": 26.1799,
+   "lon": 56.2477,
+   "coordPrecision": "oblast",
+   "sources": [
+    {
+     "id": "cent_1129_seadrone",
+     "title": "CENTCOM via DVIDS, U.S. Forces Destroy IRGC Sea Drone to Disrupt Mine-Laying Attempt in Strait of Hormuz, Nov 29",
+     "url": "https://www.dvidshub.net/news/580363/us-forces-destroy-irgc-sea-drone-disrupt-mine-laying-attempt-strait-hormuz"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "jeddah-1129",
+   "date": "2026-11-29",
+   "region": "gulf",
+   "oblast": "Saudi Arabia (Jeddah, Eastern Province, Riyadh)",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "missile",
+   "status": "DISPUTED",
+   "title": "Houthis claim five strikes in Saudi Arabia incl. Jeddah port; coalition says it downed three cruise missiles, hit 16 targets",
+   "caption": "The Houthi military says it hit the Al-Uthmaniyah and Shadqam gas plants, a National Guard signals battalion in Riyadh, a radar near Khamis Mushait and Jeddah port. BBC reports no Saudi confirmation and unclear damage; coalition spokesman Turki al-Maliki said three Houthi cruise missiles and a drone aimed at western Saudi Arabia were intercepted, and that coalition forces destroyed 16 military targets in Sanaa, Saada and Amran, including a Houthi leaders' headquarters in Saada. No independent damage assessment was found.",
+   "place": "Jeddah",
+   "lat": 21.4901,
+   "lon": 39.1862,
+   "coordPrecision": "city",
+   "sources": [
+    {
+     "id": "bbc_1129_jeddah",
+     "title": "BBC, Houthis say they targeted Saudi gas facilities and port of Jeddah, Nov 29",
+     "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o"
+    },
+    {
+     "id": "mee_1129_cruise",
+     "title": "Middle East Eye live blog, Saudi-led coalition says it downed three cruise missiles, drone launched by Houthis, Nov 29",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-downed-three-cruise-missiles-drone-launched"
+    },
+    {
+     "id": "tg_army21ye_4192",
+     "title": "Houthi military spokesman Telegram (English), five operations inside Saudi Arabia, Nov 29",
+     "url": "https://t.me/army21ye/4192"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Houthi armed forces",
+     "says": "Hit two gas plants, a Riyadh signals battalion, a Khamis Mushait radar and Jeddah port.",
+     "source": "tg_army21ye_4192"
+    },
+    {
+     "who": "Saudi-led coalition",
+     "says": "Intercepted three cruise missiles and a drone; destroyed 16 military targets in Sanaa, Saada and Amran.",
+     "source": "mee_1129_cruise"
+    }
+   ]
+  },
+  {
+   "id": "taiz-1129",
+   "date": "2026-11-29",
+   "region": "yemen",
+   "oblast": "Yemen (Taiz, Marib, Saada)",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "airstrike",
+   "status": "ONE_PARTY",
+   "title": "Yemeni government forces claim 723 operations and 123 Houthi fighters killed; Houthis say coalition launched 100 air attacks in 24 hours",
+   "caption": "Al Jazeera reports Yemeni armed forces spokesman Col. Majed al-Nazili saying forces carried out 723 targeted operations that 'neutralised' 123 Houthi fighters and destroyed 72 pieces of equipment, and PLC chairman Rashad al-Alimi pledging to continue operations until the Houthis are defeated. Houthi spokesman Yahya Saree says the coalition launched 100 air attacks in 24 hours on civilian sites in Sanaa, al-Jawf, Taiz, Amran, Lahij, al-Bayda and Saada. Neither tally is independently verified.",
+   "place": "Taiz",
+   "lat": 13.5795,
+   "lon": 44.0209,
+   "coordPrecision": "oblast",
+   "sources": [
+    {
+     "id": "aj_1130_alimi",
+     "title": "Al Jazeera, Yemen leader vows to continue military operations until Houthis defeated, Nov 30",
+     "url": "https://www.aljazeera.com/news/2026/11/30/yemen-president-to-continue-military-operations-until-houthis-defeated"
+    },
+    {
+     "id": "tg_army21ye_4188",
+     "title": "Houthi military spokesman Telegram, 100 Saudi air strikes in 24 hours, Nov 29",
+     "url": "https://t.me/army21ye/4188"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Yemeni government forces",
+     "says": "723 operations, 123 Houthi fighters neutralised, 72 pieces of equipment destroyed.",
+     "source": "aj_1130_alimi"
+    },
+    {
+     "who": "Houthi military spokesman",
+     "says": "Coalition launched 100 air attacks and missile strikes in 24 hours, hitting civilian sites; total 6,224 since escalation began.",
+     "source": "tg_army21ye_4188"
+    }
+   ]
+  },
+  {
+   "id": "gaza-1129-isf",
+   "date": "2026-11-29",
+   "region": "gaza",
+   "oblast": "Gaza Strip",
+   "front": "Gaza & West Bank",
+   "type": "diplomacy",
+   "status": "ONE_PARTY",
+   "title": "Israel's cabinet approves a pilot entry of the International Stabilisation Force into Gaza with the mission of disarming Hamas",
+   "caption": "Israel's Foreign Ministry said the cabinet on Sunday approved an initial pilot of the International Stabilisation Force entering Gaza 'with one defined mission: disarming Hamas', adding that no reconstruction will begin before Hamas is disarmed and the Strip demilitarised. Middle East Eye relays the statement; no response from Hamas or the force's contributors was read.",
+   "place": "Gaza",
+   "lat": 31.5016,
+   "lon": 34.4667,
+   "coordPrecision": "oblast",
+   "sources": [
+    {
+     "id": "mee_1129_isf",
+     "title": "Middle East Eye live blog, Israel says it will allow an initial pilot of International Stabilization Force into Gaza, Nov 29",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-approves-deployment-experimental-force-disarm-hamas-gaza"
+    },
+    {
+     "id": "tg_mfa_6385",
+     "title": "State of Israel / MFA Telegram, cabinet approves ISF pilot, Nov 29",
+     "url": "https://t.me/StateofIsraelOfficial/6385"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "gaza-city-1129",
+   "date": "2026-11-29",
+   "region": "gaza",
+   "oblast": "Gaza Strip (Gaza City)",
+   "front": "Gaza & West Bank",
+   "type": "airstrike",
+   "status": "ONE_PARTY",
+   "title": "Wafa: two Israeli drone strikes in Gaza City injure five Palestinians, one critically",
+   "caption": "Wafa, relayed by Middle East Eye, reports two drone strikes on Sunday evening, one in al-Nasr neighbourhood and one on Eidiya Street in al-Shati camp, injuring five people. Local sources also reported explosions near al-Shifa Hospital. No IDF comment was found.",
+   "place": "Gaza",
+   "lat": 31.5016,
+   "lon": 34.4667,
+   "coordPrecision": "city",
+   "sources": [
+    {
+     "id": "mee_1129_gazadrone",
+     "title": "Middle East Eye live blog, Israeli drone strikes injure five Palestinians in Gaza, Nov 29",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-drone-strikes-injure-five-palestinians-one-critically"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "tubas-1129",
+   "date": "2026-11-29",
+   "region": "westbank",
+   "oblast": "West Bank (Jordan Valley, Tubas)",
+   "front": "Gaza & West Bank",
+   "type": "unrest",
+   "status": "ONE_PARTY",
+   "title": "Residents say Israeli forces demolished every structure in Khirbet Samra in the northern Jordan Valley",
+   "caption": "Residents told Middle East Eye that the Israeli army razed all structures in Khirbet Samra on Sunday, including livestock troughs, and buried the debris; remaining residents are in tents provided by rights groups and say they will stay. No Israeli statement on this demolition was found.",
+   "place": "Tubas",
+   "lat": 32.3209,
+   "lon": 35.3699,
+   "coordPrecision": "approx",
+   "sources": [
+    {
+     "id": "mee_1129_samra",
+     "title": "Middle East Eye live blog, Palestinians of Jordan Valley vow to remain after Israeli bulldozers raze homes, Nov 29",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinians-jordan-valley-vow-remain-after-israeli-bulldozers-raze"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "jerusalem-1129",
+   "date": "2026-11-29",
+   "region": "westbank",
+   "oblast": "West Bank (military courts)",
+   "front": "Gaza & West Bank",
+   "type": "other",
+   "status": "ONE_PARTY",
+   "title": "Israeli military prosecutors say they will seek the death penalty for Palestinian Qadri Samara, the first case under the amended law",
+   "caption": "Al Jazeera reports the military told the family of settler Netanel Shukrun, killed Sept 20, that it will indict the alleged killer under the amended law making death the mandatory sentence in such cases. Defence Minister Katz and Minister Ben-Gvir welcomed it; UN rights chief Volker Turk has called the law deeply discriminatory. The case will be tried in a military court.",
+   "place": "Jerusalem",
+   "lat": 31.769,
+   "lon": 35.2163,
+   "coordPrecision": "oblast",
+   "sources": [
+    {
+     "id": "aj_1130_death",
+     "title": "Al Jazeera, Israel to seek death penalty for Palestinian in first case under new law, Nov 30",
+     "url": "https://www.aljazeera.com/news/2026/11/30/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-new-law"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "muscat-1130",
+   "date": "2026-11-30",
+   "region": "gulf",
+   "oblast": "Gulf of Oman / Strait of Hormuz",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "naval",
+   "status": "UNVERIFIED",
+   "title": "UKMTO reportedly says a tanker was hit by an unidentified projectile 13 nm northeast of Muscat",
+   "caption": "Tasnim relays a UKMTO report that a tanker was hit on its starboard side by an unidentified projectile 13 nautical miles northeast of Muscat, Oman, while transiting toward the Strait of Hormuz. The UKMTO page could not be opened (blocked) and no other outlet report was found, so this rests on Tasnim's relay. Damage and casualties are not stated.",
+   "place": "Muscat",
+   "lat": 23.5841,
+   "lon": 58.4078,
+   "coordPrecision": "approx",
+   "sources": [
+    {
+     "id": "tg_tasnim_50455",
+     "title": "Tasnim English Telegram, maritime incident off the coast of Oman (relaying UKMTO), Nov 30",
+     "url": "https://t.me/Tasnimnews_en/50455"
+    }
+   ],
+   "read": "snippet"
+  },
+  {
+   "id": "mocha-1130",
+   "date": "2026-11-30",
+   "region": "yemen",
+   "oblast": "Yemen (Taiz, Red Sea coast)",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "airstrike",
+   "status": "ONE_PARTY",
+   "title": "Houthi-affiliated Al Masirah reports an air strike on Mocha",
+   "caption": "Middle East Eye, citing Houthi-affiliated Al Masirah TV, reports an air strike in the Red Sea coast city of Mocha. Who carried it out and any casualties are not stated. Al Jazeera's Yemen bureau says Houthi forces are seeking control along the western coast including Mocha.",
+   "place": "Mocha",
+   "lat": 13.3181,
+   "lon": 43.2499,
+   "coordPrecision": "city",
+   "sources": [
+    {
+     "id": "mee_1130_mocha",
+     "title": "Middle East Eye live blog, Strike reported in Yemen's Mocha, Nov 30",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/strike-reported-yemens-mocha"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "jawf-1130",
+   "date": "2026-11-30",
+   "region": "yemen",
+   "oblast": "Yemen (al-Jawf)",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "drone",
+   "status": "ONE_PARTY",
+   "title": "Houthis say they shot down a Saudi Scan Eagle reconnaissance drone over al-Jawf, the ninth of that type",
+   "caption": "The Houthi military spokesman said its forces downed a Saudi Scan Eagle reconnaissance aircraft over al-Jawf governorate with an appropriate weapon, the ninth of that type since the escalation began. No Saudi or coalition comment was found.",
+   "place": "Al Jawf",
+   "lat": 13.8378,
+   "lon": 45.8349,
+   "coordPrecision": "oblast",
+   "sources": [
+    {
+     "id": "tg_army21ye_4195",
+     "title": "Houthi military spokesman Telegram (Arabic), Scan Eagle downed over al-Jawf, Nov 30",
+     "url": "https://t.me/army21ye/4195"
+    }
+   ],
+   "read": "full"
   }
  ],
  "lanes": [
@@ -5721,7 +6007,7 @@
    "id": "hormuz-lane",
    "name": "Strait of Hormuz",
    "status": "DISPUTED",
-   "text": "Nov 28-29: Iran's Army Navy and IRGC Navy say a tanker hit a mine east of the strait (two others turned back) and two more hit mines on Nov 29, one north of Khasab; none is independently confirmed. Iran says the strait stays shut until its demands are met. Nov 23-27: the IRGC Navy reports tankers hitting mines each day (seven on Nov 23-24, two on Nov 25, more on Nov 26-27), also unconfirmed. Nov 22: UKMTO reported two tankers hit by projectiles near Khasab. UKMTO's week to Nov 25: transits about 65% below pre-war, 10 incidents. The US says routes are cleared and the strait is open; the UN says at least 25 seafarers have died since February.",
+   "text": "Nov 29-30: Iran says three tankers hit mines in and near the strait on Nov 29 (none independently confirmed) and that its two-day offer to reopen the strait stays on the table. CENTCOM says it destroyed an IRGC mine-laying sea drone on Nov 29 and that main routes are clear. Tasnim relays a UKMTO report of a tanker hit by a projectile 13 nm NE of Muscat on Nov 30. Al Jazeera cites EOS Risk data that at least six ships were hit more than once ('double-tap'), 50+ attacks in Oct-Nov, and Hormuz oil traffic down 40% in two weeks. The US maintains its blockade of Iranian ports.",
    "sources": [
     {
      "id": "mee_1122_mines",
@@ -5754,93 +6040,31 @@
      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-two-oil-tankers-hit-mines-hormuz-strait"
     },
     {
-     "id": "mee_1113_ukmto",
-     "title": "Middle East Eye live blog, UKMTO says seven Hormuz tanker attacks recorded in a week, Nov 13-14",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-says-seven-hormuz-tanker-attacks-recorded-week"
+     "id": "aj_1130_twoday",
+     "title": "Al Jazeera, Iran's 'two-day proposal' to open Strait of Hormuz on table, Araghchi says, Nov 30",
+     "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says"
     },
     {
-     "id": "mee_1121_ukmto",
-     "title": "Middle East Eye live blog, UKMTO weekly report says six vessels attacked in and around Hormuz, Nov 21",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-weekly-report-says-six-vessels-attacked-and-around-hormuz"
+     "id": "aj_1130_doubletap",
+     "title": "Al Jazeera, Is Iran carrying out double-tap attacks on ships passing through Hormuz?, Nov 30",
+     "url": "https://www.aljazeera.com/news/2026/11/30/is-iran-carrying-out-double-tap-attacks-on-ships-passing-through-hormuz"
     },
     {
-     "id": "aj_1121_drone",
-     "title": "Al Jazeera, Iran's IRGC downs US drone over Hormuz as efforts to end war remain stalled, Nov 21",
-     "url": "https://www.aljazeera.com/news/2026/11/21/irans-irgc-downs-us-drone-over-hormuz-as-efforts-to-end-war-remain-stalled"
-    },
-    {
-     "id": "tg_tasnim_49088",
-     "title": "Tasnim English Telegram, IRGC Navy: explosions of three unauthorized oil tankers in the Strait of Hormuz, Nov 23",
-     "url": "https://t.me/Tasnimnews_en/49088"
-    },
-    {
-     "id": "tg_tasnim_49191",
-     "title": "Tasnim English Telegram, IRGC Navy: explosion of the fourth violating tanker, Nov 24",
-     "url": "https://t.me/Tasnimnews_en/49191"
-    },
-    {
-     "id": "mee_1123_tankers",
-     "title": "Middle East Eye live blog, Three tankers explode in Strait of Hormuz, Nov 23",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/three-tankers-explode-strait-hormuz"
-    },
-    {
-     "id": "mee_1125_irgc",
-     "title": "Middle East Eye live blog, IRGC Navy says two violating oil tankers hit naval mine in Hormuz Strait, Nov 25",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-navy-two-violating-oil-tankers-hit-naval-mine-hormuz-strait"
-    },
-    {
-     "id": "tg_irna_42618",
-     "title": "IRNA English Telegram, two violating oil tankers explode on unauthorized route in Hormuz, Nov 25",
-     "url": "https://t.me/Irna_en/42618"
-    },
-    {
-     "id": "tg_irna_42720",
-     "title": "IRNA English Telegram, Army Navy says a tanker hit a mine east of Hormuz as two others turned back, Nov 29",
-     "url": "https://t.me/Irna_en/42720"
-    },
-    {
-     "id": "tg_tasnim_50144",
-     "title": "Tasnim English Telegram, IRGC Navy: explosion of two tankers on the southern route of Hormuz, Nov 29",
-     "url": "https://t.me/Tasnimnews_en/50144"
-    },
-    {
-     "id": "mee_1129_mine2",
-     "title": "Middle East Eye live blog, Iran says two tankers hit naval mines in Strait of Hormuz, Nov 29",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-two-tankers-hit-naval-mines-strait-hormuz"
+     "id": "cent_1129_seadrone",
+     "title": "CENTCOM via DVIDS, U.S. Forces Destroy IRGC Sea Drone to Disrupt Mine-Laying Attempt in Strait of Hormuz, Nov 29",
+     "url": "https://www.dvidshub.net/news/580363/us-forces-destroy-irgc-sea-drone-disrupt-mine-laying-attempt-strait-hormuz"
     }
    ],
    "claims": [
     {
-     "who": "IRGC Navy (via Tasnim, Nov 23-24)",
-     "says": "Unauthorized tankers hit mines; Hormuz stays shut until Iran's conditions are met.",
-     "source": "tg_tasnim_49191"
+     "who": "Iran (Army Navy / IRGC Navy)",
+     "says": "Three tankers hit mines on Nov 29 on unauthorised routes; strait stays closed until demands met.",
+     "source": "aj_1130_twoday"
     },
     {
-     "who": "Iran (Foreign Ministry, Nov 23)",
-     "says": "Hormuz reopens quickly if the US halts hostilities, lifts the blockade and waives sanctions.",
-     "source": "am_1123_blockade"
-    },
-    {
-     "who": "Iran (IRGC, army navy)",
-     "says": "Tankers hit mines on unauthorised routes; Hormuz stays shut until the US meets Iran's conditions."
-    },
-    {
-     "who": "UKMTO (via Middle East Eye)",
-     "says": "A vessel was hit by an unknown projectile on Nov 16; no mine mentioned."
-    },
-    {
-     "who": "US military (via Al Jazeera, Nov 14)",
-     "says": "Main routes cleared of mines; strait open to commercial shipping."
-    },
-    {
-     "who": "Iran (Araghchi, Nov 20)",
-     "says": "Hormuz reopens only when seven conditions, including lifting the naval blockade, are met.",
-     "source": "aj_1121_drone"
-    },
-    {
-     "who": "Iran (Army Navy / IRGC Navy, Nov 28-29)",
-     "says": "Tankers entered a prohibited zone east of Hormuz and hit mines; the strait stays shut until demands are met.",
-     "source": "tg_irna_42720"
+     "who": "US CENTCOM",
+     "says": "Destroyed an IRGC sea drone laying mines; primary routes clear.",
+     "source": "cent_1129_seadrone"
     }
    ],
    "points": [
@@ -6034,22 +6258,23 @@
   {
    "label": "Gaza: killed since Oct 2023",
    "category": "casualties",
-   "asOf": "2026-11-28",
-   "asOfNote": "Nov 28, 2026",
+   "asOf": "2026-11-29",
+   "asOfNote": "Nov 29, 2026",
    "status": "DISPUTED",
    "rows": [
     {
-     "who": "Gaza health ministry (Telegram)",
-     "value": "74,790 killed, 176,336 injured (does not separate fighters)",
-     "source": "tg_mohgaza_7762"
+     "who": "Gaza health ministry (via Wafa / Middle East Eye, Nov 29)",
+     "value": "74,793 killed, 176,348 injured (does not separate fighters)",
+     "source": "mee_1129_gazadrone"
     },
     {
      "who": "Israeli military",
      "value": "No comparable total; says many killed were fighters"
     }
    ],
-   "note": "MoH figure was 74,772 on Nov 26. Cumulative total as posted on Nov 28.",
+   "note": "Figure was 74,790 on Nov 28 (MoH Telegram). Cumulative total as reported by Wafa on Nov 29.",
    "sources": [
+    "mee_1129_gazadrone",
     "tg_mohgaza_7762"
    ]
   },
@@ -7807,6 +8032,91 @@
    "id": "tg_israelmfa_6380",
    "title": "State of Israel Telegram, MFA: MSF allowed Hamas terrorists to guard its clinic, Nov 29",
    "url": "https://t.me/StateofIsraelOfficial/6380"
+  },
+  {
+   "id": "mee_1129_gazadrone",
+   "title": "Middle East Eye live blog, Israeli drone strikes injure five Palestinians in Gaza, Nov 29",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-drone-strikes-injure-five-palestinians-one-critically"
+  },
+  {
+   "id": "aj_1130_twoday",
+   "title": "Al Jazeera, Iran's 'two-day proposal' to open Strait of Hormuz on table, Araghchi says, Nov 30",
+   "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says"
+  },
+  {
+   "id": "tg_tasnim_50298",
+   "title": "Tasnim English Telegram, IRGC Navy: third tanker exploded 2 km off Gonom Island, Nov 29",
+   "url": "https://t.me/Tasnimnews_en/50298"
+  },
+  {
+   "id": "cent_1129_seadrone",
+   "title": "CENTCOM via DVIDS, U.S. Forces Destroy IRGC Sea Drone to Disrupt Mine-Laying Attempt in Strait of Hormuz, Nov 29",
+   "url": "https://www.dvidshub.net/news/580363/us-forces-destroy-irgc-sea-drone-disrupt-mine-laying-attempt-strait-hormuz"
+  },
+  {
+   "id": "tg_tasnim_50455",
+   "title": "Tasnim English Telegram, maritime incident off the coast of Oman (relaying UKMTO), Nov 30",
+   "url": "https://t.me/Tasnimnews_en/50455"
+  },
+  {
+   "id": "bbc_1129_jeddah",
+   "title": "BBC, Houthis say they targeted Saudi gas facilities and port of Jeddah, Nov 29",
+   "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o"
+  },
+  {
+   "id": "mee_1129_cruise",
+   "title": "Middle East Eye live blog, Saudi-led coalition says it downed three cruise missiles, drone launched by Houthis, Nov 29",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-downed-three-cruise-missiles-drone-launched"
+  },
+  {
+   "id": "tg_army21ye_4192",
+   "title": "Houthi military spokesman Telegram (English), five operations inside Saudi Arabia, Nov 29",
+   "url": "https://t.me/army21ye/4192"
+  },
+  {
+   "id": "aj_1130_alimi",
+   "title": "Al Jazeera, Yemen leader vows to continue military operations until Houthis defeated, Nov 30",
+   "url": "https://www.aljazeera.com/news/2026/11/30/yemen-president-to-continue-military-operations-until-houthis-defeated"
+  },
+  {
+   "id": "tg_army21ye_4188",
+   "title": "Houthi military spokesman Telegram, 100 Saudi air strikes in 24 hours, Nov 29",
+   "url": "https://t.me/army21ye/4188"
+  },
+  {
+   "id": "mee_1130_mocha",
+   "title": "Middle East Eye live blog, Strike reported in Yemen's Mocha, Nov 30",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/strike-reported-yemens-mocha"
+  },
+  {
+   "id": "tg_army21ye_4195",
+   "title": "Houthi military spokesman Telegram (Arabic), Scan Eagle downed over al-Jawf, Nov 30",
+   "url": "https://t.me/army21ye/4195"
+  },
+  {
+   "id": "mee_1129_isf",
+   "title": "Middle East Eye live blog, Israel says it will allow an initial pilot of International Stabilization Force into Gaza, Nov 29",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-approves-deployment-experimental-force-disarm-hamas-gaza"
+  },
+  {
+   "id": "tg_mfa_6385",
+   "title": "State of Israel / MFA Telegram, cabinet approves ISF pilot, Nov 29",
+   "url": "https://t.me/StateofIsraelOfficial/6385"
+  },
+  {
+   "id": "mee_1129_samra",
+   "title": "Middle East Eye live blog, Palestinians of Jordan Valley vow to remain after Israeli bulldozers raze homes, Nov 29",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinians-jordan-valley-vow-remain-after-israeli-bulldozers-raze"
+  },
+  {
+   "id": "aj_1130_death",
+   "title": "Al Jazeera, Israel to seek death penalty for Palestinian in first case under new law, Nov 30",
+   "url": "https://www.aljazeera.com/news/2026/11/30/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-new-law"
+  },
+  {
+   "id": "aj_1130_doubletap",
+   "title": "Al Jazeera, Is Iran carrying out double-tap attacks on ships passing through Hormuz?, Nov 30",
+   "url": "https://www.aljazeera.com/news/2026/11/30/is-iran-carrying-out-double-tap-attacks-on-ships-passing-through-hormuz"
   }
  ]
 }
