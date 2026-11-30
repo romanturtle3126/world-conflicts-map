@@ -1,12 +1,12 @@
 {
  "meta": {
-  "lastUpdated": "2026-11-30T11:42:44+00:00",
+  "lastUpdated": "2026-11-30T15:57:54+00:00",
   "note": "Auto-pulled headlines. Unverified until reviewed.",
   "feeds": [
    {
     "source": "Al Jazeera",
     "ok": true,
-    "count": 6
+    "count": 10
    },
    {
     "source": "BBC News Middle East",
@@ -25,8 +25,8 @@
    },
    {
     "source": "France 24 Middle East",
-    "ok": true,
-    "count": 25
+    "ok": false,
+    "error": "HTTP 403"
    },
    {
     "source": "Al-Monitor",
@@ -76,11 +76,249 @@
    {
     "source": "IRNA English (Telegram)",
     "ok": true,
-    "count": 8
+    "count": 13
    }
   ]
  },
  "items": [
+  {
+   "headline": "💬 Renewed attack on Iran will destroy US economic lifelines in region: Rezaei 📌 Tehran, IRNA – Secretary of the Supreme National Security Council (SNSC) Major General Mohsen Rezaei has warned that a renewed attack on Iran will have devastating consequences for the US…",
+   "source": "IRNA English (Telegram)",
+   "official": "Iran (state agency IRNA)",
+   "link": "https://t.me/Irna_en/42776",
+   "date": "2026-11-30T15:51:55.000Z"
+  },
+  {
+   "headline": "🔊 Iran warns Western media against normalizing aggression on civilian facilities 📌 London, IRNA – The Iranian Embassy in Denmark, in a statement, has warned about the consequences of re-publishing baseless claims in Western media linking Iran’s dams to its missile program.…",
+   "source": "IRNA English (Telegram)",
+   "official": "Iran (state agency IRNA)",
+   "link": "https://t.me/Irna_en/42775",
+   "date": "2026-11-30T15:44:55.000Z"
+  },
+  {
+   "headline": "Explosion at a military base in Ramat Hasharon, Israel 🔹An explosion occurred at a military base in Ramat Hasharon in the occupied territories. @TasnimNews",
+   "source": "Tasnim English (Telegram)",
+   "official": "Iran (IRGC-affiliated Tasnim)",
+   "link": "https://t.me/Tasnimnews_en/50529",
+   "date": "2026-11-30T15:41:45.000Z"
+  },
+  {
+   "headline": "IDF: Following the alert issued via the Home Front Command application regarding a suspected terrorist infiltration in the community of the Tekoa area. IDF soldiers dispatched to the scene. Following an inquiry, it was determined that there is no concern of a security incident.",
+   "source": "IDF (Telegram)",
+   "official": "Israel (IDF)",
+   "link": "https://t.me/idfofficial/19549",
+   "date": "2026-11-30T15:40:05.000Z"
+  },
+  {
+   "headline": "Lebanon detains Syrian general wanted over 2013 Ghouta chemical attacks",
+   "source": "Al Jazeera",
+   "link": "https://www.aljazeera.com/news/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks?traffic_source=rss",
+   "date": "2026-11-30T15:35:47.000Z"
+  },
+  {
+   "headline": "Eisenkot says Israel unity talks with Netanyahu break down",
+   "source": "Al-Monitor",
+   "link": "https://www.al-monitor.com/originals/2026/11/eisenkot-says-israel-unity-talks-netanyahu-break-down",
+   "date": "2026-11-30T15:30:25.000Z"
+  },
+  {
+   "headline": "‘Nothing has changed’: Kulgam siege challenges India’s claims of normalcy in Kashmir",
+   "source": "Middle East Eye",
+   "link": "https://www.middleeasteye.net/news/nothing-has-changed-kulgam-siege-challenges-indias-claims-normalcy-kashmir",
+   "date": "2026-11-30T15:27:43.000Z"
+  },
+  {
+   "headline": "Ahad Benar was appointed as the deputy head of the Basij Teachers Organization for provincial affairs and parliamentary affairs 🔹By a decree issued by “Mirsaman Pishvayi”, head of the Basij Teachers Organization for universities, higher education centers, and research…",
+   "source": "Tasnim English (Telegram)",
+   "official": "Iran (IRGC-affiliated Tasnim)",
+   "link": "https://t.me/Tasnimnews_en/50517",
+   "date": "2026-11-30T15:25:41.000Z"
+  },
+  {
+   "headline": "IDF: A short while ago, sirens were sounded regarding a suspected terrorist infiltration in the area of Tekoa. The details are under review. IDF soldiers dispatched to the area.",
+   "source": "IDF (Telegram)",
+   "official": "Israel (IDF)",
+   "link": "https://t.me/idfofficial/19548",
+   "date": "2026-11-30T15:25:28.000Z"
+  },
+  {
+   "headline": "Security shake-up in Iran hints at consolidation of power by supreme leader",
+   "source": "Al Jazeera",
+   "link": "https://www.aljazeera.com/news/2026/11/30/security-shake-up-in-iran-hint-at-consolidation-of-power-by-supreme-leader?traffic_source=rss",
+   "date": "2026-11-30T15:22:27.000Z"
+  },
+  {
+   "headline": "Message from General Azimi on the Day of the Three Islands of the Persian Gulf ▪️The Iranian islands are a testament to Iran’s identity and national pride. Commander of the Islamic Revolutionary Guards Corps Navy: 🔹November 30th marks one of the brightest chapters in Iran’s…",
+   "source": "Tasnim English (Telegram)",
+   "official": "Iran (IRGC-affiliated Tasnim)",
+   "link": "https://t.me/Tasnimnews_en/50516",
+   "date": "2026-11-30T15:21:39.000Z"
+  },
+  {
+   "headline": "Are Yemen’s warring parties any closer to peace as they trade attacks?",
+   "source": "Al Jazeera",
+   "link": "https://www.aljazeera.com/news/2026/11/30/yemen-warring-parties-closer-peace-trade-strikes?traffic_source=rss",
+   "date": "2026-11-30T15:20:40.000Z"
+  },
+  {
+   "headline": "Tehran’s bank headquarters remain operational on Wednesday Central Bank: 🔹Bank branches and headquarters in Tehran are operating on a rotational basis to continue serving customers. 🔹Lists of banks and credit institutions operating on a rotational basis…",
+   "source": "Tasnim English (Telegram)",
+   "official": "Iran (IRGC-affiliated Tasnim)",
+   "link": "https://t.me/Tasnimnews_en/50515",
+   "date": "2026-11-30T15:02:46.000Z"
+  },
+  {
+   "headline": "How did Iran disrupt the equation of U.S. base hosting worldwide? 🔹Bases that for decades were tools of Washington’s power projection globally have now become vulnerable targets. @TasnimNews",
+   "source": "Tasnim English (Telegram)",
+   "official": "Iran (IRGC-affiliated Tasnim)",
+   "link": "https://t.me/Tasnimnews_en/50514",
+   "date": "2026-11-30T15:00:18.000Z"
+  },
+  {
+   "headline": "Ayatollah Rajabi: Vengeance for the blood of the martyred Leader is the demand of the Iranian people Member of the Assembly of Experts’ Presidium in an interview with Tasnim: 🔹The magnificent participation of various segments of the people in the “Self-Sacrificers’ Drill”…",
+   "source": "Tasnim English (Telegram)",
+   "official": "Iran (IRGC-affiliated Tasnim)",
+   "link": "https://t.me/Tasnimnews_en/50512",
+   "date": "2026-11-30T14:53:09.000Z"
+  },
+  {
+   "headline": "Israeli journalist faces passport revocation for reporting on settler violence",
+   "source": "Middle East Eye",
+   "link": "https://www.middleeasteye.net/news/israeli-journalist-faces-passport-revocation-reporting-settler-violence",
+   "date": "2026-11-30T14:51:59.000Z"
+  },
+  {
+   "headline": "For Egyptian taxi driver, road tragedy was a chilling reminder of dangers",
+   "source": "Al-Monitor",
+   "link": "https://www.al-monitor.com/originals/2026/11/egyptian-taxi-driver-road-tragedy-was-chilling-reminder-dangers",
+   "date": "2026-11-30T14:46:28.000Z"
+  },
+  {
+   "headline": "How Israel's 'Arab' parties betray the eight-decade struggle of Palestinian citizens",
+   "source": "Middle East Eye",
+   "link": "https://www.middleeasteye.net/opinion/how-israels-arab-parties-betray-eight-decade-struggle-palestinian-citizens",
+   "date": "2026-11-30T14:43:46.000Z"
+  },
+  {
+   "headline": "Hassan Yazdani heads to the Indian League ▪️Competing in the 125 kg category! 🔹In the auction for wrestlers to join the Indian League, the highest bid went to “Hassan Yazdani,” amounting to 15 billion Iranian tomans. 🔹He has joined the “Maharashtra Kshari” team and will…",
+   "source": "Tasnim English (Telegram)",
+   "official": "Iran (IRGC-affiliated Tasnim)",
+   "link": "https://t.me/Tasnimnews_en/50510",
+   "date": "2026-11-30T14:40:25.000Z"
+  },
+  {
+   "headline": "France: Rima Hassan sentenced to six-month suspended prison term over ‘apology for terrorism’",
+   "source": "Middle East Eye",
+   "link": "https://www.middleeasteye.net/news/mep-rima-hassan-sentenced-six-month-suspended-prison-term-over-apology-terrorism",
+   "date": "2026-11-30T14:27:04.000Z"
+  },
+  {
+   "headline": "🎙 Iran Navy has effective operational capabilities: Commander 📌 Tehran, IRNA – The Iranian Navy possesses strong operational capabilities, relying on its capacities in electronic warfare, drones, missiles, commando units, and coastal defense, Deputy Chief of the Iranian…",
+   "source": "IRNA English (Telegram)",
+   "official": "Iran (state agency IRNA)",
+   "link": "https://t.me/Irna_en/42774",
+   "date": "2026-11-30T14:13:46.000Z"
+  },
+  {
+   "headline": "Iran says Turkey bars some airlines as US sanctions bite: What to know",
+   "source": "Al-Monitor",
+   "link": "https://www.al-monitor.com/originals/2026/11/iran-says-turkey-bars-some-airlines-us-sanctions-bite-what-know",
+   "date": "2026-11-30T14:11:01.000Z"
+  },
+  {
+   "headline": "⚡️ IRGC says US military bases in region have been rendered unusable 📌 Tehran, IRNA – Islamic Revolution Guards Corps (IRGC) spokesperson Brigadier General Hossein Mohebi says Iran’s decisive strikes have rendered US military bases across the region unusable, forcing…",
+   "source": "IRNA English (Telegram)",
+   "official": "Iran (state agency IRNA)",
+   "link": "https://t.me/Irna_en/42773",
+   "date": "2026-11-30T14:03:46.000Z"
+  },
+  {
+   "headline": "Israel approves pilot deployment of US-backed forces into Gaza to 'disarm Hamas'",
+   "source": "Middle East Eye",
+   "link": "https://www.middleeasteye.net/news/israel-approves-pilot-deployment-us-backed-forces-gaza-disarm-hamas",
+   "date": "2026-11-30T13:31:01.000Z"
+  },
+  {
+   "headline": "French court upholds Sarkozy jail term over Libya financing",
+   "source": "Al-Monitor",
+   "link": "https://www.al-monitor.com/originals/2026/11/french-court-upholds-sarkozy-jail-term-over-libya-financing",
+   "date": "2026-11-30T13:30:22.000Z"
+  },
+  {
+   "headline": "Israel clears ‘stabilisation’ force to enter Gaza: What happens next?",
+   "source": "Al Jazeera",
+   "link": "https://www.aljazeera.com/news/2026/11/30/israel-clears-stabilisation-force-to-enter-gaza-what-happens-next?traffic_source=rss",
+   "date": "2026-11-30T13:22:22.000Z"
+  },
+  {
+   "headline": "The Iran war is squeezing British households. It must be ended",
+   "source": "Middle East Eye",
+   "link": "https://www.middleeasteye.net/opinion/how-iran-war-squeezing-british-households",
+   "date": "2026-11-30T13:15:59.000Z"
+  },
+  {
+   "headline": "🖥 Exclusive | Pakistan-Iran border trade continues uninterrupted, says envoy 📌 Tehran, IRNA – Pakistan’s Ambassador to Iran, Imran Ahmed Siddiqui, says trade between Iran and Pakistan continues uninterrupted, with no restrictions on cross-border movement or exchange of…",
+   "source": "IRNA English (Telegram)",
+   "official": "Iran (state agency IRNA)",
+   "link": "https://t.me/Irna_en/42772",
+   "date": "2026-11-30T12:53:38.000Z"
+  },
+  {
+   "headline": "‘We traded expired insulin pens’: Gaza parents take desperate steps to save diabetic children",
+   "source": "Middle East Eye",
+   "link": "https://www.middleeasteye.net/news/we-traded-expired-insulin-pens-parents-gaza-desperate-steps-save-diabetic-children",
+   "date": "2026-11-30T12:50:37.000Z"
+  },
+  {
+   "headline": "French MEP Hassan given 6-month suspended sentence over social media post",
+   "source": "Al-Monitor",
+   "link": "https://www.al-monitor.com/originals/2026/11/french-mep-hassan-given-6-month-suspended-sentence-over-social-media-post",
+   "date": "2026-11-30T12:46:29.000Z"
+  },
+  {
+   "headline": "Jailed Istanbul mayor gets Belgian degree that could let him run for president; prosecutor opens probe",
+   "source": "Al-Monitor",
+   "link": "https://www.al-monitor.com/originals/2026/11/jailed-istanbul-mayor-gets-belgian-degree-could-let-him-run-president-prosecutor",
+   "date": "2026-11-30T12:46:29.000Z"
+  },
+  {
+   "headline": "Lana Nusseibeh says she is independent of the UAE. Her campaign website appears to show otherwise",
+   "source": "Middle East Eye",
+   "link": "https://www.middleeasteye.net/news/lana-nusseibeh-independent-uae-campaign-data",
+   "date": "2026-11-30T12:09:42.000Z"
+  },
+  {
+   "headline": "🔊 Leader congratulates Iranain nation on Mother’s Day 📌 Tehran, IRNA – Leader of the Islamic Revolution, Ayatollah Sayyid Mojtaba Hosseini Khamenei, has congratulated the nation on the occasion of the birth anniversary of Hazrat Zahra (SA), the daughter of Prophet Mohammad…",
+   "source": "IRNA English (Telegram)",
+   "official": "Iran (state agency IRNA)",
+   "link": "https://t.me/Irna_en/42771",
+   "date": "2026-11-30T12:07:34.000Z"
+  },
+  {
+   "headline": "How Israel’s rotating PM plan might work, as Netanyahu courts Eisenkot",
+   "source": "Al Jazeera",
+   "link": "https://www.aljazeera.com/news/2026/11/30/how-israels-rotating-pm-plan-might-work-as-netanyahu-courts-eisenkot?traffic_source=rss",
+   "date": "2026-11-30T12:00:36.000Z"
+  },
+  {
+   "headline": "Yemen: WFP scales up emergency aid as conflict fuels hunger and displacement",
+   "source": "UN News Middle East",
+   "link": "https://news.un.org/feed/view/en/story/2026/11/1168898",
+   "date": "2026-11-30T12:00:00.000Z"
+  },
+  {
+   "headline": "Foreign peacekeepers expected to enter Gaza as soon as January, sources say",
+   "source": "Al-Monitor",
+   "link": "https://www.al-monitor.com/originals/2026/11/foreign-peacekeepers-expected-enter-gaza-soon-january-sources-say",
+   "date": "2026-11-30T11:46:27.000Z"
+  },
+  {
+   "headline": "📡 Heart of US economy lies right beneath Iran’s feet: Rezaei 📲 @Irna_en",
+   "source": "IRNA English (Telegram)",
+   "official": "Iran (state agency IRNA)",
+   "link": "https://t.me/Irna_en/42770",
+   "date": "2026-11-30T11:42:32.000Z"
+  },
   {
    "headline": "🇵🇸 وزارة الصحة الفلسطينية – قطاع غزة ▪️التقرير الاحصائي لإجمالي ما وصل إلى مستشفيات قطاع غزة خلال الـ24 ساعة الماضية: 4 شهداء (2 شهيد جديد، 2 شهداء متأثرين) و 22 إصابة. ▪️إحصائية الضحايا منذ وقف إطلاق النار في 11 أكتوبر 2025: إجمالي الشهداء: 1,727 شهيدًا. إجمالي الإصابات:…",
    "source": "Gaza Ministry of Health (Telegram)",
@@ -94,6 +332,12 @@
    "official": "Iran (IRGC-affiliated Tasnim)",
    "link": "https://t.me/Tasnimnews_en/50478",
    "date": "2026-11-30T11:39:31.000Z"
+  },
+  {
+   "headline": "Trump to Gaza: How will Spain’s right-wing win change its foreign policy?",
+   "source": "Al Jazeera",
+   "link": "https://www.aljazeera.com/news/2026/11/30/trump-to-gaza-how-will-spains-right-wing-win-change-its-foreign-policy?traffic_source=rss",
+   "date": "2026-11-30T11:38:39.000Z"
   },
   {
    "headline": "The challenges faced by the U.S. military in a war with Iran @TasnimNews",
@@ -385,16 +629,10 @@
    "date": "2026-11-30T06:26:23.000Z"
   },
   {
-   "headline": "Spain's right-wing parties secure majority in general elections as Sanchez concedes",
+   "headline": "Spain elections: Israel welcomes Sanchez’s defeat as far-right Vox becomes kingmaker",
    "source": "Middle East Eye",
    "link": "https://www.middleeasteye.net/news/spain-far-right-parties-win-general-elections",
    "date": "2026-11-30T05:52:45.000Z"
-  },
-  {
-   "headline": "Yemen leader vows to continue military operations ‘until Houthis defeated’",
-   "source": "Al Jazeera",
-   "link": "https://www.aljazeera.com/news/2026/11/30/yemen-president-to-continue-military-operations-until-houthis-defeated?traffic_source=rss",
-   "date": "2026-11-30T05:41:56.000Z"
   },
   {
    "headline": "The Orthodox Jews fighting Israel",
@@ -407,12 +645,6 @@
    "source": "Middle East Eye",
    "link": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-civil-defence-lift-threat-alerts-najran-city-wadi-al-dawasir-and",
    "date": "2026-11-30T04:25:31.000Z"
-  },
-  {
-   "headline": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
-   "source": "Al Jazeera",
-   "link": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss",
-   "date": "2026-11-30T03:57:40.000Z"
   },
   {
    "headline": "Palestinians of Jordan Valley vow to remain after Israeli bulldozers raze homes",
@@ -458,12 +690,6 @@
    "date": "2026-11-30T01:46:24.000Z"
   },
   {
-   "headline": "Live: Saudi-led coalition, Houthis trade strikes after evacuation warnings",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/middle-east/20261130-live-israel-gaza-access-international-stabilisation-force",
-   "date": "2026-11-30T01:34:53.000Z"
-  },
-  {
    "headline": "US, Israel celebrate Spain’s right-wing, conservative win in general elections",
    "source": "Middle East Eye",
    "link": "https://www.middleeasteye.net/live-blog/live-blog-update/us-israel-celebrate-spains-right-wing-conservative-win-general-elections",
@@ -482,9 +708,9 @@
    "date": "2026-11-29T23:22:36.000Z"
   },
   {
-   "headline": "Europe loses its loudest left-wing leader as Spain's Sanchez defeated",
+   "headline": "Europe loses its loudest left-wing leader as Spain's Sanchez quits",
    "source": "Al-Monitor",
-   "link": "https://www.al-monitor.com/originals/2026/11/europe-loses-its-loudest-left-wing-leader-spains-sanchez-defeated",
+   "link": "https://www.al-monitor.com/originals/2026/11/europe-loses-its-loudest-left-wing-leader-spains-sanchez-quits",
    "date": "2026-11-29T22:46:26.000Z"
   },
   {
@@ -499,12 +725,6 @@
    "official": "Iran (IRGC-affiliated Tasnim)",
    "link": "https://t.me/Tasnimnews_en/50310",
    "date": "2026-11-29T22:05:57.000Z"
-  },
-  {
-   "headline": "Israeli drone strikes injure five Palestinians in Gaza",
-   "source": "Middle East Eye",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-drone-strikes-injure-five-palestinians-one-critically",
-   "date": "2026-11-29T21:56:40.000Z"
   },
   {
    "headline": "Trump delights in Spanish PM’s party defeat in elections 🔹 Reacting to news of Spanish Prime Minister Pedro Sánchez’s party losing the elections, the US President claimed it performed terribly and totally deserved to lose. 🔹 Trump described this defeat as “great news” and a…",
@@ -527,29 +747,11 @@
    "date": "2026-11-29T21:25:49.000Z"
   },
   {
-   "headline": "Israel authorises pilot deployment of Gaza stabilisation force to ‘disarm Hamas’",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians",
-   "date": "2026-11-29T21:15:54.000Z"
-  },
-  {
-   "headline": "Houthis say Saudi-led coalition launched 100 air attacks in Yemen in 24 hours",
-   "source": "Middle East Eye",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-saudi-led-coalition-launched-100-air-attacks-yemen-24-hours",
-   "date": "2026-11-29T21:05:49.000Z"
-  },
-  {
    "headline": "Cuban President wearing a keffiyeh on Palestine Solidarity Day 🔹 Cuban President Miguel Díaz-Canel attended a special event marking World Solidarity Day with the Palestinian people. 🔹 At the event, the Cuban President donned a Palestinian keffiyeh around his neck,…",
    "source": "Tasnim English (Telegram)",
    "official": "Iran (IRGC-affiliated Tasnim)",
    "link": "https://t.me/Tasnimnews_en/50305",
    "date": "2026-11-29T21:01:48.000Z"
-  },
-  {
-   "headline": "Ahmad Tibi withdraws signature from 7 October inquiry bill over Hamas wording, report says",
-   "source": "Middle East Eye",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/ahmad-tibi-withdraws-signature-7-october-inquiry-bill-over-hamas-wording",
-   "date": "2026-11-29T20:53:37.000Z"
   },
   {
    "headline": "Bombing of chip factory and horse stables in Saudi attacks on Yemen! ▪️Exclusive report by Tasnim correspondent in Sanaa 🔹After 12 years of continuous bombing, Saudi warplanes have now turned to targeting the most basic infrastructure essential for Yemenis’ survival.…",
@@ -564,12 +766,6 @@
    "official": "Iran (IRGC-affiliated Tasnim)",
    "link": "https://t.me/Tasnimnews_en/50301",
    "date": "2026-11-29T20:34:06.000Z"
-  },
-  {
-   "headline": "Ahmad Tibi withdraws signature from 7 October inquiry bill over Hamas wording, report says",
-   "source": "Middle East Eye",
-   "link": "https://www.middleeasteye.net/news/ahmad-tibi-withdraws-signature-7-october-inquiry-bill-over-hamas-wording-report-says",
-   "date": "2026-11-29T20:29:51.000Z"
   },
   {
    "headline": "Explosion of the third violating oil tanker two kilometers off the coast of Gonom Island Public Relations of the Islamic Revolutionary Guards Corps Navy: 🔹This afternoon, the third violating oil tanker exploded and caught fire in coastal waters near Gonom Island, two…",
@@ -591,12 +787,6 @@
    "official": "Iran (state agency IRNA)",
    "link": "https://t.me/Irna_en/42746",
    "date": "2026-11-29T19:39:54.000Z"
-  },
-  {
-   "headline": "Yemen's Houthis say they attacked Saudi Arabia's Jeddah port",
-   "source": "Middle East Eye",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-they-attacked-saudi-arabias-jeddah-port",
-   "date": "2026-11-29T19:25:41.000Z"
   },
   {
    "headline": "بيان القوات المسلحة اليمنية http://t.me/army21ye",
@@ -675,29 +865,11 @@
    "date": "2026-11-29T18:04:29.000Z"
   },
   {
-   "headline": "Israel's Eisenkot plays down unity government option after meeting Netanyahu",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/video/20261129-israel-eisenkot-downplays-unity-governement-option",
-   "date": "2026-11-29T17:46:32.000Z"
-  },
-  {
-   "headline": "In Damascus, Syria, transforming war rubble into art and symbols of hope",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/in-damascus-syria-transforming-war-rubble-into-art-and-symbols-of-hope",
-   "date": "2026-11-29T17:43:45.000Z"
-  },
-  {
    "headline": "🔊 Iran’s two-day proposal remains on table: Araghchi 📌 Tehran, IRNA - Foreign Minister Abbas Araghchi says Iran’s two-day proposal remains on the table, describing it as a “reasonable and balanced” plan that could reopen the Strait of Hormuz within a short timeframe if…",
    "source": "IRNA English (Telegram)",
    "official": "Iran (state agency IRNA)",
    "link": "https://t.me/Irna_en/42743",
    "date": "2026-11-29T17:39:43.000Z"
-  },
-  {
-   "headline": "Pakistan will send troops to Saudi Arabia to strengthen defenses",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses",
-   "date": "2026-11-29T17:34:13.000Z"
   },
   {
    "headline": "شن الطيران الحربي السعودي خلال الـ24 ساعة الماضية 100 غارةٍ جويةٍ وصاروخٍ استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات الجوف وتعز وعمران ولحج والبيضاء وصعدة وذلك من خلال طائرات \"F-15\" و \"تايفون\" أقلعت من قاعدتي خميس مشيط والطائف والعدوان الصاروخي من نجران وجيزان وخلفت…",
@@ -707,28 +879,10 @@
    "date": "2026-11-29T17:30:53.000Z"
   },
   {
-   "headline": "SpaceX says WaPo report on Iran using Starlink to attack US is false",
-   "source": "Middle East Eye",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/spacex-says-wapo-report-iran-using-starlink-attack-us-false",
-   "date": "2026-11-29T17:22:18.000Z"
-  },
-  {
-   "headline": "Yemen’s government forces say killed 123 Houthis",
-   "source": "Middle East Eye",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-government-forces-say-killed-123-houthis",
-   "date": "2026-11-29T17:09:55.000Z"
-  },
-  {
    "headline": "Trump’s Saudi nuclear deal faces Senate challenge ahead of MBS visit",
    "source": "Al-Monitor",
    "link": "https://www.al-monitor.com/originals/2026/11/trumps-saudi-nuclear-deal-faces-senate-challenge-ahead-mbs-visit",
    "date": "2026-11-29T16:52:39.000Z"
-  },
-  {
-   "headline": "Israeli far-right minister hails ‘historic’ first death penalty sought against Palestinian",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/middle-east/20261129-israeli-far-right-minister-hails-historic-first-death-penalty-sought-against-palestinian",
-   "date": "2026-11-29T16:46:57.000Z"
   },
   {
    "headline": "🔊 Iran-Russia strategic treaty a major framework for expanding trade ties: Senior MP 📌 Tehran, IRNA – Iran’s strategic partnership treaty with Russia offers significant opportunities to expand economic and trade cooperation between the two countries, says the head of the…",
@@ -736,18 +890,6 @@
    "official": "Iran (state agency IRNA)",
    "link": "https://t.me/Irna_en/42742",
    "date": "2026-11-29T16:32:36.000Z"
-  },
-  {
-   "headline": "OPEC+ puts off contentious production capacity decision",
-   "source": "Al-Monitor",
-   "link": "https://www.al-monitor.com/originals/2026/11/opec-puts-contentious-production-capacity-decision",
-   "date": "2026-11-29T16:30:23.000Z"
-  },
-  {
-   "headline": "Pakistan sends troops to Saudi Arabia as Houthi attacks test new defence pact",
-   "source": "Middle East Eye",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/pakistan-sends-troops-saudi-arabia-houthi-attacks-test-new-defence-pact",
-   "date": "2026-11-29T16:23:21.000Z"
   },
   {
    "headline": "🔻 ECO plays key role in regional development: FM Araghchi 📌 Tehran, IRNA – Foreign Minister Abbas Araghchi has stressed that the Economic Cooperation Organization (ECO) plays a key role in regional development. Speaking at a ceremony in Tehran on Sunday marking the Day of…",
@@ -771,18 +913,6 @@
    "date": "2026-11-29T16:10:39.000Z"
   },
   {
-   "headline": "Jordan's Court of Cassation upholds death sentences for perpetrators of deadly church attack",
-   "source": "Al-Monitor",
-   "link": "https://www.al-monitor.com/originals/2026/11/jordans-court-cassation-upholds-death-sentences-perpetrators-deadly-church-attack",
-   "date": "2026-11-29T15:46:30.000Z"
-  },
-  {
-   "headline": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge",
-   "source": "Al-Monitor",
-   "link": "https://www.al-monitor.com/originals/2026/11/opec-fails-make-progress-key-2027-decisions-rifts-emerge",
-   "date": "2026-11-29T15:46:30.000Z"
-  },
-  {
    "headline": "🖥 Yemen’s Ansarullah leader vows to confront Saudi aggression, support Palestinians 📌 Tehran, IRNA – Ansarullah leader Abdul-Malik al-Houthi has stressed that the Yemeni nation will continue to confront Saudi Arabia’s aggression, support the oppressed Palestinian people,…",
    "source": "IRNA English (Telegram)",
    "official": "Iran (state agency IRNA)",
@@ -794,12 +924,6 @@
    "source": "BBC News Middle East",
    "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
    "date": "2026-11-29T14:47:03.000Z"
-  },
-  {
-   "headline": "Iran presses for border security as Iraqi security official visits Tehran",
-   "source": "Al-Monitor",
-   "link": "https://www.al-monitor.com/originals/2026/11/iran-presses-border-security-iraqi-security-official-visits-tehran",
-   "date": "2026-11-29T14:46:27.000Z"
   },
   {
    "headline": "📄 UN special coordinator for Lebanon meets Iran FM in Tehran 📌 Tehran, IRNA – The United Nations Special Coordinator for Lebanon, Jean Arnault, met and held talks with Iran’s Foreign Minister Abbas Araghchi in Tehran on November 29. This marks Arnault’s third visit to…",
@@ -814,12 +938,6 @@
    "official": "Iran (state agency IRNA)",
    "link": "https://t.me/Irna_en/42737",
    "date": "2026-11-29T13:48:23.000Z"
-  },
-  {
-   "headline": "Israel's Eisenkot plays down unity government option after meeting Netanyahu",
-   "source": "Al-Monitor",
-   "link": "https://www.al-monitor.com/originals/2026/11/israels-eisenkot-plays-down-unity-government-option-after-meeting-netanyahu",
-   "date": "2026-11-29T13:46:27.000Z"
   },
   {
    "headline": "بيان السيد القائد عبدالملك بدرالدین الحوثي \"يحفظه الله\" بمناسبة ذكرى ولادة السيدة فاطمة الزهراء عليها السلام (اليوم العالمي للمرأة المؤمنة). http://t.me/army21ye",
@@ -841,12 +959,6 @@
    "official": "Iran (IRGC-affiliated Tasnim)",
    "link": "https://t.me/Tasnimnews_en/50210",
    "date": "2026-11-29T12:57:02.000Z"
-  },
-  {
-   "headline": "Iran's supreme leader orders intelligence ministry overhaul",
-   "source": "Al-Monitor",
-   "link": "https://www.al-monitor.com/originals/2026/11/irans-supreme-leader-orders-intelligence-ministry-overhaul",
-   "date": "2026-11-29T12:46:28.000Z"
   },
   {
    "headline": "💬 Iraqi national security adviser meets Foreign Minister Araghchi in Tehran 📌 Tehran, IRNA – Foreign Minister Abbas Araghchi and Qasim al-Aboudi, national security adviser to the Iraqi prime minister, met in Tehran on Sunday to discuss bilateral issues. Al-Aboudi arrived in…",
@@ -875,18 +987,6 @@
    "official": "Iran (IRGC-affiliated Tasnim)",
    "link": "https://t.me/Tasnimnews_en/50207",
    "date": "2026-11-29T12:32:23.000Z"
-  },
-  {
-   "headline": "Israel: Netanyahu-Einsenkot coalition talks have ended",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/israel-netanyahu-einsenkot-coalition-talks-have-ended",
-   "date": "2026-11-29T12:30:40.000Z"
-  },
-  {
-   "headline": "Israel's Netanyahu and Eisenkot meet to discuss forming unity government",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/israel-s-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
-   "date": "2026-11-29T12:27:26.000Z"
   },
   {
    "headline": "⚡️ Iran-Belarus cooperation in automotive testing, type approval keeps expanding: Official 📌 Tehran, IRNA – An official from the Iranian National Standards Organization (INSO) has reported the growing technical cooperation with Belarus in the fields of automotive testing,…",
@@ -928,12 +1028,6 @@
    "source": "UN News Middle East",
    "link": "https://news.un.org/feed/view/en/story/2026/11/1168896",
    "date": "2026-11-29T12:00:00.000Z"
-  },
-  {
-   "headline": "Two staff killed in Israeli attacks in Gaza: MSF demands accountability",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/two-staff-killed-in-israeli-attacks-in-gaza-msf-demands-accountability",
-   "date": "2026-11-29T11:54:58.000Z"
   },
   {
    "headline": "🔻 Two tankers explode after hitting mines in Strait of Hormuz: IRGC Navy 📌 Tehran, IRNA – The Islamic Revolution Guards Corps (IRGC) Navy says two oil tankers have exploded and caught fire after hitting naval mines while attempting to cross an unauthorized route in the…",
@@ -1020,12 +1114,6 @@
    "date": "2026-11-29T10:47:04.000Z"
   },
   {
-   "headline": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says",
-   "source": "Al-Monitor",
-   "link": "https://www.al-monitor.com/originals/2026/11/yemen-war-can-end-tomorrow-if-houthis-come-table-saudi-led-coalition-official",
-   "date": "2026-11-29T10:46:26.000Z"
-  },
-  {
    "headline": "Israeli drone attack on Palestinian civilians in Gaza 🔹Local sources reported that on Sunday, an Israeli drone targeted several Palestinian civilians near the Firoz Towers in the northern part of al-Shati Camp, west of Gaza City. @TasnimNews",
    "source": "Tasnim English (Telegram)",
    "official": "Iran (IRGC-affiliated Tasnim)",
@@ -1052,12 +1140,6 @@
    "official": "Israel (government)",
    "link": "https://t.me/StateofIsraelOfficial/6380",
    "date": "2026-11-29T10:35:58.000Z"
-  },
-  {
-   "headline": "Pakistan sends troops to Saudi Arabia as Yemen's Houthis threaten Red Sea ports",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/middle-east/20261129-live-pakistan-sends-troops-to-saudi-arabia-as-yemen-s-houthis-threaten-red-sea-ports",
-   "date": "2026-11-29T10:27:14.000Z"
   },
   {
    "headline": "🎥 Iraqi Foreign Minister Ali al-Iraqchi meets with Iraqi National Security Advisor Qasim al-Abbudi in Tehran @TasnimNews",
@@ -1158,164 +1240,10 @@
    "date": "2026-11-29T08:10:52.000Z"
   },
   {
-   "headline": "🌍 Iranian navy commander says maritime blockade has been broken 📌 Tehran, IRNA – Iranian Navy Commander Rear Admiral Shahram Irani says that the maritime blockade has been broken and that the process would end in victory, stressing that the term blockade must be permanently…",
-   "source": "IRNA English (Telegram)",
-   "official": "Iran (state agency IRNA)",
-   "link": "https://t.me/Irna_en/42726",
-   "date": "2026-11-29T08:06:52.000Z"
-  },
-  {
-   "headline": "🔻 IRGC commander hails Navy’s role in defending Iran 📌 Tehran, IRNA – Commander of the Islamic Revolution Guards Corps (IRGC) Ground Forces Brigadier General Mohammad Karami has congratulated Iranian Navy on Navy Day, praising its role in defending the country’s maritime…",
-   "source": "IRNA English (Telegram)",
-   "official": "Iran (state agency IRNA)",
-   "link": "https://t.me/Irna_en/42725",
-   "date": "2026-11-29T07:56:51.000Z"
-  },
-  {
-   "headline": "Israel's Eisenkot ends Netanyahu talks without deal, leaves door open for Likud to join govt",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/middle-east/20261129-israel-leadership-rivals-netanyahu-and-eisenkot-meet-for-coalition-talks",
-   "date": "2026-11-29T07:41:15.000Z"
-  },
-  {
-   "headline": "⚡️ Pezeshkian congratulates Iran’s beach soccer team on fifth Asian title 📌 Tehran, IRNA — President Masoud Pezeshkian has congratulated Iran’s national beach soccer team on winning the Asian championship in Thailand, securing their fifth continental title and third…",
-   "source": "IRNA English (Telegram)",
-   "official": "Iran (state agency IRNA)",
-   "link": "https://t.me/Irna_en/42724",
-   "date": "2026-11-29T07:28:47.000Z"
-  },
-  {
-   "headline": "*🇵🇸 Palestinian Ministry of Health – Gaza 🇵🇸* *Press Release* ⭕ Ministry of Health Condemns the Occupation’s Bombing of the Médecins Sans Frontières (Doctors Without Borders) \"Belgium\" Clinic and the Martyrdom of Two of Its Staff Members The Palestinian Ministry of Health…",
-   "source": "Gaza Ministry of Health (Telegram)",
-   "official": "Gaza (Ministry of Health)",
-   "link": "https://t.me/MOHMediaGaza/7767",
-   "date": "2026-11-29T06:48:37.000Z"
-  },
-  {
-   "headline": "*🇵🇸وزارة الصحة الفلسطينية – غزة🇵🇸* *بيان صحفي* *⭕وزارة الصحة تدين قصف الاحتلال لعيادة منظمة أطباء بلا حدود \"بلجيكا\" واستشهاد اثنين من العاملين فيها* ▪️تدين وزارة الصحة الفلسطينية بأشد العبارات جريمة قصف الجيش الإسرائيلي لعيادة منظمة أطباء بلا حدود \"بلجيكا\"في مدينة غزة،…",
-   "source": "Gaza Ministry of Health (Telegram)",
-   "official": "Gaza (Ministry of Health)",
-   "link": "https://t.me/MOHMediaGaza/7765",
-   "date": "2026-11-29T06:44:38.000Z"
-  },
-  {
-   "headline": "🔊 Araghchi pays tribute to Iranian navy 📌 Tehran, IRNA — Foreign Minister Abbas Araghchi has praised the Iranian Navy for its sacrifices and key role in safeguarding the country’s sovereignty and maritime interests, saying Iranian sailors defend the country wherever its…",
-   "source": "IRNA English (Telegram)",
-   "official": "Iran (state agency IRNA)",
-   "link": "https://t.me/Irna_en/42723",
-   "date": "2026-11-29T06:42:40.000Z"
-  },
-  {
-   "headline": "🔻 One missing after US drone strike on fishing boat in southern Iran: Army 📌 Tehran, IRNA — The Iranian Army says one person has gone missing after a US drone struck a fishing boat off the coast of Sirik in southern Iran. According to an Army statement, the incident…",
-   "source": "IRNA English (Telegram)",
-   "official": "Iran (state agency IRNA)",
-   "link": "https://t.me/Irna_en/42722",
-   "date": "2026-11-29T06:38:40.000Z"
-  },
-  {
-   "headline": "🌍 Pezeshkian calls for closer coordination between Army, IRGC navies to ensure maritime security 📌 Tehran, IRNA — President Masoud Pezeshkian has underscored the need for closer coordination between the Iranian Army and the Islamic Revolution Guards Corps (IRGC) naval…",
-   "source": "IRNA English (Telegram)",
-   "official": "Iran (state agency IRNA)",
-   "link": "https://t.me/Irna_en/42721",
-   "date": "2026-11-29T06:22:39.000Z"
-  },
-  {
-   "headline": "🖥 Oil tanker catches fire east of Strait of Hormuz as two others reroute 📌 Tehran, IRNA — The Army Navy’s Public Relations has announced that a violating oil tanker caught fire east of the Strait of Hormuz after hitting a naval mine. At 23:00 on Sunday, three violating oil…",
-   "source": "IRNA English (Telegram)",
-   "official": "Iran (state agency IRNA)",
-   "link": "https://t.me/Irna_en/42720",
-   "date": "2026-11-29T05:54:35.000Z"
-  },
-  {
-   "headline": "\"Iran Daily\" front page October 29, 2026. 📲 @Irna_en",
-   "source": "IRNA English (Telegram)",
-   "official": "Iran (state agency IRNA)",
-   "link": "https://t.me/Irna_en/42719",
-   "date": "2026-11-29T05:52:46.000Z"
-  },
-  {
-   "headline": "▪️ News sources report that Yemeni armed forces attacked Saudi Arabia’s Eastern Province @TasnimNews",
-   "source": "Tasnim English (Telegram)",
-   "official": "Iran (IRGC-affiliated Tasnim)",
-   "link": "https://t.me/Tasnimnews_en/50052",
-   "date": "2026-11-28T22:15:34.000Z"
-  },
-  {
-   "headline": "Iran’s use of Starlink against U.S. positions 🔹 In an exclusive report, The Washington Post claimed that in the initial days of the conflict, Iran utilized satellite internet services owned by Elon Musk to plan and execute attacks against U.S. and Israeli positions. 🔹 The…",
-   "source": "Tasnim English (Telegram)",
-   "official": "Iran (IRGC-affiliated Tasnim)",
-   "link": "https://t.me/Tasnimnews_en/50050",
-   "date": "2026-11-28T21:46:40.000Z"
-  },
-  {
-   "headline": "Fire breaks out on a rogue oil tanker east of the Strait of Hormuz ▪️ Two other oil tankers changed course Navy Public Relations: 🔹 At 11 p.m. on Saturday, three rogue oil tankers, having disabled their identification and navigation systems, entered a prohibited zone east of…",
-   "source": "Tasnim English (Telegram)",
-   "official": "Iran (IRGC-affiliated Tasnim)",
-   "link": "https://t.me/Tasnimnews_en/50049",
-   "date": "2026-11-28T21:37:18.000Z"
-  },
-  {
-   "headline": "IDF: Earlier this evening (Saturday), during an operational activity conducted by IDF soldiers in the Madama area, IDF soldiers entered a suspicious structure from which stones were hurled at the soldiers. A physical confrontation ensued in the area, during which the…",
-   "source": "IDF (Telegram)",
-   "official": "Israel (IDF)",
-   "link": "https://t.me/idfofficial/19542",
-   "date": "2026-11-28T20:32:20.000Z"
-  },
-  {
-   "headline": "Yemeni Army: We targeted Riyadh and Khamis Mushait airports Yemeni Armed Forces spokesperson: 🔹In their first operation, the Yemeni Armed Forces targeted Riyadh’s King Khalid Airport. 🔹In another operation, the Yemeni Armed Forces targeted radars in the Abha and Khamis…",
-   "source": "Tasnim English (Telegram)",
-   "official": "Iran (IRGC-affiliated Tasnim)",
-   "link": "https://t.me/Tasnimnews_en/50045",
-   "date": "2026-11-28T20:05:32.000Z"
-  },
-  {
-   "headline": "Flying the flags of Iran and Palestine at a Japanese people’s rally in Tokyo 🔹A peace rally for Iran was held this evening in Shibuya Crossing—one of the busiest intersections in the world—organized by the “Our Iran Association.” 🔹At this peaceful gathering, participants…",
-   "source": "Tasnim English (Telegram)",
-   "official": "Iran (IRGC-affiliated Tasnim)",
-   "link": "https://t.me/Tasnimnews_en/50043",
-   "date": "2026-11-28T19:47:33.000Z"
-  },
-  {
    "headline": "Netanyahu holds talks with rival after offer to alternate as Israel's PM",
    "source": "Sky News World",
    "link": "https://news.sky.com/story/netanyahu-offers-to-step-down-and-let-eisenkot-rule-first-13617758",
    "date": "2026-11-28T18:11:00.000Z"
-  },
-  {
-   "headline": "Israel's Netanyahu proposes rival Eisenkot serve as first PM in rotating premiership",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/middle-east/20261128-netanyahu-says-he-is-willing-to-let-eisenkot-be-israel-s-first-pm-under-rotation-proposal",
-   "date": "2026-11-28T16:52:58.000Z"
-  },
-  {
-   "headline": "Gaza strike kills two Doctors Without Borders staff Israel links to Hamas",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/gaza-strike-kills-two-doctors-without-borders-staff-israel-links-to-hamas",
-   "date": "2026-11-28T14:31:26.000Z"
-  },
-  {
-   "headline": "Israeli strike on Gaza kills two medics from Doctors Without Borders",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/middle-east/20261128-israeli-strike-on-gaza-kills-two-medics-from-doctors-without-borders",
-   "date": "2026-11-28T13:32:17.000Z"
-  },
-  {
-   "headline": "Israeli strike kills two Doctors Without Borders staff in Gaza",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/israeli-strike-kills-two-doctors-without-borders-staff-in-gaza",
-   "date": "2026-11-28T11:23:55.000Z"
-  },
-  {
-   "headline": "War in the Middle East: Surge of violence in occupied West Bank",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/middle-east-surge-of-violence-in-occupied-west-bank",
-   "date": "2026-11-28T10:51:21.000Z"
-  },
-  {
-   "headline": "Syrian Kurds protest against Baghdad leader's moves to assert central control",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/syrian-kurds-protest-against-baghdad-leader-s-moves-to-assert-central-control",
-   "date": "2026-11-28T10:45:18.000Z"
   },
   {
    "headline": "Doctors Without Borders 'outraged' after staff killed in Gaza",
@@ -1324,28 +1252,10 @@
    "date": "2026-11-28T00:33:00.000Z"
   },
   {
-   "headline": "'From bad to catastrophic: Iran's justice system was already unfair for many decades'",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/from-bad-to-catastrophic-iran-s-justice-system-was-already-unfair-for-many-decades",
-   "date": "2026-11-27T18:18:46.000Z"
-  },
-  {
    "headline": "U.S. Forces Disable Commercial Vessel During Blockade Enforcement Against Iran",
    "source": "US CENTCOM press releases",
    "link": "https://www.dvidshub.net/news/580348/us-forces-disable-commercial-vessel-during-blockade-enforcement-against-iran",
    "date": "2026-11-27T16:14:21.000Z"
-  },
-  {
-   "headline": "With new law, Iraq sees rise in child marriage, custody battles",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/tv-shows/focus/20261127-with-new-law-iraq-sees-rise-in-child-marriage-custody-battles",
-   "date": "2026-11-27T14:48:28.000Z"
-  },
-  {
-   "headline": "Israel's Eisenkot agrees to coalition deal with left-wing Democrats",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/middle-east/20261127-israel-s-eisenkot-agrees-to-coalition-deal-with-left-wing-democrats",
-   "date": "2026-11-27T06:46:42.000Z"
   },
   {
    "headline": "Inside Saudi Arabia, Houthi attacks test kingdom's image of security",
@@ -1360,18 +1270,6 @@
    "date": "2026-11-26T21:17:53.000Z"
   },
   {
-   "headline": "Hamas weighs response after Israel kills 10 people in Gaza",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/hamas-weighs-response-after-israel-kills-10-people-in-gaza",
-   "date": "2026-11-26T20:35:23.000Z"
-  },
-  {
-   "headline": "Israel threatens to displace one million Palestinians in Gaza unless Hamas disarms",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/middle-east/20261126-israel-threatens-to-displace-one-million-palestinians-in-gaza-unless-hamas-disarms",
-   "date": "2026-11-26T12:28:31.000Z"
-  },
-  {
    "headline": "Egyptian authorities arrest motorist over tanker crash that killed 31",
    "source": "BBC News Middle East",
    "link": "https://www.bbc.co.uk/news/articles/c3gre90l0g45o?at_medium=RSS&at_campaign=rss",
@@ -1384,22 +1282,10 @@
    "date": "2026-11-26T10:14:08.000Z"
   },
   {
-   "headline": "Iraqi court sentences 8 French nationals to life in prison for IS group membership",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/middle-east/20261126-iraqi-court-to-sentence-20-french-nationals-for-is-group-membership",
-   "date": "2026-11-26T06:28:48.000Z"
-  },
-  {
    "headline": "Desperate appeals from women on death row in Iran after protests",
    "source": "BBC News Middle East",
    "link": "https://www.bbc.co.uk/news/articles/cm8x0ve4yd7wo?at_medium=RSS&at_campaign=rss",
    "date": "2026-11-26T06:01:58.000Z"
-  },
-  {
-   "headline": "Israeli lawmakers advance October 7 inquiry opposed by Netanyahu",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/israeli-lawmakers-advance-october-7-inquiry-opposed-by-netanyahu",
-   "date": "2026-11-25T22:26:40.000Z"
   },
   {
    "headline": "Thirty-one killed in massive fire as fuel tanker crashes on Cairo highway",
@@ -1412,12 +1298,6 @@
    "source": "BBC News Middle East",
    "link": "https://www.bbc.co.uk/news/articles/cxj05mv723r2o?at_medium=RSS&at_campaign=rss",
    "date": "2026-11-25T19:47:39.000Z"
-  },
-  {
-   "headline": "In boost for Netanyahu, judges question corruption trial charges",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/in-boost-for-netanyahu-judges-question-corruption-trial-charges",
-   "date": "2026-11-25T19:28:13.000Z"
   },
   {
    "headline": "Israeli strike kills senior Hamas security official and family in Gaza City",
@@ -1634,12 +1514,6 @@
    "source": "UN News Middle East",
    "link": "https://news.un.org/feed/view/en/story/2026/10/1168685",
    "date": "2026-10-27T12:00:00.000Z"
-  },
-  {
-   "headline": "West Bank: Hebron crackdown displaces thousands, Türk warns of ethnic cleansing",
-   "source": "UN News Middle East",
-   "link": "https://news.un.org/feed/view/en/story/2026/10/1168672",
-   "date": "2026-10-26T12:00:00.000Z"
   },
   {
    "headline": "CENTCOM Commander Visits Strait of Hormuz during Milestone Week",
