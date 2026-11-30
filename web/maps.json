@@ -560,6 +560,268 @@
           23.59
         ]
       ]
+    },
+    {
+      "id": "sudan",
+      "name": "Sudan",
+      "title": "World Conflicts Map · Sudan",
+      "data": "data/sudan.json",
+      "feed": "data/sudan-feed.json",
+      "geo": "geo/sudan.json",
+      "minDate": "2023-04-15",
+      "highlight": [
+        "SDN"
+      ],
+      "occupied": [
+        {
+          "label": "ABYEI",
+          "area": "Abyei",
+          "at": [
+            28.45,
+            9.9
+          ]
+        }
+      ],
+      "projection": {
+        "lon0": 18,
+        "lat0": 24,
+        "kx": 9.6,
+        "ky": 10
+      },
+      "home": {
+        "minLon": 21.8,
+        "minLat": 8.7,
+        "maxLon": 41.5,
+        "maxLat": 22.2
+      },
+      "presets": [
+        {
+          "label": "CAPITAL",
+          "box": {
+            "minLon": 31.9,
+            "minLat": 15.0,
+            "maxLon": 33.1,
+            "maxLat": 16.1
+          }
+        },
+        {
+          "label": "DARFUR",
+          "box": {
+            "minLon": 22.0,
+            "minLat": 10.5,
+            "maxLon": 27.5,
+            "maxLat": 16.0
+          }
+        }
+      ],
+      "bounds": {
+        "minLat": 5,
+        "maxLat": 24,
+        "minLon": 18,
+        "maxLon": 42
+      },
+      "grid": 3,
+      "regions": [
+        {
+          "id": "khartoum",
+          "label": "Khartoum & Omdurman"
+        },
+        {
+          "id": "jazira",
+          "label": "Gezira, Sennar & White Nile"
+        },
+        {
+          "id": "kordofan",
+          "label": "Kordofan"
+        },
+        {
+          "id": "north-darfur",
+          "label": "North Darfur (El Fasher)"
+        },
+        {
+          "id": "darfur",
+          "label": "Darfur — South, Central, East & West"
+        },
+        {
+          "id": "east",
+          "label": "East & Port Sudan"
+        },
+        {
+          "id": "river-nile",
+          "label": "River Nile & Northern"
+        },
+        {
+          "id": "blue-nile",
+          "label": "Blue Nile"
+        }
+      ],
+      "groups": [
+        {
+          "id": "capital",
+          "label": "Khartoum & central Sudan",
+          "color": "#f26b6b",
+          "regions": [
+            "khartoum",
+            "jazira",
+            "river-nile"
+          ]
+        },
+        {
+          "id": "west",
+          "label": "Kordofan & Darfur",
+          "color": "#f5a623",
+          "regions": [
+            "kordofan",
+            "north-darfur",
+            "darfur"
+          ]
+        },
+        {
+          "id": "east",
+          "label": "East & Port Sudan",
+          "color": "#4f9df7",
+          "regions": [
+            "east"
+          ]
+        },
+        {
+          "id": "south",
+          "label": "Blue Nile & the south",
+          "color": "#a07cf0",
+          "regions": [
+            "blue-nile"
+          ]
+        }
+      ],
+      "statusText": {
+        "CONFIRMED": "Reported by an independent monitor or several outlets, and not contested.",
+        "ONE_PARTY": "Stated only by the SAF, RSF or their aligned media; no independent confirmation.",
+        "DISPUTED": "Parties give conflicting accounts. Each side's version is shown.",
+        "UNVERIFIED": "A single report that could not be confirmed, or a source that could not be read in full."
+      },
+      "mapNote": "South Sudan (independent since 2011) is shown for context. Abyei (hatched) is disputed between Sudan and South Sudan. No front line is drawn.",
+      "fitLabel": "Fit Sudan",
+      "countryLabels": [
+        [
+          "SUDAN",
+          30.0,
+          16.8
+        ],
+        [
+          "EGYPT",
+          31.0,
+          23.4
+        ],
+        [
+          "LIBYA",
+          22.3,
+          23.4
+        ],
+        [
+          "CHAD",
+          19.3,
+          14.0
+        ],
+        [
+          "ETHIOPIA",
+          39.5,
+          9.0
+        ],
+        [
+          "ERITREA",
+          39.6,
+          15.6
+        ],
+        [
+          "SOUTH SUDAN",
+          29.8,
+          6.9
+        ],
+        [
+          "CENTRAL AFRICAN REP.",
+          21.8,
+          6.2
+        ]
+      ],
+      "seaLabels": [
+        [
+          "Red Sea",
+          38.8,
+          20.9
+        ]
+      ],
+      "cities": [
+        [
+          "Khartoum",
+          32.53,
+          15.55
+        ],
+        [
+          "Port Sudan",
+          37.22,
+          19.62
+        ],
+        [
+          "El Fasher",
+          25.35,
+          13.63
+        ],
+        [
+          "Nyala",
+          24.88,
+          12.05
+        ],
+        [
+          "El Obeid",
+          30.22,
+          13.18
+        ],
+        [
+          "Wad Madani",
+          33.52,
+          14.4
+        ],
+        [
+          "Kassala",
+          36.4,
+          15.45
+        ],
+        [
+          "Atbara",
+          33.99,
+          17.7
+        ],
+        [
+          "Kadugli",
+          29.72,
+          11.01
+        ],
+        [
+          "El Geneina",
+          22.45,
+          13.45
+        ],
+        [
+          "Damazin",
+          34.36,
+          11.79
+        ],
+        [
+          "Sennar",
+          33.57,
+          13.57
+        ],
+        [
+          "Dongola",
+          30.48,
+          19.18
+        ],
+        [
+          "Zalingei",
+          23.47,
+          12.91
+        ]
+      ]
     }
   ]
 }
