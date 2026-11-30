@@ -3,7 +3,7 @@
 // channel previews and official press-release pages), into data/<map>-feed.json. No dependencies.
 // Headlines are auto-pulled and shown as UNVERIFIED in the app's Feed tab.
 // Items from official channels carry `official: "<party>"`: they are that party's own claim.
-// Usage: node scripts/fetch-feeds.mjs [ukraine|middle-east]
+// Usage: node scripts/fetch-feeds.mjs [ukraine|middle-east|sudan]
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -25,6 +25,18 @@ const FEEDS = {
       // Official channels: each party's own claims.
       { name: "General Staff of Ukraine (Telegram)", party: "Ukraine", type: "telegram", channel: "GeneralStaffZSU", filter: false },
       { name: "Russian Defence Ministry (Telegram)", party: "Russia", type: "telegram", channel: "mod_russia", filter: false },
+    ],
+  },
+  sudan: {
+    keywords: /sudan|khartoum|omdurman|darfur|el fasher|kordofan|rapid support|\brsf\b|burhan|hemedti|jazira|gezira|wad madani|port sudan|nyala|el obeid|kassala|gedaref|sennar|blue nile|abyei/i,
+    feeds: [
+      { name: "Radio Dabanga", url: "https://www.dabangasudan.org/en/rss", filter: false },
+      { name: "Sudan War Monitor", url: "https://sudanwarmonitor.com/feed", filter: false },
+      { name: "ReliefWeb Sudan", url: "https://reliefweb.int/country/sdn/rss.xml", filter: false },
+      { name: "BBC News Africa", url: "https://feeds.bbci.co.uk/news/world/africa/rss.xml", filter: true },
+      { name: "DW Africa", url: "https://rss.dw.com/rdf/rss-en-africa", filter: true },
+      { name: "UN News Africa", url: "https://news.un.org/feed/subscribe/en/news/region/africa/feed/rss.xml", filter: true },
+      { name: "Al Jazeera", url: "https://www.aljazeera.com/xml/rss/all.xml", filter: true },
     ],
   },
   "middle-east": {

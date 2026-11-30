@@ -57,7 +57,7 @@ const areas = [];
 if (rest[5]) {
   const want = (rest[6] || "").split(",").map((x) => x.trim()).filter(Boolean);
   for (const f of JSON.parse(fs.readFileSync(rest[5], "utf8")).features) {
-    const name = f.properties.NAME || f.properties.BRK_NAME;
+    const name = f.properties.BRK_NAME || f.properties.NAME;
     if (!want.includes(name)) continue;
     areas.push({ name, rings: polys(f).map((p) => dpRing(p[0]).map(([x, y]) => [r2(x), r2(y)])).filter((r) => r.length >= 4) });
   }

@@ -21,7 +21,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           # The oldest of the two maps decides.
-          STALEST=$(node -e "const f=['ukraine','middle-east'].map(m=>({m,t:require('./data/'+m+'.json').meta.lastUpdated})).sort((a,b)=>Date.parse(a.t)-Date.parse(b.t))[0];console.log(f.m+' '+f.t)")
+          STALEST=$(node -e "const f=['ukraine','middle-east','sudan'].map(m=>({m,t:require('./data/'+m+'.json').meta.lastUpdated})).sort((a,b)=>Date.parse(a.t)-Date.parse(b.t))[0];console.log(f.m+' '+f.t)")
           MAP=${STALEST%% *}; UPDATED=${STALEST#* }
           AGE_H=$(node -e "console.log(Math.floor((Date.now()-Date.parse('$UPDATED'))/36e5))")
           echo "Stalest map: $MAP, last updated $UPDATED ($AGE_H hours ago)"

@@ -5,7 +5,7 @@ import { fileURLToPath } from "node:url";
 
 const DIR = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../geo-data");
 // One GeoNames list per map (see scripts/build-places.mjs).
-const FILES = { ukraine: "places.json", "middle-east": "places-middle-east.json" };
+const FILES = { ukraine: "places.json", "middle-east": "places-middle-east.json", sudan: "places-sudan.json" };
 const INDEXES = {};
 
 /** Normalise a place name for matching: case, accents, apostrophes, dashes and common prefixes don't matter. */

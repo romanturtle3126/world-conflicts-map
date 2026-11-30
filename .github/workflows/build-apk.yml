@@ -48,6 +48,7 @@ jobs:
         run: |
           node scripts/validate.mjs data/ukraine.json
           node scripts/validate.mjs data/middle-east.json
+          node scripts/validate.mjs data/sudan.json
 
       - name: Assemble web app and sync into Android project
         run: |

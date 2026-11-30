@@ -10,10 +10,11 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const MAPS = {
   ukraine: { out: "places.json", B: { minLat: 40, maxLat: 62, minLon: 18, maxLon: 62 }, near: new Set(["UA", "RU", "BY", "MD", "RO", "PL", "SK", "HU", "GE", "TR", "BG", "LT", "LV", "EE", "FI", "KZ"]) },
   "middle-east": { out: "places-middle-east.json", B: { minLat: 8, maxLat: 42, minLon: 26, maxLon: 66 }, near: null },
+  sudan: { out: "places-sudan.json", B: { minLat: 3, maxLat: 24, minLon: 18, maxLon: 43 }, near: null },
 };
 const [mapId, ...files] = process.argv.slice(2);
 const M = MAPS[mapId];
-if (!M || !files.length) { console.error("usage: node scripts/build-places.mjs <ukraine|middle-east> <GeoNames .txt files>"); process.exit(1); }
+if (!M || !files.length) { console.error("usage: node scripts/build-places.mjs <ukraine|middle-east|sudan> <GeoNames .txt files>"); process.exit(1); }
 const B = M.B;
 const latin = (s) => /^[\p{Script=Latin}\d\s'’ʼ`\-.()]+$/u.test(s);
 const rows = [], seen = new Set();
