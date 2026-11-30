@@ -1,0 +1,507 @@
+{
+ "schemaVersion": 1,
+ "map": "sudan",
+ "meta": {
+  "lastUpdated": "2026-11-30T13:35:39-05:00",
+  "coverage": "2026-10-19 to 2026-11-30",
+  "notes": [
+   "Seed file for the Sudan map, launched Nov 30, 2026: major reported events from Oct 19 to Nov 30, 2026, researched from Radio Dabanga, Sudan War Monitor and UN News, with IOM and OCHA figures carried by them.",
+   "Not a complete record. Reporting from Sudan is thin and much of it cannot be independently verified; each item's status says how it is sourced, and party claims are labelled as claims.",
+   "The war began on Apr 15, 2023. Events before Oct 2026 are not backfilled; the daily update adds new events from launch onward."
+  ]
+ },
+ "events": [
+  {
+   "id": "abyei-drone-strikes-1019",
+   "date": "2026-10-19",
+   "region": "kordofan",
+   "oblast": "Abyei",
+   "front": "Kordofan & Darfur",
+   "type": "drone",
+   "status": "CONFIRMED",
+   "title": "First drone strikes on Abyei kill at least 30",
+   "caption": "The UN peacekeeping chief told the Security Council on Nov 5 that the Oct 19 strikes were the first of their kind in the disputed Abyei area: at least 30 people killed, about 59 injured, major fires set off and dozens of civilians forced from their homes. Peacekeepers were still checking whether the toll was an underestimate. Neither Sudan nor South Sudan has claimed them.",
+   "lat": 9.5953,
+   "lon": 28.4349,
+   "coordPrecision": "city",
+   "place": "Abyei",
+   "sources": [
+    {
+     "id": "unnews_1105_abyei",
+     "title": "UN News, Abyei drone strikes briefing, Nov 5",
+     "url": "https://news.un.org/feed/view/en/story/2026/11/1168749"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "damazin-power-strikes-1103",
+   "date": "2026-11-03",
+   "dateNote": "Tue Nov 3",
+   "region": "blue-nile",
+   "oblast": "Blue Nile",
+   "front": "Blue Nile & the south",
+   "type": "energy",
+   "status": "CONFIRMED",
+   "title": "Drones hit Damazin power facilities and Roseires Dam",
+   "caption": "UN News reported on Nov 5 that drones struck an electricity transmission station and the Roseires Dam at Damazin on the Tuesday, causing widespread blackouts, and that a separate strike on a residential area killed two civilians. The UN humanitarian coordinator warned that drone strikes are increasingly hitting power stations and fuel facilities, badly affecting aid work where fuel is scarce.",
+   "lat": 11.7891,
+   "lon": 34.3592,
+   "coordPrecision": "city",
+   "place": "Ad-Damazin",
+   "sources": [
+    {
+     "id": "unnews_1105_abyei",
+     "title": "UN News, Abyei drone strikes briefing, Nov 5",
+     "url": "https://news.un.org/feed/view/en/story/2026/11/1168749"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "umm-badr-airstrikes-1103",
+   "date": "2026-11-03",
+   "dateNote": "Tue Nov 3",
+   "region": "kordofan",
+   "oblast": "North Kordofan",
+   "front": "Kordofan & Darfur",
+   "type": "airstrike",
+   "status": "CONFIRMED",
+   "title": "Airstrikes in Umm Badr kill two women, damage water stations",
+   "caption": "UN News reported on Nov 5 that airstrikes in Umm Badr, North Kordofan, on the Tuesday killed two women, injured 10 people and badly damaged two water stations.",
+   "lat": 14.2333,
+   "lon": 27.95,
+   "coordPrecision": "approx",
+   "place": "Umm Badr",
+   "sources": [
+    {
+     "id": "unnews_1105_abyei",
+     "title": "UN News, Abyei drone strikes briefing, Nov 5",
+     "url": "https://news.un.org/feed/view/en/story/2026/11/1168749"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "wfp-scaleback-1112",
+   "date": "2026-11-12",
+   "region": "jazira",
+   "oblast": "White Nile",
+   "front": "Khartoum & central Sudan",
+   "type": "other",
+   "status": "CONFIRMED",
+   "title": "WFP cuts Sudan reach to about 3 million people as funding falls",
+   "caption": "After his first field mission to Sudan, including Goz El Salam camp in Kosti, the World Food Programme's new executive director said funding cuts have cut the agency's reach from more than four million people in August to just over three million, with an estimated 900,000 vulnerable people losing food assistance. WFP says it needs $520 million to assist 5.4 million people through April 2027.",
+   "lat": 13.1629,
+   "lon": 32.6635,
+   "coordPrecision": "city",
+   "place": "Kosti",
+   "sources": [
+    {
+     "id": "unnews_1112_wfp",
+     "title": "UN News, WFP chief's Sudan warning, Nov 12",
+     "url": "https://news.un.org/feed/view/en/story/2026/11/1168793"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "damazin-roseires-drones-1124",
+   "date": "2026-11-24",
+   "region": "blue-nile",
+   "oblast": "Blue Nile",
+   "front": "Blue Nile & the south",
+   "type": "drone",
+   "status": "DISPUTED",
+   "title": "Drone attacks on Damazin and Roseires kill at least 16 civilians",
+   "caption": "More than 40 suicide drones hit Damazin and Roseires on the evening of Nov 24: homes in El Saliha, west of Damazin, where three families were killed; the Okasha Club viewing hall and nearby homes in Roseires; and the Roseires Dam and power facilities. A curfew was imposed in Damazin. The reported toll rose from 15 to 17 over two days, and one count put it at 19; local groups blame the RSF and its SPLM-N allies, who had been advancing in Blue Nile. The UN condemned the strikes.",
+   "lat": 11.7891,
+   "lon": 34.3592,
+   "coordPrecision": "city",
+   "place": "Ad-Damazin",
+   "sources": [
+    {
+     "id": "dabanga_1125_drones",
+     "title": "Radio Dabanga, drone attacks kill at least 15 across Blue Nile, Nov 25",
+     "url": "https://www.dabangasudan.org/en/all-news/article/drone-attacks-kill-at-least-15-across-blue-nile"
+    },
+    {
+     "id": "dabanga_1126_uncondemns",
+     "title": "Radio Dabanga, UN condemns drone strikes in Blue Nile, Nov 26",
+     "url": "https://www.dabangasudan.org/en/all-news/article/un-condemns-drone-strikes-that-killed-17-civilians-in-blue-nile"
+    },
+    {
+     "id": "swm_1125_damazin",
+     "title": "Sudan War Monitor, drone attacks on Damazin and Roseires, Nov 25",
+     "url": "https://sudanwarmonitor.com/p/0b2"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Blue Nile government spokesman",
+     "says": "16 civilians killed, including seven women and two children, and 22 injured; the RSF and SPLM-N forces led by Joseph Tuka carried out a deliberate war crime to empty the two cities.",
+     "source": "swm_1125_damazin"
+    },
+    {
+     "who": "Emergency Lawyers group",
+     "says": "19 civilians killed and 15 injured; the attacks also struck the Roseires Dam and electricity generation facilities.",
+     "source": "swm_1125_damazin"
+    },
+    {
+     "who": "Blue Nile Civil Society Initiative",
+     "says": "Revised toll of 17 dead and 20 injured; the RSF and SPLM-N carried out the attacks and must be investigated.",
+     "source": "dabanga_1126_uncondemns"
+    },
+    {
+     "who": "UN (Secretary-General's spokesman)",
+     "says": "Strongly condemns the strikes; civilians and civilian infrastructure must never be targeted.",
+     "source": "dabanga_1126_uncondemns"
+    }
+   ]
+  },
+  {
+   "id": "maqanza-tasees-claim-1125",
+   "date": "2026-11-25",
+   "region": "blue-nile",
+   "oblast": "Blue Nile",
+   "front": "Blue Nile & the south",
+   "type": "claim",
+   "status": "ONE_PARTY",
+   "title": "Tasees says it has taken Maqanza and its military camp",
+   "caption": "The Tasees alliance (the RSF's political coalition) announced on Nov 25 that its forces had taken control of Maqanza and its military camp in south-eastern Blue Nile and deployed specialised reinforcements to secure the area. It also said it had shot down six Turkish-made drones the previous day. No SAF counter-claim was reported at the time; five days later both sides were claiming Maqanza (see Nov 30).",
+   "lat": 11.5911,
+   "lon": 34.3627,
+   "coordPrecision": "city",
+   "place": "Maqanza",
+   "sources": [
+    {
+     "id": "dabanga_1126_maqanza",
+     "title": "Radio Dabanga, Tasees forces announce control of Maqanza, Nov 26",
+     "url": "https://www.dabangasudan.org/en/all-news/article/tasees-forces-announce-control-of-maqanza-area-in-sudans-blue-nile-state"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Tasees alliance",
+     "says": "Its forces control Maqanza and its military camp, with reinforcements deployed; six Turkish-made drones shot down on Nov 24.",
+     "source": "dabanga_1126_maqanza"
+    }
+   ]
+  },
+  {
+   "id": "west-kordofan-drones-1129",
+   "date": "2026-11-29",
+   "region": "kordofan",
+   "oblast": "West Kordofan",
+   "front": "Kordofan & Darfur",
+   "type": "drone",
+   "status": "UNVERIFIED",
+   "title": "Drone strikes kill 14 civilians in West Kordofan",
+   "caption": "The Kordofan Observatory reported two drone strikes on Nov 29: eight people killed in a vehicle travelling from Fakouki towards Ghabish, and six, including members of one family, killed when a restaurant at El Khuweirat market (El Idia locality) was hit; others were injured. A similar strike on a vehicle west of El Nahud on Nov 25 also caused civilian casualties. The Observatory accused the army (SAF) of carrying out the strikes; no SAF response was reported, and the victims' identities were not yet fully established.",
+   "lat": 12.2167,
+   "lon": 27.75,
+   "coordPrecision": "oblast",
+   "place": "Ghabish",
+   "sources": [
+    {
+     "id": "dabanga_1129_kordofan",
+     "title": "Radio Dabanga, 14 civilians killed in West Kordofan drone strikes, Nov 29",
+     "url": "https://www.dabangasudan.org/en/all-news/article/14-sudanese-civilians-killed-in-west-kordofan-drone-strikes"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Kordofan Observatory",
+     "says": "The SAF carried out the strikes; civilians must be kept out of military confrontations and the attacks independently investigated.",
+     "source": "dabanga_1129_kordofan"
+    }
+   ]
+  },
+  {
+   "id": "yasin-clashes-displacement-1129",
+   "date": "2026-11-29",
+   "dateNote": "Nov 26-29",
+   "region": "darfur",
+   "oblast": "East Darfur",
+   "front": "Kordofan & Darfur",
+   "type": "unrest",
+   "status": "CONFIRMED",
+   "title": "Tribal clashes in Yasin locality displace 18,670 people",
+   "caption": "The IOM's Displacement Tracking Matrix recorded about 18,670 people displaced between Nov 26 and 29 from villages in Yasin locality, East Darfur — including Muhajiriya, Bajo and Kasib — after fighting between Birgid and Rizeigat communities. Most fled to other sites within Yasin and Ed Daein localities.",
+   "lat": 11.95,
+   "lon": 26.75,
+   "coordPrecision": "oblast",
+   "place": "El Daein",
+   "sources": [
+    {
+     "id": "swm_1129_yasin",
+     "title": "Sudan War Monitor, Yasin clashes displace 18,000 (IOM DTM), Nov 29",
+     "url": "https://sudanwarmonitor.com/p/18-370"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "blue-nile-displacement-1129",
+   "date": "2026-11-29",
+   "region": "blue-nile",
+   "oblast": "Blue Nile",
+   "front": "Blue Nile & the south",
+   "type": "other",
+   "status": "CONFIRMED",
+   "title": "Blue Nile displaced more than double to 257,020, IOM says",
+   "caption": "The IOM said on Nov 29 that an estimated 257,020 people (52,141 households) were displaced across Blue Nile state between Jan 11 and Nov 25, 2026 — more than double the 119,782 recorded on Oct 15. Displacement is now recorded from 10 localities, up from four in October; the largest numbers fled Geissan (119,242) and Bau (73,453), and Roseires alone hosts 83,670 displaced people.",
+   "lat": 11.7891,
+   "lon": 34.3592,
+   "coordPrecision": "oblast",
+   "place": "Ad-Damazin",
+   "sources": [
+    {
+     "id": "swm_1129_bluenile",
+     "title": "Sudan War Monitor, IOM: Blue Nile displaced reach 257,000, Nov 29",
+     "url": "https://sudanwarmonitor.com/p/257-aa7"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "abu-zabad-displacement-1129",
+   "date": "2026-11-29",
+   "dateNote": "Late Nov 2026",
+   "region": "kordofan",
+   "oblast": "West Kordofan",
+   "front": "Kordofan & Darfur",
+   "type": "ground",
+   "status": "CONFIRMED",
+   "title": "Families keep fleeing villages in Abu Zabad locality",
+   "caption": "IOM-tracked displacement from Abu Qalb and Sa'ata villages in Abu Zabad locality, West Kordofan, continued through late November as security deteriorated: 185 more people fled Abu Qalb on Nov 25 alone, following an incident reported on Nov 24 and earlier waves the same week that monitoring roundups put in the hundreds.",
+   "lat": 12.35,
+   "lon": 29.25,
+   "coordPrecision": "approx",
+   "place": "Abu Zabad",
+   "sources": [
+    {
+     "id": "swm_1130_abuqalb",
+     "title": "Sudan War Monitor, renewed displacement from Abu Qalb (IOM), Nov 30",
+     "url": "https://sudanwarmonitor.com/p/584"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "blue-nile-competing-claims-1130",
+   "date": "2026-11-30",
+   "region": "blue-nile",
+   "oblast": "Blue Nile",
+   "front": "Blue Nile & the south",
+   "type": "claim",
+   "status": "DISPUTED",
+   "title": "SAF and Tasees trade claims over Blue Nile towns",
+   "caption": "As fighting intensified in Blue Nile, both sides issued sweeping, unverified claims: Tasees said it took 'City 10', about 40 km from Damazin, on Nov 30 and retook Maqanza a day after the SAF said it had regained it; the SAF-aligned Sudan Shield Forces said they captured 'City 11' on Nov 28, which Tasees said it repelled. Radio Dabanga said it could not independently verify any of the competing claims.",
+   "lat": 11.7891,
+   "lon": 34.3592,
+   "coordPrecision": "oblast",
+   "place": "Ad-Damazin",
+   "sources": [
+    {
+     "id": "dabanga_1130_claims",
+     "title": "Radio Dabanga, warring parties both claim Blue Nile territory, Nov 30",
+     "url": "https://www.dabangasudan.org/en/all-news/article/fighting-intensifies-as-sudans-warring-parties-both-claim-control-of-blue-nile-territories"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Tasees alliance",
+     "says": "Took control of 'City 10' after clashes, killing dozens of SAF and allied soldiers and seizing equipped vehicles; retook Maqanza; repelled the attack on 'City 11'.",
+     "source": "dabanga_1130_claims"
+    },
+    {
+     "who": "Sudan Shield Forces (SAF-aligned)",
+     "says": "Captured 'City 11' on Nov 28.",
+     "source": "dabanga_1130_claims"
+    },
+    {
+     "who": "Sudanese Armed Forces",
+     "says": "Over the past week it destroyed 10 combat vehicles in Darfur, 90 in Kordofan and 50 in Blue Nile, downed an FH-95 drone in Kordofan, captured several Blue Nile areas, and destroyed an FB-10 air-defence system north of Dering.",
+     "source": "dabanga_1130_claims"
+    }
+   ]
+  },
+  {
+   "id": "port-sudan-protests-1130",
+   "date": "2026-11-30",
+   "region": "east",
+   "oblast": "Red Sea",
+   "front": "East & Port Sudan",
+   "type": "unrest",
+   "status": "CONFIRMED",
+   "title": "Protests in Port Sudan over living costs and fuel shortages",
+   "caption": "Residents blocked roads around Port Sudan's popular market for several hours on the morning of Nov 30, burning tyres and chanting against rising fuel, bread and flour prices and recurring power cuts. Security forces dispersed the protesters and arrested several people; no casualties were reported. Similar cost-of-living protests were reported in Gedaref in September.",
+   "lat": 19.6175,
+   "lon": 37.2164,
+   "coordPrecision": "city",
+   "place": "Port Sudan",
+   "sources": [
+    {
+     "id": "dabanga_1130_portsudan",
+     "title": "Radio Dabanga, protests erupt in Port Sudan, Nov 30",
+     "url": "https://www.dabangasudan.org/en/all-news/article/protests-erupt-in-port-sudan-over-rising-living-costs-and-fuel-shortages"
+    }
+   ],
+   "read": "full"
+  }
+ ],
+ "lanes": [],
+ "stats": [
+  {
+   "label": "Sudan: people in need of aid",
+   "category": "humanitarian",
+   "asOf": "2026-11-26",
+   "asOfNote": "Nov 26, 2026",
+   "status": "CONFIRMED",
+   "rows": [
+    {
+     "who": "UN OCHA (statement, Nov 26)",
+     "value": "33.7 million people need humanitarian assistance in 2026, an unprecedented level",
+     "source": "swm_1130_ocha"
+    },
+    {
+     "who": "Humanitarian partners (appeal)",
+     "value": "$2.9 billion sought to assist 20.4 million people",
+     "source": "swm_1130_ocha"
+    },
+    {
+     "who": "Aid organisations (reach)",
+     "value": "14.7 million people reached by October 2026, but only about 2.4 million received multi-sector assistance",
+     "source": "swm_1130_ocha"
+    }
+   ],
+   "note": "OCHA figures as reported by Sudan War Monitor on Nov 30. The appeal was also described by UN News on Nov 5 as less than half funded.",
+   "sources": [
+    "swm_1130_ocha"
+   ]
+  },
+  {
+   "label": "Sudan: acute food insecurity",
+   "category": "humanitarian",
+   "asOf": "2026-10-26",
+   "asOfNote": "Oct 26, 2026",
+   "status": "CONFIRMED",
+   "rows": [
+    {
+     "who": "EU, US, UK and 20+ countries (joint statement, Oct 26)",
+     "value": "19.5 million people (41% of the population) face acute food insecurity",
+     "source": "dabanga_1127_famine"
+    },
+    {
+     "who": "Same statement",
+     "value": "5 million people at emergency levels of hunger; more than 825,000 children could suffer severe acute malnutrition",
+     "source": "dabanga_1127_famine"
+    }
+   ],
+   "note": "The statement named the war — displacement, infrastructure damage and disrupted food production — as the main driver, and urged both sides to allow unimpeded aid deliveries.",
+   "sources": [
+    "dabanga_1127_famine"
+   ]
+  },
+  {
+   "label": "Blue Nile: displaced people",
+   "category": "humanitarian",
+   "asOf": "2026-11-29",
+   "asOfNote": "Nov 29, 2026",
+   "status": "CONFIRMED",
+   "rows": [
+    {
+     "who": "IOM Displacement Tracking Matrix",
+     "value": "257,020 people displaced across Blue Nile between Jan 11 and Nov 25, 2026",
+     "source": "swm_1129_bluenile"
+    },
+    {
+     "who": "IOM DTM (previous count)",
+     "value": "119,782 displaced at Oct 15, 2026 — the total has more than doubled in six weeks",
+     "source": "swm_1129_bluenile"
+    }
+   ],
+   "note": "Displacement spread from four localities in October to ten by late November as RSF and SPLM-N forces advanced in Blue Nile.",
+   "sources": [
+    "swm_1129_bluenile"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "unnews_1105_abyei",
+   "title": "UN News, Abyei drone strikes briefing, Nov 5",
+   "url": "https://news.un.org/feed/view/en/story/2026/11/1168749"
+  },
+  {
+   "id": "unnews_1112_wfp",
+   "title": "UN News, WFP chief's Sudan warning, Nov 12",
+   "url": "https://news.un.org/feed/view/en/story/2026/11/1168793"
+  },
+  {
+   "id": "dabanga_1125_drones",
+   "title": "Radio Dabanga, drone attacks kill at least 15 across Blue Nile, Nov 25",
+   "url": "https://www.dabangasudan.org/en/all-news/article/drone-attacks-kill-at-least-15-across-blue-nile"
+  },
+  {
+   "id": "dabanga_1126_uncondemns",
+   "title": "Radio Dabanga, UN condemns drone strikes in Blue Nile, Nov 26",
+   "url": "https://www.dabangasudan.org/en/all-news/article/un-condemns-drone-strikes-that-killed-17-civilians-in-blue-nile"
+  },
+  {
+   "id": "dabanga_1126_maqanza",
+   "title": "Radio Dabanga, Tasees forces announce control of Maqanza, Nov 26",
+   "url": "https://www.dabangasudan.org/en/all-news/article/tasees-forces-announce-control-of-maqanza-area-in-sudans-blue-nile-state"
+  },
+  {
+   "id": "dabanga_1127_famine",
+   "title": "Radio Dabanga, int'l partners warn of rising famine risk, Nov 27",
+   "url": "https://www.dabangasudan.org/en/all-news/article/intl-partners-warn-of-rising-famine-risk-in-sudan"
+  },
+  {
+   "id": "dabanga_1129_kordofan",
+   "title": "Radio Dabanga, 14 civilians killed in West Kordofan drone strikes, Nov 29",
+   "url": "https://www.dabangasudan.org/en/all-news/article/14-sudanese-civilians-killed-in-west-kordofan-drone-strikes"
+  },
+  {
+   "id": "dabanga_1130_claims",
+   "title": "Radio Dabanga, warring parties both claim Blue Nile territory, Nov 30",
+   "url": "https://www.dabangasudan.org/en/all-news/article/fighting-intensifies-as-sudans-warring-parties-both-claim-control-of-blue-nile-territories"
+  },
+  {
+   "id": "dabanga_1130_portsudan",
+   "title": "Radio Dabanga, protests erupt in Port Sudan, Nov 30",
+   "url": "https://www.dabangasudan.org/en/all-news/article/protests-erupt-in-port-sudan-over-rising-living-costs-and-fuel-shortages"
+  },
+  {
+   "id": "swm_1125_damazin",
+   "title": "Sudan War Monitor, drone attacks on Damazin and Roseires, Nov 25",
+   "url": "https://sudanwarmonitor.com/p/0b2"
+  },
+  {
+   "id": "swm_1129_yasin",
+   "title": "Sudan War Monitor, Yasin clashes displace 18,000 (IOM DTM), Nov 29",
+   "url": "https://sudanwarmonitor.com/p/18-370"
+  },
+  {
+   "id": "swm_1129_bluenile",
+   "title": "Sudan War Monitor, IOM: Blue Nile displaced reach 257,000, Nov 29",
+   "url": "https://sudanwarmonitor.com/p/257-aa7"
+  },
+  {
+   "id": "swm_1130_abuqalb",
+   "title": "Sudan War Monitor, renewed displacement from Abu Qalb (IOM), Nov 30",
+   "url": "https://sudanwarmonitor.com/p/584"
+  },
+  {
+   "id": "swm_1130_ocha",
+   "title": "Sudan War Monitor, OCHA: 33.7 million need assistance, Nov 30",
+   "url": "https://sudanwarmonitor.com/p/33-63a"
+  }
+ ]
+}
