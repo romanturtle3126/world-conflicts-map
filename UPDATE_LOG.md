@@ -2,6 +2,26 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-11-30 06:42 Toronto — Middle East — OK
+- Added 10 event(s):
+  - `khasab-1129-2` 2026-11-29 [ONE_PARTY] CENTCOM says US aircraft destroyed an IRGC sea drone attempting to lay mines in Hormuz
+  - `muscat-1130` 2026-11-30 [UNVERIFIED] UKMTO reportedly says a tanker was hit by an unidentified projectile 13 nm northeast of Muscat
+  - `jeddah-1129` 2026-11-29 [DISPUTED] Houthis claim five strikes in Saudi Arabia incl. Jeddah port; coalition says it downed three cruise missiles, hit 16 targets
+  - `taiz-1129` 2026-11-29 [ONE_PARTY] Yemeni government forces claim 723 operations and 123 Houthi fighters killed; Houthis say coalition launched 100 air attacks in 24 hours
+  - `mocha-1130` 2026-11-30 [ONE_PARTY] Houthi-affiliated Al Masirah reports an air strike on Mocha
+  - `jawf-1130` 2026-11-30 [ONE_PARTY] Houthis say they shot down a Saudi Scan Eagle reconnaissance drone over al-Jawf, the ninth of that type
+  - `gaza-1129-isf` 2026-11-29 [ONE_PARTY] Israel's cabinet approves a pilot entry of the International Stabilisation Force into Gaza with the mission of disarming Hamas
+  - `gaza-city-1129` 2026-11-29 [ONE_PARTY] Wafa: two Israeli drone strikes in Gaza City injure five Palestinians, one critically
+  - `tubas-1129` 2026-11-29 [ONE_PARTY] Residents say Israeli forces demolished every structure in Khirbet Samra in the northern Jordan Valley
+  - `jerusalem-1129` 2026-11-29 [ONE_PARTY] Israeli military prosecutors say they will seek the death penalty for Palestinian Qadri Samara, the first case under the amended law
+- Updated 1 event(s):
+  - `khasab-1129` changed title, caption, sources
+- Stats: 1 updated, 0 added
+- Lanes: 1 updated
+- 17 new source link(s)
+- Totals: 178 events, 18 stats, 297 sources; coverage 2026-10-06 to 2026-11-30
+- warning: link https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o returned 403 (site may block bots)
+
 ## 2026-11-30 06:04 Toronto — Ukraine — OK
 - Added 4 event(s):
   - `kharkiv-1129` 2026-11-29 [ONE_PARTY] Daytime Russian strikes on Kharkiv injure at least 14, including two young children
