@@ -2,6 +2,16 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-11-30 06:04 Toronto — Ukraine — OK
+- Added 4 event(s):
+  - `kharkiv-1129` 2026-11-29 [ONE_PARTY] Daytime Russian strikes on Kharkiv injure at least 14, including two young children
+  - `dnipro-1129` 2026-11-29 [ONE_PARTY] Strike on apartment tower in central Dnipro kills one, injures two
+  - `vinnytsia-1129` 2026-11-29 [DISPUTED] Russian attack on Vinnytsia hits industrial site and hospital grounds; Russia claims arms plant
+  - `yeysk-1130` 2026-11-30 [ONE_PARTY] Ukraine says it hit Yeysk airfield: hangars, fuel tank and an Osa air-defence system
+- Stats: 0 updated, 2 added
+- 8 new source link(s)
+- Totals: 230 events, 74 stats, 398 sources; coverage 2026-10-10 to 2026-11-30
+
 ## 2026-11-29 06:42 Toronto — Middle East — OK
 - Lanes: 2 updated
 - Totals: 168 events, 18 stats, 280 sources; coverage 2026-10-06 to 2026-11-29
