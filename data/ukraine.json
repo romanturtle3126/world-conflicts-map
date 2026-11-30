@@ -2,11 +2,11 @@
  "schemaVersion": 1,
  "map": "ukraine",
  "meta": {
-  "lastUpdated": "2026-11-29T06:05:26-05:00",
-  "coverage": "2026-10-10 to 2026-11-29",
+  "lastUpdated": "2026-11-30T06:04:58-05:00",
+  "coverage": "2026-10-10 to 2026-11-30",
   "notes": [
-   "Refreshed Nov 29, 2026 (UTC, ~11:30) from Telegram channels GeneralStaffZSU, mod_russia and kpszsu, Kyiv Independent, Ukrinform and Al Jazeera articles, ISW/Critical Threats assessment for Nov 28, and the headline leads file (pulled Nov 28 ~22:30 UTC).",
-   "Not read this run: ISW assessment for Nov 29 (not yet published), X posts (embed service returned no post text for the status tried), Reuters/AP directly, Ukrainska Pravda (blocked), the Air Force's final overnight tally (Telegram preview showed only alert posts).",
+   "Refreshed Nov 30, 2026 (UTC, ~11:30) from Telegram channels kpszsu, GeneralStaffZSU and mod_russia, Kyiv Independent and Ukrinform articles, ISW/Critical Threats assessment for Nov 29 (partly read), and the headline leads file (pulled Nov 29 ~22:50 UTC).",
+   "Not read this run: X posts (web search returned no x.com results), Reuters/AP directly, Ukrainska Pravda (blocked by Cloudflare), the General Staff's cumulative loss figures for Nov 30 (image post).",
    "Coordinates are city-level or approximate (see coordPrecision); markers flagged 'oblast' are not geolocated.",
    "Casualty figures are as reported by the cited outlet at time of writing and may have been revised."
   ]
@@ -6555,6 +6555,141 @@
     }
    ],
    "read": "full"
+  },
+  {
+   "id": "kharkiv-1129",
+   "date": "2026-11-29",
+   "region": "north",
+   "oblast": "Kharkiv",
+   "front": "Kharkiv",
+   "type": "missile",
+   "status": "ONE_PARTY",
+   "title": "Daytime Russian strikes on Kharkiv injure at least 14, including two young children",
+   "caption": "Kharkiv Governor Oleh Syniehubov says Russian missiles and drones struck the city for hours on Nov 29, including an afternoon blast that injured 11 people, among them a one-year-old and a five-year-old, and set a postal center on fire; three more were injured when a bus and tram were hit in the north-east. The Kyiv Independent reports at least 14 injured. No Russian statement on these specific strikes was read.",
+   "lat": 49.9818,
+   "lon": 36.2548,
+   "coordPrecision": "city",
+   "place": "Kharkiv",
+   "sources": [
+    {
+     "id": "ki_kharkiv_1129",
+     "title": "Kyiv Independent: 13 injured as Russia terrorizes Kharkiv in daytime attacks (Nov 29)",
+     "url": "https://kyivindependent.com/13-injured-as-russia-terrorizes-kharkiv-in-daytime-attacks/"
+    },
+    {
+     "id": "uinf_kharkiv_1129",
+     "title": "Ukrinform: Russian forces strike Kharkiv again, casualties reported (Nov 29)",
+     "url": "https://www.ukrinform.net/rubric-ato/4189820-russian-forces-strike-kharkiv-again-casualties-reported.html"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Kharkiv Governor Oleh Syniehubov",
+     "says": "Afternoon strike injured 11, including a one-year-old and a five-year-old, and set a postal center ablaze; three more injured when a bus and tram were hit.",
+     "source": "ki_kharkiv_1129"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "dnipro-1129",
+   "date": "2026-11-29",
+   "region": "south",
+   "oblast": "Dnipropetrovsk",
+   "front": "Dnipropetrovsk",
+   "type": "missile",
+   "status": "ONE_PARTY",
+   "title": "Strike on apartment tower in central Dnipro kills one, injures two",
+   "caption": "Dnipropetrovsk Governor Oleksandr Hanzha says one person was killed and two injured in a Russian strike on an apartment building in central Dnipro on Nov 29. Mayor Borys Filatov says fire spread over four floors of a 24-storey building, at least six apartments were destroyed and about ten more badly damaged. No Russian statement on this strike was read.",
+   "lat": 48.4666,
+   "lon": 35.0407,
+   "coordPrecision": "city",
+   "place": "Dnipro",
+   "sources": [
+    {
+     "id": "uinf_dnipro_1129",
+     "title": "Ukrinform: Russian strike on apartment building in Dnipro kills one, injures two (Nov 29)",
+     "url": "https://www.ukrinform.net/rubric-ato/4189871-russian-strike-on-apartment-building-in-dnipro-kills-one-injures-two.html"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Dnipropetrovsk Governor Oleksandr Hanzha",
+     "says": "Apartment building damaged and set ablaze; one killed, two injured.",
+     "source": "uinf_dnipro_1129"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "vinnytsia-1129",
+   "date": "2026-11-29",
+   "region": "rear",
+   "oblast": "Vinnytsia",
+   "front": "Rear (Vinnytsia)",
+   "type": "drone",
+   "status": "DISPUTED",
+   "title": "Russian attack on Vinnytsia hits industrial site and hospital grounds; Russia claims arms plant",
+   "caption": "Vinnytsia Mayor Serhii Morhunov says an attack on the evening of Nov 29 damaged an industrial facility and the grounds of a hospital; consequences were still being clarified. Russia's MoD says drones overnight hit the NPO Fort enterprise in Vinnytsia, which it says made small arms and ammunition. No independent confirmation of a military use was read.",
+   "lat": 49.2322,
+   "lon": 28.4687,
+   "coordPrecision": "city",
+   "place": "Vinnytsya",
+   "sources": [
+    {
+     "id": "uinf_vinnytsia_1129",
+     "title": "Ukrinform: Russian forces strike Vinnytsia, damage industrial facility, hospital (Nov 29)",
+     "url": "https://www.ukrinform.net/rubric-ato/4189858-russian-forces-strike-vinnytsia-damage-industrial-facility-hospital.html"
+    },
+    {
+     "id": "mod_strikes_1130",
+     "title": "Russian MoD (Telegram): overnight strikes on Ukrainian targets (Nov 30)",
+     "url": "https://t.me/mod_russia/69473"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Vinnytsia Mayor Serhii Morhunov",
+     "says": "Industrial facility and hospital grounds damaged; consequences being clarified.",
+     "source": "uinf_vinnytsia_1129"
+    },
+    {
+     "who": "Russia's MoD",
+     "says": "Drones hit the NPO Fort enterprise in Vinnytsia, which produced small arms and ammunition.",
+     "source": "mod_strikes_1130"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "yeysk-1130",
+   "date": "2026-11-30",
+   "region": "russia",
+   "oblast": "Krasnodar Krai, Russia",
+   "front": "Russia (deep strikes)",
+   "type": "deep-strike",
+   "status": "ONE_PARTY",
+   "title": "Ukraine says it hit Yeysk airfield: hangars, fuel tank and an Osa air-defence system",
+   "caption": "Ukraine's General Staff says forces struck the Yeysk airfield in Krasnodar Krai on Nov 29 and overnight into Nov 30, hitting hangars for aircraft, a fuel tank and an Osa air-defence system that covered the airfield; damage is being assessed. No Russian statement or independent confirmation was read.",
+   "lat": 46.6926,
+   "lon": 38.2791,
+   "coordPrecision": "city",
+   "place": "Yeysk",
+   "sources": [
+    {
+     "id": "gs_yeysk_1130",
+     "title": "General Staff of Ukraine (Telegram): hangars, fuel and an Osa system hit at Yeysk airfield (Nov 30)",
+     "url": "https://t.me/GeneralStaffZSU/43030"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Ukraine's General Staff",
+     "says": "Hangars, a fuel tank and an Osa SAM system hit at the Yeysk airfield; damage being assessed.",
+     "source": "gs_yeysk_1130"
+    }
+   ],
+   "read": "full"
   }
  ],
  "stats": [
@@ -7775,6 +7910,36 @@
    "russia": {
     "value": "MoD claims 1,017 fixed-wing drones destroyed overnight over 17 regions, Moscow region, Tatarstan and Crimea",
     "source": "mod_pvo_1129"
+   },
+   "independent": []
+  },
+  {
+   "label": "Russian drones and missiles launched at Ukraine (night of Nov 29-30)",
+   "category": "shootdowns",
+   "asOf": "2026-11-30",
+   "status": "DISPUTED",
+   "ukraine": {
+    "value": "Air Force: 139 drones from 18:00 Nov 29 (109 jet-powered, plus Gerbera and Parodiya decoys); 104 downed or suppressed as of 07:30 (78 jet-powered); impacts at 22 locations, debris at 11; attack ongoing, up to 10 drones still airborne",
+    "source": "kp_1130"
+   },
+   "russia": {
+    "value": "No launch count published; MoD says drones hit NPO Fort in Vinnytsia, drone assembly sites in Koriukivka and Sumy, a radar and NASAMS launcher near Petrovske (Kharkiv Oblast), substations near Sumy and in Sarny, and a dry-cargo ship SW of Odesa",
+    "source": "mod_strikes_1130"
+   },
+   "independent": []
+  },
+  {
+   "label": "Ukrainian drones shot down over Russia (night of Nov 29-30)",
+   "category": "shootdowns",
+   "asOf": "2026-11-30",
+   "status": "ONE_PARTY",
+   "ukraine": {
+    "value": "No count published",
+    "source": null
+   },
+   "russia": {
+    "value": "MoD claims 161 fixed-wing drones destroyed overnight over Leningrad, Belgorod, Bryansk, Smolensk, Kaluga, Kursk, Novgorod, Oryol and Tver regions, Krasnodar Krai, Crimea and the Sea of Azov",
+    "source": "mod_pvo_1130"
    },
    "independent": []
   }
@@ -9729,6 +9894,46 @@
    "id": "zel_week_1129",
    "title": "Ukrinform: Russia fired eight missiles, over 1,960 attack drones, over 1,600 bombs at Ukraine over past week – Zelensky (Nov 29)",
    "url": "https://www.ukrinform.net/rubric-ato/4189744-russia-fired-eight-missiles-over-1960-attack-drones-over-1600-bombs-at-ukraine-over-past-week-zelensky.html"
+  },
+  {
+   "id": "kp_1130",
+   "title": "Ukraine Air Force (Telegram): overnight attack, Nov 30",
+   "url": "https://t.me/kpszsu/100659"
+  },
+  {
+   "id": "mod_pvo_1130",
+   "title": "Russian MoD (Telegram): 161 Ukrainian drones destroyed overnight (Nov 30)",
+   "url": "https://t.me/mod_russia/69474"
+  },
+  {
+   "id": "mod_strikes_1130",
+   "title": "Russian MoD (Telegram): overnight strikes on Ukrainian targets (Nov 30)",
+   "url": "https://t.me/mod_russia/69473"
+  },
+  {
+   "id": "ki_kharkiv_1129",
+   "title": "Kyiv Independent: 13 injured as Russia terrorizes Kharkiv in daytime attacks (Nov 29)",
+   "url": "https://kyivindependent.com/13-injured-as-russia-terrorizes-kharkiv-in-daytime-attacks/"
+  },
+  {
+   "id": "uinf_kharkiv_1129",
+   "title": "Ukrinform: Russian forces strike Kharkiv again, casualties reported (Nov 29)",
+   "url": "https://www.ukrinform.net/rubric-ato/4189820-russian-forces-strike-kharkiv-again-casualties-reported.html"
+  },
+  {
+   "id": "uinf_dnipro_1129",
+   "title": "Ukrinform: Russian strike on apartment building in Dnipro kills one, injures two (Nov 29)",
+   "url": "https://www.ukrinform.net/rubric-ato/4189871-russian-strike-on-apartment-building-in-dnipro-kills-one-injures-two.html"
+  },
+  {
+   "id": "uinf_vinnytsia_1129",
+   "title": "Ukrinform: Russian forces strike Vinnytsia, damage industrial facility, hospital (Nov 29)",
+   "url": "https://www.ukrinform.net/rubric-ato/4189858-russian-forces-strike-vinnytsia-damage-industrial-facility-hospital.html"
+  },
+  {
+   "id": "gs_yeysk_1130",
+   "title": "General Staff of Ukraine (Telegram): hangars, fuel and an Osa system hit at Yeysk airfield (Nov 30)",
+   "url": "https://t.me/GeneralStaffZSU/43030"
   }
  ]
 }
