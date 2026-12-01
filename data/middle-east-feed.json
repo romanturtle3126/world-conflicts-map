@@ -1,12 +1,12 @@
 {
  "meta": {
-  "lastUpdated": "2026-12-01T11:43:49+00:00",
+  "lastUpdated": "2026-12-01T21:42:15+00:00",
   "note": "Auto-pulled headlines. Unverified until reviewed.",
   "feeds": [
    {
     "source": "Al Jazeera",
     "ok": true,
-    "count": 10
+    "count": 8
    },
    {
     "source": "BBC News Middle East",
@@ -46,7 +46,7 @@
    {
     "source": "IDF (Telegram)",
     "ok": true,
-    "count": 19
+    "count": 17
    },
    {
     "source": "State of Israel / PMO (Telegram)",
@@ -71,40 +71,500 @@
    {
     "source": "Tasnim English (Telegram)",
     "ok": true,
-    "count": 9
+    "count": 10
    },
    {
     "source": "IRNA English (Telegram)",
     "ok": true,
-    "count": 10
+    "count": 18
    }
   ]
  },
  "items": [
+  {
+   "headline": "Trump says he and Eisenkot have ‘same views’ on Iran",
+   "source": "Middle East Eye",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-he-and-eisenkot-have-same-views-iran",
+   "date": "2026-12-01T21:28:47.000Z"
+  },
+  {
+   "headline": "South Africa approved deal with Israeli oil firm that bankrolls army charity",
+   "source": "Middle East Eye",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/south-africa-approved-deal-israeli-oil-firm-bankrolls-army-charity",
+   "date": "2026-12-01T21:24:57.000Z"
+  },
+  {
+   "headline": "US advocacy group refers Trump and Rubio to ICC over Gaza, sanctions",
+   "source": "Al Jazeera",
+   "link": "https://www.aljazeera.com/news/2026/12/1/us-advocacy-group-refers-trump-and-rubio-to-icc-over-gaza-sanctions?traffic_source=rss",
+   "date": "2026-12-01T21:13:49.000Z"
+  },
+  {
+   "headline": "Can a progressive born in Gaza unseat pro-Israel Senator John Fetterman?",
+   "source": "Al Jazeera",
+   "link": "https://www.aljazeera.com/news/2026/12/1/can-a-progressive-born-in-gaza-unseat-pro-israel-senator-john-fetterman?traffic_source=rss",
+   "date": "2026-12-01T21:06:24.000Z"
+  },
+  {
+   "headline": "Hezbollah: Lebanese government has succumbed to foreign directives 🔹 In a statement, Hezbollah criticized the Lebanese government’s decision to refer the case involving explosives in Dhahr al-Bidir to the Supreme Judicial Council, describing it as a result of foreign…",
+   "source": "Tasnim English (Telegram)",
+   "official": "Iran (IRGC-affiliated Tasnim)",
+   "link": "https://t.me/Tasnimnews_en/50828",
+   "date": "2026-12-01T21:04:16.000Z"
+  },
+  {
+   "headline": "South Africa approved deal with Israeli oil firm that bankrolls army charity",
+   "source": "Middle East Eye",
+   "link": "https://www.middleeasteye.net/news/south-africa-approved-offshore-deal-israeli-firm-bankrolls-army-charity",
+   "date": "2026-12-01T21:02:00.000Z"
+  },
+  {
+   "headline": "Emirates Global Aluminium says operations mostly restored after Iranian attack on refinery",
+   "source": "Middle East Eye",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/emirates-global-aluminum-says-operations-mostly-restored-after-iranian",
+   "date": "2026-12-01T21:00:23.000Z"
+  },
+  {
+   "headline": "A 5.1 magnitude earthquake struck Ilam 🔹 A 5.1 magnitude earthquake hit the Iran-Iraq border region in Ilam Province at 12:56 p.m. Baghdad time, at a depth of 35 kilometers. @TasnimNews",
+   "source": "Tasnim English (Telegram)",
+   "official": "Iran (IRGC-affiliated Tasnim)",
+   "link": "https://t.me/Tasnimnews_en/50827",
+   "date": "2026-12-01T20:56:54.000Z"
+  },
+  {
+   "headline": "Vatican condemns Israeli settler attacks on West Bank churches",
+   "source": "Al-Monitor",
+   "link": "https://www.al-monitor.com/originals/2026/12/vatican-condemns-israeli-settler-attacks-west-bank-churches",
+   "date": "2026-12-01T20:46:31.000Z"
+  },
+  {
+   "headline": "Lebanon PM condemns Beirut protests violence",
+   "source": "Middle East Eye",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/lebanon-pm-condemns-beirut-protests",
+   "date": "2026-12-01T20:37:56.000Z"
+  },
+  {
+   "headline": "Qatar and Saudi Arabia sign military agreement 🔹 During his visit to Riyadh, Qatar’s Minister of Defense signed a military cooperation agreement with Saudi Arabia in a joint meeting with Saudi Defense Minister Khalid bin Salman. @TasnimNews",
+   "source": "Tasnim English (Telegram)",
+   "official": "Iran (IRGC-affiliated Tasnim)",
+   "link": "https://t.me/Tasnimnews_en/50825",
+   "date": "2026-12-01T20:37:56.000Z"
+  },
+  {
+   "headline": "Lebanon: Soldier killed as Hezbollah supporters riot, block roads in Beirut",
+   "source": "Al-Monitor",
+   "link": "https://www.al-monitor.com/originals/2026/12/lebanon-soldier-killed-hezbollah-supporters-riot-block-roads-beirut",
+   "date": "2026-12-01T20:34:25.000Z"
+  },
+  {
+   "headline": "Saudi Arabia and Qatar sign defence pact",
+   "source": "Middle East Eye",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-and-qatar-sign-defence-pact",
+   "date": "2026-12-01T20:30:56.000Z"
+  },
+  {
+   "headline": "Aliyev goes to great lengths to please Trump! 🔹CNN reported that on Tuesday evening, the President of Azerbaijan gifted Trump “a carpet in the style of Iranian rugs featuring an image of Donald Trump”! 🔹Aliyev and Trump signed a charter today aimed at strengthening…",
+   "source": "Tasnim English (Telegram)",
+   "official": "Iran (IRGC-affiliated Tasnim)",
+   "link": "https://t.me/Tasnimnews_en/50823",
+   "date": "2026-12-01T20:21:19.000Z"
+  },
+  {
+   "headline": "Protests erupt in Beirut over Hezbollah explosives case",
+   "source": "Al Jazeera",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/1/protests-erupt-in-beirut-over-hezbollah-explosives-case?traffic_source=rss",
+   "date": "2026-12-01T19:55:43.000Z"
+  },
+  {
+   "headline": "Saudi airstrikes target communication infrastructure in Yemen’s Taiz 🔹Al-Masirah reported two airstrikes by the Saudi regime on the communication network in Taiz governorate, Yemen. @TasnimNews",
+   "source": "Tasnim English (Telegram)",
+   "official": "Iran (IRGC-affiliated Tasnim)",
+   "link": "https://t.me/Tasnimnews_en/50822",
+   "date": "2026-12-01T19:53:34.000Z"
+  },
+  {
+   "headline": "Israeli drone strike on vehicle northwest of Gaza City wounds two Palestinians",
+   "source": "Middle East Eye",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/two-palestinians-injured-israeli-drone-strike-vehicle-northwest-gaza",
+   "date": "2026-12-01T19:48:42.000Z"
+  },
+  {
+   "headline": "Lebanese soldier dies after vehicle runs him over on airport road",
+   "source": "Al-Monitor",
+   "link": "https://www.al-monitor.com/originals/2026/12/lebanese-soldier-dies-after-vehicle-runs-him-over-airport-road",
+   "date": "2026-12-01T19:46:31.000Z"
+  },
+  {
+   "headline": "Staunch Israel ally Chuck Schumer retains control of Senate Democrats",
+   "source": "Middle East Eye",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/staunch-israel-ally-chuck-schumer-retains-control-senate-democrats",
+   "date": "2026-12-01T19:42:54.000Z"
+  },
+  {
+   "headline": "Lebanese army says soldier died in Beirut protests",
+   "source": "Middle East Eye",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/lebanese-army-says-soldier-died-beirut-protests",
+   "date": "2026-12-01T19:41:06.000Z"
+  },
+  {
+   "headline": "Staunch Israel ally Chuck Schumer retains control of Senate Democrats",
+   "source": "Middle East Eye",
+   "link": "https://www.middleeasteye.net/news/staunch-israel-ally-chuck-schumer-retains-control-senate-democrats-after-leadership-vote",
+   "date": "2026-12-01T19:40:57.000Z"
+  },
+  {
+   "headline": "Zakani’s response to criticism regarding zero inflation 🔹 Tehran Mayor: Some claimed that items for this program were gathered from the market, but when we’re talking about tens of thousands of tons, it’s simply impossible to gather them all from the market.…",
+   "source": "Tasnim English (Telegram)",
+   "official": "Iran (IRGC-affiliated Tasnim)",
+   "link": "https://t.me/Tasnimnews_en/50820",
+   "date": "2026-12-01T19:23:32.000Z"
+  },
+  {
+   "headline": "Israelis are developing a more negative view of China; yet, their trade with Beijing continues to grow! ⛓️ Border of Reality – Tasnim News War Analysis 🔹According to a report by the Institute for National Security Studies (INSS) in Israel, the proportion of Israelis holding…",
+   "source": "Tasnim English (Telegram)",
+   "official": "Iran (IRGC-affiliated Tasnim)",
+   "link": "https://t.me/Tasnimnews_en/50819",
+   "date": "2026-12-01T19:21:53.000Z"
+  },
+  {
+   "headline": "Joint IDF and ISA announcement: Developed weapons and directed terror attacks: The IDF and ISA eliminated the deputy head of Hamas’ aerial array Earlier today (Tuesday), the IDF and ISA struck in the Khan Younis area and eliminated the terrorist Muhammad Suleiman Musa Satr,…",
+   "source": "IDF (Telegram)",
+   "official": "Israel (IDF)",
+   "link": "https://t.me/idfofficial/19565",
+   "date": "2026-12-01T19:16:59.000Z"
+  },
+  {
+   "headline": "Trump on Iran war: 'We don’t think we need an agreement any longer'",
+   "source": "Middle East Eye",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-iran-war-we-dont-think-we-need-agreement-any-longer",
+   "date": "2026-12-01T19:15:09.000Z"
+  },
+  {
+   "headline": "Zakani: Tehran’s metro stations will reach 298 Tehran’s Mayor: 🔹 It has been decided that public transportation will remain free until 19 Dey, and InshaAllah the City Council will approve this measure until the end of the war. 🔹 In the near future, there…",
+   "source": "Tasnim English (Telegram)",
+   "official": "Iran (IRGC-affiliated Tasnim)",
+   "link": "https://t.me/Tasnimnews_en/50811",
+   "date": "2026-12-01T19:10:03.000Z"
+  },
+  {
+   "headline": "Inside a West Bank church set on fire by Israeli extremists",
+   "source": "BBC News Middle East",
+   "link": "https://www.bbc.co.uk/news/videos/cx62pljm88y2o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T19:05:05.000Z"
+  },
+  {
+   "headline": "Settlers’ demonstration outside the Knesset at Netanyahu’s invitation 🔹Hebrew-language sources reported that Zionist settlers held a protest rally outside the Israeli parliament at the invitation of Benjamin Netanyahu. @TasnimNews",
+   "source": "Tasnim English (Telegram)",
+   "official": "Iran (IRGC-affiliated Tasnim)",
+   "link": "https://t.me/Tasnimnews_en/50810",
+   "date": "2026-12-01T19:03:17.000Z"
+  },
+  {
+   "headline": "Nvidia CEO faces US congress as chipmaker expands in Middle East",
+   "source": "Al-Monitor",
+   "link": "https://www.al-monitor.com/originals/2026/12/nvidia-ceo-faces-us-congress-chipmaker-expands-middle-east",
+   "date": "2026-12-01T19:02:53.000Z"
+  },
+  {
+   "headline": "Lego animation: From the heart of Kurdistan’s mountains to the peak of Mount Damavand 🔹While sinister plots are being hatched beyond our borders to create division and chaos in Iran, security and peace are deeply rooted in this land and the unity of its people. 🔹The…",
+   "source": "Tasnim English (Telegram)",
+   "official": "Iran (IRGC-affiliated Tasnim)",
+   "link": "https://t.me/Tasnimnews_en/50809",
+   "date": "2026-12-01T19:01:39.000Z"
+  },
+  {
+   "headline": "IDF: Commander of the Central Command to commanders: “Our primary mission is to maintain operational readiness for war and to act to thwart terrorism. We are all witnessing serious acts that constitute a national problem. It is our responsibility to act resolutely to put an…",
+   "source": "IDF (Telegram)",
+   "official": "Israel (IDF)",
+   "link": "https://t.me/idfofficial/19562",
+   "date": "2026-12-01T18:40:53.000Z"
+  },
+  {
+   "headline": "Hezbollah supporters block roads after government refers explosives to top judicial body",
+   "source": "Middle East Eye",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-supporters-block-roads-after-government-refers-explosives-top",
+   "date": "2026-12-01T18:36:25.000Z"
+  },
+  {
+   "headline": "Trump says US ‘not looking’ for a deal with Iran",
+   "source": "Middle East Eye",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-us-not-looking-deal-iran",
+   "date": "2026-12-01T18:27:23.000Z"
+  },
+  {
+   "headline": "Trump lifts curbs on defense ties with Azerbaijan in blow to Russia, Iran",
+   "source": "Al-Monitor",
+   "link": "https://www.al-monitor.com/originals/2026/12/trump-lifts-curbs-defense-ties-azerbaijan-blow-russia-iran",
+   "date": "2026-12-01T18:26:47.000Z"
+  },
+  {
+   "headline": "Lebanese soldier killed during pro-Hezbollah rally in Beirut",
+   "source": "Al Jazeera",
+   "link": "https://www.aljazeera.com/news/2026/12/1/protests-erupt-as-lebanon-refers-hezbollah-case-to-judicial-council?traffic_source=rss",
+   "date": "2026-12-01T18:20:59.000Z"
+  },
+  {
+   "headline": "Yemeni government forces say 576 operations carried out against Houthis",
+   "source": "Middle East Eye",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/yemeni-government-forces-say-576-operations-carried-out-against-houthis",
+   "date": "2026-12-01T18:20:17.000Z"
+  },
+  {
+   "headline": "Pastor’s defiant message after Israeli settlers attack his church",
+   "source": "Al Jazeera",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/1/pastors-defiant-message-after-israeli-settlers-attack-his-church?traffic_source=rss",
+   "date": "2026-12-01T18:16:19.000Z"
+  },
+  {
+   "headline": "Israeli attacks kill four in Gaza as UK urges entry of more aid",
+   "source": "Al Jazeera",
+   "link": "https://www.aljazeera.com/news/2026/12/1/israeli-attacks-kill-five-in-gaza-as-uk-urges-entry-of-more-aid?traffic_source=rss",
+   "date": "2026-12-01T18:07:44.000Z"
+  },
+  {
+   "headline": "US-Israel attack on Iran a ‘clear miscalculation’, UN chief says",
+   "source": "Middle East Eye",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/us-israel-attack-iran-clear-miscalculation-un-chief-says",
+   "date": "2026-12-01T17:59:00.000Z"
+  },
+  {
+   "headline": "Iran prepares for regional economic summit as it defies US siege",
+   "source": "Al Jazeera",
+   "link": "https://www.aljazeera.com/news/2026/12/1/iran-prepares-for-regional-economic-summit-as-it-defies-us-siege?traffic_source=rss",
+   "date": "2026-12-01T17:54:55.000Z"
+  },
+  {
+   "headline": "'If we don’t export oil, no ⁠one ​else can,' Iran's chief negotiator says",
+   "source": "Middle East Eye",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/if-we-dont-export-oil-no-one-else-can-irans-chief-negotiator-says",
+   "date": "2026-12-01T17:49:44.000Z"
+  },
+  {
+   "headline": "Trump says he and Israel's Eisenkot are on 'same wavelength' over Iran",
+   "source": "Al-Monitor",
+   "link": "https://www.al-monitor.com/originals/2026/12/trump-says-he-and-israels-eisenkot-are-same-wavelength-over-iran",
+   "date": "2026-12-01T17:49:33.000Z"
+  },
+  {
+   "headline": "Trump says Turkey agreed to get rid of Russian S-400 defenses",
+   "source": "Al-Monitor",
+   "link": "https://www.al-monitor.com/originals/2026/12/trump-says-turkey-agreed-get-rid-russian-s-400-defenses",
+   "date": "2026-12-01T17:49:33.000Z"
+  },
+  {
+   "headline": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+   "source": "BBC News Middle East",
+   "link": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T17:47:29.000Z"
+  },
+  {
+   "headline": "Al Jazeera visits Tehran market as currency hits record low",
+   "source": "Al Jazeera",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/1/al-jazeera-visits-tehran-market-as-currency-hits-record-low?traffic_source=rss",
+   "date": "2026-12-01T17:30:11.000Z"
+  },
+  {
+   "headline": "شن الطيران الحربي السعودي خلال الـ24 ساعة الماضية 66 غارةً جويةً وصاروخاً استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات تعز ولحج وصعدة وحجة والحديدة والجوف والبيضاء والضالع وذلك من خلال طائرات \"F-15\" و \"تايفون\" أقلعت من قاعدتي خميس مشيط والطائف والعدوان الصاروخي من…",
+   "source": "Houthi military spokesman (Telegram)",
+   "official": "Houthis (Yemeni Armed Forces)",
+   "link": "https://t.me/army21ye/4199",
+   "date": "2026-12-01T17:10:44.000Z"
+  },
+  {
+   "headline": "Wales to withhold public funding from firms sending arms to Israel",
+   "source": "Middle East Eye",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/wales-withhold-public-funding-firms-sending-arms-israel",
+   "date": "2026-12-01T17:08:43.000Z"
+  },
+  {
+   "headline": "UK military aircraft and drone-related exports to UAE soared after start of Sudan war",
+   "source": "Middle East Eye",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/uk-military-aircraft-and-drone-related-exports-uae-soared-after-start",
+   "date": "2026-12-01T17:07:21.000Z"
+  },
+  {
+   "headline": "Oil prices surge after IRGC says three tankers hit mines in Hormuz",
+   "source": "Middle East Eye",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/oil-prices-surge-after-irgc-says-three-tankers-hit-mines-hormuz",
+   "date": "2026-12-01T16:58:25.000Z"
+  },
+  {
+   "headline": "Houthis say they downed nine drones, Saudi-led coalition says it destroyed five",
+   "source": "Middle East Eye",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-group-downed-9-drones-saudi-led-coalition-says-it-destroyed",
+   "date": "2026-12-01T16:50:48.000Z"
+  },
+  {
+   "headline": "UN chief calls for drastic change of course on climate change",
+   "source": "Al-Monitor",
+   "link": "https://www.al-monitor.com/originals/2026/12/un-chief-calls-drastic-change-course-climate-change",
+   "date": "2026-12-01T16:47:14.000Z"
+  },
+  {
+   "headline": "UN chief says he hopes for peace talks with new Israeli government",
+   "source": "Al-Monitor",
+   "link": "https://www.al-monitor.com/originals/2026/12/un-chief-says-he-hopes-peace-talks-new-israeli-government",
+   "date": "2026-12-01T16:47:14.000Z"
+  },
+  {
+   "headline": "Iraqi prime minister discusses developments in Iraq with Trump, office says",
+   "source": "Al-Monitor",
+   "link": "https://www.al-monitor.com/originals/2026/12/iraqi-prime-minister-discusses-developments-iraq-trump-office-says",
+   "date": "2026-12-01T16:47:14.000Z"
+  },
+  {
+   "headline": "UN chief calls US attack on Iran 'miscalculation,' sees deal possible",
+   "source": "Al-Monitor",
+   "link": "https://www.al-monitor.com/originals/2026/12/un-chief-calls-us-attack-iran-miscalculation-sees-deal-possible",
+   "date": "2026-12-01T16:47:14.000Z"
+  },
+  {
+   "headline": "📄 Iran calls for non-discriminatory fight against terrorism, support for victims 📌 Tehran, IRNA – Deputy Foreign Minister for Legal and International Affairs Kazem Gharibabadi has called for a non-discriminatory fight against terrorism, accountability for perpetrators of…",
+   "source": "IRNA English (Telegram)",
+   "official": "Iran (state agency IRNA)",
+   "link": "https://t.me/Irna_en/42835",
+   "date": "2026-12-01T16:32:30.000Z"
+  },
+  {
+   "headline": "📡 Enemy must pay higher costs for naval blockade: Ghalibaf 📌 Tehran, IRNA – Parliament Speaker Mohammad Bagher Ghalibaf says Iran needs to make the enemy pay higher costs for the naval blockade, warning that if the US does not lift the naval blockade and does not accept…",
+   "source": "IRNA English (Telegram)",
+   "official": "Iran (state agency IRNA)",
+   "link": "https://t.me/Irna_en/42834",
+   "date": "2026-12-01T16:07:28.000Z"
+  },
+  {
+   "headline": "IDF: How the Hamas terrorist organization entrenched itself in the Khan Younis area: approximately 60 kilometers of underground tunnel routes dismantled and more than 550 sites used to launch rockets The Khan Younis area in the southern Gaza Strip served for years as a major…",
+   "source": "IDF (Telegram)",
+   "official": "Israel (IDF)",
+   "link": "https://t.me/idfofficial/19561",
+   "date": "2026-12-01T16:04:27.000Z"
+  },
+  {
+   "headline": "Houthi rebels kill 60 Yemeni soldiers in missile attack near Saudi border",
+   "source": "France 24 Middle East",
+   "link": "https://www.france24.com/en/middle-east/20261201-houthi-rebels-kill-60-yemeni-soldiers-in-missile-attack-near-saudi-border",
+   "date": "2026-12-01T16:02:10.000Z"
+  },
+  {
+   "headline": "🔻 IRNA’s CEO: Iran is in midst of ‘great patriotic war’ at historic moment 📌 Tehran, IRNA – The CEO of the Islamic Republic News Agency (IRNA), Hossein Jaberi-Ansari, has described Iran’s current situation as a “great patriotic war,” saying the country is facing an…",
+   "source": "IRNA English (Telegram)",
+   "official": "Iran (state agency IRNA)",
+   "link": "https://t.me/Irna_en/42833",
+   "date": "2026-12-01T15:33:25.000Z"
+  },
+  {
+   "headline": "IDF: The IDF and Civil Administration began repairing damage to churches and a monastery vandalized overnight Following arson attacks and the spraying of graffiti overnight in the Ein Prat, Tayibe and Aboud areas, representatives of the Civil Administration held meetings…",
+   "source": "IDF (Telegram)",
+   "official": "Israel (IDF)",
+   "link": "https://t.me/idfofficial/19559",
+   "date": "2026-12-01T15:22:28.000Z"
+  },
+  {
+   "headline": "Afghan girls continue education in secret thanks to underground school network",
+   "source": "France 24 Middle East",
+   "link": "https://www.france24.com/en/tv-shows/focus/20261201-afghan-girls-continue-education-in-secret-thanks-to-underground-school-network",
+   "date": "2026-12-01T14:12:34.000Z"
+  },
+  {
+   "headline": "IDF: Hidden within a civilian home: IDF troops locate hundreds of weapons and an underground tunnel shaft in a home in the Security Zone in southern Lebanon IDF troops are operating in the Security Zone in southern Lebanon to remove threats to Israeli civilians. Troops…",
+   "source": "IDF (Telegram)",
+   "official": "Israel (IDF)",
+   "link": "https://t.me/idfofficial/19558",
+   "date": "2026-12-01T14:01:17.000Z"
+  },
+  {
+   "headline": "💬 Three Persian Gulf islands will remain Iran’s territory forever: IRGC chief's advisor 📌 Tehran, IRNA – An advisor to the Commander-in-Chief of the Islamic Revolution Guards Corps (IRGC) stressed that the three islands of Abu Musa, Greater Tunb, and Lesser Tunb are among…",
+   "source": "IRNA English (Telegram)",
+   "official": "Iran (state agency IRNA)",
+   "link": "https://t.me/Irna_en/42832",
+   "date": "2026-12-01T13:50:15.000Z"
+  },
+  {
+   "headline": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
+   "source": "BBC News Middle East",
+   "link": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T13:46:27.000Z"
+  },
+  {
+   "headline": "📄 Iran, Egypt FMs discuss regional developments 📌 Tehran, IRNA – Foreign Minister Abbas Araghchi and his Egyptian counterpart, Badr Abdelatty, have held a phone conversation to discuss the latest regional developments and explore ways to restore peace and stability in West…",
+   "source": "IRNA English (Telegram)",
+   "official": "Iran (state agency IRNA)",
+   "link": "https://t.me/Irna_en/42831",
+   "date": "2026-12-01T13:46:16.000Z"
+  },
+  {
+   "headline": "🌍 Armenia vows not to join any anti-Iran plot 📌 Tehran, IRNA – Armenia’s minister of foreign affairs and international trade reiterated that Yerevan will never join any anti-Iran plot, but rather will strive to play a constructive role in resolving challenges whenever the…",
+   "source": "IRNA English (Telegram)",
+   "official": "Iran (state agency IRNA)",
+   "link": "https://t.me/Irna_en/42830",
+   "date": "2026-12-01T13:09:13.000Z"
+  },
+  {
+   "headline": "🌍 Third oil tanker catches fire after hitting sea mine in Strait of Hormuz 📌 Tehran, IRNA – The Islamic Revolution Guards Corps (IRGC) Navy has announced that the third violating oil tanker caught fire after hitting a sea mine in the southern part of the Strait of Hormuz.…",
+   "source": "IRNA English (Telegram)",
+   "official": "Iran (state agency IRNA)",
+   "link": "https://t.me/Irna_en/42829",
+   "date": "2026-12-01T12:50:12.000Z"
+  },
+  {
+   "headline": "IRGC Navy: Early on Tuesday morning, a third violating oil tanker in the waters north of Musandam, in the southern section of the Strait of Hormuz, was rocked by a powerful explosion and caught fire after striking a naval mine. Since the start of the day, this marks the third…",
+   "source": "IRNA English (Telegram)",
+   "official": "Iran (state agency IRNA)",
+   "link": "https://t.me/Irna_en/42828",
+   "date": "2026-12-01T12:38:26.000Z"
+  },
+  {
+   "headline": "Italian jiu-jitsu fighter Daniel San, having clinched gold in the black belt division at the Milan Grand Slam, removed his tracksuit on the podium to reveal a shirt bearing the Palestinian flag and the message \"Free Palestine.\" 📲 @Irna_en",
+   "source": "IRNA English (Telegram)",
+   "official": "Iran (state agency IRNA)",
+   "link": "https://t.me/Irna_en/42827",
+   "date": "2026-12-01T12:34:47.000Z"
+  },
+  {
+   "headline": "UN slams likely Israeli 'crimes against humanity' in Lebanon",
+   "source": "France 24 Middle East",
+   "link": "https://www.france24.com/en/video/20261201-un-slams-likely-israeli-crimes-against-humanity-in-lebanon",
+   "date": "2026-12-01T12:17:37.000Z"
+  },
+  {
+   "headline": "💬 Intelligence forces dismantle six terrorist cells, arrest 20 in southeastern Iran 📌 Tehran, IRNA – The Ministry of Intelligence has announced the dismantling of six operational cells affiliated with a separatist terrorist group, with 20 terrorists arrested, as well as the…",
+   "source": "IRNA English (Telegram)",
+   "official": "Iran (state agency IRNA)",
+   "link": "https://t.me/Irna_en/42826",
+   "date": "2026-12-01T12:13:09.000Z"
+  },
+  {
+   "headline": "📄 UNHCR official hails Iran as 'valuable model' for refugee-hosting nations 📌 Tehran, IRNA – An official of the United Nations High Commissioner for Refugees (UNHCR) has described the Islamic Republic as a valuable model for many refugee-hosting nations. Rosa Minassian, the…",
+   "source": "IRNA English (Telegram)",
+   "official": "Iran (state agency IRNA)",
+   "link": "https://t.me/Irna_en/42825",
+   "date": "2026-12-01T12:09:09.000Z"
+  },
+  {
+   "headline": "🖥 Official: Legal cooperation paves way for Iran-Iraq all-out narcotics fight 📌 Tehran, IRNA – Director General of Legal and Parliamentary Affairs of the Anti-Drug Headquarters Mohammad Tarahomi stressed the need for stronger Iran-Iraq legal and operational cooperation on…",
+   "source": "IRNA English (Telegram)",
+   "official": "Iran (state agency IRNA)",
+   "link": "https://t.me/Irna_en/42824",
+   "date": "2026-12-01T12:05:10.000Z"
+  },
+  {
+   "headline": "Search for Syria’s 250,000 missing crucial for peace and stability",
+   "source": "UN News Middle East",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168908",
+   "date": "2026-12-01T12:00:00.000Z"
+  },
+  {
+   "headline": "Lebanon: UN's Türk urges accountability for Israel ‘crimes against humanity’",
+   "source": "UN News Middle East",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168906",
+   "date": "2026-12-01T12:00:00.000Z"
+  },
   {
    "headline": "Telephone conversation between Iranian and Egyptian Foreign Ministers 🔹Saeed Abbas Araghchi, Foreign Minister of the Islamic Republic of Iran, and Badr Abdelatty, Foreign Minister of Egypt, held a telephone conversation on Monday night. 🔹During the call, both sides…",
    "source": "Tasnim English (Telegram)",
    "official": "Iran (IRGC-affiliated Tasnim)",
    "link": "https://t.me/Tasnimnews_en/50694",
    "date": "2026-12-01T11:40:35.000Z"
-  },
-  {
-   "headline": "Israel kills two Palestinians in Khan Younis",
-   "source": "Middle East Eye",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-kills-two-palestinians-khan-younis",
-   "date": "2026-12-01T11:39:09.000Z"
-  },
-  {
-   "headline": "Israeli extremists set fire to churches in West Bank, drawing outrage",
-   "source": "BBC News Middle East",
-   "link": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-01T11:36:02.000Z"
-  },
-  {
-   "headline": "UN slams likely Israeli 'war crimes' in Lebanon",
-   "source": "Al-Monitor",
-   "link": "https://www.al-monitor.com/originals/2026/12/un-slams-likely-israeli-war-crimes-lebanon",
-   "date": "2026-12-01T11:30:25.000Z"
   },
   {
    "headline": "Bakery prices are now deregulated President of the Tehran Bakers’ Union: 🔹Currently, there are no price controls for bakery products; prices are free to fluctuate. Each bakery sets its prices based on the raw materials and ingredients used in production. 🔹However,…",
@@ -128,12 +588,6 @@
    "date": "2026-12-01T11:21:37.000Z"
   },
   {
-   "headline": "Houthi missile attack kills 60 Yemeni soldiers in Saudi Arabia: AFP",
-   "source": "Middle East Eye",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/houthi-missile-attack-kills-60-yemeni-soldiers-saudi-arabia",
-   "date": "2026-12-01T11:16:38.000Z"
-  },
-  {
    "headline": "ISRAELI FOREIGN MINISTER Gideon Saar: The Ministry of Foreign Affairs and the Ministry of Interior (Department for Religious Communities) will allocate NIS 1 million towards the restoration and repair of the Greek Catholic (Melkite) Church in Taybeh, which was damaged in a…",
    "source": "State of Israel / PMO (Telegram)",
    "official": "Israel (government)",
@@ -155,35 +609,11 @@
    "date": "2026-12-01T10:55:53.000Z"
   },
   {
-   "headline": "Palestine weekly: Israel kills Gaza officials; settlers run amok",
-   "source": "Al Jazeera",
-   "link": "https://www.aljazeera.com/news/2026/12/1/palestine-weekly-israel-kills-gaza-officials-settlers-run-amok?traffic_source=rss",
-   "date": "2026-12-01T10:55:08.000Z"
-  },
-  {
    "headline": "Explosion of the third violating oil tanker off the southern coast of the Strait of Hormuz Public Relations of the Islamic Revolutionary Guards Corps Navy: 🔹 In the early hours of today, the third oil tanker violating regulations exploded and caught fire…",
    "source": "Tasnim English (Telegram)",
    "official": "Iran (IRGC-affiliated Tasnim)",
    "link": "https://t.me/Tasnimnews_en/50678",
    "date": "2026-12-01T10:47:30.000Z"
-  },
-  {
-   "headline": "Italian judge orders trial for six accused of financing Hamas through charities",
-   "source": "Al-Monitor",
-   "link": "https://www.al-monitor.com/originals/2026/12/italian-judge-orders-trial-six-accused-financing-hamas-through-charities",
-   "date": "2026-12-01T10:46:33.000Z"
-  },
-  {
-   "headline": "In Gaza's crowded wards, meningitis surge hits babies hardest",
-   "source": "Al-Monitor",
-   "link": "https://www.al-monitor.com/originals/2026/12/gazas-crowded-wards-meningitis-surge-hits-babies-hardest",
-   "date": "2026-12-01T10:46:33.000Z"
-  },
-  {
-   "headline": "Israeli air strike kills one near Gaza’s Nuseirat camp",
-   "source": "Middle East Eye",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-air-strike-kills-one-near-gazas-nuseirat-camp",
-   "date": "2026-12-01T10:46:01.000Z"
   },
   {
    "headline": "Explosion of the third violating oil tanker off the southern coast of the Strait of Hormuz Public Relations of the Islamic Revolutionary Guards Corps Navy: 🔹 In the early hours of today, the third oil tanker violating regulations exploded and caught fire after hitting a…",
@@ -263,22 +693,16 @@
    "date": "2026-12-01T10:14:42.000Z"
   },
   {
-   "headline": "Jewish settlers set fire to church in occupied West Bank’s last entirely Christian village",
-   "source": "Middle East Eye",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/jewish-settlers-set-fire-church-occupied-west-banks-last-entirely",
-   "date": "2026-12-01T10:10:01.000Z"
+   "headline": "Israel 'committed war crimes' in Lebanon, UN report suggests",
+   "source": "Sky News World",
+   "link": "https://news.sky.com/story/israel-committed-war-crimes-in-lebanon-un-report-suggests-13618662",
+   "date": "2026-12-01T10:11:00.000Z"
   },
   {
    "headline": "Israeli settlers vandalise, set fire to churches in occupied West Bank",
    "source": "France 24 Middle East",
    "link": "https://www.france24.com/en/middle-east/20261201-israeli-settlers-vandalise-set-fire-churches-occupied-west-bank",
    "date": "2026-12-01T10:07:02.000Z"
-  },
-  {
-   "headline": "UK: Somaliland parliamentary group dissolves after ties to Israel and far-right revealed",
-   "source": "Middle East Eye",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/uk-somaliland-parliamentary-group-dissolves-after-ties-israel-and-far-0",
-   "date": "2026-12-01T10:04:48.000Z"
   },
   {
    "headline": "IDF: 20 Years of Strategic Partnership: Chief of the U.S. National Guard Bureau Visits Israel The Chief of the United States National Guard Bureau, General Steven Nordhaus, concluded his visit to Israel today, as the guest of the Commander of the Home Front Command, MG Shai…",
@@ -294,29 +718,11 @@
    "date": "2026-12-01T09:54:48.000Z"
   },
   {
-   "headline": "Palestine solidarity on display in Turkish football",
-   "source": "Al Jazeera",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/1/palestine-solidarity-on-display-in-turkish-football?traffic_source=rss",
-   "date": "2026-12-01T09:54:24.000Z"
-  },
-  {
    "headline": "📄 IRGC Navy chief: Protecting Iran needs power, unity 📌 Tehran, IRNA — Commander of the Islamic Revolution Guards Corps (IRGC) Navy Rear Admiral Ali Ozmaei said protecting Iran requires the creation and formation of power, unity, empathy, and public vigilance, given a world…",
    "source": "IRNA English (Telegram)",
    "official": "Iran (state agency IRNA)",
    "link": "https://t.me/Irna_en/42822",
    "date": "2026-12-01T09:50:55.000Z"
-  },
-  {
-   "headline": "Israel committed war crimes of murder and forcible transfer in Lebanon, UN investigation says",
-   "source": "Al-Monitor",
-   "link": "https://www.al-monitor.com/originals/2026/12/israel-committed-war-crimes-murder-and-forcible-transfer-lebanon-un-investigation",
-   "date": "2026-12-01T09:46:39.000Z"
-  },
-  {
-   "headline": "Italy denounces 'outright persecution' of Palestinians in West Bank",
-   "source": "Al-Monitor",
-   "link": "https://www.al-monitor.com/originals/2026/12/italy-denounces-outright-persecution-palestinians-west-bank",
-   "date": "2026-12-01T09:46:39.000Z"
   },
   {
    "headline": "🎙 Araghchi meets Armenian deputy foreign minister in Tehran 📌 Tehran, IRNA — Iranian Foreign Minister Abbas Araghchi has held talks with Armenian Deputy Foreign Minister Vahan Kostanyan in Tehran. Araghchi hosted Kostanyan and his accompanying delegation on Tuesday. ​ The…",
@@ -326,35 +732,11 @@
    "date": "2026-12-01T09:43:55.000Z"
   },
   {
-   "headline": "Israeli settlers target churches in attacks on Palestinian villages",
-   "source": "Al Jazeera",
-   "link": "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages?traffic_source=rss",
-   "date": "2026-12-01T09:43:10.000Z"
-  },
-  {
-   "headline": "Houthi strike kills 60 Yemeni soldiers across Saudi border: Yemeni military sources to AFP",
-   "source": "Al-Monitor",
-   "link": "https://www.al-monitor.com/originals/2026/12/houthi-strike-kills-60-yemeni-soldiers-across-saudi-border-yemeni-military",
-   "date": "2026-12-01T09:30:39.000Z"
-  },
-  {
-   "headline": "UN investigation says Israel committed war crimes in Lebanon",
-   "source": "Al Jazeera",
-   "link": "https://www.aljazeera.com/news/2026/12/1/un-says-israel-may-have-committed-war-crimes-in-lebanon-since-march-2026?traffic_source=rss",
-   "date": "2026-12-01T09:17:30.000Z"
-  },
-  {
    "headline": "🔻 Pakistani chemist urges OIC member states to reduce reliance on foreign vaccine suppliers 📌 Tehran, IRNA — Muhammad Iqbal Choudhary, a Pakistani chemist and a 2021 Mustafa Prize laureate, has called on member states of the Organization of Islamic Cooperation (OIC) to…",
    "source": "IRNA English (Telegram)",
    "official": "Iran (state agency IRNA)",
    "link": "https://t.me/Irna_en/42820",
    "date": "2026-12-01T09:09:52.000Z"
-  },
-  {
-   "headline": "What does Spain’s shift to the right mean for the pro-Palestine movement?",
-   "source": "Al Jazeera",
-   "link": "https://www.aljazeera.com/opinions/2026/12/1/what-does-spains-shift-to-the-right-mean-for-the-pro-palestine-movement?traffic_source=rss",
-   "date": "2026-12-01T08:58:38.000Z"
   },
   {
    "headline": "📄 Two more offending oil tankers explode in Strait of Hormuz 📌 Tehran, IRNA — The Islamic Revolution Guards Corps (IRGC) Navy has reported explosions involving two more offending oil tankers, traveling along unauthorized and unsafe routes, in the Strait of Hormuz. According…",
@@ -399,18 +781,6 @@
    "date": "2026-12-01T08:00:27.000Z"
   },
   {
-   "headline": "Morning update",
-   "source": "Middle East Eye",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-update-686",
-   "date": "2026-12-01T07:51:13.000Z"
-  },
-  {
-   "headline": "Israel’s Eisenkot speaks with Trump amid push to form government",
-   "source": "Al Jazeera",
-   "link": "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-speaks-with-trump-amid-push-to-form-government?traffic_source=rss",
-   "date": "2026-12-01T07:49:53.000Z"
-  },
-  {
    "headline": "Int’l Children and Youth Theater Festival The second day of the 31st International Theater Festival for Children and Youth was held in Hamedan, western Iran, on November 30, 2026, featuring performances of Gingerbread Cookie and Hatchal. https://en.irna.ir/photo/86337303/ 📲…",
    "source": "IRNA English (Telegram)",
    "official": "Iran (state agency IRNA)",
@@ -425,22 +795,10 @@
    "date": "2026-12-01T07:46:42.000Z"
   },
   {
-   "headline": "Israeli settlers set fire to church in Palestinian Christian village",
-   "source": "Al-Monitor",
-   "link": "https://www.al-monitor.com/originals/2026/12/israeli-settlers-set-fire-church-palestinian-christian-village",
-   "date": "2026-12-01T07:46:28.000Z"
-  },
-  {
-   "headline": "IRGC Navy says two tankers hit naval mines off the coast of Oman's Musandam",
-   "source": "Middle East Eye",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-navy-says-two-tankers-hit-naval-mines-coast-omans-musandam",
-   "date": "2026-12-01T07:36:07.000Z"
-  },
-  {
-   "headline": "Israel's Eisenkot speaks to Trump as Netanyahu plans last stand",
-   "source": "Al-Monitor",
-   "link": "https://www.al-monitor.com/originals/2026/12/israels-eisenkot-speaks-trump-netanyahu-plans-last-stand",
-   "date": "2026-12-01T07:30:29.000Z"
+   "headline": "Israel election: Eisenkot says close to forming government to oust Netanyahu",
+   "source": "France 24 Middle East",
+   "link": "https://www.france24.com/en/middle-east/20261201-israel-election-eisenkot-moves-closer-to-forming-government-to-oust-pm-netanyahu",
+   "date": "2026-12-01T07:09:17.000Z"
   },
   {
    "headline": "Controversial revelations from a former Manoto member about the network’s inner workings and its ties to Reza Pahlavi! ▪️Reza Pahlavi: The gateway to Iran’s descent into hellish destruction! 🔹 Behind the scenes, personnel at Persian-language networks harbor no belief in Reza…",
@@ -464,29 +822,11 @@
    "date": "2026-12-01T07:00:41.000Z"
   },
   {
-   "headline": "Trump holds first official phone call with Israel's Eisenkot",
-   "source": "Middle East Eye",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-holds-first-official-phone-call-israels-eisenkot",
-   "date": "2026-12-01T06:54:57.000Z"
-  },
-  {
    "headline": "🔊 Scott Bessent’s posture represents shameful chapter in US’ political morality: Iran 📌 Tehran, IRNA – Foreign Ministry spokesperson, Esmaeil Baqaei, says that the US Secretary of the Treasury Scott Bessent’s posture represents a shameful chapter in American political…",
    "source": "IRNA English (Telegram)",
    "official": "Iran (state agency IRNA)",
    "link": "https://t.me/Irna_en/42806",
    "date": "2026-12-01T06:47:33.000Z"
-  },
-  {
-   "headline": "Israel's Eisenkot speaks with Trump as coalition talks gain steam",
-   "source": "Al-Monitor",
-   "link": "https://www.al-monitor.com/originals/2026/12/israels-eisenkot-speaks-trump-coalition-talks-gain-steam",
-   "date": "2026-12-01T06:46:37.000Z"
-  },
-  {
-   "headline": "An Iran-US deal is still possible",
-   "source": "Al Jazeera",
-   "link": "https://www.aljazeera.com/opinions/2026/12/1/an-iran-us-deal-is-still-possible?traffic_source=rss",
-   "date": "2026-12-01T06:44:31.000Z"
   },
   {
    "headline": "The academic reports for the 1405 national entrance exam have been released 🔹The academic reports for all applicants who took the 1405 national entrance exam and selected their fields of study have been published on the website of the Iranian Academic Centers Evaluation…",
@@ -508,24 +848,6 @@
    "official": "Iran (IRGC-affiliated Tasnim)",
    "link": "https://t.me/Tasnimnews_en/50612",
    "date": "2026-12-01T06:33:47.000Z"
-  },
-  {
-   "headline": "Cosmetics a luxury for Palestinians in Gaza as shortages bite",
-   "source": "Al Jazeera",
-   "link": "https://www.aljazeera.com/news/2026/12/1/cosmetics-a-luxury-for-palestinians-in-gaza-as-shortages-bite?traffic_source=rss",
-   "date": "2026-12-01T06:30:53.000Z"
-  },
-  {
-   "headline": "Israel's Netanyahu calls for rally as unity talks break down",
-   "source": "Al-Monitor",
-   "link": "https://www.al-monitor.com/originals/2026/12/israels-netanyahu-calls-rally-unity-talks-break-down",
-   "date": "2026-12-01T06:30:45.000Z"
-  },
-  {
-   "headline": "Opinion: 'Vietnam, South Africa, Palestine: What does it take to defeat colonialism?'",
-   "source": "Middle East Eye",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/opinion-vietnam-south-africa-palestine-what-does-it-take-defeat",
-   "date": "2026-12-01T06:28:39.000Z"
   },
   {
    "headline": "IDF: Overnight (Tuesday), IDF soldiers were dispatched to the areas of Taybeh and Aboud following reports and footage of graffiti and attempted arson at churches and a vehicle. The soldiers conducted searches in the area for suspects, who fled before their arrival. The Israel…",
@@ -554,12 +876,6 @@
    "official": "Iran (state agency IRNA)",
    "link": "https://t.me/Irna_en/42794",
    "date": "2026-12-01T06:16:29.000Z"
-  },
-  {
-   "headline": "Iran's Baqaei slams US Treasury Secretary’s sanctions campaign as 'shameful'",
-   "source": "Middle East Eye",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/irans-baqaei-slams-us-treasury-secretarys-sanctions-campaign-shameful",
-   "date": "2026-12-01T06:15:04.000Z"
   },
   {
    "headline": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
@@ -610,12 +926,6 @@
    "date": "2026-12-01T05:55:01.000Z"
   },
   {
-   "headline": "Watch: Iran security chief warns of ‘greatest economic crisis of century’ if US resumes strikes",
-   "source": "Middle East Eye",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-security-chief-warns-greatest-economic-crisis-century-if-us-resumes",
-   "date": "2026-12-01T05:44:39.000Z"
-  },
-  {
    "headline": "*🇵🇸وزارة الصحة الفلسطينية _غزة🇵🇸* *🚨 تذكير : تغطية المؤتمر الصحفي الهام لوزارة الصحة حول تداعيات توقف امدادات الوقود المخصص للمستشفيات* 📍 المكان: مجمع الشفاء الطبي 🕙 الزمان: اليوم الثلاثاء الموافق 1/12/2026 الساعة 10:00 صباحاً. *وزارة الصحة* *01 ديسمبر 2026*",
    "source": "Gaza Ministry of Health (Telegram)",
    "official": "Gaza (Ministry of Health)",
@@ -635,12 +945,6 @@
    "official": "Israel (IDF)",
    "link": "https://t.me/idfofficial/19552",
    "date": "2026-12-01T05:31:31.000Z"
-  },
-  {
-   "headline": "US envoy Kushner calls on Hamas to disarm",
-   "source": "Middle East Eye",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/us-envoy-kushner-calls-hamas-disarm",
-   "date": "2026-12-01T05:26:44.000Z"
   },
   {
    "headline": "🎙 Araghchi lauds Tehran-Baghdad historic, brotherly relations 📌 Tehran, IRNA – Foreign Minister Abbas Araghchi, emphasizing that neighboring countries are a priority for the Islamic Republic, has described the historical and fraternal relations between Iran and Iraq as a…",
@@ -664,47 +968,11 @@
    "date": "2026-12-01T04:55:59.000Z"
   },
   {
-   "headline": "Watch: Iran calls seized Starlink equipment ‘lawful spoils’",
-   "source": "Middle East Eye",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/watch-iran-calls-seized-starlink-equipment-lawful-spoils",
-   "date": "2026-12-01T04:55:06.000Z"
-  },
-  {
-   "headline": "Former Syrian general arrested for ties to 2013 chemical attack",
-   "source": "Al Jazeera",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-reported-bassam-al-hassan-arrested-lebanon?traffic_source=rss",
-   "date": "2026-12-01T04:51:49.000Z"
-  },
-  {
-   "headline": "European coalition to fund treatment of injured Gaza children",
-   "source": "Al-Monitor",
-   "link": "https://www.al-monitor.com/originals/2026/11/european-coalition-fund-treatment-injured-gaza-children",
-   "date": "2026-12-01T04:46:29.000Z"
-  },
-  {
    "headline": "🎥 Former South China Morning Post editor: Don’t believe U.S. claims; from the Strait of Hormuz to data centers, no place is safe! @TasnimNews",
    "source": "Tasnim English (Telegram)",
    "official": "Iran (IRGC-affiliated Tasnim)",
    "link": "https://t.me/Tasnimnews_en/50597",
    "date": "2026-12-01T04:44:00.000Z"
-  },
-  {
-   "headline": "Gaza parents take desperate steps to save diabetic children",
-   "source": "Middle East Eye",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/gaza-parents-take-desperate-steps-save-diabetic-children",
-   "date": "2026-12-01T04:35:32.000Z"
-  },
-  {
-   "headline": "Saudi-led coalition says it intercepted Houthi missiles, drones",
-   "source": "Middle East Eye",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-houthi-missiles-drones",
-   "date": "2026-12-01T03:48:01.000Z"
-  },
-  {
-   "headline": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
-   "source": "Al Jazeera",
-   "link": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss",
-   "date": "2026-12-01T03:47:08.000Z"
   },
   {
    "headline": "Baqaei: Scott Benson alone is enough to mark a shameful chapter in American history 🔸 In response to statements by U.S. officials regarding the effects of their economic sanctions against Iran and their pride in committing economic terrorism against Iranians, a spokesperson…",
@@ -728,29 +996,11 @@
    "date": "2026-12-01T02:56:27.000Z"
   },
   {
-   "headline": "Watch: Israel moves to execute first Palestinian prisoner since passing of capital punishment bill",
-   "source": "Middle East Eye",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/watch-israel-moves-execute-first-palestinian-prisoner-passing-capital",
-   "date": "2026-12-01T02:19:50.000Z"
-  },
-  {
    "headline": "🎥 Iraqi Prime Minister sharply rebukes KDP leader Barzani: “Your people are suffering in the cold, while you’re smuggling oil and I’m sending oil to you from Basra.” @TasnimNews",
    "source": "Tasnim English (Telegram)",
    "official": "Iran (IRGC-affiliated Tasnim)",
    "link": "https://t.me/Tasnimnews_en/50588",
    "date": "2026-12-01T01:38:43.000Z"
-  },
-  {
-   "headline": "Nusseibeh gains ground but UN chief race remains deadlocked",
-   "source": "Al-Monitor",
-   "link": "https://www.al-monitor.com/originals/2026/11/nusseibeh-gains-ground-un-chief-race-remains-deadlocked",
-   "date": "2026-11-30T23:46:29.000Z"
-  },
-  {
-   "headline": "Iran prepared to ‘break US blockade’, says top security official",
-   "source": "Middle East Eye",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-prepared-break-us-blockade-says-top-security-official",
-   "date": "2026-11-30T23:44:50.000Z"
   },
   {
    "headline": "Three aggressor drones destroyed in Sanaa’s sky 🔹 A military source told Saba News Agency: Three drones belonging to the Saudi-led coalition were identified and shot down before they could achieve their objectives of attacking civilians in Sanaa, Yemen’s capital. @TasnimNews",
@@ -767,29 +1017,11 @@
    "date": "2026-11-30T23:18:20.000Z"
   },
   {
-   "headline": "Lana Nusseibeh advances in bid to lead UN, with UK and France dropping opposition",
-   "source": "Middle East Eye",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/lana-nusseibeh-advances-bid-lead-un-uk-and-france-dropping-opposition",
-   "date": "2026-11-30T23:18:12.000Z"
-  },
-  {
-   "headline": "UK commits new support for Palestinian refugees as winter floods hit Gaza",
-   "source": "Middle East Eye",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/uk-commits-new-support-palestinian-refugees-winter-floods-hit-gaza",
-   "date": "2026-11-30T23:14:27.000Z"
-  },
-  {
    "headline": "Saudi warplanes strike north of Yemen’s capital 🔹 Saba News Agency, based in Sanaa, reported that in their latest action, Saudi warplanes targeted a poultry farm in the Bani Al-Harith area, located north of Yemen’s capital. @TasnimNews",
    "source": "Tasnim English (Telegram)",
    "official": "Iran (IRGC-affiliated Tasnim)",
    "link": "https://t.me/Tasnimnews_en/50581",
    "date": "2026-11-30T23:05:10.000Z"
-  },
-  {
-   "headline": "Bessent says Iran’s Bank Sepah has collapsed in the UK",
-   "source": "Middle East Eye",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/us-treasury-secretary-says-irans-bank-sepah-has-collapsed-uk",
-   "date": "2026-11-30T22:40:28.000Z"
   },
   {
    "headline": "Eizenkot and Bennett meet to discuss forming a coalition government 🔹 Al Jazeera, citing Israel’s Channel 12: Eizenkot and Bennett are currently meeting to reach an agreement on forming a coalition government. @TasnimNews",
@@ -804,12 +1036,6 @@
    "official": "Iran (IRGC-affiliated Tasnim)",
    "link": "https://t.me/Tasnimnews_en/50577",
    "date": "2026-11-30T22:00:11.000Z"
-  },
-  {
-   "headline": "Syrian Kurdish leader Kobane: 'Kurds were not asked to fight Hezbollah'",
-   "source": "Al-Monitor",
-   "link": "https://www.al-monitor.com/originals/2026/11/syrian-kurdish-leader-kobane-kurds-were-not-asked-fight-hezbollah",
-   "date": "2026-11-30T21:58:08.000Z"
   },
   {
    "headline": "What we know: Spanish journalist assaulted by Israeli settler in the West Bank",
@@ -836,12 +1062,6 @@
    "official": "Iran (IRGC-affiliated Tasnim)",
    "link": "https://t.me/Tasnimnews_en/50573",
    "date": "2026-11-30T20:54:12.000Z"
-  },
-  {
-   "headline": "Board of Peace briefs Trump as Israel yields on international troops in Gaza",
-   "source": "Al-Monitor",
-   "link": "https://www.al-monitor.com/originals/2026/11/board-peace-briefs-trump-israel-yields-international-troops-gaza",
-   "date": "2026-11-30T20:03:42.000Z"
   },
   {
    "headline": "تمكنت قواتنا المسلحة بفضل الله من استهداف محطة الغاز في خميس مشيط وكانت الإصابة دقيقة ومباشرة وتسببت بنشوب حرائق كبيرة. هذا الاستهداف يأتي في إطار الرد على العدوان السعودي الغاشم الذي يستهدف محطات الغاز والأعيان المدنية في بلدنا العزيز. http://t.me/army21ye",
@@ -1044,202 +1264,6 @@
    "date": "2026-11-30T11:35:30.000Z"
   },
   {
-   "headline": "*🇵🇸وزارة الصحة الفلسطينية _غزة🇵🇸* *🚨 دعوة عاجلة لتغطية مؤتمر صحفي هام* في ظل التطورات الخطيرة التي تهدد استمرار تقديم الخدمات الصحية في قطاع غزة، جراء أزمة الوقود وتداعياتها الكارثية على المستشفيات والمراكز الصحية وسيارات الإسعاف، تدعو وزارة الصحة وسائل الإعلام والصحفيين…",
-   "source": "Gaza Ministry of Health (Telegram)",
-   "official": "Gaza (Ministry of Health)",
-   "link": "https://t.me/MOHMediaGaza/7773",
-   "date": "2026-11-30T11:33:04.000Z"
-  },
-  {
-   "headline": "🎥 Clips from Iran’s grand martyrdom exercise in Qom @TasnimNews",
-   "source": "Tasnim English (Telegram)",
-   "official": "Iran (IRGC-affiliated Tasnim)",
-   "link": "https://t.me/Tasnimnews_en/50473",
-   "date": "2026-11-30T11:25:20.000Z"
-  },
-  {
-   "headline": "Activists and influential figures within the Resistance Front must actively work to attack the cognitive, intellectual, and cultural weaknesses of the enemy. 🔹 Supreme Leader: Therefore, activists, influential figures, and dedicated fighters of Iran and the vast Resistance…",
-   "source": "Tasnim English (Telegram)",
-   "official": "Iran (IRGC-affiliated Tasnim)",
-   "link": "https://t.me/Tasnimnews_en/50465",
-   "date": "2026-11-30T11:16:15.000Z"
-  },
-  {
-   "headline": "Today, girls, women, and people from all walks of life are the focal points of Iran’s elevation in the civilizational, cognitive, spiritual, cultural, propaganda, and media warfare against the oppressors and devils of the world. 🔹 Supreme Leader of the Revolution: Today,…",
-   "source": "Tasnim English (Telegram)",
-   "official": "Iran (IRGC-affiliated Tasnim)",
-   "link": "https://t.me/Tasnimnews_en/50464",
-   "date": "2026-11-30T11:15:52.000Z"
-  },
-  {
-   "headline": "A historical turning point emerged in the all-round role played by Iranian women in the Sacred Defense 🔹 Supreme Leader: The dear Iranian women have not only stood firm against the enemy’s machinations, but have also exemplified the ideal image of a Muslim Iranian woman to…",
-   "source": "Tasnim English (Telegram)",
-   "official": "Iran (IRGC-affiliated Tasnim)",
-   "link": "https://t.me/Tasnimnews_en/50462",
-   "date": "2026-11-30T11:14:56.000Z"
-  },
-  {
-   "headline": "The attention and dedication of women and girls in our country to the Fatimic path play a unique role in building a bright future for Iran. 🔹 Supreme Leader of the Revolution: A developed and ever-stronger Iran, capable of scaling the heights of a new Islamic-Iranian…",
-   "source": "Tasnim English (Telegram)",
-   "official": "Iran (IRGC-affiliated Tasnim)",
-   "link": "https://t.me/Tasnimnews_en/50461",
-   "date": "2026-11-30T11:14:25.000Z"
-  },
-  {
-   "headline": "Grand participation of people in Qom’s “Janfeda” drill 🔹 The “Janfeda” drill is currently underway in Qom with enthusiastic participation from various segments of society, showcasing the unity, solidarity, and readiness of the people to defend Islamic Iran. @TasnimNews",
-   "source": "Tasnim English (Telegram)",
-   "official": "Iran (IRGC-affiliated Tasnim)",
-   "link": "https://t.me/Tasnimnews_en/50456",
-   "date": "2026-11-30T11:00:23.000Z"
-  },
-  {
-   "headline": "Maritime incident off the coast of Oman 🔹 The UK Maritime Trade Operations (UKMTO) reported that a tanker was hit on its starboard side by an unidentified projectile 13 nautical miles northeast of Muscat, Oman, while transiting the Strait of Hormuz. @TasnimNews",
-   "source": "Tasnim English (Telegram)",
-   "official": "Iran (IRGC-affiliated Tasnim)",
-   "link": "https://t.me/Tasnimnews_en/50455",
-   "date": "2026-11-30T10:55:24.000Z"
-  },
-  {
-   "headline": "Saudi Arabia conducts extensive airstrikes on Yemen’s Saada province 🔹 Yemeni media reported today that Saudi warplanes carried out extensive airstrikes on Saada province in northern Yemen in recent hours. @TasnimNews",
-   "source": "Tasnim English (Telegram)",
-   "official": "Iran (IRGC-affiliated Tasnim)",
-   "link": "https://t.me/Tasnimnews_en/50444",
-   "date": "2026-11-30T10:50:21.000Z"
-  },
-  {
-   "headline": "Newborns at the Qom Martyrs’ Parade 🔹Young mothers came to the grand Qom Martyrs’ Parade with their infants and toddlers in strollers decorated with revolutionary slogans, to express their families’ support for Iran and its Leader. @TasnimNews",
-   "source": "Tasnim English (Telegram)",
-   "official": "Iran (IRGC-affiliated Tasnim)",
-   "link": "https://t.me/Tasnimnews_en/50443",
-   "date": "2026-11-30T10:49:53.000Z"
-  },
-  {
-   "headline": "Private banks are closed in Tehran on Wednesday. 🔹Association of Private Banks: To ensure electronic banking operations and facilitate communication between customers in various cities across the country, only support staff necessary to meet the needs of customers at Tehran…",
-   "source": "Tasnim English (Telegram)",
-   "official": "Iran (IRGC-affiliated Tasnim)",
-   "link": "https://t.me/Tasnimnews_en/50442",
-   "date": "2026-11-30T10:41:50.000Z"
-  },
-  {
-   "headline": "Pakistan’s Prime Minister Shehbaz Sharif heads to Russia 🔹Pakistan’s Prime Minister Shehbaz Sharif will make a three-day official visit to Russia starting on November 30, his first such visit. Following that, he will travel to Tehran on December 3-4 to attend the 18th…",
-   "source": "Tasnim English (Telegram)",
-   "official": "Iran (IRGC-affiliated Tasnim)",
-   "link": "https://t.me/Tasnimnews_en/50439",
-   "date": "2026-11-30T10:28:39.000Z"
-  },
-  {
-   "headline": "MFA ISRAEL: Today, November 30, Israel commemorates the expulsion of some 850,000 Jews from Arab countries and Iran. For centuries, Jews lived in exile in these countries, preserving their identity, traditions, and connection to their indigenous homeland, the Land of Israel.…",
-   "source": "State of Israel / PMO (Telegram)",
-   "official": "Israel (government)",
-   "link": "https://t.me/StateofIsraelOfficial/6390",
-   "date": "2026-11-30T10:26:56.000Z"
-  },
-  {
-   "headline": "MFA ISRAEL: On November 27, Israel targeted two undercover Hamas operatives posing as MSF aid workers, Ahmed Abu Hasira and Moaz Yousef Alitsbach, while also ensuring the medical facility itself remained unharmed. Aid workers are meant to protect innocent life. Instead, Abu…",
-   "source": "State of Israel / PMO (Telegram)",
-   "official": "Israel (government)",
-   "link": "https://t.me/StateofIsraelOfficial/6389",
-   "date": "2026-11-30T10:25:10.000Z"
-  },
-  {
-   "headline": "*🇵🇸Palestinian Ministry of Health – Gaza🇵🇸* *Press Release* *🚨Serious warning: The suspension of fuel supplies to health institutions in Gaza threatens the suspension of medical services and threatens the lives of thousands of patients* The World Health Organization and…",
-   "source": "Gaza Ministry of Health (Telegram)",
-   "official": "Gaza (Ministry of Health)",
-   "link": "https://t.me/MOHMediaGaza/7771",
-   "date": "2026-11-30T10:07:56.000Z"
-  },
-  {
-   "headline": "*🇵🇸وزارة الصحة الفلسطينية – غزة🇵🇸* *بيان صحفي* *🚨تحذير خطير: وقف إمدادات الوقود للمؤسسات الصحية في غزة ينذر بتوقف الخدمات الطبية وتهديد حياة آلاف المرضى* أبلغتنا منظمة الصحة العالمية و منظمة الاتوشا بأنه سيتم وقف تزويد المستشفيات ومراكز الرعاية الأولية وسيارات الإسعاف في…",
-   "source": "Gaza Ministry of Health (Telegram)",
-   "official": "Gaza (Ministry of Health)",
-   "link": "https://t.me/MOHMediaGaza/7769",
-   "date": "2026-11-30T10:05:17.000Z"
-  },
-  {
-   "headline": "📡 Iran’s security chief warns of ‘greatest economic crisis of the century’ if US resumes war 📌 Tehran, IRNA — Secretary of the Supreme National Security Council (SNSC) Major General Mohsen Rezaei has issued yet another blunt warning to the United States, pledging that Iran…",
-   "source": "IRNA English (Telegram)",
-   "official": "Iran (state agency IRNA)",
-   "link": "https://t.me/Irna_en/42769",
-   "date": "2026-11-30T09:56:20.000Z"
-  },
-  {
-   "headline": "⚡️ Iran’s progress depends on women’s equal opportunities: VP 📌 Tehran, IRNA – Vice President for Women and Family Affairs, Zahra Behrouz-Azar, says Iran’s progress depends on women’s effective participation and equal opportunities, describing Women’s Day as an occasion to…",
-   "source": "IRNA English (Telegram)",
-   "official": "Iran (state agency IRNA)",
-   "link": "https://t.me/Irna_en/42768",
-   "date": "2026-11-30T09:01:15.000Z"
-  },
-  {
-   "headline": "⚡️ Kuwait drone attack ‘a false-flag operation’ directed against Iran: Baqaei 📌 Tehran, IRNA – Foreign Ministry spokesperson Esmaeil Baqaei has strongly rejected Iran’s alleged involvement in a drone attack in Kuwait last week, describing the incident as a “false-flag…",
-   "source": "IRNA English (Telegram)",
-   "official": "Iran (state agency IRNA)",
-   "link": "https://t.me/Irna_en/42767",
-   "date": "2026-11-30T08:51:15.000Z"
-  },
-  {
-   "headline": "President Pezeshkian hails Iran's Taekwondo Team for their standout showing at Kazakhstan Grand Prix The achievement showcases the younger generation's talent, determination, and hard work, proving their ability to earn major honors through self-belief and persistence. 📲…",
-   "source": "IRNA English (Telegram)",
-   "official": "Iran (state agency IRNA)",
-   "link": "https://t.me/Irna_en/42766",
-   "date": "2026-11-30T08:15:39.000Z"
-  },
-  {
-   "headline": "Secretary of Iran’s Supreme National Security Council Mohsen Rezaei: “The heart of the US economy is now right under our feet.” 📲 @Irna_en",
-   "source": "IRNA English (Telegram)",
-   "official": "Iran (state agency IRNA)",
-   "link": "https://t.me/Irna_en/42764",
-   "date": "2026-11-30T08:14:52.000Z"
-  },
-  {
-   "headline": "At a glance: Int’l Children and Youth Theatre Festival in Hamedan On the opening day of the 31st International Theatre Festival for Children and Youth in the western Iranian city of Hamedan on November 29, 2026, the staging of plays attracted large audiences.…",
-   "source": "IRNA English (Telegram)",
-   "official": "Iran (state agency IRNA)",
-   "link": "https://t.me/Irna_en/42754",
-   "date": "2026-11-30T07:37:32.000Z"
-  },
-  {
-   "headline": "MFA ISRAEL: More than 70 Liberian health workers took part in a hands-on newborn resuscitation training at John F. Kennedy Medical Center in Monrovia, led by Israeli volunteer doctors from Neonatologists for Africa (NFA). Over three days, participants practiced lifesaving…",
-   "source": "State of Israel / PMO (Telegram)",
-   "official": "Israel (government)",
-   "link": "https://t.me/StateofIsraelOfficial/6387",
-   "date": "2026-11-30T06:52:21.000Z"
-  },
-  {
-   "headline": "🎙 Iranian team wins four medals at World Pankration Championships in Baku 📌 Tehran, IRNA — Iran claimed two silver and two bronze medals at the 2026 Pankration World Championships in Baku, Azerbaijan, finishing the competition with four podium places. The Iranian team…",
-   "source": "IRNA English (Telegram)",
-   "official": "Iran (state agency IRNA)",
-   "link": "https://t.me/Irna_en/42752",
-   "date": "2026-11-30T06:46:00.000Z"
-  },
-  {
-   "headline": "📡 Iranian athlete grabs second gold at World Mas-Wrestling Championships 📌 Tehran, IRNA — Reza Gheytasi has secured the gold medal in the heavyweight category at the eighth World Mas-Wrestling Championships, overcoming two Russian rivals in the semifinal and final bouts. At…",
-   "source": "IRNA English (Telegram)",
-   "official": "Iran (state agency IRNA)",
-   "link": "https://t.me/Irna_en/42751",
-   "date": "2026-11-30T06:41:59.000Z"
-  },
-  {
-   "headline": "IDF: 16 weapons and a MAG machine gun: IDF soldiers thwart a weapons smuggling near the Dead Sea Last week, security forces identified a weapons smuggling attempt in the Dead Sea area, using a balloon to smuggle weapons from the western border into Israeli territory.…",
-   "source": "IDF (Telegram)",
-   "official": "Israel (IDF)",
-   "link": "https://t.me/idfofficial/19547",
-   "date": "2026-11-30T06:35:46.000Z"
-  },
-  {
-   "headline": "MFA ISRAEL: We strongly condemn today's attack on two German journalists near Jericho. Such violence is unacceptable and will not be tolerated. The police have opened an investigation, and Israeli authorities will continue working to bring those responsible to justice.",
-   "source": "State of Israel / PMO (Telegram)",
-   "official": "Israel (government)",
-   "link": "https://t.me/StateofIsraelOfficial/6386",
-   "date": "2026-11-30T06:27:22.000Z"
-  },
-  {
-   "headline": "MFA ISRAEL: The cabinet decided this evening to allow an initial pilot of the International Stabilization Force (ISF) to enter Gaza with one defined mission: disarming Hamas. Israel's goal is clear and has not changed: the disarmament of Hamas. Israel thanks President Trump…",
-   "source": "State of Israel / PMO (Telegram)",
-   "official": "Israel (government)",
-   "link": "https://t.me/StateofIsraelOfficial/6385",
-   "date": "2026-11-30T06:27:08.000Z"
-  },
-  {
    "headline": "U.S. Forces Destroy IRGC Sea Drone to Disrupt Mine-Laying Attempt in Strait of Hormuz",
    "source": "US CENTCOM press releases",
    "link": "https://www.dvidshub.net/news/580363/us-forces-destroy-irgc-sea-drone-disrupt-mine-laying-attempt-strait-hormuz",
@@ -1262,12 +1286,6 @@
    "source": "France 24 Middle East",
    "link": "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians",
    "date": "2026-11-29T21:15:54.000Z"
-  },
-  {
-   "headline": "SpaceX rejects report Starlink was used by Iran against US forces",
-   "source": "Sky News World",
-   "link": "https://news.sky.com/story/spacex-rejects-report-starlink-was-used-by-iran-against-us-forces-13618113",
-   "date": "2026-11-29T18:09:00.000Z"
   },
   {
    "headline": "Israel's Eisenkot plays down unity government option after meeting Netanyahu",
@@ -1336,12 +1354,6 @@
    "date": "2026-11-29T07:41:15.000Z"
   },
   {
-   "headline": "Netanyahu holds talks with rival after offer to alternate as Israel's PM",
-   "source": "Sky News World",
-   "link": "https://news.sky.com/story/netanyahu-offers-to-step-down-and-let-eisenkot-rule-first-13617758",
-   "date": "2026-11-28T18:11:00.000Z"
-  },
-  {
    "headline": "Israel's Netanyahu proposes rival Eisenkot serve as first PM in rotating premiership",
    "source": "France 24 Middle East",
    "link": "https://www.france24.com/en/middle-east/20261128-netanyahu-says-he-is-willing-to-let-eisenkot-be-israel-s-first-pm-under-rotation-proposal",
@@ -1378,28 +1390,10 @@
    "date": "2026-11-28T10:45:18.000Z"
   },
   {
-   "headline": "'From bad to catastrophic: Iran's justice system was already unfair for many decades'",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/from-bad-to-catastrophic-iran-s-justice-system-was-already-unfair-for-many-decades",
-   "date": "2026-11-27T18:18:46.000Z"
-  },
-  {
    "headline": "U.S. Forces Disable Commercial Vessel During Blockade Enforcement Against Iran",
    "source": "US CENTCOM press releases",
    "link": "https://www.dvidshub.net/news/580348/us-forces-disable-commercial-vessel-during-blockade-enforcement-against-iran",
    "date": "2026-11-27T16:14:21.000Z"
-  },
-  {
-   "headline": "With new law, Iraq sees rise in child marriage, custody battles",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/tv-shows/focus/20261127-with-new-law-iraq-sees-rise-in-child-marriage-custody-battles",
-   "date": "2026-11-27T14:48:28.000Z"
-  },
-  {
-   "headline": "Israel's Eisenkot agrees to coalition deal with left-wing Democrats",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/middle-east/20261127-israel-s-eisenkot-agrees-to-coalition-deal-with-left-wing-democrats",
-   "date": "2026-11-27T06:46:42.000Z"
   },
   {
    "headline": "Inside Saudi Arabia, Houthi attacks test kingdom's image of security",
@@ -1412,12 +1406,6 @@
    "source": "BBC News Middle East",
    "link": "https://www.bbc.co.uk/news/articles/c39w9y5dx4k5o?at_medium=RSS&at_campaign=rss",
    "date": "2026-11-26T21:17:53.000Z"
-  },
-  {
-   "headline": "Hamas weighs response after Israel kills 10 people in Gaza",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/hamas-weighs-response-after-israel-kills-10-people-in-gaza",
-   "date": "2026-11-26T20:35:23.000Z"
   },
   {
    "headline": "Egyptian authorities arrest motorist over tanker crash that killed 31",
@@ -1444,10 +1432,10 @@
    "date": "2026-11-25T22:18:06.000Z"
   },
   {
-   "headline": "Israeli judges recommend dropping most serious charges against Netanyahu",
-   "source": "BBC News Middle East",
-   "link": "https://www.bbc.co.uk/news/articles/cxj05mv723r2o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-25T19:47:39.000Z"
+   "headline": "Israel's Eisenkot reaches coalition deal with centre-right party",
+   "source": "Sky News World",
+   "link": "https://news.sky.com/story/israels-eisenkot-reaches-coalition-deal-with-centre-right-party-13616403",
+   "date": "2026-11-25T15:09:00.000Z"
   },
   {
    "headline": "Türk warns of widening risk of atrocity crimes against Palestinians",
@@ -1478,12 +1466,6 @@
    "source": "UN News Middle East",
    "link": "https://news.un.org/feed/view/en/story/2026/11/1168851",
    "date": "2026-11-21T12:00:00.000Z"
-  },
-  {
-   "headline": "US declassifies more UFO footage filmed in the Middle East",
-   "source": "BBC News Middle East",
-   "link": "https://www.bbc.co.uk/news/videos/cqdr1x8mypnko?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-20T23:15:20.000Z"
   },
   {
    "headline": "Why AI fakes are spreading after Saudi skyscraper attack",
@@ -1618,12 +1600,6 @@
    "date": "2026-10-30T12:00:00.000Z"
   },
   {
-   "headline": "Yemen war makes reaching assistance too dangerous for many",
-   "source": "UN News Middle East",
-   "link": "https://news.un.org/feed/view/en/story/2026/10/1168706",
-   "date": "2026-10-30T12:00:00.000Z"
-  },
-  {
    "headline": "How could Israel break election deadlock? Here are four scenarios",
    "source": "BBC News Middle East",
    "link": "https://www.bbc.co.uk/news/articles/cm62y46d97wwo?at_medium=RSS&at_campaign=rss",
@@ -1634,12 +1610,6 @@
    "source": "BBC News Middle East",
    "link": "https://www.bbc.co.uk/news/articles/cqz0ve94ygpjo?at_medium=RSS&at_campaign=rss",
    "date": "2026-10-28T20:53:02.000Z"
-  },
-  {
-   "headline": "Gaza: Families brace for fourth winter in tents as aid operations remain stymied",
-   "source": "UN News Middle East",
-   "link": "https://news.un.org/feed/view/en/story/2026/10/1168685",
-   "date": "2026-10-27T12:00:00.000Z"
   },
   {
    "headline": "CENTCOM Commander Visits Strait of Hormuz during Milestone Week",
