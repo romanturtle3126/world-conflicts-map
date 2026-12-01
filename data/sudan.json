@@ -2,13 +2,12 @@
  "schemaVersion": 1,
  "map": "sudan",
  "meta": {
-  "lastUpdated": "2026-12-01T00:45:00-05:00",
+  "lastUpdated": "2026-12-01T16:41:03-05:00",
   "coverage": "2026-10-19 to 2026-11-30",
   "notes": [
-   "Seed file for the Sudan map, launched Nov 30, 2026: major reported events from Oct 19 to Nov 30, 2026, researched from Radio Dabanga, Sudan War Monitor and UN News, with IOM and OCHA figures carried by them.",
-   "Not a complete record. Reporting from Sudan is thin and much of it cannot be independently verified; each item's status says how it is sourced, and party claims are labelled as claims.",
-   "The war began on Apr 15, 2023. Events before Oct 2026 are not backfilled; the daily update adds new events from launch onward.",
-   "Dec 1, 2026 (Toronto): added two DISPUTED Nov 30 Blue Nile claim events (SAF claim of about 150 RSF vehicles destroyed alongside the reported retaking of City 11 and Samsur; TASIS claim of Village 10, south of Damazin, and 53 vehicles captured) and a UN Protection Cluster stat (about 47,460 displaced in Blue Nile since early November). All party figures are unverified and shown as claims; markers sit at Damazin at oblast precision because the numbered villages are not in the gazetteer."
+   "Refreshed Dec 1, 2026 (about 7:20 AM Toronto) from The Sudan Times and Save the Children, both read in full; research window Nov 30 00:45 EST to Dec 1 07:20 EST, matching meta.lastUpdated.",
+   "Radio Dabanga's feed failed in the morning pull (ok: false, 'This operation was aborted') and dabangasudan.org was not read directly this run; Dabanga reporting was reached via The Sudan Times. ReliefWeb pages returned 403 to the plain fetcher; the Save the Children original of the Blue Nile release was read instead.",
+   "Considered and not added: the Blue Nile regional government spokesman's Nov 30 accusation that South Sudan and Ethiopia back the RSF (via Radio Tamazuj summaries) - a party-aligned accusation with no new battlefield facts, primary article not read. Burhan's Nov 28 speech falls outside the window."
   ]
  },
  "events": [
@@ -192,34 +191,44 @@
    ]
   },
   {
-   "id": "west-kordofan-drones-1129",
+   "caption": "The Kordofan Observatory reported two drone strikes on Nov 29: eight people killed in a vehicle travelling from Fakouki towards Ghabish, and six, including members of one family, killed when a restaurant at El Khuweirat market (El Idia locality) was hit; others were injured. A similar strike on a vehicle west of El Nahud on Nov 25 also caused civilian casualties. The Observatory accused the army (SAF) of carrying out the strikes; an SAF military source later denied responsibility for the vehicle strike to AFP, and the TASIS-backed Transitional Peace Government demanded an independent international investigation. The victims' identities were not yet fully established.",
+   "claims": [
+    {
+     "says": "The SAF carried out the strikes; civilians must be kept out of military confrontations and the attacks independently investigated.",
+     "source": "dabanga_1129_kordofan",
+     "who": "Kordofan Observatory"
+    },
+    {
+     "says": "Denied responsibility for the Nov 29 vehicle strike near Fakouki.",
+     "source": "sudantimes_1201_kordofan",
+     "who": "SAF military source (to AFP)"
+    }
+   ],
+   "coordPrecision": "oblast",
    "date": "2026-11-29",
-   "region": "kordofan",
-   "oblast": "West Kordofan",
    "front": "Kordofan & Darfur",
-   "type": "drone",
-   "status": "UNVERIFIED",
-   "title": "Drone strikes kill 14 civilians in West Kordofan",
-   "caption": "The Kordofan Observatory reported two drone strikes on Nov 29: eight people killed in a vehicle travelling from Fakouki towards Ghabish, and six, including members of one family, killed when a restaurant at El Khuweirat market (El Idia locality) was hit; others were injured. A similar strike on a vehicle west of El Nahud on Nov 25 also caused civilian casualties. The Observatory accused the army (SAF) of carrying out the strikes; no SAF response was reported, and the victims' identities were not yet fully established.",
+   "id": "west-kordofan-drones-1129",
    "lat": 12.2167,
    "lon": 27.75,
-   "coordPrecision": "oblast",
+   "oblast": "West Kordofan",
    "place": "Ghabish",
+   "read": "full",
+   "region": "kordofan",
    "sources": [
     {
      "id": "dabanga_1129_kordofan",
      "title": "Radio Dabanga, 14 civilians killed in West Kordofan drone strikes, Nov 29",
      "url": "https://www.dabangasudan.org/en/all-news/article/14-sudanese-civilians-killed-in-west-kordofan-drone-strikes"
+    },
+    {
+     "id": "sudantimes_1201_kordofan",
+     "title": "The Sudan Times, SAF accused of killing six children in latest West Kordofan drone strike, Dec 1",
+     "url": "https://thesudantimes.com/sudan/saf-accused-of-killing-six-children-in-latest-west-kordofan-drone-strike/"
     }
    ],
-   "read": "full",
-   "claims": [
-    {
-     "who": "Kordofan Observatory",
-     "says": "The SAF carried out the strikes; civilians must be kept out of military confrontations and the attacks independently investigated.",
-     "source": "dabanga_1129_kordofan"
-    }
-   ]
+   "status": "UNVERIFIED",
+   "title": "Drone strikes kill 14 civilians in West Kordofan",
+   "type": "drone"
   },
   {
    "id": "yasin-clashes-displacement-1129",
@@ -444,6 +453,42 @@
      "source": "sudantimes_1130_village10"
     }
    ]
+  },
+  {
+   "caption": "The Kordofan Observatory said on Nov 30 that a drone strike hit a civilian vehicle at Al-Sudeirat, in the Fuja area of West Kordofan, killing six children, including two brothers. All six were under 18 and came from Hamari Indarab in Al-Lait locality, North Darfur; they were travelling to artisanal gold-mining sites. The Observatory, which said it had verified their identities, attributed the strike to the SAF and warned that three weeks of drone activity have increasingly restricted civilian movement in the state. No SAF response to this incident was reported. The report, carried by Radio Dabanga, follows the Observatory's Nov 29 reports of 14 civilians killed in two strikes in the same state.",
+   "claims": [
+    {
+     "says": "The SAF carried out the strike on the civilian vehicle at Al-Sudeirat; the six child victims' identities were verified.",
+     "source": "sudantimes_1201_kordofan",
+     "who": "Kordofan Observatory"
+    },
+    {
+     "says": "Army drones conducted intensive strikes across El Nahud, El Fula and Ghubaish over more than a week, destroying more than 25 RSF combat vehicles and forcing RSF withdrawals from parts of El Nahud; the account did not address the reported killing of the children.",
+     "source": "sudantimes_1201_kordofan",
+     "who": "SAF military source (to Ultra Sudan)"
+    }
+   ],
+   "coordPrecision": "oblast",
+   "date": "2026-11-30",
+   "dateNote": "Reported Nov 30",
+   "front": "Kordofan & Darfur",
+   "id": "west-kordofan-drones-1130",
+   "lat": 12.2167,
+   "lon": 27.75,
+   "oblast": "West Kordofan",
+   "place": "Ghabish",
+   "read": "full",
+   "region": "kordofan",
+   "sources": [
+    {
+     "id": "sudantimes_1201_kordofan",
+     "title": "The Sudan Times, SAF accused of killing six children in latest West Kordofan drone strike, Dec 1",
+     "url": "https://thesudantimes.com/sudan/saf-accused-of-killing-six-children-in-latest-west-kordofan-drone-strike/"
+    }
+   ],
+   "status": "UNVERIFIED",
+   "title": "Drone strike kills six children in West Kordofan, monitor says",
+   "type": "drone"
   }
  ],
  "lanes": [],
@@ -500,27 +545,33 @@
    ]
   },
   {
-   "label": "Blue Nile: displaced people",
+   "asOf": "2026-12-01",
+   "asOfNote": "Dec 1, 2026",
    "category": "humanitarian",
-   "asOf": "2026-11-29",
-   "asOfNote": "Nov 29, 2026",
-   "status": "CONFIRMED",
+   "label": "Blue Nile: displaced people",
+   "note": "Displacement spread from four localities in October to ten by late November as RSF and SPLM-N forces advanced in Blue Nile. Save the Children highlighted the pace of the crisis on Dec 1, noting 53% of those displaced are now sheltering in Damazin and Roseires localities.",
    "rows": [
     {
-     "who": "IOM Displacement Tracking Matrix",
+     "source": "swm_1129_bluenile",
      "value": "257,020 people displaced across Blue Nile between Jan 11 and Nov 25, 2026",
-     "source": "swm_1129_bluenile"
+     "who": "IOM Displacement Tracking Matrix"
     },
     {
-     "who": "IOM DTM (previous count)",
+     "source": "swm_1129_bluenile",
      "value": "119,782 displaced at Oct 15, 2026 — the total has more than doubled in six weeks",
-     "source": "swm_1129_bluenile"
+     "who": "IOM DTM (previous count)"
+    },
+    {
+     "source": "stc_1201",
+     "value": "137,238 people were displaced between Oct 15 and Nov 25 alone — more than half the year's total in six weeks; only one of seven Save the Children-supported health facilities in Geissan and Baw localities remains operational",
+     "who": "Save the Children (from IOM figures, Dec 1)"
     }
    ],
-   "note": "Displacement spread from four localities in October to ten by late November as RSF and SPLM-N forces advanced in Blue Nile.",
    "sources": [
-    "swm_1129_bluenile"
-   ]
+    "swm_1129_bluenile",
+    "stc_1201"
+   ],
+   "status": "CONFIRMED"
   },
   {
    "label": "Blue Nile: displaced by the November 2026 fighting",
@@ -627,6 +678,16 @@
    "id": "sudantimes_1127_un",
    "title": "The Sudan Times, UN says Blue Nile fighting has displaced over 47,000 this month, Nov 27",
    "url": "https://thesudantimes.com/sudan/un-blue-nile-fighting-displaced-47000/"
+  },
+  {
+   "id": "sudantimes_1201_kordofan",
+   "title": "The Sudan Times, SAF accused of killing six children in latest West Kordofan drone strike, Dec 1",
+   "url": "https://thesudantimes.com/sudan/saf-accused-of-killing-six-children-in-latest-west-kordofan-drone-strike/"
+  },
+  {
+   "id": "stc_1201",
+   "title": "Save the Children, children caught in escalating Blue Nile crisis as 137,000 flee renewed violence, Dec 1",
+   "url": "https://www.savethechildren.net/news/sudan-children-caught-escalating-blue-nile-crisis-137000-flee-renewed-violence"
   }
  ]
 }
