@@ -2,6 +2,17 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-01 06:04 Toronto — Ukraine — OK
+- Added 4 event(s):
+  - `kyiv-1201` 2026-12-01 [CONFIRMED] Rare daytime missile and drone strike on Kyiv: at least four dead, bridges closed
+  - `zaporizhzhia-1201` 2026-12-01 [DISPUTED] Strike on Zaporizhzhia apartment building kills one; Russia claims hit on locomotives
+  - `morozova-1201` 2026-12-01 [ONE_PARTY] Ukraine says it hit the Morozov plant near St Petersburg, which makes Iskander propellant
+  - `khotilovo-1201` 2026-12-01 [ONE_PARTY] Ukraine says it hit Khotilovo airfield in Tver Oblast, destroying a MiG-31
+- Stats: 1 updated, 3 added
+- 10 new source link(s)
+- Totals: 234 events, 77 stats, 408 sources; coverage 2026-10-10 to 2026-12-01
+- warning: source "gs_losses_1201" is not used by any event or stat
+
 ## 2026-11-30 06:42 Toronto — Middle East — OK
 - Added 10 event(s):
   - `khasab-1129-2` 2026-11-29 [ONE_PARTY] CENTCOM says US aircraft destroyed an IRGC sea drone attempting to lay mines in Hormuz
