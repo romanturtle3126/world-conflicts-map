@@ -2,11 +2,11 @@
  "schemaVersion": 1,
  "map": "ukraine",
  "meta": {
-  "lastUpdated": "2026-11-30T06:04:58-05:00",
-  "coverage": "2026-10-10 to 2026-11-30",
+  "lastUpdated": "2026-12-01T06:04:46-05:00",
+  "coverage": "2026-10-10 to 2026-12-01",
   "notes": [
-   "Refreshed Nov 30, 2026 (UTC, ~11:30) from Telegram channels kpszsu, GeneralStaffZSU and mod_russia, Kyiv Independent and Ukrinform articles, ISW/Critical Threats assessment for Nov 29 (partly read), and the headline leads file (pulled Nov 29 ~22:50 UTC).",
-   "Not read this run: X posts (web search returned no x.com results), Reuters/AP directly, Ukrainska Pravda (blocked by Cloudflare), the General Staff's cumulative loss figures for Nov 30 (image post).",
+   "Refreshed Dec 1, 2026 (UTC, ~11:30) from Telegram channels kpszsu (live alert posts only), GeneralStaffZSU and mod_russia, Kyiv Independent and Ukrinform articles, and the headline leads file (pulled Dec 1 ~07:10 UTC).",
+   "Not read this run: X posts (no direct X access attempted beyond Telegram), ISW/Critical Threats assessment (understandingwar.org returned 403), Reuters/AP, Ukrainska Pravda. The Kyiv attack of Dec 1 was still developing; casualty figures may rise.",
    "Coordinates are city-level or approximate (see coordPrecision); markers flagged 'oblast' are not geolocated.",
    "Casualty figures are as reported by the cited outlet at time of writing and may have been revised."
   ]
@@ -6690,17 +6690,152 @@
     }
    ],
    "read": "full"
+  },
+  {
+   "id": "kyiv-1201",
+   "date": "2026-12-01",
+   "region": "rear",
+   "oblast": "Kyiv",
+   "front": "Rear (Kyiv)",
+   "type": "missile",
+   "status": "CONFIRMED",
+   "title": "Rare daytime missile and drone strike on Kyiv: at least four dead, bridges closed",
+   "caption": "The Kyiv Independent reports that after an overnight drone attack with fires at a warehouse in Sviatoshynskyi district, Russia launched a rare daytime missile and drone strike on Kyiv on Dec 1; three large explosions were heard around 11:20 and all city bridges were closed during the red alert. Mayor Vitali Klitschko says a residential building and a hospital in Obolonskyi district were damaged; the paper reports at least four dead (city authorities: two in that building, two others) and 22 injured, with the all-clear at 12:14. The toll was still being updated. No Russian statement on the Kyiv strike was read.",
+   "lat": 50.4547,
+   "lon": 30.5238,
+   "coordPrecision": "city",
+   "place": "Kyiv",
+   "sources": [
+    {
+     "id": "ki_kyiv_1201",
+     "title": "Kyiv Independent: Kyiv's bridges closed amid rare daytime mass Russian missile, drone strike on Ukraine, at least 4 dead (Dec 1)",
+     "url": "https://kyivindependent.com/fires-reported-at-warehouse-near-critical-infrastructure-in-kyiv-amid-russian-drone-attack/"
+    },
+    {
+     "id": "uinf_kyiv_1201",
+     "title": "Ukrinform: Drone attack sparks fire at warehouse in Kyiv (Dec 1)",
+     "url": "https://www.ukrinform.net/rubric-ato/4190261-drone-attack-sparks-fire-at-warehouse-in-kyiv.html"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Kyiv city authorities (Mayor Klitschko)",
+     "says": "A residential building and a hospital in Obolonskyi district were damaged; at least four people killed and 22 injured.",
+     "source": "ki_kyiv_1201"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "zaporizhzhia-1201",
+   "date": "2026-12-01",
+   "region": "south",
+   "oblast": "Zaporizhzhia",
+   "front": "Zaporizhzhia",
+   "type": "missile",
+   "status": "DISPUTED",
+   "title": "Strike on Zaporizhzhia apartment building kills one; Russia claims hit on locomotives",
+   "caption": "Acting regional head Mykhailo Semikin says Russia struck a three-storey residential building in Voznesenivskyi district around 05:00 on Dec 1, killing a man and injuring two women, one seriously. Russia's MoD says drones overnight hit two railway locomotives in Zaporizhzhia that it says carried weapons and military equipment. No independent confirmation of a military target was read.",
+   "lat": 47.8517,
+   "lon": 35.1171,
+   "coordPrecision": "city",
+   "place": "Zaporizhzhia",
+   "sources": [
+    {
+     "id": "uinf_zap_1201",
+     "title": "Ukrinform: Russian strike on Zaporizhzhia apartment building kills man, injures two women (Dec 1)",
+     "url": "https://www.ukrinform.net/rubric-ato/4190254-russian-strike-on-zaporizhzhia-apartment-building-kills-man-injures-two-women.html"
+    },
+    {
+     "id": "mod_strikes_1201",
+     "title": "Russian MoD (Telegram): overnight strikes on Ukrainian energy and transport targets (Dec 1)",
+     "url": "https://t.me/mod_russia/69509"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Zaporizhzhia regional administration",
+     "says": "A three-storey residential building was hit; one man killed, two women injured.",
+     "source": "uinf_zap_1201"
+    },
+    {
+     "who": "Russia's MoD",
+     "says": "Drones hit two railway locomotives in Zaporizhzhia used to carry weapons and military equipment.",
+     "source": "mod_strikes_1201"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "morozova-1201",
+   "date": "2026-12-01",
+   "region": "russia",
+   "oblast": "Leningrad Oblast, Russia",
+   "front": "Russia (deep strikes)",
+   "type": "deep-strike",
+   "status": "ONE_PARTY",
+   "title": "Ukraine says it hit the Morozov plant near St Petersburg, which makes Iskander propellant",
+   "caption": "Ukraine's General Staff says that overnight into Dec 1 its forces, together with the 'Black Spark' group, hit the Morozov plant near St Petersburg, which it says makes explosives and solid-fuel charges for Iskander-M missile motors; results are being clarified. The marker is approximate (Vsevolozhsk). No Russian statement or independent confirmation was read.",
+   "lat": 60.0151,
+   "lon": 30.6731,
+   "coordPrecision": "approx",
+   "place": "Vsevolozhsk",
+   "sources": [
+    {
+     "id": "gs_deep_1201",
+     "title": "General Staff of Ukraine (Telegram): Morozov plant near St Petersburg and Khotilovo airfield hit (Dec 1)",
+     "url": "https://t.me/GeneralStaffZSU/43043"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Ukraine's General Staff",
+     "says": "Hit the Morozov plant near St Petersburg, which it says produces Iskander-M propellant; results being clarified.",
+     "source": "gs_deep_1201"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "khotilovo-1201",
+   "date": "2026-12-01",
+   "region": "russia",
+   "oblast": "Tver Oblast, Russia",
+   "front": "Russia (deep strikes)",
+   "type": "deep-strike",
+   "status": "ONE_PARTY",
+   "title": "Ukraine says it hit Khotilovo airfield in Tver Oblast, destroying a MiG-31",
+   "caption": "Ukraine's General Staff says that overnight into Dec 1 it hit Khotilovo airfield in Tver Oblast, which it says hosts Russian interceptor fighters, and that a MiG-31 was destroyed according to preliminary information. The airfield was not geolocated here; the marker sits at Bologoye as an oblast-level position. No Russian statement or independent confirmation was read.",
+   "lat": 57.8859,
+   "lon": 34.0532,
+   "coordPrecision": "oblast",
+   "place": "Bologoye",
+   "sources": [
+    {
+     "id": "gs_deep_1201",
+     "title": "General Staff of Ukraine (Telegram): Morozov plant near St Petersburg and Khotilovo airfield hit (Dec 1)",
+     "url": "https://t.me/GeneralStaffZSU/43043"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Ukraine's General Staff",
+     "says": "Khotilovo airfield hit; a MiG-31 destroyed on preliminary information.",
+     "source": "gs_deep_1201"
+    }
+   ],
+   "read": "full"
   }
  ],
  "stats": [
   {
    "label": "Russian military personnel losses (cumulative, since Feb 24, 2022)",
    "category": "casualties",
-   "asOf": "2026-11-29",
+   "asOf": "2026-12-01",
    "status": "ONE_PARTY",
    "ukraine": {
-    "value": "1,653,465 killed and wounded, including +2,479 over the past day (General Staff figures as relayed by Ukrinform, Nov 29)",
-    "source": "uinf_losses_1129"
+    "value": "1,658,374 killed and wounded, including +2,031 over the past day (General Staff figures as relayed by Ukrinform, Dec 1)",
+    "source": "uinf_losses_1201"
    },
    "russia": {
     "value": "No official cumulative figure published",
@@ -7940,6 +8075,51 @@
    "russia": {
     "value": "MoD claims 161 fixed-wing drones destroyed overnight over Leningrad, Belgorod, Bryansk, Smolensk, Kaluga, Kursk, Novgorod, Oryol and Tver regions, Krasnodar Krai, Crimea and the Sea of Azov",
     "source": "mod_pvo_1130"
+   },
+   "independent": []
+  },
+  {
+   "label": "Russian drones and missiles launched at Ukraine (night of Nov 30-Dec 1)",
+   "category": "shootdowns",
+   "asOf": "2026-12-01",
+   "status": "DISPUTED",
+   "ukraine": {
+    "value": "Air Force: 105 drones from 18:00 Nov 30 (86 jet-powered, plus Gerbera and Parodiya decoys); 76 downed or suppressed as of 08:00; hits at 16 locations, debris at six; up to 10 still airborne. A daytime missile and drone strike on Kyiv followed on Dec 1",
+    "source": "uinf_airforce_1201"
+   },
+   "russia": {
+    "value": "No launch count published; MoD says drones hit 330 kV substations in Pavlohrad and Vilnohirsk, two locomotives in Zaporizhzhia, a fuel depot at Avhustivka (Odesa Oblast) and a dry-cargo ship SW of Odesa",
+    "source": "mod_strikes_1201"
+   },
+   "independent": []
+  },
+  {
+   "label": "Ukrainian drones shot down over Russia (night of Nov 30-Dec 1)",
+   "category": "shootdowns",
+   "asOf": "2026-12-01",
+   "status": "ONE_PARTY",
+   "ukraine": {
+    "value": "No count published",
+    "source": null
+   },
+   "russia": {
+    "value": "MoD claims 408 fixed-wing drones destroyed 20:00 Nov 30 to 08:00 Dec 1 over Belgorod, Bryansk, Vladimir, Kaluga, Kursk, Leningrad, Novgorod, Oryol, Pskov, Smolensk and Tver regions, Moscow region, Crimea and the Black Sea",
+    "source": "mod_pvo_1201"
+   },
+   "independent": []
+  },
+  {
+   "label": "Russian personnel losses, November 2026",
+   "category": "casualties",
+   "asOf": "2026-12-01",
+   "status": "ONE_PARTY",
+   "ukraine": {
+    "value": "68,104 killed, wounded and missing in November (General Staff), a record, up from 54,400 in October; 449,404 since Jan 1",
+    "source": "gs_nov_1201"
+   },
+   "russia": {
+    "value": "No official figure published",
+    "source": null
    },
    "independent": []
   }
@@ -9934,6 +10114,56 @@
    "id": "gs_yeysk_1130",
    "title": "General Staff of Ukraine (Telegram): hangars, fuel and an Osa system hit at Yeysk airfield (Nov 30)",
    "url": "https://t.me/GeneralStaffZSU/43030"
+  },
+  {
+   "id": "mod_pvo_1201",
+   "title": "Russian MoD (Telegram): 408 Ukrainian drones destroyed overnight (Dec 1)",
+   "url": "https://t.me/mod_russia/69510"
+  },
+  {
+   "id": "mod_strikes_1201",
+   "title": "Russian MoD (Telegram): overnight strikes on Ukrainian energy and transport targets (Dec 1)",
+   "url": "https://t.me/mod_russia/69509"
+  },
+  {
+   "id": "gs_losses_1201",
+   "title": "General Staff of Ukraine (Telegram): operational information, losses over the past day (Dec 1)",
+   "url": "https://t.me/GeneralStaffZSU/43041"
+  },
+  {
+   "id": "gs_nov_1201",
+   "title": "General Staff of Ukraine (Telegram): November a record month for Russian losses (Dec 1)",
+   "url": "https://t.me/GeneralStaffZSU/43039"
+  },
+  {
+   "id": "uinf_losses_1201",
+   "title": "Ukrinform: Russia's war casualty toll in Ukraine up by 2,031 over past day (Dec 1)",
+   "url": "https://www.ukrinform.net/rubric-ato/4190266-russias-war-casualty-toll-in-ukraine-up-by-2031-over-past-day.html"
+  },
+  {
+   "id": "uinf_airforce_1201",
+   "title": "Ukrinform: Air defense forces down 76 of 105 Russian drones launched at Ukraine overnight (Dec 1)",
+   "url": "https://www.ukrinform.net/rubric-ato/4190273-air-defense-forces-down-76-of-105-russian-drones-launched-at-ukraine-overnight.html"
+  },
+  {
+   "id": "gs_deep_1201",
+   "title": "General Staff of Ukraine (Telegram): Morozov plant near St Petersburg and Khotilovo airfield hit (Dec 1)",
+   "url": "https://t.me/GeneralStaffZSU/43043"
+  },
+  {
+   "id": "ki_kyiv_1201",
+   "title": "Kyiv Independent: Kyiv's bridges closed amid rare daytime mass Russian missile, drone strike on Ukraine, at least 4 dead (Dec 1)",
+   "url": "https://kyivindependent.com/fires-reported-at-warehouse-near-critical-infrastructure-in-kyiv-amid-russian-drone-attack/"
+  },
+  {
+   "id": "uinf_kyiv_1201",
+   "title": "Ukrinform: Drone attack sparks fire at warehouse in Kyiv (Dec 1)",
+   "url": "https://www.ukrinform.net/rubric-ato/4190261-drone-attack-sparks-fire-at-warehouse-in-kyiv.html"
+  },
+  {
+   "id": "uinf_zap_1201",
+   "title": "Ukrinform: Russian strike on Zaporizhzhia apartment building kills man, injures two women (Dec 1)",
+   "url": "https://www.ukrinform.net/rubric-ato/4190254-russian-strike-on-zaporizhzhia-apartment-building-kills-man-injures-two-women.html"
   }
  ]
 }
