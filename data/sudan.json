@@ -2,12 +2,13 @@
  "schemaVersion": 1,
  "map": "sudan",
  "meta": {
-  "lastUpdated": "2026-11-30T13:35:39-05:00",
+  "lastUpdated": "2026-12-01T00:45:00-05:00",
   "coverage": "2026-10-19 to 2026-11-30",
   "notes": [
    "Seed file for the Sudan map, launched Nov 30, 2026: major reported events from Oct 19 to Nov 30, 2026, researched from Radio Dabanga, Sudan War Monitor and UN News, with IOM and OCHA figures carried by them.",
    "Not a complete record. Reporting from Sudan is thin and much of it cannot be independently verified; each item's status says how it is sourced, and party claims are labelled as claims.",
-   "The war began on Apr 15, 2023. Events before Oct 2026 are not backfilled; the daily update adds new events from launch onward."
+   "The war began on Apr 15, 2023. Events before Oct 2026 are not backfilled; the daily update adds new events from launch onward.",
+   "Dec 1, 2026 (Toronto): added two DISPUTED Nov 30 Blue Nile claim events (SAF claim of about 150 RSF vehicles destroyed alongside the reported retaking of City 11 and Samsur; TASIS claim of Village 10, south of Damazin, and 53 vehicles captured) and a UN Protection Cluster stat (about 47,460 displaced in Blue Nile since early November). All party figures are unverified and shown as claims; markers sit at Damazin at oblast precision because the numbered villages are not in the gazetteer."
   ]
  },
  "events": [
@@ -353,6 +354,96 @@
     }
    ],
    "read": "full"
+  },
+  {
+   "id": "city-11-samsur-claims-1130",
+   "date": "2026-11-30",
+   "region": "blue-nile",
+   "oblast": "Blue Nile",
+   "front": "Blue Nile & the south",
+   "type": "claim",
+   "status": "DISPUTED",
+   "title": "SAF claims about 150 RSF vehicles destroyed as its forces retake City 11 and Samsur",
+   "caption": "The Sudanese Armed Forces said it destroyed about 150 RSF combat vehicles over the past week — 90 in Kordofan, 50 in Blue Nile and 10 in Darfur by its own breakdown — and local and military sources said the army and allied Sudan Shield Forces had retaken City 11 (Madinat 11) and the village of Samsur in Qaysan locality, south-east of Damazin, which the RSF and SPLM-N had earlier claimed. TASIS gave no response to the SAF figures and issued its own competing claims for the same fighting (see Village 10, Nov 30). None of the figures or territorial claims has been independently verified, and nothing here is recorded as a settled gain.",
+   "lat": 11.7891,
+   "lon": 34.3592,
+   "coordPrecision": "oblast",
+   "place": "Ad-Damazin",
+   "sources": [
+    {
+     "id": "sudantimes_1130_saf",
+     "title": "The Sudan Times, SAF claims Blue Nile gains and 150 RSF vehicles destroyed, Nov 30",
+     "url": "http://thesudantimes.com/sudan/saf-claims-blue-nile-gains-150-rsf-vehicles/"
+    },
+    {
+     "id": "dabanga_1130_claims",
+     "title": "Radio Dabanga, warring parties both claim Blue Nile territory, Nov 30",
+     "url": "https://www.dabangasudan.org/en/all-news/article/fighting-intensifies-as-sudans-warring-parties-both-claim-control-of-blue-nile-territories"
+    }
+   ],
+   "read": "snippet",
+   "claims": [
+    {
+     "who": "Sudanese Armed Forces",
+     "says": "Destroyed about 150 RSF combat vehicles in the past week (90 in Kordofan, 50 in Blue Nile, 10 in Darfur) and killed or wounded dozens of RSF fighters.",
+     "source": "sudantimes_1130_saf"
+    },
+    {
+     "who": "Local and military sources (via Darfur24)",
+     "says": "The army and allied forces retook City 11 and the village of Samsur in Qaysan locality, with Sudan Shield Forces reinforcements joining the push.",
+     "source": "sudantimes_1130_saf"
+    },
+    {
+     "who": "TASIS alliance (RSF / SPLM-N)",
+     "says": "Earlier claimed control of City 11 and nearby areas; gave no response to the SAF's vehicle figures and issued its own competing claims for the same fighting.",
+     "source": "dabanga_1130_claims"
+    }
+   ]
+  },
+  {
+   "id": "village-10-damazin-claims-1130",
+   "date": "2026-11-30",
+   "region": "blue-nile",
+   "oblast": "Blue Nile",
+   "front": "Blue Nile & the south",
+   "type": "claim",
+   "status": "DISPUTED",
+   "title": "TASIS claims Village 10 south of Damazin and 53 vehicles captured",
+   "caption": "The TASIS alliance (the RSF and SPLM-N coalition) said on Nov 30 that its fighters had taken Village 10, about 30 km south of Damazin, and in a second statement the same day claimed to have captured 53 combat vehicles, killed hundreds of opposing fighters and taken a significant number of prisoners. A SAF source confirmed to Al Jazeera that TASIS attacked the village and that heavy fighting followed, but who held Village 10 afterwards could not be independently verified, and none of TASIS's figures has been confirmed. The UN Protection Cluster says the November fighting in Blue Nile has displaced 47,000 or more people (about 47,460 since early November).",
+   "lat": 11.7891,
+   "lon": 34.3592,
+   "coordPrecision": "oblast",
+   "place": "Ad-Damazin",
+   "sources": [
+    {
+     "id": "sudantimes_1130_tasis",
+     "title": "The Sudan Times, TASIS claims fresh defeat of SAF and Sudan Shield Forces, Nov 30",
+     "url": "http://thesudantimes.com/sudan/tasis-claims-fresh-defeat-of-saf-and-sudan-shield-forces/"
+    },
+    {
+     "id": "sudantimes_1130_village10",
+     "title": "The Sudan Times, TASIS claims Village 10 as SAF confirms fighting near Ed Damazin, Nov 30",
+     "url": "http://thesudantimes.com/sudan/tasis-claims-village-10-as-saf-confirms-fighting-near-ed-damazin/"
+    }
+   ],
+   "read": "snippet",
+   "claims": [
+    {
+     "who": "TASIS alliance",
+     "says": "Its fighters took Village 10, south of Ed Damazin, killing dozens of opposing troops and seizing combat vehicles, weapons and ammunition.",
+     "source": "sudantimes_1130_village10"
+    },
+    {
+     "who": "TASIS alliance",
+     "says": "In a second statement on Nov 30: 53 combat vehicles captured, hundreds of opposing fighters killed and a significant number of prisoners taken during the day's fighting.",
+     "source": "sudantimes_1130_tasis"
+    },
+    {
+     "who": "SAF source (to Al Jazeera)",
+     "says": "Confirmed TASIS attacked Village 10 and heavy fighting followed; did not confirm who held the village afterwards.",
+     "source": "sudantimes_1130_village10"
+    }
+   ]
   }
  ],
  "lanes": [],
@@ -430,6 +521,20 @@
    "sources": [
     "swm_1129_bluenile"
    ]
+  },
+  {
+   "label": "Blue Nile: displaced by the November 2026 fighting",
+   "category": "humanitarian",
+   "asOf": "2026-11-27",
+   "asOfNote": "Nov 27, 2026",
+   "status": "CONFIRMED",
+   "rows": [
+    {
+     "who": "Sudan Protection Cluster (UN agencies and aid partners), protection alert, Nov 27",
+     "value": "About 47,460 people displaced across Blue Nile since early November 2026 (47,000 or more); a further 22,467 reported displaced in preliminary reports, not yet verified",
+     "source": "sudantimes_1127_un"
+    }
+   ]
   }
  ],
  "sources": [
@@ -502,6 +607,26 @@
    "id": "swm_1130_ocha",
    "title": "Sudan War Monitor, OCHA: 33.7 million need assistance, Nov 30",
    "url": "https://sudanwarmonitor.com/p/33-63a"
+  },
+  {
+   "id": "sudantimes_1130_saf",
+   "title": "The Sudan Times, SAF claims Blue Nile gains and 150 RSF vehicles destroyed, Nov 30",
+   "url": "http://thesudantimes.com/sudan/saf-claims-blue-nile-gains-150-rsf-vehicles/"
+  },
+  {
+   "id": "sudantimes_1130_tasis",
+   "title": "The Sudan Times, TASIS claims fresh defeat of SAF and Sudan Shield Forces, Nov 30",
+   "url": "http://thesudantimes.com/sudan/tasis-claims-fresh-defeat-of-saf-and-sudan-shield-forces/"
+  },
+  {
+   "id": "sudantimes_1130_village10",
+   "title": "The Sudan Times, TASIS claims Village 10 as SAF confirms fighting near Ed Damazin, Nov 30",
+   "url": "http://thesudantimes.com/sudan/tasis-claims-village-10-as-saf-confirms-fighting-near-ed-damazin/"
+  },
+  {
+   "id": "sudantimes_1127_un",
+   "title": "The Sudan Times, UN says Blue Nile fighting has displaced over 47,000 this month, Nov 27",
+   "url": "https://thesudantimes.com/sudan/un-blue-nile-fighting-displaced-47000/"
   }
  ]
 }
