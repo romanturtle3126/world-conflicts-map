@@ -2,6 +2,16 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-01 16:41 Toronto — Sudan — OK
+- Added 1 event(s):
+  - `west-kordofan-drones-1130` 2026-11-30 [UNVERIFIED] Drone strike kills six children in West Kordofan, monitor says
+- Updated 1 event(s):
+  - `west-kordofan-drones-1129` changed caption, sources, claims
+- Stats: 1 updated, 0 added
+- 2 new source link(s)
+- Totals: 15 events, 4 stats, 20 sources; coverage 2026-10-19 to 2026-11-30
+- warning: link https://www.savethechildren.net/news/sudan-children-caught-escalating-blue-nile-crisis-137000-flee-renewed-violence returned 403 (site may block bots)
+
 ## 2026-12-01 06:43 Toronto — Middle East — OK
 - Added 10 event(s):
   - `khasab-1201` 2026-12-01 [ONE_PARTY] IRGC Navy says three tankers using a 'southern route' hit mines off Musandam and Khasab
