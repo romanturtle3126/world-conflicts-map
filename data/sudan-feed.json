@@ -1,12 +1,12 @@
 {
  "meta": {
-  "lastUpdated": "2026-12-01T11:44:16+00:00",
+  "lastUpdated": "2026-12-01T21:42:18+00:00",
   "note": "Auto-pulled headlines. Unverified until reviewed.",
   "feeds": [
    {
     "source": "Radio Dabanga",
-    "ok": false,
-    "error": "This operation was aborted"
+    "ok": true,
+    "count": 12
    },
    {
     "source": "Sudan War Monitor",
@@ -42,6 +42,42 @@
  },
  "items": [
   {
+   "headline": "طائرة مسيرة للجيش السوداني تستهدف سيارة نقل في منطقة بأم بادر تخلف 5 قتلى من المواطنين",
+   "source": "Sudan War Monitor",
+   "link": "https://sudanwarmonitor.com/p/917",
+   "date": "2026-12-01T18:09:16.000Z"
+  },
+  {
+   "headline": "نزوح العشرات من قرية قردود نياما في محلية العباسية",
+   "source": "Sudan War Monitor",
+   "link": "https://sudanwarmonitor.com/p/f84",
+   "date": "2026-12-01T15:55:09.000Z"
+  },
+  {
+   "headline": "نزوح عشرات الاشخاص من قرية مراية بمحلية ام دخن بعد نشوب نزاع بين المساليت والمسيرية",
+   "source": "Sudan War Monitor",
+   "link": "https://sudanwarmonitor.com/p/f9d",
+   "date": "2026-12-01T15:54:20.000Z"
+  },
+  {
+   "headline": "Sudanese heritage scholars and community activists: ‘Networks keeping communities alive through war must have a voice in terms of peace’",
+   "source": "Radio Dabanga",
+   "link": "https://www.dabangasudan.org/en/all-news/article/sudanese-heritage-scholars-and-community-activists-networks-keeping-communities-alive-through-war-must-have-a-voice-in-terms-of-peace",
+   "date": "2026-12-01T13:52:00.000Z"
+  },
+  {
+   "headline": "Republic of Sudan: El Niño-related to Composite Drought Index (26 November 2026)",
+   "source": "ReliefWeb Sudan",
+   "link": "https://reliefweb.int/map/sudan/republic-sudan-el-nino-related-composite-drought-index-26-november-2026",
+   "date": "2026-12-01T13:03:09.000Z"
+  },
+  {
+   "headline": "People with disabilities in Sudan face compounded suffering as war deepens crisis",
+   "source": "Radio Dabanga",
+   "link": "https://www.dabangasudan.org/en/all-news/article/people-with-disabilities-in-sudan-face-compounded-suffering-as-war-deepens-crisis",
+   "date": "2026-12-01T11:44:00.000Z"
+  },
+  {
    "headline": "Sudan Needs Assessment – Khartoum | October 2026",
    "source": "ReliefWeb Sudan",
    "link": "https://reliefweb.int/report/sudan/sudan-needs-assessment-khartoum-october-2026",
@@ -52,6 +88,12 @@
    "source": "ReliefWeb Sudan",
    "link": "https://reliefweb.int/report/sudan/sudan-children-caught-escalating-blue-nile-crisis-137000-flee-renewed-violence",
    "date": "2026-12-01T09:40:01.000Z"
+  },
+  {
+   "headline": "European solidarity and calls to dismantle stereotypes about violence against Sudanese women",
+   "source": "Radio Dabanga",
+   "link": "https://www.dabangasudan.org/en/all-news/article/european-solidarity-and-calls-to-dismantle-stereotypes-about-violence-against-sudanese-women",
+   "date": "2026-12-01T09:25:00.000Z"
   },
   {
    "headline": "Stabilization centres: a lifeline for children with complicated severe acute malnutrition in Sudan",
@@ -78,6 +120,18 @@
    "date": "2026-11-30T13:00:37.000Z"
   },
   {
+   "headline": "Protests erupt in Port Sudan over rising living costs and fuel shortages",
+   "source": "Radio Dabanga",
+   "link": "https://www.dabangasudan.org/en/all-news/article/protests-erupt-in-port-sudan-over-rising-living-costs-and-fuel-shortages",
+   "date": "2026-11-30T12:06:06.000Z"
+  },
+  {
+   "headline": "Fighting intensifies as Sudan’s warring parties both claim control of Blue Nile territories",
+   "source": "Radio Dabanga",
+   "link": "https://www.dabangasudan.org/en/all-news/article/fighting-intensifies-as-sudans-warring-parties-both-claim-control-of-blue-nile-territories",
+   "date": "2026-11-30T11:58:22.000Z"
+  },
+  {
    "headline": "Sudan Situation Analysis: [16/11/2026] - [22/11/2026]",
    "source": "ReliefWeb Sudan",
    "link": "https://reliefweb.int/report/sudan/sudan-situation-analysis-16112026-22112026",
@@ -96,10 +150,28 @@
    "date": "2026-11-29T19:41:49.000Z"
   },
   {
+   "headline": "The Church in the Militia’s Line of Fire: Sudan advisory board report documents ‘RSF attacks on churches’, Radio Dabanga cited as a key source",
+   "source": "Radio Dabanga",
+   "link": "https://www.dabangasudan.org/en/all-news/article/the-church-in-the-militias-line-of-fire-sudan-advisory-board-report-documents-rsf-attacks-on-churches-radio-dabanga-cited-as-a-key-source",
+   "date": "2026-11-29T19:05:24.000Z"
+  },
+  {
    "headline": "المنظمة الدولية للهجرة تؤكد ارتفاع اعداد النازحين في اقليم النيل الازرق الي 257 الف فردا",
    "source": "Sudan War Monitor",
    "link": "https://sudanwarmonitor.com/p/257-aa7",
    "date": "2026-11-29T18:42:05.000Z"
+  },
+  {
+   "headline": "14 Sudanese civilians killed in West Kordofan drone strikes",
+   "source": "Radio Dabanga",
+   "link": "https://www.dabangasudan.org/en/all-news/article/14-sudanese-civilians-killed-in-west-kordofan-drone-strikes",
+   "date": "2026-11-29T16:09:00.000Z"
+  },
+  {
+   "headline": "Sudan: Horror and outrage after rape of five-year-old girl in Sennar",
+   "source": "Radio Dabanga",
+   "link": "https://www.dabangasudan.org/en/all-news/article/sudan-horror-and-outrage-after-rape-of-five-year-old-girl-in-sennar",
+   "date": "2026-11-29T15:03:00.000Z"
   },
   {
    "headline": "DTM Sudan Focused Flash Alert: Blue Nile State (Update 006) | Publication Date: 29 November 2026",
@@ -114,6 +186,18 @@
    "date": "2026-11-29T10:39:16.000Z"
   },
   {
+   "headline": "In Radio Dabanga interview, Red Cross Africa director warns of worsening Sudan crisis: ‘Civilians need protection’",
+   "source": "Radio Dabanga",
+   "link": "https://www.dabangasudan.org/en/all-news/article/in-radio-dabanga-interview-icrc-africa-director-warns-of-worsening-sudan-crisis-civilians-need-protection",
+   "date": "2026-11-29T09:59:50.000Z"
+  },
+  {
+   "headline": "Adlan Yousif: the Sudanese sculptor turning ‘iron of tragedy’ into global portraits of resilience",
+   "source": "Radio Dabanga",
+   "link": "https://www.dabangasudan.org/en/all-news/article/adlan-yousif-the-sudanese-sculptor-turning-iron-of-tragedy-into-global-portraits-of-resilience",
+   "date": "2026-11-29T09:00:00.000Z"
+  },
+  {
    "headline": "ادم رجال يحذر من اتساع مخاطر المجاعة وسوء التغذية في السودان",
    "source": "Sudan War Monitor",
    "link": "https://sudanwarmonitor.com/p/502",
@@ -124,6 +208,12 @@
    "source": "Sudan War Monitor",
    "link": "https://sudanwarmonitor.com/p/62f",
    "date": "2026-11-27T21:32:56.000Z"
+  },
+  {
+   "headline": "Int’l partners warn of rising famine risk in Sudan",
+   "source": "Radio Dabanga",
+   "link": "https://www.dabangasudan.org/en/all-news/article/intl-partners-warn-of-rising-famine-risk-in-sudan",
+   "date": "2026-11-27T19:52:55.000Z"
   },
   {
    "headline": "استمرار اعتداءات الرعاة علي المزارعين في مناطق ياسين يتسبب في مقتل 14 شخصا ونزوح 1,000 اسرة",
@@ -210,6 +300,12 @@
    "date": "2026-11-26T19:41:00.000Z"
   },
   {
+   "headline": "UN condemns drone strikes that killed 17 civilians in Blue Nile",
+   "source": "Radio Dabanga",
+   "link": "https://www.dabangasudan.org/en/all-news/article/un-condemns-drone-strikes-that-killed-17-civilians-in-blue-nile",
+   "date": "2026-11-26T19:10:50.000Z"
+  },
+  {
    "headline": "رئيس مفوضية الاتحاد الافريقي يؤكد التزامه الراسخ بالتوصل الي حل سلمي وشامل للصراع في السودان",
    "source": "Sudan War Monitor",
    "link": "https://sudanwarmonitor.com/p/9f7",
@@ -226,12 +322,6 @@
    "source": "ReliefWeb Sudan",
    "link": "https://reliefweb.int/report/sudan/mas-de-380-000-personas-desplazadas-en-kordofan-sudan-mientras-la-violencia-obliga-miles-mas-huir",
    "date": "2026-11-26T17:33:06.000Z"
-  },
-  {
-   "headline": "Over 380,000 Displaced from Sudan’s Kordofan as Violence Forces Thousands More to Flee",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/over-380000-displaced-sudans-kordofan-violence-forces-thousands-more-flee",
-   "date": "2026-11-26T15:03:09.000Z"
   },
   {
    "headline": "نزوح 260 شخصا من قرية ابو قلب بمحلية ابو زبد",
@@ -262,24 +352,6 @@
    "source": "Sudan War Monitor",
    "link": "https://sudanwarmonitor.com/p/f88",
    "date": "2026-11-25T21:33:09.000Z"
-  },
-  {
-   "headline": "عائلات تفر من تجدد القتال وتواجه ظروفاً قاسية دون مأوى في اقليمي النيل الازرق وكردفان",
-   "source": "Sudan War Monitor",
-   "link": "https://sudanwarmonitor.com/p/776",
-   "date": "2026-11-25T16:20:51.000Z"
-  },
-  {
-   "headline": "نزوح 585 شخصا من قريتي الكتن ورجول المرافعين بمحلية هبيلا",
-   "source": "Sudan War Monitor",
-   "link": "https://sudanwarmonitor.com/p/585",
-   "date": "2026-11-25T16:20:07.000Z"
-  },
-  {
-   "headline": "نزوح المئات من قريتي حلة عيسي وسعاتة بمنطقة ابو زبد",
-   "source": "Sudan War Monitor",
-   "link": "https://sudanwarmonitor.com/p/8fd",
-   "date": "2026-11-25T16:14:57.000Z"
   },
   {
    "headline": "Aid is the ‘only hope’ for millions in Sudan, WFP chief warns, as funding cuts deepen hunger crisis",
