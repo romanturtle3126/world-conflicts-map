@@ -2,11 +2,11 @@
  "schemaVersion": 1,
  "map": "middle-east",
  "meta": {
-  "lastUpdated": "2026-11-30T06:42:10-05:00",
-  "coverage": "2026-10-06 to 2026-11-30",
+  "lastUpdated": "2026-12-01T06:43:10-05:00",
+  "coverage": "2026-10-06 to 2026-12-01",
   "notes": [
-   "Refreshed 2026-11-30 (UTC, scheduled run) from Al Jazeera, BBC, Middle East Eye, CENTCOM (DVIDS), and Telegram posts from the Houthi military spokesman, Tasnim, IDF, State of Israel and Gaza MoH.",
-   "Not read: UKMTO (site blocks automated access; the Muscat incident rests on Tasnim's relay), ISW/CTP Nov 29-30 update (not yet published; Nov 28 read, no new events taken), UN OCHA oPt (listing read, no new report since Nov 18), X searches (embed route not available for found posts). UN News report on the MSF clinic strike could not be parsed.",
+   "Refreshed 2026-12-01 (UTC, scheduled run) from Middle East Eye, Al Jazeera, Al-Monitor (AFP) and Telegram posts from the IDF, IRNA, Tasnim, the Houthi military spokesman and the Gaza Ministry of Health; UN OCHA oPt situation report of Nov 26 read (no new casualty stat taken).",
+   "Not read: UKMTO, CENTCOM and ISW/CTP sites (blocked or no update found, 403/404); X searches and embed route not used; the Hormuz mine claims rest on the IRGC's own statements relayed by outlets.",
    "Marker positions are approximate (see coordPrecision)."
   ]
  },
@@ -5933,6 +5933,29 @@
    "read": "full"
   },
   {
+   "id": "rafah-1129-2",
+   "date": "2026-11-29",
+   "region": "gaza",
+   "oblast": "Gaza Strip (Rafah)",
+   "front": "Gaza & West Bank",
+   "type": "airstrike",
+   "status": "ONE_PARTY",
+   "title": "IDF and Shin Bet say they killed a Hamas naval-unit cell commander in the Rafah area on Nov 29",
+   "caption": "In a statement published Dec 1, the IDF and ISA say they struck in the Rafah area on Sunday and killed Nafed Nagi Ghazi Masran, a cell commander in Hamas's naval unit who they say infiltrated Nir Yitzhak and Mivtahim on Oct 7, and who was advancing attacks and rebuilding capabilities in violation of the ceasefire. It says precision munitions and aerial surveillance were used to minimise harm to civilians. This statement may relate to the strike described in rafah-1129; the two statements name different people. No Hamas or Palestinian confirmation was read.",
+   "lat": 31.2972,
+   "lon": 34.2436,
+   "coordPrecision": "city",
+   "place": "Rafah",
+   "sources": [
+    {
+     "id": "tg_idf_19556",
+     "title": "IDF Telegram, Hamas naval-unit cell commander eliminated in Rafah area, Dec 1",
+     "url": "https://t.me/idfofficial/19556"
+    }
+   ],
+   "read": "full"
+  },
+  {
    "id": "muscat-1130",
    "date": "2026-11-30",
    "region": "gulf",
@@ -6000,6 +6023,262 @@
     }
    ],
    "read": "full"
+  },
+  {
+   "id": "khamis-mushait-1130",
+   "date": "2026-11-30",
+   "region": "gulf",
+   "oblast": "Saudi Arabia (Asir, Khamis Mushait)",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "drone",
+   "status": "DISPUTED",
+   "title": "Houthis claim a direct hit on a Khamis Mushait gas station; coalition says a limited fire with no effect on operations",
+   "caption": "Houthi spokesman Yahya Saree claimed a strike on a gas station in Khamis Mushait on Monday as retaliation for Saudi strikes on gas stations in Yemen, with large fires. Coalition spokesman Turki al-Maliki said a Houthi drone caused 'a limited fire' with no impact on operational capacity and no civilian casualties. On Dec 1 the coalition also said it intercepted two cruise missiles fired toward the Riyadh region and downed six drones over the Eastern Province. No independent damage assessment was found.",
+   "lat": 18.3,
+   "lon": 42.7333,
+   "coordPrecision": "city",
+   "place": "Khamis Mushait",
+   "sources": [
+    {
+     "id": "aj_1201_khamis",
+     "title": "Al Jazeera, Houthis attack Saudi gas station as fighting in Yemen displaces 370,000, Dec 1",
+     "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000"
+    },
+    {
+     "id": "tg_army21ye_4198",
+     "title": "Houthi military spokesman Telegram (Arabic), strike on Khamis Mushait gas station, Nov 30",
+     "url": "https://t.me/army21ye/4198"
+    },
+    {
+     "id": "mee_1201_intercept",
+     "title": "Middle East Eye live blog, Saudi-led coalition says it intercepted Houthi missiles, drones, Dec 1",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-houthi-missiles-drones"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Houthi armed forces",
+     "says": "Precise, direct hit on the Khamis Mushait gas station causing large fires, in response to Saudi attacks on gas stations in Yemen.",
+     "source": "tg_army21ye_4198"
+    },
+    {
+     "who": "Saudi-led coalition",
+     "says": "A Houthi drone caused a limited fire, no impact on operational capacity, no civilian casualties; two cruise missiles and six drones intercepted.",
+     "source": "aj_1201_khamis"
+    }
+   ]
+  },
+  {
+   "id": "khan-younis-1130",
+   "date": "2026-11-30",
+   "region": "gaza",
+   "oblast": "Gaza Strip (Khan Younis)",
+   "front": "Gaza & West Bank",
+   "type": "airstrike",
+   "status": "ONE_PARTY",
+   "title": "IDF says fire at troops at the Yellow Line, then strikes in the Khan Younis area",
+   "caption": "The IDF says that on Monday fire was directed at its troops in the Yellow Line area, posing an immediate threat, with no IDF injuries, and calls it a ceasefire violation. It says strikes were carried out immediately afterward in the Khan Younis area. No casualty figures or Palestinian account of these strikes were found.",
+   "lat": 31.3402,
+   "lon": 34.3063,
+   "coordPrecision": "approx",
+   "place": "Khan Younis",
+   "sources": [
+    {
+     "id": "tg_idf_19552",
+     "title": "IDF Telegram, fire at troops at the Yellow Line, strikes in Khan Yunis area, Dec 1",
+     "url": "https://t.me/idfofficial/19552"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "tehran-1130",
+   "date": "2026-11-30",
+   "region": "iran-war",
+   "oblast": "Iran (nationwide)",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "claim",
+   "status": "ONE_PARTY",
+   "title": "Iran's security council secretary tells CNN Iran is preparing to 'break' the US naval blockade",
+   "caption": "Mohsen Rezaei, secretary of Iran's Supreme National Security Council, told CNN Iran has prepared to break the US naval blockade, working both to neutralise it and to pass through it, and warned that continued war would hit investments of every American family. Middle East Eye relays the remarks. No US response was read. This is a statement of intent, not an event at sea.",
+   "lat": 35.6944,
+   "lon": 51.4215,
+   "coordPrecision": "oblast",
+   "place": "Tehran",
+   "sources": [
+    {
+     "id": "mee_1130_rezaei",
+     "title": "Middle East Eye live blog, Iran prepared to 'break US blockade', says top security official, Nov 30",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-prepared-break-us-blockade-says-top-security-official"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "khasab-1201",
+   "date": "2026-12-01",
+   "region": "gulf",
+   "oblast": "Strait of Hormuz",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "naval",
+   "status": "ONE_PARTY",
+   "title": "IRGC Navy says three tankers using a 'southern route' hit mines off Musandam and Khasab",
+   "caption": "The IRGC Navy says two tankers hit naval mines early on Dec 1 off Oman's Musandam, north of Khasab, causing severe explosions and fires, and later that a third tanker exploded. It says they were trying to leave the strait by an 'unauthorised southern route' under US air cover, and warns ships off that route of mines. No ship names, flags, casualties or independent confirmation were found, and no US or Omani comment was read. UKMTO's site could not be opened. Marker is at Khasab; the exact positions are not given.",
+   "lat": 26.1799,
+   "lon": 56.2477,
+   "coordPrecision": "oblast",
+   "place": "Khasab",
+   "sources": [
+    {
+     "id": "mee_1201_mines",
+     "title": "Middle East Eye live blog, IRGC Navy says two tankers hit naval mines off Oman's Musandam, Dec 1",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-navy-says-two-tankers-hit-naval-mines-coast-omans-musandam"
+    },
+    {
+     "id": "irna_42819",
+     "title": "IRNA English Telegram, Two more offending oil tankers explode in Strait of Hormuz, Dec 1",
+     "url": "https://t.me/Irna_en/42819"
+    },
+    {
+     "id": "tg_tasnim_50678",
+     "title": "Tasnim English Telegram, IRGC Navy: third tanker explodes off southern coast of Hormuz, Dec 1",
+     "url": "https://t.me/Tasnimnews_en/50678"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "najran-1201",
+   "date": "2026-12-01",
+   "region": "gulf",
+   "oblast": "Saudi Arabia (southern border, Al-Thuwaylah)",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "missile",
+   "status": "ONE_PARTY",
+   "title": "Yemeni military sources tell AFP a Houthi missile attack killed 60 Yemeni soldiers inside southern Saudi Arabia",
+   "caption": "Three Yemeni military sources told AFP that three Houthi missiles hit a military unit near the border at Al-Thuwaylah overnight, killing 60 Yemeni soldiers and wounding more than 150; casualties were taken to hospitals in Saudi Arabia's Asir province. Two sources said the troops had recently crossed into Saudi Arabia from the Bab el-Mandeb area. No Houthi claim for this strike, and no Saudi or coalition statement, was read. Marker is at Najran as an area marker; the exact site is not given.",
+   "lat": 17.4933,
+   "lon": 44.1277,
+   "coordPrecision": "oblast",
+   "place": "Najran",
+   "sources": [
+    {
+     "id": "am_1201_60",
+     "title": "Al-Monitor (AFP), Houthi strike kills 60 Yemeni soldiers across Saudi border, Dec 1",
+     "url": "https://www.al-monitor.com/originals/2026/12/houthi-strike-kills-60-yemeni-soldiers-across-saudi-border-yemeni-military"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "beirut-1201",
+   "date": "2026-12-01",
+   "region": "lebanon",
+   "oblast": "Lebanon (nationwide)",
+   "front": "Lebanon & Syria",
+   "type": "other",
+   "status": "DISPUTED",
+   "title": "UN rights office says it found reasonable grounds that Israel committed war crimes in Lebanon from March to June",
+   "caption": "A 188-page report by a UN human rights office assessment mission says there are 'reasonable grounds to believe' Israel committed war crimes, and that some conduct may amount to crimes against humanity, including killings of identifiable first responders and journalists, razing of villages and forced displacement. It says Israeli attacks killed at least 3,798 people between March and June and displaced at least a million. Al Jazeera reports Israel has rejected such allegations in the past; no Israeli reply to this report was read. Marker is at Beirut as a national-level marker.",
+   "lat": 33.8933,
+   "lon": 35.5016,
+   "coordPrecision": "oblast",
+   "place": "Beirut",
+   "sources": [
+    {
+     "id": "aj_1201_unlebanon",
+     "title": "Al Jazeera, UN investigation says Israel likely committed war crimes in Lebanon, Dec 1",
+     "url": "https://www.aljazeera.com/news/2026/12/1/un-says-israel-may-have-committed-war-crimes-in-lebanon-since-march-2026"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "UN Human Rights Office assessment mission",
+     "says": "Reasonable grounds to believe Israel committed war crimes; some conduct may amount to crimes against humanity.",
+     "source": "aj_1201_unlebanon"
+    },
+    {
+     "who": "Israel",
+     "says": "Has repeatedly rejected such allegations, saying it acts in accordance with international law (per Al Jazeera, on earlier cases; no reply to this report read).",
+     "source": "aj_1201_unlebanon"
+    }
+   ]
+  },
+  {
+   "id": "ramallah-1201",
+   "date": "2026-12-01",
+   "region": "westbank",
+   "oblast": "West Bank (Ramallah area, Taybeh and Aboud)",
+   "front": "Gaza & West Bank",
+   "type": "unrest",
+   "status": "CONFIRMED",
+   "title": "Settlers attack churches in Taybeh and Aboud near Ramallah; IDF condemns, says suspects fled",
+   "caption": "The Latin Patriarchate says settlers set fire to the Melkite church in Taybeh and tried to burn the Latin parish church and a priest's car in Aboud overnight, leaving graffiti. Residents put out the Taybeh fire; Wafa sources report significant damage and no injuries. The IDF says soldiers searched for suspects who fled, police opened an investigation and it 'strongly condemns' such acts. US ambassador Mike Huckabee condemned the attacks. Marker is at Ramallah; both villages lie nearby.",
+   "lat": 31.8996,
+   "lon": 35.2042,
+   "coordPrecision": "approx",
+   "place": "Ramallah",
+   "sources": [
+    {
+     "id": "aj_1201_churches",
+     "title": "Al Jazeera, Israeli settlers target churches in attacks on Palestinian villages, Dec 1",
+     "url": "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages"
+    },
+    {
+     "id": "tg_idf_19553",
+     "title": "IDF Telegram, searches after attempted arson at churches in Taybeh and Aboud, Dec 1",
+     "url": "https://t.me/idfofficial/19553"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "nuseirat-1201",
+   "date": "2026-12-01",
+   "region": "gaza",
+   "oblast": "Gaza Strip (Nuseirat)",
+   "front": "Gaza & West Bank",
+   "type": "airstrike",
+   "status": "ONE_PARTY",
+   "title": "Hospital source says an Israeli air strike west of Nuseirat camp killed at least one person",
+   "caption": "Middle East Eye, relaying Al Jazeera, reports a source at Al-Awda Hospital saying at least one person was killed and many wounded when Israel struck an area west of Nuseirat camp in central Gaza. No IDF comment was found.",
+   "lat": 31.4486,
+   "lon": 34.3925,
+   "coordPrecision": "approx",
+   "place": "Nuseirat",
+   "sources": [
+    {
+     "id": "mee_1201_nuseirat",
+     "title": "Middle East Eye live blog, Israeli air strike kills one near Gaza's Nuseirat camp, Dec 1",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-air-strike-kills-one-near-gazas-nuseirat-camp"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "gaza-1201-fuel",
+   "date": "2026-12-01",
+   "region": "gaza",
+   "oblast": "Gaza Strip",
+   "front": "Gaza & West Bank",
+   "type": "other",
+   "status": "ONE_PARTY",
+   "title": "Gaza health ministry says fuel supply to hospitals and ambulances stops after Dec 2",
+   "caption": "The Gaza Ministry of Health says the WHO told it diesel supply to hospitals, primary care centres and ambulances will stop, that Dec 1 is the last delivery for some facilities and the quantity lasts only through Dec 2, with no new funding. It says it will have to enter a maximum emergency plan with sharply reduced services. This is the ministry's account of what it was told; no WHO or Israeli comment was read.",
+   "lat": 31.5016,
+   "lon": 34.4667,
+   "coordPrecision": "oblast",
+   "place": "Gaza",
+   "sources": [
+    {
+     "id": "tg_mohgaza_7779",
+     "title": "Gaza Ministry of Health Telegram (Arabic), warning that fuel supply to health facilities will stop, Dec 1",
+     "url": "https://t.me/MOHMediaGaza/7779"
+    }
+   ],
+   "read": "full"
   }
  ],
  "lanes": [
@@ -6007,7 +6286,7 @@
    "id": "hormuz-lane",
    "name": "Strait of Hormuz",
    "status": "DISPUTED",
-   "text": "Nov 29-30: Iran says three tankers hit mines in and near the strait on Nov 29 (none independently confirmed) and that its two-day offer to reopen the strait stays on the table. CENTCOM says it destroyed an IRGC mine-laying sea drone on Nov 29 and that main routes are clear. Tasnim relays a UKMTO report of a tanker hit by a projectile 13 nm NE of Muscat on Nov 30. Al Jazeera cites EOS Risk data that at least six ships were hit more than once ('double-tap'), 50+ attacks in Oct-Nov, and Hormuz oil traffic down 40% in two weeks. The US maintains its blockade of Iranian ports.",
+   "text": "Dec 1: the IRGC Navy says three tankers using an 'unauthorised southern route' hit mines off Musandam and north of Khasab (not independently confirmed; no US comment read). Iran's security council secretary says Iran is preparing to break the US blockade. Nov 29-30: Iran says three tankers hit mines on Nov 29 and its two-day offer to reopen the strait stays on the table. CENTCOM says it destroyed an IRGC mine-laying sea drone on Nov 29 and that main routes are clear. Tasnim relays a UKMTO report of a tanker hit by a projectile 13 nm NE of Muscat on Nov 30. Al Jazeera cites EOS Risk data that at least six ships were hit more than once and Hormuz oil traffic is down 40% in two weeks. The US maintains its blockade of Iranian ports.",
    "sources": [
     {
      "id": "mee_1122_mines",
@@ -6053,9 +6332,24 @@
      "id": "cent_1129_seadrone",
      "title": "CENTCOM via DVIDS, U.S. Forces Destroy IRGC Sea Drone to Disrupt Mine-Laying Attempt in Strait of Hormuz, Nov 29",
      "url": "https://www.dvidshub.net/news/580363/us-forces-destroy-irgc-sea-drone-disrupt-mine-laying-attempt-strait-hormuz"
+    },
+    {
+     "id": "mee_1201_mines",
+     "title": "Middle East Eye live blog, IRGC Navy says two tankers hit naval mines off Oman's Musandam, Dec 1",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-navy-says-two-tankers-hit-naval-mines-coast-omans-musandam"
+    },
+    {
+     "id": "irna_42819",
+     "title": "IRNA English Telegram, Two more offending oil tankers explode in Strait of Hormuz, Dec 1",
+     "url": "https://t.me/Irna_en/42819"
     }
    ],
    "claims": [
+    {
+     "who": "Iran (IRGC Navy)",
+     "says": "Three tankers hit mines on Dec 1 off Musandam while using an unauthorised southern route; strait stays closed until demands met.",
+     "source": "mee_1201_mines"
+    },
     {
      "who": "Iran (Army Navy / IRGC Navy)",
      "says": "Three tankers hit mines on Nov 29 on unauthorised routes; strait stays closed until demands met.",
@@ -6399,13 +6693,19 @@
   {
    "label": "Yemen: since hostilities resumed this year",
    "category": "casualties",
-   "asOf": "2026-11-22",
-   "asOfNote": "WHO to Nov 8; UN figure per Al-Monitor Nov 22",
+   "asOf": "2026-12-01",
+   "asOfNote": "WHO to Nov 16 and WFP to Nov 30 (via Al Jazeera, Dec 1)",
    "status": "CONFIRMED",
    "rows": [
     {
-     "who": "WHO (via Al Jazeera)",
-     "value": "2,098 killed, 9,657 wounded; 320,000+ displaced since Aug 1"
+     "who": "WHO (via Al Jazeera, Dec 1)",
+     "value": "2,260 killed, 10,519 wounded in the escalation as of Nov 16",
+     "source": "aj_1201_khamis"
+    },
+    {
+     "who": "WFP (via Al Jazeera, Dec 1)",
+     "value": "More than 370,000 displaced, almost 40% women and children; most in Taiz, Lahij and Aden",
+     "source": "aj_1201_khamis"
     },
     {
      "who": "UN (via Al-Monitor, Nov 22)",
@@ -6420,7 +6720,8 @@
    "note": "Counts from WHO and the UN cover different periods and are not comparable. Does not separate fighters from civilians.",
    "sources": [
     "aj_1112_yemen",
-    "am_1122_bahrain"
+    "am_1122_bahrain",
+    "aj_1201_khamis"
    ]
   },
   {
@@ -8117,6 +8418,81 @@
    "id": "aj_1130_doubletap",
    "title": "Al Jazeera, Is Iran carrying out double-tap attacks on ships passing through Hormuz?, Nov 30",
    "url": "https://www.aljazeera.com/news/2026/11/30/is-iran-carrying-out-double-tap-attacks-on-ships-passing-through-hormuz"
+  },
+  {
+   "id": "mee_1201_mines",
+   "title": "Middle East Eye live blog, IRGC Navy says two tankers hit naval mines off Oman's Musandam, Dec 1",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-navy-says-two-tankers-hit-naval-mines-coast-omans-musandam"
+  },
+  {
+   "id": "irna_42819",
+   "title": "IRNA English Telegram, Two more offending oil tankers explode in Strait of Hormuz, Dec 1",
+   "url": "https://t.me/Irna_en/42819"
+  },
+  {
+   "id": "tg_tasnim_50678",
+   "title": "Tasnim English Telegram, IRGC Navy: third tanker explodes off southern coast of Hormuz, Dec 1",
+   "url": "https://t.me/Tasnimnews_en/50678"
+  },
+  {
+   "id": "am_1201_60",
+   "title": "Al-Monitor (AFP), Houthi strike kills 60 Yemeni soldiers across Saudi border, Dec 1",
+   "url": "https://www.al-monitor.com/originals/2026/12/houthi-strike-kills-60-yemeni-soldiers-across-saudi-border-yemeni-military"
+  },
+  {
+   "id": "aj_1201_khamis",
+   "title": "Al Jazeera, Houthis attack Saudi gas station as fighting in Yemen displaces 370,000, Dec 1",
+   "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000"
+  },
+  {
+   "id": "tg_army21ye_4198",
+   "title": "Houthi military spokesman Telegram (Arabic), strike on Khamis Mushait gas station, Nov 30",
+   "url": "https://t.me/army21ye/4198"
+  },
+  {
+   "id": "mee_1201_intercept",
+   "title": "Middle East Eye live blog, Saudi-led coalition says it intercepted Houthi missiles, drones, Dec 1",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-houthi-missiles-drones"
+  },
+  {
+   "id": "aj_1201_unlebanon",
+   "title": "Al Jazeera, UN investigation says Israel likely committed war crimes in Lebanon, Dec 1",
+   "url": "https://www.aljazeera.com/news/2026/12/1/un-says-israel-may-have-committed-war-crimes-in-lebanon-since-march-2026"
+  },
+  {
+   "id": "aj_1201_churches",
+   "title": "Al Jazeera, Israeli settlers target churches in attacks on Palestinian villages, Dec 1",
+   "url": "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages"
+  },
+  {
+   "id": "tg_idf_19553",
+   "title": "IDF Telegram, searches after attempted arson at churches in Taybeh and Aboud, Dec 1",
+   "url": "https://t.me/idfofficial/19553"
+  },
+  {
+   "id": "tg_idf_19552",
+   "title": "IDF Telegram, fire at troops at the Yellow Line, strikes in Khan Yunis area, Dec 1",
+   "url": "https://t.me/idfofficial/19552"
+  },
+  {
+   "id": "tg_idf_19556",
+   "title": "IDF Telegram, Hamas naval-unit cell commander eliminated in Rafah area, Dec 1",
+   "url": "https://t.me/idfofficial/19556"
+  },
+  {
+   "id": "mee_1201_nuseirat",
+   "title": "Middle East Eye live blog, Israeli air strike kills one near Gaza's Nuseirat camp, Dec 1",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-air-strike-kills-one-near-gazas-nuseirat-camp"
+  },
+  {
+   "id": "tg_mohgaza_7779",
+   "title": "Gaza Ministry of Health Telegram (Arabic), warning that fuel supply to health facilities will stop, Dec 1",
+   "url": "https://t.me/MOHMediaGaza/7779"
+  },
+  {
+   "id": "mee_1130_rezaei",
+   "title": "Middle East Eye live blog, Iran prepared to 'break US blockade', says top security official, Nov 30",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-prepared-break-us-blockade-says-top-security-official"
   }
  ]
 }

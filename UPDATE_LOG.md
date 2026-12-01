@@ -2,6 +2,23 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-01 06:43 Toronto — Middle East — OK
+- Added 10 event(s):
+  - `khasab-1201` 2026-12-01 [ONE_PARTY] IRGC Navy says three tankers using a 'southern route' hit mines off Musandam and Khasab
+  - `najran-1201` 2026-12-01 [ONE_PARTY] Yemeni military sources tell AFP a Houthi missile attack killed 60 Yemeni soldiers inside southern Saudi Arabia
+  - `khamis-mushait-1130` 2026-11-30 [DISPUTED] Houthis claim a direct hit on a Khamis Mushait gas station; coalition says a limited fire with no effect on operations
+  - `beirut-1201` 2026-12-01 [DISPUTED] UN rights office says it found reasonable grounds that Israel committed war crimes in Lebanon from March to June
+  - `ramallah-1201` 2026-12-01 [CONFIRMED] Settlers attack churches in Taybeh and Aboud near Ramallah; IDF condemns, says suspects fled
+  - `khan-younis-1130` 2026-11-30 [ONE_PARTY] IDF says fire at troops at the Yellow Line, then strikes in the Khan Younis area
+  - `rafah-1129-2` 2026-11-29 [ONE_PARTY] IDF and Shin Bet say they killed a Hamas naval-unit cell commander in the Rafah area on Nov 29
+  - `nuseirat-1201` 2026-12-01 [ONE_PARTY] Hospital source says an Israeli air strike west of Nuseirat camp killed at least one person
+  - `gaza-1201-fuel` 2026-12-01 [ONE_PARTY] Gaza health ministry says fuel supply to hospitals and ambulances stops after Dec 2
+  - `tehran-1130` 2026-11-30 [ONE_PARTY] Iran's security council secretary tells CNN Iran is preparing to 'break' the US naval blockade
+- Stats: 1 updated, 0 added
+- Lanes: 1 updated
+- 15 new source link(s)
+- Totals: 188 events, 18 stats, 312 sources; coverage 2026-10-06 to 2026-12-01
+
 ## 2026-12-01 06:04 Toronto — Ukraine — OK
 - Added 4 event(s):
   - `kyiv-1201` 2026-12-01 [CONFIRMED] Rare daytime missile and drone strike on Kyiv: at least four dead, bridges closed
