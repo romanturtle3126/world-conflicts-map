@@ -2,12 +2,13 @@
  "schemaVersion": 1,
  "map": "sudan",
  "meta": {
-  "lastUpdated": "2026-12-01T16:41:03-05:00",
-  "coverage": "2026-10-19 to 2026-11-30",
+  "lastUpdated": "2026-12-02T10:35:30-05:00",
+  "coverage": "2026-10-19 to 2026-12-02",
   "notes": [
-   "Refreshed Dec 1, 2026 (about 7:20 AM Toronto) from The Sudan Times and Save the Children, both read in full; research window Nov 30 00:45 EST to Dec 1 07:20 EST, matching meta.lastUpdated.",
-   "Radio Dabanga's feed failed in the morning pull (ok: false, 'This operation was aborted') and dabangasudan.org was not read directly this run; Dabanga reporting was reached via The Sudan Times. ReliefWeb pages returned 403 to the plain fetcher; the Save the Children original of the Blue Nile release was read instead.",
-   "Considered and not added: the Blue Nile regional government spokesman's Nov 30 accusation that South Sudan and Ethiopia back the RSF (via Radio Tamazuj summaries) - a party-aligned accusation with no new battlefield facts, primary article not read. Burhan's Nov 28 speech falls outside the window."
+   "Refreshed Dec 2, 2026 (about 7:20 AM Toronto) from Sudan War Monitor (read in full, Arabic translated), UN OCHA via ReliefWeb and Al Jazeera (both read in full via the live browser; ReliefWeb returns 403 and Al Jazeera is blocked to the plain fetcher). Research window Nov 30 16:41 EST to Dec 2 07:20 EST, matching meta.lastUpdated.",
+   "All seven feed sources were ok in the morning pull. Radio Dabanga carried no new battlefield reporting inside the window.",
+   "Added: umm-badr-1130 (UNVERIFIED - single-monitor report, and a possible overlap with west-kordofan-drones-1130 is flagged in its caption) and khartoum-1202 (UAE withdrawal from the Quad; marker at Khartoum as capital, announcement made in Abu Dhabi). Updated: west-kordofan-drones-1129 to DISPUTED after Sudan War Monitor independently matched the Nov 29 toll while the SAF denial stands; yasin-clashes-displacement-1129 extended with the Nov 21-26 clash casualties. Refreshed the Blue Nile displaced stat with OCHA's Dec 2 flash update (257,000+ displaced; 10,000 crossed into South Sudan).",
+   "Considered and not added: IOM DTM small displacements at Qardud Nyama, South Kordofan (~150, Nov 29) and Maraya, Central Darfur (200, Nov 27) - too small for events; Al Jazeera's Bara/El Obeid feature (no dated new facts; Bara's recapture is undated); SWM roundup items on Nov 24 armed robberies in North Darfur and a Nov 25 RSF drone strike injuring two children at Qasimba, Kornoi."
   ]
  },
  "events": [
@@ -191,7 +192,7 @@
    ]
   },
   {
-   "caption": "The Kordofan Observatory reported two drone strikes on Nov 29: eight people killed in a vehicle travelling from Fakouki towards Ghabish, and six, including members of one family, killed when a restaurant at El Khuweirat market (El Idia locality) was hit; others were injured. A similar strike on a vehicle west of El Nahud on Nov 25 also caused civilian casualties. The Observatory accused the army (SAF) of carrying out the strikes; an SAF military source later denied responsibility for the vehicle strike to AFP, and the TASIS-backed Transitional Peace Government demanded an independent international investigation. The victims' identities were not yet fully established.",
+   "caption": "The Kordofan Observatory reported two drone strikes on Nov 29: eight people killed in a vehicle travelling from Fakouki towards Ghabish, and six, including members of one family, killed when a restaurant at El Khuweirat market (El Idia locality) was hit; others were injured. A similar strike on a vehicle west of El Nahud on Nov 25 also caused civilian casualties. The Observatory accused the army (SAF) of carrying out the strikes; an SAF military source later denied responsibility for the vehicle strike to AFP, and the TASIS-backed Transitional Peace Government demanded an independent international investigation. The victims' identities were not yet fully established. Sudan War Monitor, reporting on Dec 1, independently gave the same toll for Nov 29 - eight killed in a civilian transport vehicle at Umm Fakuki and six in a restaurant at Umm Khuwayrab - and attributed both strikes to SAF drones; it also reported that a Nov 25 SAF drone strike on a civilian vehicle at Abu Rida, West Kordofan, killed at least 12 people.",
    "claims": [
     {
      "says": "The SAF carried out the strikes; civilians must be kept out of military confrontations and the attacks independently investigated.",
@@ -224,9 +225,14 @@
      "id": "sudantimes_1201_kordofan",
      "title": "The Sudan Times, SAF accused of killing six children in latest West Kordofan drone strike, Dec 1",
      "url": "https://thesudantimes.com/sudan/saf-accused-of-killing-six-children-in-latest-west-kordofan-drone-strike/"
+    },
+    {
+     "id": "swm_1201",
+     "title": "Sudan War Monitor, SAF drone targets transport vehicle near Umm Badr, five citizens killed, Dec 1",
+     "url": "https://sudanwarmonitor.com/p/917"
     }
    ],
-   "status": "UNVERIFIED",
+   "status": "DISPUTED",
    "title": "Drone strikes kill 14 civilians in West Kordofan",
    "type": "drone"
   },
@@ -240,7 +246,7 @@
    "type": "unrest",
    "status": "CONFIRMED",
    "title": "Tribal clashes in Yasin locality displace 18,670 people",
-   "caption": "The IOM's Displacement Tracking Matrix recorded about 18,670 people displaced between Nov 26 and 29 from villages in Yasin locality, East Darfur — including Muhajiriya, Bajo and Kasib — after fighting between Birgid and Rizeigat communities. Most fled to other sites within Yasin and Ed Daein localities.",
+   "caption": "The IOM's Displacement Tracking Matrix recorded about 18,670 people displaced between Nov 26 and 29 from villages in Yasin locality, East Darfur — including Muhajiriya, Bajo and Kasib — after fighting between Birgid and Rizeigat communities. Most fled to other sites within Yasin and Ed Daein localities. Sudan War Monitor reported on Dec 2 that the underlying farmer-herder clashes began east of Kasib on Nov 21 and left more than 20 people killed or wounded by Nov 26 - including six Birgid brothers killed west of Kasib on Nov 23 and four people killed at Muhajiriya on Nov 26 - and burned several villages; residents accused RSF personnel of backing the herders with combat vehicles and heavy weapons.",
    "lat": 11.95,
    "lon": 26.75,
    "coordPrecision": "oblast",
@@ -250,6 +256,11 @@
      "id": "swm_1129_yasin",
      "title": "Sudan War Monitor, Yasin clashes displace 18,000 (IOM DTM), Nov 29",
      "url": "https://sudanwarmonitor.com/p/18-370"
+    },
+    {
+     "id": "swm_1202",
+     "title": "Sudan War Monitor, renewed farmer-herder conflict in Yasin locality leaves dead and wounded, Dec 2",
+     "url": "https://sudanwarmonitor.com/p/a57"
     }
    ],
    "read": "full"
@@ -489,6 +500,52 @@
    "status": "UNVERIFIED",
    "title": "Drone strike kills six children in West Kordofan, monitor says",
    "type": "drone"
+  },
+  {
+   "id": "umm-badr-1130",
+   "date": "2026-11-30",
+   "region": "kordofan",
+   "oblast": "North Kordofan",
+   "front": "Kordofan & Darfur",
+   "type": "drone",
+   "status": "UNVERIFIED",
+   "title": "SAF drone strike on civilian vehicle near Umm Badr kills five, monitor reports",
+   "caption": "Sudan War Monitor reported that a Sudanese army (SAF) drone struck a civilian transport vehicle on the morning of Nov 30 near Umm Badr, in Sodari locality, North Kordofan, killing at least five citizens and burning the vehicle completely. The passengers were travelling from Hamari Andrab, in Al-Lait locality, towards artisanal gold-mining areas near Umm Badr, and the Monitor published an initial list of the five dead. The report resembles the Kordofan Observatory's account of a Nov 30 strike at Al-Sudeirat in West Kordofan - both describe travellers from Hamari Andrab heading to mining sites - but names a different location and victims, and it is not yet confirmed whether the two reports describe distinct incidents.",
+   "lat": 14.2333,
+   "lon": 27.95,
+   "coordPrecision": "approx",
+   "place": "Umm Badr",
+   "sources": [
+    {
+     "id": "swm_1201",
+     "title": "Sudan War Monitor, SAF drone targets transport vehicle near Umm Badr, five citizens killed, Dec 1",
+     "url": "https://sudanwarmonitor.com/p/917"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "khartoum-1202",
+   "date": "2026-12-02",
+   "region": "khartoum",
+   "oblast": "Khartoum",
+   "front": "Khartoum & central Sudan",
+   "type": "diplomacy",
+   "status": "CONFIRMED",
+   "title": "UAE withdraws from the Quad group mediating Sudan's war",
+   "caption": "The United Arab Emirates announced on Dec 2 that it was withdrawing with immediate effect from the Quad - the four-country group with the United States, Saudi Arabia and Egypt that has led diplomatic efforts to end Sudan's war - saying its vision for peace had not won consensus in the group. A UAE foreign ministry spokesperson said the members had not fully agreed on Abu Dhabi's priorities, including an immediate, unconditional ceasefire and a transition to an independent, civilian-led government, and that the UAE would support peace efforts from outside the group while its engagement in Sudan remained solely humanitarian. The SAF's commander had rejected the Quad's ceasefire plan in November, accusing the UAE of bias and of backing the RSF, which Abu Dhabi denies. No reaction from the US, Egypt, Saudi Arabia or the RSF was reported. The marker is placed at Khartoum as the Sudanese capital; the announcement was made by the UAE foreign ministry in Abu Dhabi.",
+   "lat": 15.5518,
+   "lon": 32.5324,
+   "coordPrecision": "oblast",
+   "place": "Khartoum",
+   "sources": [
+    {
+     "id": "aljazeera_1202_quad",
+     "title": "Al Jazeera (with AFP and Reuters), UAE withdraws from Quad group set up to end war in Sudan, Dec 2",
+     "url": "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan"
+    }
+   ],
+   "read": "full"
   }
  ],
  "lanes": [],
@@ -545,11 +602,11 @@
    ]
   },
   {
-   "asOf": "2026-12-01",
-   "asOfNote": "Dec 1, 2026",
+   "asOf": "2026-12-02",
+   "asOfNote": "Dec 2, 2026",
    "category": "humanitarian",
    "label": "Blue Nile: displaced people",
-   "note": "Displacement spread from four localities in October to ten by late November as RSF and SPLM-N forces advanced in Blue Nile. Save the Children highlighted the pace of the crisis on Dec 1, noting 53% of those displaced are now sheltering in Damazin and Roseires localities.",
+   "note": "Displacement spread from four localities in October to ten by late November as RSF and SPLM-N forces advanced in Blue Nile. Save the Children highlighted the pace of the crisis on Dec 1, noting 53% of those displaced are now sheltering in Damazin and Roseires localities. OCHA's Dec 2 flash update added that 10,000 people have crossed into South Sudan in the past two months.",
    "rows": [
     {
      "source": "swm_1129_bluenile",
@@ -565,11 +622,17 @@
      "source": "stc_1201",
      "value": "137,238 people were displaced between Oct 15 and Nov 25 alone — more than half the year's total in six weeks; only one of seven Save the Children-supported health facilities in Geissan and Baw localities remains operational",
      "who": "Save the Children (from IOM figures, Dec 1)"
+    },
+    {
+     "who": "UN OCHA flash update (Dec 2), citing IOM and UNHCR",
+     "value": "More than 257,000 displaced in Blue Nile as of Nov 25; more than 137,997 of them were displaced between mid-October and Nov 20 alone, and 10,000 people have crossed into South Sudan over the past two months",
+     "source": "ocha_1202"
     }
    ],
    "sources": [
     "swm_1129_bluenile",
-    "stc_1201"
+    "stc_1201",
+    "ocha_1202"
    ],
    "status": "CONFIRMED"
   },
@@ -688,6 +751,26 @@
    "id": "stc_1201",
    "title": "Save the Children, children caught in escalating Blue Nile crisis as 137,000 flee renewed violence, Dec 1",
    "url": "https://www.savethechildren.net/news/sudan-children-caught-escalating-blue-nile-crisis-137000-flee-renewed-violence"
+  },
+  {
+   "id": "swm_1201",
+   "title": "Sudan War Monitor, SAF drone targets transport vehicle near Umm Badr, five citizens killed, Dec 1",
+   "url": "https://sudanwarmonitor.com/p/917"
+  },
+  {
+   "id": "swm_1202",
+   "title": "Sudan War Monitor, renewed farmer-herder conflict in Yasin locality leaves dead and wounded, Dec 2",
+   "url": "https://sudanwarmonitor.com/p/a57"
+  },
+  {
+   "id": "aljazeera_1202_quad",
+   "title": "Al Jazeera (with AFP and Reuters), UAE withdraws from Quad group set up to end war in Sudan, Dec 2",
+   "url": "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan"
+  },
+  {
+   "id": "ocha_1202",
+   "title": "UN OCHA, Sudan: Humanitarian Crisis in Blue Nile State - Flash Update No. 1, Dec 2",
+   "url": "https://reliefweb.int/report/sudan/sudan-humanitarian-crisis-blue-nile-state-flash-update-no-1-2-december-2026"
   }
  ]
 }
