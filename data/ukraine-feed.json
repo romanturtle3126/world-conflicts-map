@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastUpdated": "2026-12-02T11:42:30+00:00",
+  "lastUpdated": "2026-12-02T14:00:45+00:00",
   "note": "Auto-pulled headlines. Unverified until reviewed.",
   "feeds": [
    {
@@ -21,12 +21,12 @@
    {
     "source": "DW News",
     "ok": true,
-    "count": 15
+    "count": 16
    },
    {
     "source": "BBC News Europe",
     "ok": true,
-    "count": 8
+    "count": 9
    },
    {
     "source": "UN News Europe",
@@ -36,7 +36,7 @@
    {
     "source": "Al Jazeera",
     "ok": true,
-    "count": 1
+    "count": 2
    },
    {
     "source": "UK Ministry of Defence (GOV.UK)",
@@ -57,10 +57,162 @@
  },
  "items": [
   {
+   "headline": "Russian drone attack injures 10 in Kyiv",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-ato/4190920-russian-drone-attack-injures-10-in-kyiv.html",
+   "date": "2026-12-02T13:58:00.000Z"
+  },
+  {
+   "headline": "Запорізький напрямок. Командний пункт 128-ї окремої гірсько-штурмової Закарпатської бригади, яка тримає фронт у районі Степногірська та Лукʼянівського. Були доповіді Головнокомандувача Михайла Драпатого та комбрига Тараса Деркача. Воїни бригади не дають росіянам просуватись у…",
+   "source": "General Staff of Ukraine (Telegram)",
+   "official": "Ukraine",
+   "link": "https://t.me/GeneralStaffZSU/43050",
+   "date": "2026-12-02T13:55:47.000Z"
+  },
+  {
+   "headline": "Prokudin: 15,000 people in Kherson region’s red zone face conditions similar to Oleshky",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-society/4190916-prokudin-15000-people-in-kherson-regions-red-zone-face-conditions-similar-to-oleshky.html",
+   "date": "2026-12-02T13:29:00.000Z"
+  },
+  {
+   "headline": "«Птички», тепловизоры и ложные манёвры: детали штурма Соснового Бора ▫️ Как взять населенный пункт без лобовых атак, когда небо кишит дронами, а под ногами мины? Штурмовики 82-го мотострелкового полка группировки «Север» рассказали, как освобождали Сосновый Бор в Харьковской…",
+   "source": "Russian Defence Ministry (Telegram)",
+   "official": "Russia",
+   "link": "https://t.me/mod_russia/69543",
+   "date": "2026-12-02T13:19:15.000Z"
+  },
+  {
+   "headline": "Three killed and five injured in Russian drone hit on infrastructure facility in Kyiv",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/02/8065677/",
+   "date": "2026-12-02T13:18:00.000Z"
+  },
+  {
+   "headline": "Rubio says he has checked Starlink in Ukraine and confirms system is working",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/02/8065675/",
+   "date": "2026-12-02T13:16:00.000Z"
+  },
+  {
+   "headline": "Kyiv electricity operator's website hacked amid widespread power outage",
+   "source": "Kyiv Independent",
+   "link": "https://kyivindependent.com/kyiv-electricity-operators-website-hacked-amid-widespread-power-outage/",
+   "date": "2026-12-02T13:08:14.000Z"
+  },
+  {
+   "headline": "Russian strike on Samar in Dnipropetrovsk region hits logistics warehouse",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-ato/4190897-russian-strike-on-samar-in-dnipropetrovsk-region-hits-logistics-warehouse.html",
+   "date": "2026-12-02T13:00:00.000Z"
+  },
+  {
+   "headline": "Finland backs downing Russian drones over Ukraine but wants to avoid becoming party to war",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/02/8065671/",
+   "date": "2026-12-02T12:46:00.000Z"
+  },
+  {
+   "headline": "Fire in 9-story Kyiv residential building, as Russian daytime attack kills 4, injures 13",
+   "source": "Kyiv Independent",
+   "link": "https://kyivindependent.com/fire-in-9-story-kyiv-residential-building-as-russian-daytime-attack-kills-1-injures-7/",
+   "date": "2026-12-02T12:44:13.000Z"
+  },
+  {
+   "headline": "Debris hits nine-story apartment building in Kyiv’s Sviatoshynskyi district, injuring four",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-ato/4190895-debris-hits-ninestory-apartment-building-in-kyivs-sviatoshynskyi-district-injuring-four.html",
+   "date": "2026-12-02T12:41:00.000Z"
+  },
+  {
+   "headline": "Ukraine: Several killed at Kharkiv bus station after Russian strike",
+   "source": "DW News",
+   "link": "https://www.dw.com/en/ukraine-several-killed-at-kharkiv-bus-station-after-russian-strike/a-80116890?maca=en-rss-en-all-1573-rdf",
+   "date": "2026-12-02T12:39:00.000Z"
+  },
+  {
+   "headline": "Belarus says it is ready to consider allowing transit of Ukrainian grain to Baltic states",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/02/8065668/",
+   "date": "2026-12-02T12:38:00.000Z"
+  },
+  {
+   "headline": "Trump's diesel deal with Moscow falters as tankers with Russian fuel sail away from US",
+   "source": "Kyiv Independent",
+   "link": "https://kyivindependent.com/trumps-diesel-deal-with-moscow-falters-as-tankers-with-russian-fuel-sail-away-from-us/",
+   "date": "2026-12-02T12:36:55.000Z"
+  },
+  {
+   "headline": "Latvia’s new government to maintain annual military aid to Ukraine",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-polytics/4190889-latvias-new-government-to-maintain-annual-military-aid-to-ukraine.html",
+   "date": "2026-12-02T12:31:00.000Z"
+  },
+  {
+   "headline": "Russian drone strike hits Nizhyn oil and fat plant again, injuring people",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-ato/4190883-russian-drone-strike-hits-nizhyn-oil-and-fat-plant-again-injuring-people.html",
+   "date": "2026-12-02T12:22:00.000Z"
+  },
+  {
+   "headline": "Rubio warns of growing Russia-Ukraine war spillover threats",
+   "source": "Al Jazeera",
+   "link": "https://www.aljazeera.com/news/2026/12/2/rubio-warns-of-growing-russia-ukraine-war-spillover-threats?traffic_source=rss",
+   "date": "2026-12-02T12:17:05.000Z"
+  },
+  {
+   "headline": "Russian Foreign Ministry says Russia will not pay Ukraine any reparations",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/02/8065664/",
+   "date": "2026-12-02T12:17:00.000Z"
+  },
+  {
+   "headline": "Ukrainian intelligence confirms Russia is using its Starlink alternative in war against Ukraine",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/02/8065665/",
+   "date": "2026-12-02T12:15:00.000Z"
+  },
+  {
+   "headline": "Russian FAB-500 bomb destroys Kramatorsk clinic, damages seven buildings",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-ato/4190879-russian-fab500-bomb-destroys-kramatorsk-clinic-damages-seven-buildings.html",
+   "date": "2026-12-02T12:13:00.000Z"
+  },
+  {
+   "headline": "Norway rules out closing border with Russia, unlike Estonia",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-polytics/4190872-norway-rules-out-closing-border-with-russia-unlike-estonia.html",
+   "date": "2026-12-02T12:04:00.000Z"
+  },
+  {
+   "headline": "Russians destroy outpatient clinic in Kramatorsk with half-tonne aerial bomb",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/02/8065662/",
+   "date": "2026-12-02T12:02:00.000Z"
+  },
+  {
+   "headline": "Russian drones attack Kyiv during day, debris hits apartment block: several injured",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/02/8065663/",
+   "date": "2026-12-02T12:00:00.000Z"
+  },
+  {
+   "headline": "EU seeks air defense systems for Ukraine from third countries – Kallas",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-polytics/4190864-eu-seeks-air-defense-systems-for-ukraine-from-third-countries-kallas.html",
+   "date": "2026-12-02T11:53:00.000Z"
+  },
+  {
    "headline": "Zelensky: Russia deliberately struck Kharkiv bus station during morning rush",
    "source": "Ukrinform",
    "link": "https://www.ukrinform.net/rubric-ato/4190857-zelensky-russia-deliberately-struck-kharkiv-bus-station-during-morning-rush.html",
-   "date": "2026-12-02T11:38:51.000Z"
+   "date": "2026-12-02T11:45:00.000Z"
+  },
+  {
+   "headline": "Rubio backs Poland's right to down Russian missiles over Ukraine if coordinated with Kyiv",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/02/8065657/",
+   "date": "2026-12-02T11:38:00.000Z"
   },
   {
    "headline": "NATO: Russian provocations, Ukraine funding and US troop levels on agenda as ministers gather for summit",
@@ -75,6 +227,12 @@
    "date": "2026-12-02T11:28:00.000Z"
   },
   {
+   "headline": "UK to sanction 'Russia's answer' to Starlink satellite system",
+   "source": "BBC News Europe",
+   "link": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T11:20:30.000Z"
+  },
+  {
    "headline": "Germany pledges additional €33 million to Ukraine via NATO – Wadephul",
    "source": "Ukrinform",
    "link": "https://www.ukrinform.net/rubric-polytics/4190847-germany-pledges-additional-33-million-to-ukraine-via-nato-wadephul.html",
@@ -85,6 +243,18 @@
    "source": "Ukrinform",
    "link": "https://www.ukrinform.net/rubric-polytics/4190836-us-has-ideas-for-helping-ukraine-obtain-patriot-missiles-rubio.html",
    "date": "2026-12-02T11:06:00.000Z"
+  },
+  {
+   "headline": "Ukrainian intelligence estimates cost of Russia's 1 December missile strike on Ukraine",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/02/8065646/",
+   "date": "2026-12-02T11:06:00.000Z"
+  },
+  {
+   "headline": "Website of Ukrainian energy company DTEK's Kyiv branch hit by cyberattack",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/02/8065647/",
+   "date": "2026-12-02T11:04:00.000Z"
   },
   {
    "headline": "Finland, Iceland ready to discuss Polish proposal to intercept Russian missiles over Ukraine",
@@ -142,7 +312,7 @@
    "date": "2026-12-02T10:28:56.000Z"
   },
   {
-   "headline": "Ukrainian foreign minister says number of interceptor missiles to be supplied to Ukraine has yet to be finalised",
+   "headline": "Ukrainian foreign minister says Ukraine is still awaiting US approval for delivery of some interceptor missiles",
    "source": "Ukrainska Pravda",
    "link": "https://www.pravda.com.ua/eng/news/2026/12/02/8065639/",
    "date": "2026-12-02T10:28:00.000Z"
@@ -203,15 +373,9 @@
    "date": "2026-12-02T09:28:00.000Z"
   },
   {
-   "headline": "Ukraine forces using homegrown Black Betty drones to strike Russian transport – video",
+   "headline": "Ukrainian forces use new homegrown Black Betty drones to strike Russian military vehicles – video",
    "source": "Ukrainska Pravda",
    "link": "https://www.pravda.com.ua/eng/news/2026/12/02/8065630/",
-   "date": "2026-12-02T09:27:00.000Z"
-  },
-  {
-   "headline": "Latvia announces tighter controls at Russian border, keeps crossings open – Reuters",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/02/8065626/",
    "date": "2026-12-02T09:27:00.000Z"
   },
   {
@@ -234,40 +398,16 @@
    "date": "2026-12-02T09:10:00.000Z"
   },
   {
-   "headline": "Russia says more than 850 drones shot down in ‘massive’ Ukrainian attack",
+   "headline": "At least six killed in Russian strike on Ukraine’s Kharkiv",
    "source": "Al Jazeera",
    "link": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack?traffic_source=rss",
    "date": "2026-12-02T09:08:20.000Z"
-  },
-  {
-   "headline": "UK announces new sanctions against Russian companies",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/02/8065635/",
-   "date": "2026-12-02T09:00:00.000Z"
-  },
-  {
-   "headline": "Ukraine misses revenue target for January-November by US$1.8bn due to Russian strikes",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/02/8065621/",
-   "date": "2026-12-02T08:58:00.000Z"
   },
   {
    "headline": "Romania says Black Sea ceasefire should be first step toward peace",
    "source": "Ukrinform",
    "link": "https://www.ukrinform.net/rubric-polytics/4190757-romania-says-black-sea-ceasefire-should-be-first-step-toward-peace.html",
    "date": "2026-12-02T08:53:00.000Z"
-  },
-  {
-   "headline": "NATO chief: \"We all want this war to end, but if not, we can sustain Ukraine\"",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/02/8065620/",
-   "date": "2026-12-02T08:51:00.000Z"
-  },
-  {
-   "headline": "Russian attack on Konotop disables several boiler houses and disrupts gas supplies",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/02/8065619/",
-   "date": "2026-12-02T08:38:00.000Z"
   },
   {
    "headline": "Russian forces strike enterprise in Chernihiv region",
@@ -289,12 +429,6 @@
    "date": "2026-12-02T08:23:00.000Z"
   },
   {
-   "headline": "Six killed and 12 injured in Russian attack on bus station in Kharkiv",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/02/8065618/",
-   "date": "2026-12-02T08:22:00.000Z"
-  },
-  {
    "headline": "Witkoff and Kushner brief U.S. senators on Ukraine peace efforts in closed-door meeting",
    "source": "Ukrinform",
    "link": "https://www.ukrinform.net/rubric-polytics/4190737-witkoff-and-kushner-brief-us-senators-on-ukraine-peace-efforts-in-closeddoor-meeting.html",
@@ -307,46 +441,10 @@
    "date": "2026-12-02T07:55:00.000Z"
   },
   {
-   "headline": "Estonia says Ukraine is not using Estonian airspace",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/02/8065614/",
-   "date": "2026-12-02T07:54:00.000Z"
-  },
-  {
-   "headline": "Kyiv suspends all above-ground electric-powered public transport services",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/02/8065613/",
-   "date": "2026-12-02T07:52:00.000Z"
-  },
-  {
-   "headline": "Man, 24, killed in Russian attack on house in Kalynove, Kharkiv Oblast",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/02/8065611/",
-   "date": "2026-12-02T07:38:00.000Z"
-  },
-  {
-   "headline": "General Staff reports 115 clashes on front line in 24 hours, fiercest fighting in Kostiantynivka sector",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-ato/4190729-general-staff-reports-115-clashes-on-front-line-in-24-hours-fiercest-fighting-in-kostiantynivka-sector.html",
-   "date": "2026-12-02T07:36:00.000Z"
-  },
-  {
-   "headline": "Iceland believes Poland's proposal to shoot down Russian missiles over Ukraine merits discussion",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/02/8065608/",
-   "date": "2026-12-02T07:27:00.000Z"
-  },
-  {
    "headline": "General Staff: Russia has lost 1,660,339 troops in Ukraine since Feb. 24, 2022",
    "source": "Kyiv Independent",
    "link": "https://kyivindependent.com/general-staff-russia-has-lost-1-660-339-troops-in-ukraine-since-feb-24-2022/",
    "date": "2026-12-02T07:21:20.000Z"
-  },
-  {
-   "headline": "Ukrainian SOF take control of strategic height on Donetsk front",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-ato/4190723-ukrainian-sof-take-control-of-strategic-height-on-donetsk-front.html",
-   "date": "2026-12-02T07:18:00.000Z"
   },
   {
    "headline": "Сквозь атаки FPV-дронов: бойцы вывезли из Димитрова двух братьев и их дедушку Военнослужащие 5-го отдельного комендантского полка 51-й общевойсковой армии группировки «Центр» эвакуировали из Димитрова в ДНР двух несовершеннолетних братьев и их дедушку. За несколько дней до…",
@@ -362,29 +460,11 @@
    "date": "2026-12-02T07:04:57.000Z"
   },
   {
-   "headline": "Russian attacks wound five in Kherson region over past 24 hours",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-ato/4190704-russian-attacks-wound-five-in-kherson-region-over-past-24-hours.html",
-   "date": "2026-12-02T06:59:00.000Z"
-  },
-  {
-   "headline": "Russia launches over 77 drones against Ukraine, hits recorded at 12 locations",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/02/8065600/",
-   "date": "2026-12-02T06:51:00.000Z"
-  },
-  {
    "headline": "Оперативна інформація станом на 08:00 02.12.2026 щодо російського вторгнення Слава Україні! Розпочалася 1743-тя доба широкомасштабної збройної агресії російської федерації проти України. Загалом минулої доби втрати російських загарбників склали 1965 осіб. Також знешкоджено…",
    "source": "General Staff of Ukraine (Telegram)",
    "official": "Ukraine",
    "link": "https://t.me/GeneralStaffZSU/43048",
    "date": "2026-12-02T06:29:01.000Z"
-  },
-  {
-   "headline": "Russian army loses 1,965 troops and one aircraft in past 24 hours, Ukraine says",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-ato/4190702-russian-army-loses-1965-troops-and-one-aircraft-in-past-24-hours-ukraine-says.html",
-   "date": "2026-12-02T06:28:00.000Z"
   },
   {
    "headline": "Старая больше не полетит ❌ Расчёты «Гиацинта-С» группировки «Восток» накрыли вражеские пункты управления тяжёлыми гексакоптерами и НРТК. Противник использовал беспилотные средства для доставки на передовые позиции, пытаясь обеспечить снабжение подразделений без привлечения…",
@@ -401,22 +481,10 @@
    "date": "2026-12-02T06:06:21.000Z"
   },
   {
-   "headline": "Denmark delivers more than 30 fire tankers to Ukrainian rescue workers",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-defense/4190700-denmark-delivers-more-than-30-fire-tankers-to-ukrainian-rescue-workers.html",
-   "date": "2026-12-02T05:58:00.000Z"
-  },
-  {
    "headline": "Ukrainian drones reportedly target Russian Tambov gunpowder plant, Port of Azov",
    "source": "Kyiv Independent",
    "link": "https://kyivindependent.com/drones-reportedly-target-gunpowder-plant-in-russias-tambov-oblast/",
    "date": "2026-12-02T05:45:40.000Z"
-  },
-  {
-   "headline": "Experts urge Ukraine to challenge legality of Russia’s UN membership",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-polytics/4190698-experts-urge-ukraine-to-challenge-legality-of-russias-un-membership.html",
-   "date": "2026-12-02T05:30:00.000Z"
   },
   {
    "headline": "Trump's Ukraine negotiators face bipartisan pushback during closed-door Senate briefing",
@@ -439,23 +507,11 @@
    "date": "2026-12-02T04:48:09.000Z"
   },
   {
-   "headline": "Defenders in Sumy region receive robotic turrets and pickup trucks",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-defense/4190680-defenders-in-sumy-region-receive-robotic-turrets-and-pickup-trucks.html",
-   "date": "2026-12-02T04:40:00.000Z"
-  },
-  {
    "headline": "Мощь, сметающая бетон 🌪 Расчет «Торнадо-С» группировки «Центр» накрыл огнем подземное бетонное укрытие противника на Днепропетровском направлении. Тот же вайб, en français ➡️",
    "source": "Russian Defence Ministry (Telegram)",
    "official": "Russia",
    "link": "https://t.me/mod_russia/69534",
    "date": "2026-12-02T04:13:01.000Z"
-  },
-  {
-   "headline": "Donetsk and Luhansk military enlistment offices served as reserves for Crimea’s defense in 2014 – former Ukrainian Navy chief",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-ato/4190604-donetsk-and-luhansk-military-enlistment-offices-served-as-reserves-for-crimeas-defense-in-2014-former-ukrainian-navy-chief.html",
-   "date": "2026-12-02T03:31:00.000Z"
   },
   {
    "headline": "Точный сброс – минус укрытие 💥 Расчеты ударных БПЛА из состава 25-й общевойсковой армии группировки «Запад» с помощью сбросов разобрали укрытия и живую силу подразделений ВСУ. 📍 Краснолиманское направление #ВойскаБПС Мы на французском 🗣",
@@ -469,12 +525,6 @@
    "source": "Kyiv Independent",
    "link": "https://kyivindependent.com/lithuania-to-reinforce-troops-along-russias-kaliningrad-border-amid-threat-of-provocations/",
    "date": "2026-12-02T02:56:58.000Z"
-  },
-  {
-   "headline": "Türkiye warns Russia-Ukraine war’s spillover beyond Black Sea could threaten maritime security",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-ato/4190597-turkiye-warns-russiaukraine-wars-spillover-beyond-black-sea-could-threaten-maritime-security.html",
-   "date": "2026-12-02T02:22:00.000Z"
   },
   {
    "headline": "Готовы к новому дню на все 💯 ▫️ Бодрого утра и продуктивной работы каждому на своем рубеже! #ОтСВОих Добавили французского шарма ❤️",
@@ -520,12 +570,6 @@
    "date": "2026-12-01T21:09:07.000Z"
   },
   {
-   "headline": "Ukraine’s Fourth Law and Odd Systems combine to scale drone cameras and AI",
-   "source": "Kyiv Independent",
-   "link": "https://kyivindependent.com/ukraines-fourth-law-and-odd-systems-combine-to-scale-drone-cameras-and-ai/",
-   "date": "2026-12-01T20:25:55.000Z"
-  },
-  {
    "headline": "Оперативна інформація станом на 22:00 01.12.2026 щодо російського вторгнення Загалом від початку цієї доби відбулося 110 бойових зіткнень. Противник завдав одного ракетного та 50 авіаційних ударів, скинув 141 керовану авіабомбу. Крім того, залучив для ураження 4954…",
    "source": "General Staff of Ukraine (Telegram)",
    "official": "Ukraine",
@@ -538,12 +582,6 @@
    "official": "Russia",
    "link": "https://t.me/mod_russia/69531",
    "date": "2026-12-01T19:26:29.000Z"
-  },
-  {
-   "headline": "Ukraine war latest: Kyiv, Cherkasy hit in deadly day-time Russian barrage on Ukraine",
-   "source": "Kyiv Independent",
-   "link": "https://kyivindependent.com/ukraine-war-latest-kyiv-cherkasy-hit-in-deadly-day-time-russian-barrage-on-ukraine/",
-   "date": "2026-12-01T19:21:40.000Z"
   },
   {
    "headline": "Еще один рубеж взят. Работаем дальше ▫️ #СобытиеДня Сменить язык: français ➡️",
@@ -730,12 +768,6 @@
    "official": "Russia",
    "link": "https://t.me/mod_russia/69509",
    "date": "2026-12-01T05:30:44.000Z"
-  },
-  {
-   "headline": "At least 5 dead, British ambassador's residence damaged in rare daytime Russian attack, Dnipro River bridge targeted",
-   "source": "Kyiv Independent",
-   "link": "https://kyivindependent.com/fires-reported-at-warehouse-near-critical-infrastructure-in-kyiv-amid-russian-drone-attack/",
-   "date": "2026-12-01T05:12:18.000Z"
   },
   {
    "headline": "Загальні бойові втрати противника з 24.02.22 по 01.12.26 Підписатися на офіційний Telegram-канал Генерального штабу ЗСУ 🇺🇦 Сайт Збройних Сил України",
@@ -1060,20 +1092,6 @@
    "official": "Russia",
    "link": "https://t.me/mod_russia/69453",
    "date": "2026-11-29T14:14:55.000Z"
-  },
-  {
-   "headline": "Наши герои − пример для подрастающего поколения 🤝 Новороссийские десантники провели военно-патриотическую акцию «Герои нашего времени» для школьников Донецка. 🪖 Ребята примерили бронежилеты, попробовали себя в роли операторов дронов и научились оказывать первую помощь.…",
-   "source": "Russian Defence Ministry (Telegram)",
-   "official": "Russia",
-   "link": "https://t.me/mod_russia/69452",
-   "date": "2026-11-29T13:38:01.000Z"
-  },
-  {
-   "headline": "Фронтовые медики работают 24/7 с краткими перерывами на сон и кофе. У них важнейшая боевая задача: ежедневно спасать жизни тех, кто защищает Родину. • Хирург Артур Касакян жил и трудился в Оренбургской области, но принял для себя решение: ехать на СВО. Режим работы здесь…",
-   "source": "Russian Defence Ministry (Telegram)",
-   "official": "Russia",
-   "link": "https://t.me/mod_russia/69449",
-   "date": "2026-11-29T12:55:25.000Z"
   },
   {
    "headline": "Ukraine's expertise comes in handy for international drone alliances",
