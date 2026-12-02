@@ -2,6 +2,17 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-02 10:35 Toronto — Sudan — OK
+- Added 2 event(s):
+  - `umm-badr-1130` 2026-11-30 [UNVERIFIED] SAF drone strike on civilian vehicle near Umm Badr kills five, monitor reports
+  - `khartoum-1202` 2026-12-02 [CONFIRMED] UAE withdraws from the Quad group mediating Sudan's war
+- Updated 2 event(s):
+  - `west-kordofan-drones-1129` changed caption, sources, status (status UNVERIFIED → DISPUTED)
+  - `yasin-clashes-displacement-1129` changed caption, sources
+- Stats: 1 updated, 0 added
+- 4 new source link(s)
+- Totals: 17 events, 4 stats, 24 sources; coverage 2026-10-19 to 2026-12-02
+
 ## 2026-12-02 06:41 Toronto — Middle East — OK
 - Added 8 event(s):
   - `khasab-1202` 2026-12-02 [ONE_PARTY] IRGC Navy says two more tankers hit mines near Khosb and east of Hormuz; Iran's navy reports another fire early Dec 2
