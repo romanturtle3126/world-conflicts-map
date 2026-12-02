@@ -1,12 +1,12 @@
 {
  "meta": {
-  "lastUpdated": "2026-12-02T14:00:49+00:00",
+  "lastUpdated": "2026-12-02T15:35:29+00:00",
   "note": "Auto-pulled headlines. Unverified until reviewed.",
   "feeds": [
    {
     "source": "Al Jazeera",
     "ok": true,
-    "count": 9
+    "count": 10
    },
    {
     "source": "BBC News Middle East",
@@ -82,10 +82,93 @@
  },
  "items": [
   {
+   "headline": "🔊 Pezeshkian orders investigation into cargo ship sinking off Anzali port 📌 Tehran, IRNA – President Masoud Pezeshkian has ordered a thorough investigation into the sinking of the cargo ship Morvarid Darya at the Anzali port anchorage and called for transparent publication…",
+   "source": "IRNA English (Telegram)",
+   "official": "Iran (state agency IRNA)",
+   "link": "https://t.me/Irna_en/42855",
+   "date": "2026-12-02T15:27:50.000Z"
+  },
+  {
+   "headline": "UK: Wes Streeting falsely says planes damaged by Palestine activists dropped aid into Gaza",
+   "source": "Middle East Eye",
+   "link": "https://www.middleeasteye.net/news/uks-wes-streeting-falsely-says-raf-planes-damaged-activists-dropped-aid-gaza",
+   "date": "2026-12-02T15:24:19.000Z"
+  },
+  {
+   "headline": "US Treasury says 'dominoes are falling for Iranian regime'",
+   "source": "Middle East Eye",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/us-treasury-says-dominoes-are-falling-iranian-regime",
+   "date": "2026-12-02T15:21:57.000Z"
+  },
+  {
+   "headline": "MFA ISRAEL SPOX Michal Maayan: Israel rejects the conclusions of the UN human rights office’s report on Lebanon. It is political propaganda dressed up as a human rights investigation. It is unacceptable to give Hezbollah terrorists a free pass while wrongfully condemning…",
+   "source": "State of Israel / PMO (Telegram)",
+   "official": "Israel (government)",
+   "link": "https://t.me/StateofIsraelOfficial/6404",
+   "date": "2026-12-02T15:09:05.000Z"
+  },
+  {
+   "headline": "ISRAEL MFA: For nearly 20 years, Hezbollah has turned southern Lebanon into a massive terror stronghold in blatant violation of UN Resolution 1701, even assaulting UNIFIL troops to block patrols, and still, the OHCHR buries this essential resolution in a single footnote.…",
+   "source": "State of Israel / PMO (Telegram)",
+   "official": "Israel (government)",
+   "link": "https://t.me/StateofIsraelOfficial/6403",
+   "date": "2026-12-02T15:07:19.000Z"
+  },
+  {
+   "headline": "Exclusive-US Treasury moves to block UAE branches of Pakistan's United Bank Limited over Iran transactions",
+   "source": "Al-Monitor",
+   "link": "https://www.al-monitor.com/originals/2026/12/exclusive-us-treasury-moves-block-uae-branches-pakistans-united-bank-limited-over",
+   "date": "2026-12-02T14:47:48.000Z"
+  },
+  {
+   "headline": "Photos: Winter storm, flooding brings misery to millions in besieged Gaza",
+   "source": "Al Jazeera",
+   "link": "https://www.aljazeera.com/gallery/2026/12/2/photos-thousands-displaced-in-gaza-as-winter-storm-wreaks-havoc?traffic_source=rss",
+   "date": "2026-12-02T14:45:00.000Z"
+  },
+  {
+   "headline": "📡 Iran safeguards Strait of Hormuz using small part of air defense capabilities: Commander 📌 Tehran, IRNA – The commander of Iran’s Khatam al-Anbiya Joint Air Defense Headquarters, referring to the country's deterrence against enemies, says the Islamic Republic is using…",
+   "source": "IRNA English (Telegram)",
+   "official": "Iran (state agency IRNA)",
+   "link": "https://t.me/Irna_en/42854",
+   "date": "2026-12-02T14:32:45.000Z"
+  },
+  {
+   "headline": "UAE withdraws from 'Quad group' to end Sudan war as Nusseibeh UN bid hits crunch time",
+   "source": "Middle East Eye",
+   "link": "https://www.middleeasteye.net/news/uae-withdraws-quad-group-sudan-nusseibeh-un-bid-hits-crunch-time",
+   "date": "2026-12-02T14:30:16.000Z"
+  },
+  {
+   "headline": "Joint IDF, ISA, Israel Police and Israel Border Police announcement: Operations in Judea and Samaria to strengthen the fight against nationalist crime: Six vehicles were confiscated, and eight suspects were apprehended During targeted enforcement activity in the Shiloh Valley…",
+   "source": "IDF (Telegram)",
+   "official": "Israel (IDF)",
+   "link": "https://t.me/idfofficial/19569",
+   "date": "2026-12-02T14:29:50.000Z"
+  },
+  {
+   "headline": "Albania uses Israeli drones to curb protests",
+   "source": "Al Jazeera",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/2/albania-uses-israeli-drones-to-curb-protests?traffic_source=rss",
+   "date": "2026-12-02T14:11:00.000Z"
+  },
+  {
+   "headline": "Syria reopens Turkey embassy after 14 years: What to know",
+   "source": "Al-Monitor",
+   "link": "https://www.al-monitor.com/originals/2026/12/syria-reopens-turkey-embassy-after-14-years-what-know",
+   "date": "2026-12-02T14:05:00.000Z"
+  },
+  {
    "headline": "Gaza's health ministry imposes emergency fuel rationing across remaining hospitals",
    "source": "Middle East Eye",
    "link": "https://www.middleeasteye.net/live-blog/live-blog-update/gazas-health-ministry-imposes-emergency-fuel-rationing-across-remaining",
    "date": "2026-12-02T13:58:31.000Z"
+  },
+  {
+   "headline": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
+   "source": "BBC News Middle East",
+   "link": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T13:50:57.000Z"
   },
   {
    "headline": "Heavy rain floods tents, hospitals in war-battered Gaza",
@@ -370,9 +453,9 @@
    "date": "2026-12-02T08:46:33.000Z"
   },
   {
-   "headline": "UAE withdraws from four-country group seeking to end Sudan's civil war",
+   "headline": "UAE pulls out of Sudan peace group as efforts to end war falter",
    "source": "Al-Monitor",
-   "link": "https://www.al-monitor.com/originals/2026/12/uae-withdraws-four-country-group-seeking-end-sudans-civil-war",
+   "link": "https://www.al-monitor.com/originals/2026/12/uae-pulls-out-sudan-peace-group-efforts-end-war-falter",
    "date": "2026-12-02T08:46:33.000Z"
   },
   {
@@ -430,12 +513,6 @@
    "official": "Iran (IRGC-affiliated Tasnim)",
    "link": "https://t.me/Tasnimnews_en/50872",
    "date": "2026-12-02T07:45:27.000Z"
-  },
-  {
-   "headline": "Gaza storm live: 20,000 tents flooded, 2,000 buildings at risk of collapse",
-   "source": "Al Jazeera",
-   "link": "https://www.aljazeera.com/news/liveblog/2026/12/2/gaza-storm-live-enclave-facing-worsening-humanitarian-situation?traffic_source=rss",
-   "date": "2026-12-02T07:42:12.000Z"
   },
   {
    "headline": "Morning update",
@@ -631,24 +708,6 @@
    "date": "2026-12-02T03:48:43.000Z"
   },
   {
-   "headline": "Yemeni government forces say 19 attacks launched on Houthi positions in Taiz, Lahij",
-   "source": "Middle East Eye",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/yemeni-government-forces-say-19-attacks-launched-houthi-positions-taiz",
-   "date": "2026-12-02T03:24:02.000Z"
-  },
-  {
-   "headline": "Israel saw a surge in Turkish imported goods in 2026",
-   "source": "Middle East Eye",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-saw-surge-turkish-imported-goods-2026",
-   "date": "2026-12-02T02:46:06.000Z"
-  },
-  {
-   "headline": "Watch: Gaza school builds flood barrier from cooking pots ahead of winter storm",
-   "source": "Middle East Eye",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/watch-gaza-school-builds-flood-barrier-cooking-pots-ahead-winter-storm",
-   "date": "2026-12-02T00:37:06.000Z"
-  },
-  {
    "headline": "Baghdad, Kurdistan governments reach agreement on three of four issues",
    "source": "Al-Monitor",
    "link": "https://www.al-monitor.com/originals/2026/12/baghdad-kurdistan-governments-reach-agreement-three-four-issues",
@@ -704,18 +763,6 @@
    "official": "Iran (IRGC-affiliated Tasnim)",
    "link": "https://t.me/Tasnimnews_en/50825",
    "date": "2026-12-01T20:37:56.000Z"
-  },
-  {
-   "headline": "Iran cuts power to Tehran as energy crisis deepens: What to know",
-   "source": "Al-Monitor",
-   "link": "https://www.al-monitor.com/originals/2026/12/iran-cuts-power-tehran-energy-crisis-deepens-what-know",
-   "date": "2026-12-01T20:37:52.000Z"
-  },
-  {
-   "headline": "Lebanon: Soldier killed as Hezbollah supporters riot, block roads in Beirut",
-   "source": "Al-Monitor",
-   "link": "https://www.al-monitor.com/originals/2026/12/lebanon-soldier-killed-hezbollah-supporters-riot-block-roads-beirut",
-   "date": "2026-12-01T20:34:25.000Z"
   },
   {
    "headline": "Aliyev goes to great lengths to please Trump! 🔹CNN reported that on Tuesday evening, the President of Azerbaijan gifted Trump “a carpet in the style of Iranian rugs featuring an image of Donald Trump”! 🔹Aliyev and Trump signed a charter today aimed at strengthening…",
@@ -1263,41 +1310,6 @@
    "source": "BBC News Middle East",
    "link": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-01T06:12:20.000Z"
-  },
-  {
-   "headline": "Inauguration of Iran’s local music festival in Kerman The 18th local music festival of Iran, featuring folk musicians from across the country, kicked off in the southeastern city of Kerman on Monday, November 30, 2026. https://en.irna.ir/photo/86337221/ 📲 @Irna_en",
-   "source": "IRNA English (Telegram)",
-   "official": "Iran (state agency IRNA)",
-   "link": "https://t.me/Irna_en/42784",
-   "date": "2026-12-01T06:08:59.000Z"
-  },
-  {
-   "headline": "Eisenkot’s first phone call with Trump 🔹Eisenkot’s office announced the first phone call between Gadi Eisenkot, Israel’s caretaker defense minister, and criminal Donald Trump. 🔸Israeli Channel 15 reported that Donald Trump spoke on the phone with Gadi Eisenkot, a Knesset…",
-   "source": "Tasnim English (Telegram)",
-   "official": "Iran (IRGC-affiliated Tasnim)",
-   "link": "https://t.me/Tasnimnews_en/50610",
-   "date": "2026-12-01T06:08:09.000Z"
-  },
-  {
-   "headline": "Falahi: ECO paves the way for independent economic cooperation Member of the Parliament’s National Security and Foreign Policy Commission: 🔹With a geographical coverage of over 8 million square kilometers and a population of 545 million, the Economic Cooperation Organization…",
-   "source": "Tasnim English (Telegram)",
-   "official": "Iran (IRGC-affiliated Tasnim)",
-   "link": "https://t.me/Tasnimnews_en/50609",
-   "date": "2026-12-01T06:01:52.000Z"
-  },
-  {
-   "headline": "Falahi: The Battle of Hormuz changed the world’s economic and political equations Member of the Parliament’s National Security and Foreign Policy Commission: 🔹Iran’s control over the management of the Strait of Hormuz, a passageway for roughly one-fifth of the world’s…",
-   "source": "Tasnim English (Telegram)",
-   "official": "Iran (IRGC-affiliated Tasnim)",
-   "link": "https://t.me/Tasnimnews_en/50608",
-   "date": "2026-12-01T05:58:50.000Z"
-  },
-  {
-   "headline": "The 60th session of the trial regarding charges against the Mojahedin-e Khalq began 🔹 On Tuesday (December 1, 2026), the 60th session of the trial concerning charges against 104 members of the Mojahedin-e Khalq organization, as well as the legal status of the organization as…",
-   "source": "Tasnim English (Telegram)",
-   "official": "Iran (IRGC-affiliated Tasnim)",
-   "link": "https://t.me/Tasnimnews_en/50607",
-   "date": "2026-12-01T05:56:11.000Z"
   },
   {
    "headline": "What we know: Spanish journalist assaulted by Israeli settler in the West Bank",
