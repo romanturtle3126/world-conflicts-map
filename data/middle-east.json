@@ -2,11 +2,11 @@
  "schemaVersion": 1,
  "map": "middle-east",
  "meta": {
-  "lastUpdated": "2026-12-01T06:43:10-05:00",
-  "coverage": "2026-10-06 to 2026-12-01",
+  "lastUpdated": "2026-12-02T06:41:57-05:00",
+  "coverage": "2026-10-06 to 2026-12-02",
   "notes": [
-   "Refreshed 2026-12-01 (UTC, scheduled run) from Middle East Eye, Al Jazeera, Al-Monitor (AFP) and Telegram posts from the IDF, IRNA, Tasnim, the Houthi military spokesman and the Gaza Ministry of Health; UN OCHA oPt situation report of Nov 26 read (no new casualty stat taken).",
-   "Not read: UKMTO, CENTCOM and ISW/CTP sites (blocked or no update found, 403/404); X searches and embed route not used; the Hormuz mine claims rest on the IRGC's own statements relayed by outlets.",
+   "Refreshed 2026-12-02 (UTC, scheduled run) from Telegram posts by the IDF, Tasnim, IRNA, the Houthi military spokesman and the Gaza Ministry of Health, Al-Monitor, France 24, Middle East Eye and CTP-ISW Iran Update Dec 1.",
+   "Not read: UKMTO (site returned 403), UN OCHA oPt (latest listing is the Nov 26 report; nothing newer found), CENTCOM X (search surfaced no December posts), Lebanese or Hezbollah statements on the Beirut protests. No stats refreshed: no new figures were read.",
    "Marker positions are approximate (see coordPrecision)."
   ]
  },
@@ -6279,6 +6279,222 @@
     }
    ],
    "read": "full"
+  },
+  {
+   "id": "beirut-1201-army",
+   "date": "2026-12-01",
+   "region": "lebanon",
+   "oblast": "Lebanon (Beirut)",
+   "front": "Lebanon & Syria",
+   "type": "unrest",
+   "status": "ONE_PARTY",
+   "title": "Lebanese army says a sergeant died after being struck by a car on Beirut airport road as Hezbollah supporters blocked roads",
+   "caption": "Al-Monitor reports Hezbollah supporters blocked roads across Beirut and its southern suburbs on Dec 1 to protest a cabinet decision to refer a seized explosives shipment case, which it ties to Hezbollah, to the judicial council. The army says Sgt. Wissam Mahmoud Ali was hit by a car while carrying out security measures on the airport road and died in hospital; the driver was arrested and is being questioned. Only the visible part of a paywalled article was read, and no Hezbollah comment was found.",
+   "lat": 33.8933,
+   "lon": 35.5016,
+   "coordPrecision": "approx",
+   "place": "Beirut",
+   "sources": [
+    {
+     "id": "am_1201_soldier",
+     "title": "Al-Monitor, Lebanon: Soldier killed as Hezbollah supporters riot, block roads in Beirut, Dec 1",
+     "url": "https://www.al-monitor.com/originals/2026/12/lebanon-soldier-killed-hezbollah-supporters-riot-block-roads-beirut"
+    }
+   ],
+   "read": "snippet"
+  },
+  {
+   "id": "khan-younis-1201",
+   "date": "2026-12-01",
+   "region": "gaza",
+   "oblast": "Gaza Strip (Khan Younis)",
+   "front": "Gaza & West Bank",
+   "type": "airstrike",
+   "status": "ONE_PARTY",
+   "title": "IDF and ISA say they killed the deputy head of Hamas' aerial array in a Khan Younis strike",
+   "caption": "The IDF and Israel's security agency say an air strike in the Khan Younis area on Dec 1 killed Muhammad Suleiman Musa Satr, whom they describe as deputy head of Hamas' aerial array and commander of the Gaza Brigade's aerial array. They say precautions were taken before the strike. No Hamas statement or independent confirmation was found.",
+   "lat": 31.3402,
+   "lon": 34.3063,
+   "coordPrecision": "approx",
+   "place": "Khan Younis",
+   "sources": [
+    {
+     "id": "tg_idf_19565",
+     "title": "IDF Telegram, IDF and ISA say they killed the deputy head of Hamas' aerial array in Khan Younis, Dec 1",
+     "url": "https://t.me/idfofficial/19565"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "khasab-1202",
+   "date": "2026-12-02",
+   "region": "gulf",
+   "oblast": "Strait of Hormuz",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "naval",
+   "status": "ONE_PARTY",
+   "title": "IRGC Navy says two more tankers hit mines near Khosb and east of Hormuz; Iran's navy reports another fire early Dec 2",
+   "caption": "The IRGC Navy says two 'unauthorized' tankers exploded and caught fire on the night of Dec 1 after hitting naval mines, one near the port of Khosb and one in the eastern strait. Separately Iran's navy says a tanker with its identification and navigation systems off entered a prohibited area east of the strait, hit a mine and caught fire early Dec 2. Al-Monitor says it is unclear whether these overlap with the Guards' earlier reports of three tankers that day, and reports no US comment, casualty figures, vessel names or UKMTO statement. Marker is at Khasab as an area marker; exact positions are not given.",
+   "lat": 26.1799,
+   "lon": 56.2477,
+   "coordPrecision": "oblast",
+   "place": "Khasab",
+   "sources": [
+    {
+     "id": "tg_tasnim_50861",
+     "title": "Tasnim English Telegram, IRGC Navy: two unauthorized tankers explode after hitting mines, Dec 2",
+     "url": "https://t.me/Tasnimnews_en/50861"
+    },
+    {
+     "id": "tg_tasnim_50875",
+     "title": "Tasnim English Telegram, Navy: rogue tanker catches fire after hitting a mine east of Hormuz, Dec 2",
+     "url": "https://t.me/Tasnimnews_en/50875"
+    },
+    {
+     "id": "am_1202_mine",
+     "title": "Al-Monitor, Iran says tanker catches fire after hitting sea mine in Strait of Hormuz, Dec 2",
+     "url": "https://www.al-monitor.com/originals/2026/12/iran-says-tanker-catches-fire-after-hitting-sea-mine-strait-hormuz"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "saada-1202",
+   "date": "2026-12-02",
+   "region": "yemen",
+   "oblast": "Yemen (Saada)",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "claim",
+   "status": "ONE_PARTY",
+   "title": "Houthis say they shot down an Israeli Orbiter drone over Saada and that Saudi jets then struck its wreckage",
+   "caption": "The Houthi military spokesman says air defences downed an Israeli-operated Orbiter reconnaissance drone over Saada governorate, and that Saudi warplanes then struck the debris to hide Israel's role. No Israeli, Saudi or independent confirmation was found. Marker is at Sa'dah as an area marker.",
+   "lat": 16.9402,
+   "lon": 43.7639,
+   "coordPrecision": "oblast",
+   "place": "Sa'dah",
+   "sources": [
+    {
+     "id": "tg_houthi_4200",
+     "title": "Houthi military spokesman Telegram (Arabic), downing of Israeli Orbiter drone over Saada, Dec 2",
+     "url": "https://t.me/army21ye/4200"
+    },
+    {
+     "id": "mee_1202_saada",
+     "title": "Middle East Eye live blog, Houthis claim downing of Israeli drone over Yemen's Saada, Dec 2",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-claim-downing-israeli-drone-over-yemens-saada"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "sanaa-1202",
+   "date": "2026-12-02",
+   "region": "yemen",
+   "oblast": "Yemen (Sanaa, Hodeidah, Taiz)",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "airstrike",
+   "status": "ONE_PARTY",
+   "title": "Houthi media report Saudi air strikes on Sanaa, Hodeidah and Taiz area; coalition has not confirmed",
+   "caption": "Houthi-run media said Saudi strikes hit several Houthi-held cities including Sanaa and Hodeidah port, and Al-Masirah reported two strikes on telecoms infrastructure in Taiz. France 24 says the coalition has not confirmed these operations. CTP-ISW assesses Saudi and Yemeni government-aligned forces carried out at least 12 strikes on military and leadership targets in Sanaa on Nov 30 and Dec 1, and calls Saudi claims that Houthi officials were killed unverified. Marker is at Sanaa as an area marker.",
+   "lat": 15.3545,
+   "lon": 44.2065,
+   "coordPrecision": "oblast",
+   "place": "Sanaa",
+   "sources": [
+    {
+     "id": "f24_1202_live",
+     "title": "France 24 live blog, Saudi Arabia strikes cities across Yemen, Houthi media reports, Dec 2",
+     "url": "https://www.france24.com/en/middle-east/20261202-live-saudi-arabia-strikes-cities-across-yemen-houthi-media-reports"
+    },
+    {
+     "id": "ctp_1201",
+     "title": "Critical Threats / ISW, Iran Update, Dec 1, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-1-2026"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Houthi media",
+     "says": "Saudi strikes hit Sanaa, Hodeidah and the Taiz area; nine Saudi drones downed over Sanaa.",
+     "source": "f24_1202_live"
+    },
+    {
+     "who": "Saudi-led coalition",
+     "says": "No statement on these operations was read; CTP-ISW says Saudi claims of killing Houthi officials are unverified.",
+     "source": "ctp_1201"
+    }
+   ]
+  },
+  {
+   "id": "gaza-1202-fuel",
+   "date": "2026-12-02",
+   "region": "gaza",
+   "oblast": "Gaza Strip",
+   "front": "Gaza & West Bank",
+   "type": "other",
+   "status": "ONE_PARTY",
+   "title": "Gaza health ministry says it began a 'maximum emergency plan' as fuel supply stops",
+   "caption": "The Gaza Ministry of Health says the WHO told it fuel supply stops from Dec 2 with no funding. It says it is running operating theatres at 50% capacity, cancelling scheduled surgery, cutting oxygen production to 50% and limiting imaging, and warns hospitals would be paralysed within 5 to 6 days without intervention. No WHO or Israeli comment was read.",
+   "lat": 31.5016,
+   "lon": 34.4667,
+   "coordPrecision": "oblast",
+   "place": "Gaza",
+   "sources": [
+    {
+     "id": "tg_mohgaza_7784",
+     "title": "Gaza Ministry of Health Telegram (English), maximum emergency plan in hospitals, Dec 2",
+     "url": "https://t.me/MOHMediaGaza/7784"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "turmus-ayya-1202",
+   "date": "2026-12-02",
+   "region": "westbank",
+   "oblast": "West Bank (Shiloh Valley)",
+   "front": "Gaza & West Bank",
+   "type": "other",
+   "status": "ONE_PARTY",
+   "title": "IDF, ISA and police say they launched 'Operation Milestone' against six illegal outposts in Area B",
+   "caption": "A joint IDF, ISA and Israel Police announcement says an overnight enforcement operation in the Shiloh Valley targets six illegal outposts in Area B described as bases of settler violence, with measures including confiscating equipment and apprehensions. It follows the Dec 1 church attacks near Ramallah. Only the IDF's own statement was read; no independent report or Palestinian account found. Marker is at Turmus Ayya as an area marker.",
+   "lat": 32.0354,
+   "lon": 35.2856,
+   "coordPrecision": "approx",
+   "place": "Turmus Ayya",
+   "sources": [
+    {
+     "id": "tg_idf_19566",
+     "title": "IDF Telegram, Operation Milestone against illegal outposts in the Shiloh Valley, Dec 2",
+     "url": "https://t.me/idfofficial/19566"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "hebron-1202",
+   "date": "2026-12-02",
+   "region": "westbank",
+   "oblast": "West Bank (Hebron)",
+   "front": "Gaza & West Bank",
+   "type": "other",
+   "status": "UNVERIFIED",
+   "title": "Tasnim relays Israeli Channel 14 report of shots fired at a military post near Kiryat Arba, no casualties",
+   "caption": "Tasnim, citing Israel's Channel 14, says shots were fired at a military post near Kiryat Arba in Hebron with no casualties reported. Channel 14's report and any IDF statement were not read.",
+   "lat": 31.5294,
+   "lon": 35.0938,
+   "coordPrecision": "approx",
+   "place": "Hebron",
+   "sources": [
+    {
+     "id": "tg_tasnim_50865",
+     "title": "Tasnim English Telegram, citing Israel's Channel 14, shooting at a military post near Kiryat Arba, Dec 2",
+     "url": "https://t.me/Tasnimnews_en/50865"
+    }
+   ],
+   "read": "snippet"
   }
  ],
  "lanes": [
@@ -6286,8 +6502,18 @@
    "id": "hormuz-lane",
    "name": "Strait of Hormuz",
    "status": "DISPUTED",
-   "text": "Dec 1: the IRGC Navy says three tankers using an 'unauthorised southern route' hit mines off Musandam and north of Khasab (not independently confirmed; no US comment read). Iran's security council secretary says Iran is preparing to break the US blockade. Nov 29-30: Iran says three tankers hit mines on Nov 29 and its two-day offer to reopen the strait stays on the table. CENTCOM says it destroyed an IRGC mine-laying sea drone on Nov 29 and that main routes are clear. Tasnim relays a UKMTO report of a tanker hit by a projectile 13 nm NE of Muscat on Nov 30. Al Jazeera cites EOS Risk data that at least six ships were hit more than once and Hormuz oil traffic is down 40% in two weeks. The US maintains its blockade of Iranian ports.",
+   "text": "Dec 1-2: the IRGC Navy says five tankers hit mines on Dec 1 (three off Musandam and north of Khasab, two near Khosb and the eastern strait that night), and Iran's navy reports another tanker fire early Dec 2; none independently confirmed, no US or UKMTO comment read. Iran's security council secretary says Iran is preparing to break the US blockade; the US maintains its blockade of Iranian ports. Earlier: CENTCOM said it destroyed an IRGC mine-laying sea drone on Nov 29 and that main routes are clear; Al Jazeera cites EOS Risk data that Hormuz oil traffic was down 40% in two weeks.",
    "sources": [
+    {
+     "id": "am_1202_mine",
+     "title": "Al-Monitor, Iran says tanker catches fire after hitting sea mine in Strait of Hormuz, Dec 2",
+     "url": "https://www.al-monitor.com/originals/2026/12/iran-says-tanker-catches-fire-after-hitting-sea-mine-strait-hormuz"
+    },
+    {
+     "id": "tg_tasnim_50861",
+     "title": "Tasnim English Telegram, IRGC Navy: two unauthorized tankers explode after hitting mines, Dec 2",
+     "url": "https://t.me/Tasnimnews_en/50861"
+    },
     {
      "id": "mee_1122_mines",
      "title": "Middle East Eye live blog, Two supertankers hit mines near Hormuz, Iranian navy says, Nov 22",
@@ -6307,41 +6533,6 @@
      "id": "fr24_1122_bahrain",
      "title": "France 24, Bahrain accuses Iran of striking industrial site as tankers hit in Hormuz, Nov 22",
      "url": "https://www.france24.com/en/middle-east/20261122-bahrain-accuses-iran-of-striking-industrial-site-as-tankers-hit-in-hormuz"
-    },
-    {
-     "id": "mee_1116_projectile",
-     "title": "Middle East Eye live blog, Vessel struck by 'unknown projectile' in Hormuz Strait, Nov 16",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/vessel-struck-unknown-projectile-hormuz-strait"
-    },
-    {
-     "id": "mee_1116_irgcmines",
-     "title": "Middle East Eye live blog, IRGC says two oil tankers hit mines in the Hormuz Strait, Nov 16",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-two-oil-tankers-hit-mines-hormuz-strait"
-    },
-    {
-     "id": "aj_1130_twoday",
-     "title": "Al Jazeera, Iran's 'two-day proposal' to open Strait of Hormuz on table, Araghchi says, Nov 30",
-     "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says"
-    },
-    {
-     "id": "aj_1130_doubletap",
-     "title": "Al Jazeera, Is Iran carrying out double-tap attacks on ships passing through Hormuz?, Nov 30",
-     "url": "https://www.aljazeera.com/news/2026/11/30/is-iran-carrying-out-double-tap-attacks-on-ships-passing-through-hormuz"
-    },
-    {
-     "id": "cent_1129_seadrone",
-     "title": "CENTCOM via DVIDS, U.S. Forces Destroy IRGC Sea Drone to Disrupt Mine-Laying Attempt in Strait of Hormuz, Nov 29",
-     "url": "https://www.dvidshub.net/news/580363/us-forces-destroy-irgc-sea-drone-disrupt-mine-laying-attempt-strait-hormuz"
-    },
-    {
-     "id": "mee_1201_mines",
-     "title": "Middle East Eye live blog, IRGC Navy says two tankers hit naval mines off Oman's Musandam, Dec 1",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-navy-says-two-tankers-hit-naval-mines-coast-omans-musandam"
-    },
-    {
-     "id": "irna_42819",
-     "title": "IRNA English Telegram, Two more offending oil tankers explode in Strait of Hormuz, Dec 1",
-     "url": "https://t.me/Irna_en/42819"
     }
    ],
    "claims": [
@@ -8493,6 +8684,66 @@
    "id": "mee_1130_rezaei",
    "title": "Middle East Eye live blog, Iran prepared to 'break US blockade', says top security official, Nov 30",
    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-prepared-break-us-blockade-says-top-security-official"
+  },
+  {
+   "id": "tg_tasnim_50861",
+   "title": "Tasnim English Telegram, IRGC Navy: two unauthorized tankers explode after hitting mines, Dec 2",
+   "url": "https://t.me/Tasnimnews_en/50861"
+  },
+  {
+   "id": "tg_tasnim_50875",
+   "title": "Tasnim English Telegram, Navy: rogue tanker catches fire after hitting a mine east of Hormuz, Dec 2",
+   "url": "https://t.me/Tasnimnews_en/50875"
+  },
+  {
+   "id": "am_1202_mine",
+   "title": "Al-Monitor, Iran says tanker catches fire after hitting sea mine in Strait of Hormuz, Dec 2",
+   "url": "https://www.al-monitor.com/originals/2026/12/iran-says-tanker-catches-fire-after-hitting-sea-mine-strait-hormuz"
+  },
+  {
+   "id": "tg_houthi_4200",
+   "title": "Houthi military spokesman Telegram (Arabic), downing of Israeli Orbiter drone over Saada, Dec 2",
+   "url": "https://t.me/army21ye/4200"
+  },
+  {
+   "id": "mee_1202_saada",
+   "title": "Middle East Eye live blog, Houthis claim downing of Israeli drone over Yemen's Saada, Dec 2",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-claim-downing-israeli-drone-over-yemens-saada"
+  },
+  {
+   "id": "f24_1202_live",
+   "title": "France 24 live blog, Saudi Arabia strikes cities across Yemen, Houthi media reports, Dec 2",
+   "url": "https://www.france24.com/en/middle-east/20261202-live-saudi-arabia-strikes-cities-across-yemen-houthi-media-reports"
+  },
+  {
+   "id": "ctp_1201",
+   "title": "Critical Threats / ISW, Iran Update, Dec 1, 2026",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-december-1-2026"
+  },
+  {
+   "id": "am_1201_soldier",
+   "title": "Al-Monitor, Lebanon: Soldier killed as Hezbollah supporters riot, block roads in Beirut, Dec 1",
+   "url": "https://www.al-monitor.com/originals/2026/12/lebanon-soldier-killed-hezbollah-supporters-riot-block-roads-beirut"
+  },
+  {
+   "id": "tg_idf_19565",
+   "title": "IDF Telegram, IDF and ISA say they killed the deputy head of Hamas' aerial array in Khan Younis, Dec 1",
+   "url": "https://t.me/idfofficial/19565"
+  },
+  {
+   "id": "tg_mohgaza_7784",
+   "title": "Gaza Ministry of Health Telegram (English), maximum emergency plan in hospitals, Dec 2",
+   "url": "https://t.me/MOHMediaGaza/7784"
+  },
+  {
+   "id": "tg_idf_19566",
+   "title": "IDF Telegram, Operation Milestone against illegal outposts in the Shiloh Valley, Dec 2",
+   "url": "https://t.me/idfofficial/19566"
+  },
+  {
+   "id": "tg_tasnim_50865",
+   "title": "Tasnim English Telegram, citing Israel's Channel 14, shooting at a military post near Kiryat Arba, Dec 2",
+   "url": "https://t.me/Tasnimnews_en/50865"
   }
  ]
 }
