@@ -2,6 +2,17 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-02 06:05 Toronto — Ukraine — OK
+- Added 3 event(s):
+  - `cherkasy-1201` 2026-12-01 [DISPUTED] Russian strike on Cherkasy hits Dnipro bridge, homes and hospitals; Russia claims Azot plant
+  - `tambov-1202` 2026-12-02 [UNVERIFIED] Drones reportedly target Tambov gunpowder plant; governor says civilian objects damaged
+  - `azov-1202` 2026-12-02 [ONE_PARTY] Drones damage two vessels in the Russian port of Azov, Rostov governor says
+- Updated 1 event(s):
+  - `kyiv-1201` changed title, caption, sources, claims
+- Stats: 1 updated, 2 added
+- 9 new source link(s)
+- Totals: 237 events, 79 stats, 417 sources; coverage 2026-10-10 to 2026-12-02
+
 ## 2026-12-01 16:41 Toronto — Sudan — OK
 - Added 1 event(s):
   - `west-kordofan-drones-1130` 2026-11-30 [UNVERIFIED] Drone strike kills six children in West Kordofan, monitor says
