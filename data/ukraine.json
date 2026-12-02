@@ -2,11 +2,12 @@
  "schemaVersion": 1,
  "map": "ukraine",
  "meta": {
-  "lastUpdated": "2026-12-01T06:04:46-05:00",
-  "coverage": "2026-10-10 to 2026-12-01",
+  "lastUpdated": "2026-12-02T06:05:03-05:00",
+  "coverage": "2026-10-10 to 2026-12-02",
   "notes": [
-   "Refreshed Dec 1, 2026 (UTC, ~11:30) from Telegram channels kpszsu (live alert posts only), GeneralStaffZSU and mod_russia, Kyiv Independent and Ukrinform articles, and the headline leads file (pulled Dec 1 ~07:10 UTC).",
-   "Not read this run: X posts (no direct X access attempted beyond Telegram), ISW/Critical Threats assessment (understandingwar.org returned 403), Reuters/AP, Ukrainska Pravda. The Kyiv attack of Dec 1 was still developing; casualty figures may rise.",
+   "Refreshed Dec 2, 2026 (~11:30 UTC) from Telegram channels kpszsu, GeneralStaffZSU and mod_russia (read), Kyiv Independent and Ukrinform articles, and the headline leads file (pulled Dec 2 ~08:10 UTC).",
+   "Not read this run: X posts (no X searches done), ISW/Critical Threats (understandingwar.org returned 403), BBC and Ukrainska Pravda article pages (blocked/403), Reuters/AP. Overnight Dec 1-2 hits in Odesa, Pryluky, Kharkiv Oblast (Kalynove) and Sumy were seen only as headlines and are not added.",
+   "The Kyiv toll of Dec 1 is as of the evening and may have risen. The Azov port report carries a date inconsistency in the source.",
    "Coordinates are city-level or approximate (see coordPrecision); markers flagged 'oblast' are not geolocated.",
    "Casualty figures are as reported by the cited outlet at time of writing and may have been revised."
   ]
@@ -6699,8 +6700,8 @@
    "front": "Rear (Kyiv)",
    "type": "missile",
    "status": "CONFIRMED",
-   "title": "Rare daytime missile and drone strike on Kyiv: at least four dead, bridges closed",
-   "caption": "The Kyiv Independent reports that after an overnight drone attack with fires at a warehouse in Sviatoshynskyi district, Russia launched a rare daytime missile and drone strike on Kyiv on Dec 1; three large explosions were heard around 11:20 and all city bridges were closed during the red alert. Mayor Vitali Klitschko says a residential building and a hospital in Obolonskyi district were damaged; the paper reports at least four dead (city authorities: two in that building, two others) and 22 injured, with the all-clear at 12:14. The toll was still being updated. No Russian statement on the Kyiv strike was read.",
+   "title": "Rare daytime missile and drone strike on Kyiv: five dead, 62 injured, bridges closed",
+   "caption": "The Kyiv Independent reports that after an overnight drone attack with fires at a warehouse in Sviatoshynskyi district, Russia launched a rare daytime missile and drone strike on Kyiv on Dec 1; three large explosions were heard around 11:20 and all city bridges were closed during the red alert. Mayor Vitali Klitschko says a residential building and a hospital in Obolonskyi district were damaged and at least two people died in the building; Ukrinform, citing Klitschko, later put the toll at five killed and 62 injured, including a 16-year-old girl and a 17-year-old boy (earlier 58). The British ambassador's residence was also damaged. Russia's MoD says it hit 330 kV substations in Novi Petrivtsi (Kyiv Oblast) and Nyvky and CHP-6 in Kyiv, which it says supply Ukraine's defence industry; no independent confirmation of those targets was read.",
    "lat": 50.4547,
    "lon": 30.5238,
    "coordPrecision": "city",
@@ -6715,13 +6716,33 @@
      "id": "uinf_kyiv_1201",
      "title": "Ukrinform: Drone attack sparks fire at warehouse in Kyiv (Dec 1)",
      "url": "https://www.ukrinform.net/rubric-ato/4190261-drone-attack-sparks-fire-at-warehouse-in-kyiv.html"
+    },
+    {
+     "id": "uinf_kyiv_toll_1201",
+     "title": "Ukrinform: Kyiv attack toll rises to 62 injured, five killed (Dec 1)",
+     "url": "https://www.ukrinform.net/rubric-ato/4190591-kyiv-attack-toll-rises-to-62-injured-five-killed.html"
+    },
+    {
+     "id": "ki_latest_1201",
+     "title": "Kyiv Independent: Ukraine war latest: Kyiv, Cherkasy hit in deadly day-time Russian barrage on Ukraine (Dec 1)",
+     "url": "https://kyivindependent.com/ukraine-war-latest-kyiv-cherkasy-hit-in-deadly-day-time-russian-barrage-on-ukraine/"
+    },
+    {
+     "id": "mod_day_1201",
+     "title": "Russian MoD (Telegram): daytime strikes on defence-industry, transport and energy targets (Dec 1)",
+     "url": "https://t.me/mod_russia/69525"
     }
    ],
    "claims": [
     {
      "who": "Kyiv city authorities (Mayor Klitschko)",
-     "says": "A residential building and a hospital in Obolonskyi district were damaged; at least four people killed and 22 injured.",
-     "source": "ki_kyiv_1201"
+     "says": "Residential building and hospital in Obolonskyi district damaged; five killed and 62 injured across the city.",
+     "source": "uinf_kyiv_toll_1201"
+    },
+    {
+     "who": "Russia's MoD",
+     "says": "Hit 330 kV substations in Novi Petrivtsi, Nyvky and CHP-6 in Kyiv supplying the defence industry.",
+     "source": "mod_day_1201"
     }
    ],
    "read": "full"
@@ -6825,17 +6846,117 @@
     }
    ],
    "read": "full"
+  },
+  {
+   "id": "cherkasy-1201",
+   "date": "2026-12-01",
+   "region": "rear",
+   "oblast": "Cherkasy",
+   "front": "Rear (Cherkasy)",
+   "type": "missile",
+   "status": "DISPUTED",
+   "title": "Russian strike on Cherkasy hits Dnipro bridge, homes and hospitals; Russia claims Azot plant",
+   "caption": "Reconstruction Minister Mykola Kalashnyk calls the Dec 1 daytime attack the largest on Cherkasy since the full-scale invasion began: a bridge was struck, and bridges, residential buildings, hospitals, a nursery school and businesses were damaged; Ukrinform's linked report counts one killed and at least eight injured. Russia's MoD says it hit the Azot chemical plant in Cherkasy, which it says makes components for powders and explosives, and collapsed a span of the road-and-rail bridge over the Dnipro, which it says was used to move troops. No independent confirmation of a military use was read.",
+   "lat": 49.4445,
+   "lon": 32.0574,
+   "coordPrecision": "city",
+   "place": "Cherkasy",
+   "sources": [
+    {
+     "id": "uinf_cherkasy_1201",
+     "title": "Ukrinform: Government to help rebuild Cherkasy hospitals and nursery damaged by Russian attack, Kalashnyk says (Dec 1)",
+     "url": "https://www.ukrinform.net/rubric-defense/4190667-government-to-help-rebuild-cherkasy-hospitals-and-nursery-damaged-by-russian-attack-kalashnyk-says.html"
+    },
+    {
+     "id": "mod_day_1201",
+     "title": "Russian MoD (Telegram): daytime strikes on defence-industry, transport and energy targets (Dec 1)",
+     "url": "https://t.me/mod_russia/69525"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Ukraine's Reconstruction Ministry (Kalashnyk)",
+     "says": "Largest attack on Cherkasy of the war; a bridge struck, homes, hospitals, a nursery school and businesses damaged.",
+     "source": "uinf_cherkasy_1201"
+    },
+    {
+     "who": "Russia's MoD",
+     "says": "Hit the Azot chemical plant and collapsed a span of the road-and-rail Dnipro bridge used to move troops.",
+     "source": "mod_day_1201"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "tambov-1202",
+   "date": "2026-12-02",
+   "region": "russia",
+   "oblast": "Tambov Oblast, Russia",
+   "front": "Russia (deep strikes)",
+   "type": "deep-strike",
+   "status": "UNVERIFIED",
+   "title": "Drones reportedly target Tambov gunpowder plant; governor says civilian objects damaged",
+   "caption": "The Kyiv Independent reports drone attacks overnight into Dec 2 on the Tambov Gunpowder Plant in Kotovsk, a Rostec-owned maker of powder for small arms, artillery and mortars; the monitoring group Crimean Wind published a photo said to show a fire. Tambov Governor Yevgeny Pervyshov says Ukrainian drones attacked the oblast and damaged 'a number of civilian objects', and claims 60 drones were shot down. The paper could not verify the attack or the extent of damage; no casualties were reported. The marker is at Kotovsk.",
+   "lat": 52.5905,
+   "lon": 41.5025,
+   "coordPrecision": "city",
+   "place": "Kotovsk",
+   "sources": [
+    {
+     "id": "ki_tambov_1202",
+     "title": "Kyiv Independent: Drones reportedly target gunpowder plant in Russia's Tambov Oblast (Dec 2)",
+     "url": "https://kyivindependent.com/drones-reportedly-target-gunpowder-plant-in-russias-tambov-oblast/"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Tambov Governor Pervyshov",
+     "says": "Ukrainian drones attacked the oblast and damaged a number of civilian objects; 60 drones shot down.",
+     "source": "ki_tambov_1202"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "azov-1202",
+   "date": "2026-12-02",
+   "region": "russia",
+   "oblast": "Rostov Oblast, Russia",
+   "front": "Russia (deep strikes)",
+   "type": "drone",
+   "status": "ONE_PARTY",
+   "title": "Drones damage two vessels in the Russian port of Azov, Rostov governor says",
+   "caption": "The Kyiv Independent reports that two commercial vessels were damaged in the port of Azov in Rostov Oblast in drone attacks overnight into Dec 2, citing Governor Yury Slyusar, who also says air defences destroyed 20 drones over Rostov-on-Don and six other districts. The paper could not independently verify the attack and noted a date inconsistency in its text, so treat the date as approximate; no casualties were reported.",
+   "lat": 47.1069,
+   "lon": 39.4149,
+   "coordPrecision": "city",
+   "place": "Azov",
+   "sources": [
+    {
+     "id": "ki_tambov_1202",
+     "title": "Kyiv Independent: Drones reportedly target gunpowder plant in Russia's Tambov Oblast (Dec 2)",
+     "url": "https://kyivindependent.com/drones-reportedly-target-gunpowder-plant-in-russias-tambov-oblast/"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Rostov Governor Slyusar",
+     "says": "Drones damaged two vessels in the port of Azov; 20 drones destroyed over Rostov-on-Don and six districts.",
+     "source": "ki_tambov_1202"
+    }
+   ],
+   "read": "full"
   }
  ],
  "stats": [
   {
    "label": "Russian military personnel losses (cumulative, since Feb 24, 2022)",
    "category": "casualties",
-   "asOf": "2026-12-01",
+   "asOf": "2026-12-02",
    "status": "ONE_PARTY",
    "ukraine": {
-    "value": "1,658,374 killed and wounded, including +2,031 over the past day (General Staff figures as relayed by Ukrinform, Dec 1)",
-    "source": "uinf_losses_1201"
+    "value": "1,660,339 killed and wounded, including +1,965 over the past day (General Staff figures, Dec 2)",
+    "source": "gs_oper_1202"
    },
    "russia": {
     "value": "No official cumulative figure published",
@@ -8120,6 +8241,36 @@
    "russia": {
     "value": "No official figure published",
     "source": null
+   },
+   "independent": []
+  },
+  {
+   "label": "Russian drones and missiles launched at Ukraine (night of Dec 1-2)",
+   "category": "shootdowns",
+   "asOf": "2026-12-02",
+   "status": "DISPUTED",
+   "ukraine": {
+    "value": "Air Force: 77 drones from 18:00 Dec 1 (52 jet-powered, plus Gerbera and Parodiya decoys); 57 downed or suppressed as of 08:30; up to 10 still airborne",
+    "source": "kpsz_1202"
+   },
+   "russia": {
+    "value": "No launch count published; MoD says drones hit a data centre and a locomotive near Dnipro, logistics centres in Odesa and Pryluky, a gas node at Pleshivets (Poltava Oblast) and a dry-cargo ship SW of Odesa",
+    "source": "mod_strikes_1202"
+   },
+   "independent": []
+  },
+  {
+   "label": "Ukrainian drones shot down over Russia (night of Dec 1-2)",
+   "category": "shootdowns",
+   "asOf": "2026-12-02",
+   "status": "ONE_PARTY",
+   "ukraine": {
+    "value": "No count published",
+    "source": null
+   },
+   "russia": {
+    "value": "MoD claims 852 fixed-wing drones destroyed overnight over 15 oblasts incl. Bryansk, Belgorod, Kursk, Kaluga, Tula, Tver, Tambov, Rostov, Volgograd, the Moscow region, Crimea and the Black and Azov seas",
+    "source": "mod_pvo_1202"
    },
    "independent": []
   }
@@ -10164,6 +10315,51 @@
    "id": "uinf_zap_1201",
    "title": "Ukrinform: Russian strike on Zaporizhzhia apartment building kills man, injures two women (Dec 1)",
    "url": "https://www.ukrinform.net/rubric-ato/4190254-russian-strike-on-zaporizhzhia-apartment-building-kills-man-injures-two-women.html"
+  },
+  {
+   "id": "gs_oper_1202",
+   "title": "General Staff of Ukraine (Telegram): operational information as of 08:00, losses over the past day (Dec 2)",
+   "url": "https://t.me/GeneralStaffZSU/43048"
+  },
+  {
+   "id": "kpsz_1202",
+   "title": "Ukraine Air Force (Telegram): 77 drones launched overnight, 57 downed or suppressed (Dec 2)",
+   "url": "https://t.me/kpszsu/101292"
+  },
+  {
+   "id": "mod_strikes_1202",
+   "title": "Russian MoD (Telegram): overnight strikes on Ukrainian infrastructure (Dec 2)",
+   "url": "https://t.me/mod_russia/69535"
+  },
+  {
+   "id": "mod_pvo_1202",
+   "title": "Russian MoD (Telegram): 852 Ukrainian drones destroyed overnight (Dec 2)",
+   "url": "https://t.me/mod_russia/69536"
+  },
+  {
+   "id": "uinf_kyiv_toll_1201",
+   "title": "Ukrinform: Kyiv attack toll rises to 62 injured, five killed (Dec 1)",
+   "url": "https://www.ukrinform.net/rubric-ato/4190591-kyiv-attack-toll-rises-to-62-injured-five-killed.html"
+  },
+  {
+   "id": "ki_latest_1201",
+   "title": "Kyiv Independent: Ukraine war latest: Kyiv, Cherkasy hit in deadly day-time Russian barrage on Ukraine (Dec 1)",
+   "url": "https://kyivindependent.com/ukraine-war-latest-kyiv-cherkasy-hit-in-deadly-day-time-russian-barrage-on-ukraine/"
+  },
+  {
+   "id": "mod_day_1201",
+   "title": "Russian MoD (Telegram): daytime strikes on defence-industry, transport and energy targets (Dec 1)",
+   "url": "https://t.me/mod_russia/69525"
+  },
+  {
+   "id": "uinf_cherkasy_1201",
+   "title": "Ukrinform: Government to help rebuild Cherkasy hospitals and nursery damaged by Russian attack, Kalashnyk says (Dec 1)",
+   "url": "https://www.ukrinform.net/rubric-defense/4190667-government-to-help-rebuild-cherkasy-hospitals-and-nursery-damaged-by-russian-attack-kalashnyk-says.html"
+  },
+  {
+   "id": "ki_tambov_1202",
+   "title": "Kyiv Independent: Drones reportedly target gunpowder plant in Russia's Tambov Oblast (Dec 2)",
+   "url": "https://kyivindependent.com/drones-reportedly-target-gunpowder-plant-in-russias-tambov-oblast/"
   }
  ]
 }
