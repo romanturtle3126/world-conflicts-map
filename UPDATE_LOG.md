@@ -2,6 +2,20 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-02 06:41 Toronto — Middle East — OK
+- Added 8 event(s):
+  - `khasab-1202` 2026-12-02 [ONE_PARTY] IRGC Navy says two more tankers hit mines near Khosb and east of Hormuz; Iran's navy reports another fire early Dec 2
+  - `saada-1202` 2026-12-02 [ONE_PARTY] Houthis say they shot down an Israeli Orbiter drone over Saada and that Saudi jets then struck its wreckage
+  - `sanaa-1202` 2026-12-02 [ONE_PARTY] Houthi media report Saudi air strikes on Sanaa, Hodeidah and Taiz area; coalition has not confirmed
+  - `beirut-1201-army` 2026-12-01 [ONE_PARTY] Lebanese army says a sergeant died after being struck by a car on Beirut airport road as Hezbollah supporters blocked roads
+  - `khan-younis-1201` 2026-12-01 [ONE_PARTY] IDF and ISA say they killed the deputy head of Hamas' aerial array in a Khan Younis strike
+  - `gaza-1202-fuel` 2026-12-02 [ONE_PARTY] Gaza health ministry says it began a 'maximum emergency plan' as fuel supply stops
+  - `turmus-ayya-1202` 2026-12-02 [ONE_PARTY] IDF, ISA and police say they launched 'Operation Milestone' against six illegal outposts in Area B
+  - `hebron-1202` 2026-12-02 [UNVERIFIED] Tasnim relays Israeli Channel 14 report of shots fired at a military post near Kiryat Arba, no casualties
+- Lanes: 1 updated
+- 12 new source link(s)
+- Totals: 196 events, 18 stats, 324 sources; coverage 2026-10-06 to 2026-12-02
+
 ## 2026-12-02 06:05 Toronto — Ukraine — OK
 - Added 3 event(s):
   - `cherkasy-1201` 2026-12-01 [DISPUTED] Russian strike on Cherkasy hits Dnipro bridge, homes and hospitals; Russia claims Azot plant
