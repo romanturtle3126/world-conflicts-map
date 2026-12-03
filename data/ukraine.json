@@ -2,12 +2,12 @@
  "schemaVersion": 1,
  "map": "ukraine",
  "meta": {
-  "lastUpdated": "2026-12-02T06:05:03-05:00",
-  "coverage": "2026-10-10 to 2026-12-02",
+  "lastUpdated": "2026-12-03T06:05:09-05:00",
+  "coverage": "2026-10-10 to 2026-12-03",
   "notes": [
-   "Refreshed Dec 2, 2026 (~11:30 UTC) from Telegram channels kpszsu, GeneralStaffZSU and mod_russia (read), Kyiv Independent and Ukrinform articles, and the headline leads file (pulled Dec 2 ~08:10 UTC).",
-   "Not read this run: X posts (no X searches done), ISW/Critical Threats (understandingwar.org returned 403), BBC and Ukrainska Pravda article pages (blocked/403), Reuters/AP. Overnight Dec 1-2 hits in Odesa, Pryluky, Kharkiv Oblast (Kalynove) and Sumy were seen only as headlines and are not added.",
-   "The Kyiv toll of Dec 1 is as of the evening and may have risen. The Azov port report carries a date inconsistency in the source.",
+   "Refreshed Dec 3, 2026 (~07:00 Toronto, 12:00 UTC) from Telegram channels kpszsu, GeneralStaffZSU and mod_russia (read), Kyiv Independent and Ukrinform articles, and the headline leads file (note: the leads file was last pulled Dec 2 ~15:40 UTC, so Dec 3 items came from the live Kyiv Independent RSS).",
+   "Not read this run: X posts (no X searches done), ISW/Critical Threats, Reuters/AP. Other Dec 2 overnight hits (Odesa, Pryluky, Konotop, Nizhyn, Samar) and the Dec 3 Russian MoD claim to have taken Yuriivka (Donetsk) were seen only as headlines or channel posts and are not added.",
+   "The Kyiv Dec 2 and Dec 3 tolls and the Zaporizhzhia toll may have risen after the cited reports.",
    "Coordinates are city-level or approximate (see coordPrecision); markers flagged 'oblast' are not geolocated.",
    "Casualty figures are as reported by the cited outlet at time of writing and may have been revised."
   ]
@@ -6946,17 +6946,137 @@
     }
    ],
    "read": "full"
+  },
+  {
+   "id": "kharkiv-1202",
+   "date": "2026-12-02",
+   "region": "north",
+   "oblast": "Kharkiv",
+   "front": "North (Kharkiv)",
+   "type": "missile",
+   "status": "CONFIRMED",
+   "title": "Russian missile strike on Kharkiv bus station kills six, injures 13",
+   "caption": "The Kyiv Independent reports that Russia struck the central bus station in Kharkiv on the morning of Dec 2, killing at least six people and injuring 13, according to Prime Minister Serhii Koretskyi. Governor Oleh Syniehubov says the strike damaged the station, 13 buses, 23 cars and about 200 windows in nearby buildings. Mayor Ihor Terekhov says it was a Banderol jet-powered munition; President Zelensky calls it a deliberate strike at the morning rush. No Russian claim about this strike was read.",
+   "lat": 49.9818,
+   "lon": 36.2548,
+   "coordPrecision": "city",
+   "place": "Kharkiv",
+   "sources": [
+    {
+     "id": "ki_kharkiv_1202",
+     "title": "Kyiv Independent: 'Terror for the sake of terror' — Russian missile strike on Kharkiv bus station kills 6, injures 13 (Dec 2)",
+     "url": "https://kyivindependent.com/russian-missile-strike-on-kharkiv-bus-station-kills-6-injures-13/"
+    },
+    {
+     "id": "uinf_kharkiv_1202",
+     "title": "Ukrinform: Russian forces strike bus station in Kharkiv, leaving six killed, 12 injured (Dec 2)",
+     "url": "https://www.ukrinform.net/rubric-ato/4190774-russian-forces-strike-bus-station-in-kharkiv-leaving-six-killed-12-injured.html"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "kyiv-1202",
+   "date": "2026-12-02",
+   "region": "rear",
+   "oblast": "Kyiv",
+   "front": "Rear (Kyiv)",
+   "type": "drone",
+   "status": "CONFIRMED",
+   "title": "Second day of daytime jet-drone attacks on Kyiv: 10 killed, German Embassy area and Opera hit by fires",
+   "caption": "The Kyiv Independent's Dec 2 roundup says Russia launched 35 jet-powered attack drones through the day, almost all aimed at Kyiv, according to Ukraine's Air Force (mostly Geran-5 type); many were intercepted, but some hit and debris fell across the city. Authorities report at least 10 killed and more than 50 injured, including three killed at an infrastructure facility in Dniprovskyi district and two in Holosiivskyi district; fires broke out near the Opera house and the German Embassy and in residential buildings in Sviatoshynskyi and Solomianskyi districts. Zelensky called it deliberate terror. The Kyiv Independent's Dec 3 report puts the toll of the two days (Dec 1-2) at at least 15 killed.",
+   "lat": 50.4547,
+   "lon": 30.5238,
+   "coordPrecision": "city",
+   "place": "Kyiv",
+   "sources": [
+    {
+     "id": "ki_latest_1202",
+     "title": "Kyiv Independent: Ukraine war latest: 10 killed in Kyiv as Russia launches 35 jet-powered drones in daytime attack (Dec 2)",
+     "url": "https://kyivindependent.com/ukraine-war-latest-10-killed-in-kyiv-as-russia-launches-35-jet-powered-drones-in-daytime-attack/"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "zaporizhzhia-1202",
+   "date": "2026-12-02",
+   "region": "south",
+   "oblast": "Zaporizhzhia",
+   "front": "South (Zaporizhzhia)",
+   "type": "airstrike",
+   "status": "CONFIRMED",
+   "title": "Glide bombs hit Zaporizhzhia: apartment block destroyed, five killed, 14 injured",
+   "caption": "The Kyiv Independent reports, citing officials, that Russian glide bombs struck Zaporizhzhia on Dec 2, destroying a multi-storey residential building in the Dnipro district and, while rescuers were working there, a home at a second location. Five people were reported killed and 14 injured, among them three children, according to Zaporizhzhia regional military administration head Mykhailo Semikin and the State Emergency Service. The outlet's earlier version said four killed.",
+   "lat": 47.8517,
+   "lon": 35.1171,
+   "coordPrecision": "city",
+   "place": "Zaporizhzhia",
+   "sources": [
+    {
+     "id": "ki_zap_1202",
+     "title": "Kyiv Independent: 5 killed, 14 injured in Zaporizhzhia following Russian glide bomb attack (Dec 3)",
+     "url": "https://kyivindependent.com/4-killed-14-injured-in-zaporizhzhia-following-russian-glide-bomb-attack/"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "kramatorsk-1202",
+   "date": "2026-12-02",
+   "region": "donbas",
+   "oblast": "Donetsk",
+   "front": "Donbas (Kramatorsk)",
+   "type": "airstrike",
+   "status": "ONE_PARTY",
+   "title": "Ukraine says FAB-500 glide bomb destroyed a clinic in Kramatorsk",
+   "caption": "Kramatorsk City Council says that at about 2:58 a.m. on Dec 2 a FAB-500 bomb with a UMPK glide kit struck Clinic No. 2 of Primary Health Care Center No. 1 on Dniprovska Street, effectively destroying it and damaging seven other buildings, including houses, an apartment block and a dormitory. No casualties were reported in preliminary information. Only the city council's account, relayed by Ukrinform, was read; no Russian statement or independent report was found.",
+   "lat": 48.7311,
+   "lon": 37.5678,
+   "coordPrecision": "city",
+   "place": "Kramatorsk",
+   "sources": [
+    {
+     "id": "uinf_kramatorsk_1202",
+     "title": "Ukrinform: Russian FAB-500 bomb destroys Kramatorsk clinic, damages seven buildings (Dec 2)",
+     "url": "https://www.ukrinform.net/rubric-ato/4190879-russian-fab500-bomb-destroys-kramatorsk-clinic-damages-seven-buildings.html"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "kyiv-1203",
+   "date": "2026-12-03",
+   "region": "rear",
+   "oblast": "Kyiv",
+   "front": "Rear (Kyiv)",
+   "type": "missile",
+   "status": "CONFIRMED",
+   "title": "Russian strike on Kyiv shopping center above a metro station kills at least four, injures 29",
+   "caption": "The Kyiv Independent reports that around 8:50 a.m. on Dec 3 Russia struck a shopping center in Kyiv's Obolonskyi district, killing at least four people and injuring 29, according to Mayor Vitali Klitschko; at least 20 were hospitalised. The mall sits directly above the Heroiv Dnipra metro station, which was closed. Its reporters in the district say no air raid alert was in place at the time. Klitschko later reported a second strike behind another shopping center in the district and a hit on an uninhabited 25-storey building in Shevchenkivskyi district; casualty details for those were not available. The story was still being updated.",
+   "lat": 50.4547,
+   "lon": 30.5238,
+   "coordPrecision": "approx",
+   "place": "Kyiv",
+   "sources": [
+    {
+     "id": "ki_kyiv_mall_1203",
+     "title": "Kyiv Independent: Russia strikes shopping center in Kyiv, killing at least 4, injuring 29 (Dec 3)",
+     "url": "https://kyivindependent.com/russia-strikes-shopping-center-in-kyiv-at-least-4-dead-12-injured/"
+    }
+   ],
+   "read": "full"
   }
  ],
  "stats": [
   {
    "label": "Russian military personnel losses (cumulative, since Feb 24, 2022)",
    "category": "casualties",
-   "asOf": "2026-12-02",
+   "asOf": "2026-12-03",
    "status": "ONE_PARTY",
    "ukraine": {
-    "value": "1,660,339 killed and wounded, including +1,965 over the past day (General Staff figures, Dec 2)",
-    "source": "gs_oper_1202"
+    "value": "1,662,706 killed and wounded, including +2,367 over the past day (General Staff figures, Dec 3)",
+    "source": "ki_gs_1203"
    },
    "russia": {
     "value": "No official cumulative figure published",
@@ -8271,6 +8391,36 @@
    "russia": {
     "value": "MoD claims 852 fixed-wing drones destroyed overnight over 15 oblasts incl. Bryansk, Belgorod, Kursk, Kaluga, Tula, Tver, Tambov, Rostov, Volgograd, the Moscow region, Crimea and the Black and Azov seas",
     "source": "mod_pvo_1202"
+   },
+   "independent": []
+  },
+  {
+   "label": "Russian drones and missiles launched at Ukraine (night of Dec 2-3)",
+   "category": "shootdowns",
+   "asOf": "2026-12-03",
+   "status": "DISPUTED",
+   "ukraine": {
+    "value": "Air Force: 88 Shahed-type drones (36 jet-powered), plus Gerbera and Parodiya decoys, from 18:00 Dec 2; 76 downed or suppressed as of 08:00; hits at 11 locations, debris at four; several still airborne",
+    "source": "kpsz_1203"
+   },
+   "russia": {
+    "value": "No launch count published; MoD says drones hit two dry-cargo ships with weapons and military cargo in the Black Sea south and south-west of Odesa",
+    "source": "mod_strikes_1203"
+   },
+   "independent": []
+  },
+  {
+   "label": "Ukrainian drones shot down over Russia (night of Dec 2-3)",
+   "category": "shootdowns",
+   "asOf": "2026-12-03",
+   "status": "ONE_PARTY",
+   "ukraine": {
+    "value": "No count published",
+    "source": null
+   },
+   "russia": {
+    "value": "MoD claims 918 fixed-wing drones destroyed overnight over 18 regions incl. Belgorod, Bryansk, Volgograd, Voronezh, Kaluga, Kursk, Lipetsk, Oryol, Penza, Rostov, Saratov, Smolensk, Tver, Tula, Ulyanovsk, the Moscow region, Crimea, Tatarstan and the Sea of Azov",
+    "source": "mod_pvo_1203"
    },
    "independent": []
   }
@@ -10360,6 +10510,56 @@
    "id": "ki_tambov_1202",
    "title": "Kyiv Independent: Drones reportedly target gunpowder plant in Russia's Tambov Oblast (Dec 2)",
    "url": "https://kyivindependent.com/drones-reportedly-target-gunpowder-plant-in-russias-tambov-oblast/"
+  },
+  {
+   "id": "ki_gs_1203",
+   "title": "Kyiv Independent: General Staff: Russia has lost 1,662,706 troops in Ukraine since Feb. 24, 2022 (Dec 3)",
+   "url": "https://kyivindependent.com/general-staff-russia-has-lost-1-662-706-troops-in-ukraine-since-feb-24-2022/"
+  },
+  {
+   "id": "kpsz_1203",
+   "title": "Ukraine Air Force (Telegram): 88 drones launched overnight, 76 downed or suppressed (Dec 3)",
+   "url": "https://t.me/kpszsu/101499"
+  },
+  {
+   "id": "mod_strikes_1203",
+   "title": "Russian MoD (Telegram): drone strikes on two cargo ships south of Odesa (Dec 3)",
+   "url": "https://t.me/mod_russia/69556"
+  },
+  {
+   "id": "mod_pvo_1203",
+   "title": "Russian MoD (Telegram): 918 Ukrainian drones destroyed overnight (Dec 3)",
+   "url": "https://t.me/mod_russia/69557"
+  },
+  {
+   "id": "ki_kharkiv_1202",
+   "title": "Kyiv Independent: 'Terror for the sake of terror' — Russian missile strike on Kharkiv bus station kills 6, injures 13 (Dec 2)",
+   "url": "https://kyivindependent.com/russian-missile-strike-on-kharkiv-bus-station-kills-6-injures-13/"
+  },
+  {
+   "id": "uinf_kharkiv_1202",
+   "title": "Ukrinform: Russian forces strike bus station in Kharkiv, leaving six killed, 12 injured (Dec 2)",
+   "url": "https://www.ukrinform.net/rubric-ato/4190774-russian-forces-strike-bus-station-in-kharkiv-leaving-six-killed-12-injured.html"
+  },
+  {
+   "id": "ki_latest_1202",
+   "title": "Kyiv Independent: Ukraine war latest: 10 killed in Kyiv as Russia launches 35 jet-powered drones in daytime attack (Dec 2)",
+   "url": "https://kyivindependent.com/ukraine-war-latest-10-killed-in-kyiv-as-russia-launches-35-jet-powered-drones-in-daytime-attack/"
+  },
+  {
+   "id": "ki_zap_1202",
+   "title": "Kyiv Independent: 5 killed, 14 injured in Zaporizhzhia following Russian glide bomb attack (Dec 3)",
+   "url": "https://kyivindependent.com/4-killed-14-injured-in-zaporizhzhia-following-russian-glide-bomb-attack/"
+  },
+  {
+   "id": "uinf_kramatorsk_1202",
+   "title": "Ukrinform: Russian FAB-500 bomb destroys Kramatorsk clinic, damages seven buildings (Dec 2)",
+   "url": "https://www.ukrinform.net/rubric-ato/4190879-russian-fab500-bomb-destroys-kramatorsk-clinic-damages-seven-buildings.html"
+  },
+  {
+   "id": "ki_kyiv_mall_1203",
+   "title": "Kyiv Independent: Russia strikes shopping center in Kyiv, killing at least 4, injuring 29 (Dec 3)",
+   "url": "https://kyivindependent.com/russia-strikes-shopping-center-in-kyiv-at-least-4-dead-12-injured/"
   }
  ]
 }
