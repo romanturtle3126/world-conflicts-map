@@ -2,6 +2,21 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-03 06:42 Toronto — Middle East — OK
+- Added 8 event(s):
+  - `riyadh-1203` 2026-12-03 [ONE_PARTY] Saudi civil defence says debris from an intercepted Houthi cruise missile hurt four in Riyadh
+  - `jazan-1203` 2026-12-03 [UNVERIFIED] Saudi civil defence sounds alert in Jazan province, then says danger has passed
+  - `lahij-1203` 2026-12-03 [ONE_PARTY] Yemeni government information ministry says a Houthi drone killed four children in a displaced family's tent in Lahij
+  - `khasab-1203` 2026-12-03 [ONE_PARTY] IRGC Navy says a tanker on an "unauthorized route" hit a sea mine in the eastern Hormuz, despite US aircraft cover
+  - `khan-younis-1203` 2026-12-03 [ONE_PARTY] Gaza authorities say a five-year-old boy drowned in Qarara as winter storm floods camps
+  - `jericho-1203` 2026-12-03 [ONE_PARTY] Wafa says Israeli forces detained about 20 Palestinians in Jericho and the Jordan Valley
+  - `damascus-1203` 2026-12-03 [CONFIRMED] Trump determines Syria eligible for US military assistance, Federal Register shows
+  - `beirut-1202` 2026-12-02 [UNVERIFIED] CTP-ISW says Hezbollah supporters lit fires near the PM's offices and hurt two soldiers on a second day of protests
+- Stats: 3 updated, 0 added
+- Lanes: 1 updated
+- 11 new source link(s)
+- Totals: 204 events, 18 stats, 335 sources; coverage 2026-10-06 to 2026-12-03
+
 ## 2026-12-03 06:05 Toronto — Ukraine — OK
 - Added 5 event(s):
   - `kharkiv-1202` 2026-12-02 [CONFIRMED] Russian missile strike on Kharkiv bus station kills six, injures 13
