@@ -2,6 +2,17 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-03 06:05 Toronto — Ukraine — OK
+- Added 5 event(s):
+  - `kharkiv-1202` 2026-12-02 [CONFIRMED] Russian missile strike on Kharkiv bus station kills six, injures 13
+  - `kyiv-1202` 2026-12-02 [CONFIRMED] Second day of daytime jet-drone attacks on Kyiv: 10 killed, German Embassy area and Opera hit by fires
+  - `zaporizhzhia-1202` 2026-12-02 [CONFIRMED] Glide bombs hit Zaporizhzhia: apartment block destroyed, five killed, 14 injured
+  - `kramatorsk-1202` 2026-12-02 [ONE_PARTY] Ukraine says FAB-500 glide bomb destroyed a clinic in Kramatorsk
+  - `kyiv-1203` 2026-12-03 [CONFIRMED] Russian strike on Kyiv shopping center above a metro station kills at least four, injures 29
+- Stats: 1 updated, 2 added
+- 10 new source link(s)
+- Totals: 242 events, 81 stats, 427 sources; coverage 2026-10-10 to 2026-12-03
+
 ## 2026-12-02 10:35 Toronto — Sudan — OK
 - Added 2 event(s):
   - `umm-badr-1130` 2026-11-30 [UNVERIFIED] SAF drone strike on civilian vehicle near Umm Badr kills five, monitor reports
