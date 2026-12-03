@@ -2,11 +2,11 @@
  "schemaVersion": 1,
  "map": "middle-east",
  "meta": {
-  "lastUpdated": "2026-12-02T06:41:57-05:00",
-  "coverage": "2026-10-06 to 2026-12-02",
+  "lastUpdated": "2026-12-03T06:42:03-05:00",
+  "coverage": "2026-10-06 to 2026-12-03",
   "notes": [
-   "Refreshed 2026-12-02 (UTC, scheduled run) from Telegram posts by the IDF, Tasnim, IRNA, the Houthi military spokesman and the Gaza Ministry of Health, Al-Monitor, France 24, Middle East Eye and CTP-ISW Iran Update Dec 1.",
-   "Not read: UKMTO (site returned 403), UN OCHA oPt (latest listing is the Nov 26 report; nothing newer found), CENTCOM X (search surfaced no December posts), Lebanese or Hezbollah statements on the Beirut protests. No stats refreshed: no new figures were read.",
+   "Refreshed 2026-12-03 (UTC, scheduled run) from the headline leads file, Telegram posts by IRNA, Tasnim, IDF, the Houthi military spokesman and the Gaza Ministry of Health, Middle East Eye live blogs, Al Jazeera and CTP-ISW Iran Update Dec 2.",
+   "Not read: UKMTO (403), UN OCHA oPt (newest report still Nov 26), France 24 live blog (403), CENTCOM on X (two site:x.com searches surfaced no Dec 2-3 posts), Houthi claim on the Riyadh missile, Reuters original on Riyadh. No Brent figure refreshed.",
    "Marker positions are approximate (see coordPrecision)."
   ]
  },
@@ -6495,6 +6495,212 @@
     }
    ],
    "read": "snippet"
+  },
+  {
+   "id": "beirut-1202",
+   "date": "2026-12-02",
+   "region": "lebanon",
+   "oblast": "Lebanon (Beirut)",
+   "front": "Lebanon & Syria",
+   "type": "unrest",
+   "status": "UNVERIFIED",
+   "title": "CTP-ISW says Hezbollah supporters lit fires near the PM's offices and hurt two soldiers on a second day of protests",
+   "caption": "The Critical Threats Project says Hezbollah supporters protesting the government's referral of the Dahr al-Baydar explosives case to the Judicial Council lit fires around the prime minister's headquarters and injured two Lebanese soldiers with stones in Ouzai on Dec 2, in smaller numbers than Dec 1. It also says Hezbollah warned it would treat hostile action against the group as \"Israeli aggression\". This is the analyst's account; no Lebanese army statement for Dec 2 was read.",
+   "lat": 33.8933,
+   "lon": 35.5016,
+   "coordPrecision": "city",
+   "place": "Beirut",
+   "sources": [
+    {
+     "id": "ctp_1202",
+     "title": "Critical Threats / ISW, Iran Update, Dec 2, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-2-2026"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "riyadh-1203",
+   "date": "2026-12-03",
+   "region": "gulf",
+   "oblast": "Saudi Arabia (Riyadh)",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "missile",
+   "status": "ONE_PARTY",
+   "title": "Saudi civil defence says debris from an intercepted Houthi cruise missile hurt four in Riyadh",
+   "caption": "Saudi Arabia's Civil Defence says two Saudis and two Egyptians were slightly injured when debris from a Houthi cruise missile fell on an office tower in Riyadh on the morning of Dec 3; the Saudi-led coalition says the missile was intercepted and destroyed. Tasnim says Reuters and local sources reported fire and smoke in the Olaya district and disputes the interception framing; the Reuters report and any Houthi claim were not read. Marker is at Riyadh as an area marker.",
+   "lat": 24.6877,
+   "lon": 46.7219,
+   "coordPrecision": "oblast",
+   "place": "Riyadh",
+   "sources": [
+    {
+     "id": "mee_1203_riyadh",
+     "title": "Middle East Eye live blog, debris from intercepted Houthi missile falls on Riyadh tower, Dec 3",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/four-injured-debris-intercepted-houthi-missile-falls-riyadh-tower"
+    },
+    {
+     "id": "tg_tasnim_50930",
+     "title": "Tasnim English Telegram, on the Saudi interception claim over Riyadh, Dec 3",
+     "url": "https://t.me/Tasnimnews_en/50930"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Saudi-led coalition / Civil Defence",
+     "says": "Missile intercepted and destroyed; debris slightly injured four people on an office tower.",
+     "source": "mee_1203_riyadh"
+    },
+    {
+     "who": "Tasnim (Iranian state-linked)",
+     "says": "Reports of fire and smoke in Olaya; calls the interception claim a repeated announcement.",
+     "source": "tg_tasnim_50930"
+    }
+   ]
+  },
+  {
+   "id": "jazan-1203",
+   "date": "2026-12-03",
+   "region": "gulf",
+   "oblast": "Saudi Arabia (Jazan)",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "other",
+   "status": "UNVERIFIED",
+   "title": "Saudi civil defence sounds alert in Jazan province, then says danger has passed",
+   "caption": "Saudi Civil Defence sounded an alert in Jazan province early on Dec 3 and minutes later said the danger had passed, urging residents to avoid gathering and filming. The cause of the alert was not stated in the post read. Marker is at Jizan as an area marker.",
+   "lat": 16.8892,
+   "lon": 42.5511,
+   "coordPrecision": "oblast",
+   "place": "Jazan",
+   "sources": [
+    {
+     "id": "mee_1203_jazan",
+     "title": "Middle East Eye live blog, Saudi civil defence says danger has passed in Jazan province, Dec 3",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-civil-defence-authorities-say-danger-has-passed-jazan-province"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "lahij-1203",
+   "date": "2026-12-03",
+   "region": "yemen",
+   "oblast": "Yemen (Lahij)",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "drone",
+   "status": "ONE_PARTY",
+   "title": "Yemeni government information ministry says a Houthi drone killed four children in a displaced family's tent in Lahij",
+   "caption": "Yemen's government information ministry says a Houthi drone hit a tent housing a displaced family in the Khabat al-Rajaa area of Tur al-Bahah district, Lahij, killing four children and wounding six. No Houthi account or independent confirmation was read. Marker is at Lahij as an area marker.",
+   "lat": 13.0567,
+   "lon": 44.8819,
+   "coordPrecision": "oblast",
+   "place": "Lahij",
+   "sources": [
+    {
+     "id": "mee_1203_lahij",
+     "title": "Middle East Eye live blog, four children killed as Houthi drone strikes displaced family's tent in Lahij, Dec 3",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/four-children-killed-houthi-drone-strikes-yemen-displaced-familys-tent"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "khasab-1203",
+   "date": "2026-12-03",
+   "region": "gulf",
+   "oblast": "Strait of Hormuz",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "naval",
+   "status": "ONE_PARTY",
+   "title": "IRGC Navy says a tanker on an \"unauthorized route\" hit a sea mine in the eastern Hormuz, despite US aircraft cover",
+   "caption": "The IRGC Navy says a tanker trying to leave the strait by an unauthorized southern route struck a mine, causing an explosion and fire in the eastern strait, and says US fighter cover cannot guarantee safety on such routes. No US, UKMTO, vessel or casualty details were read. Marker is at Khasab as an area marker.",
+   "lat": 26.1799,
+   "lon": 56.2477,
+   "coordPrecision": "oblast",
+   "place": "Khasab",
+   "sources": [
+    {
+     "id": "tg_irna_42873",
+     "title": "IRNA English Telegram, IRGC Navy: tanker hits sea mine in Strait of Hormuz, Dec 3",
+     "url": "https://t.me/Irna_en/42873"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "khan-younis-1203",
+   "date": "2026-12-03",
+   "region": "gaza",
+   "oblast": "Gaza Strip (Khan Younis)",
+   "front": "Gaza & West Bank",
+   "type": "other",
+   "status": "ONE_PARTY",
+   "title": "Gaza authorities say a five-year-old boy drowned in Qarara as winter storm floods camps",
+   "caption": "Gaza's Government Winter Emergency Committee says a five-year-old boy drowned in an agricultural water pond in al-Qarara north of Khan Younis; the Gaza health ministry also lists the child among the last 24 hours' deaths. The committee says 67 displacement sites were damaged, affecting 4,902 families, and the Government Media Office says over 20,000 tents were flooded or damaged. Figures are Gaza authorities' own; no independent count was read.",
+   "lat": 31.3739,
+   "lon": 34.3409,
+   "coordPrecision": "city",
+   "place": "Al Qarara",
+   "sources": [
+    {
+     "id": "aj_1203_flood",
+     "title": "Al Jazeera, five-year-old boy drowns in Gaza as winter storm floods worsen, Dec 3",
+     "url": "https://www.aljazeera.com/news/2026/12/3/five-year-old-boy-drowns-in-gaza-as-winter-storm-floods-worsen"
+    },
+    {
+     "id": "tg_mohgaza_7786",
+     "title": "Gaza Ministry of Health Telegram (Arabic), daily statistical report, Dec 3",
+     "url": "https://t.me/MOHMediaGaza/7786"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "jericho-1203",
+   "date": "2026-12-03",
+   "region": "westbank",
+   "oblast": "West Bank (Jericho)",
+   "front": "Gaza & West Bank",
+   "type": "other",
+   "status": "ONE_PARTY",
+   "title": "Wafa says Israeli forces detained about 20 Palestinians in Jericho and the Jordan Valley",
+   "caption": "Palestinian agency Wafa, via Middle East Eye, says Israeli forces raided homes in Aqabat Jabr camp, al-Duyuk al-Tahta and Jericho early Dec 3 and held about 20 people at a field interrogation site, where the Prisoners' Club says they were beaten before release. No Israeli statement was read.",
+   "lat": 31.8667,
+   "lon": 35.45,
+   "coordPrecision": "approx",
+   "place": "Jericho",
+   "sources": [
+    {
+     "id": "mee_1203_jericho",
+     "title": "Middle East Eye live blog, Israeli forces detain 20 in Jericho and Jordan Valley (via Wafa), Dec 3",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-injured-gaza-strike-succumbs-israeli-forces-detain-20-west"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "damascus-1203",
+   "date": "2026-12-03",
+   "region": "syria",
+   "oblast": "Syria",
+   "front": "Lebanon & Syria",
+   "type": "diplomacy",
+   "status": "CONFIRMED",
+   "title": "Trump determines Syria eligible for US military assistance, Federal Register shows",
+   "caption": "A presidential determination dated Nov 20 and published in the Federal Register on Dec 2 says furnishing Syria with military assistance and defence equipment would strengthen US security; Reuters (via Middle East Eye) says it does not specify what aid, and that Syria remains under export-control restrictions. The US withdrew its last troops from Syria in April.",
+   "lat": 33.5102,
+   "lon": 36.2913,
+   "coordPrecision": "oblast",
+   "place": "Damascus",
+   "sources": [
+    {
+     "id": "mee_1203_syria",
+     "title": "Middle East Eye live blog (Reuters), Trump clears Syria to receive US military assistance, Dec 3",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-clears-syria-receive-defence-equipment-and-military-assistance"
+    }
+   ],
+   "read": "full"
   }
  ],
  "lanes": [
@@ -6502,8 +6708,13 @@
    "id": "hormuz-lane",
    "name": "Strait of Hormuz",
    "status": "DISPUTED",
-   "text": "Dec 1-2: the IRGC Navy says five tankers hit mines on Dec 1 (three off Musandam and north of Khasab, two near Khosb and the eastern strait that night), and Iran's navy reports another tanker fire early Dec 2; none independently confirmed, no US or UKMTO comment read. Iran's security council secretary says Iran is preparing to break the US blockade; the US maintains its blockade of Iranian ports. Earlier: CENTCOM said it destroyed an IRGC mine-laying sea drone on Nov 29 and that main routes are clear; Al Jazeera cites EOS Risk data that Hormuz oil traffic was down 40% in two weeks.",
+   "text": "Dec 3: the IRGC Navy says another tanker using an \"unauthorized southern route\" hit a mine in the eastern strait despite US aircraft cover; not independently confirmed, no US or UKMTO comment read (UKMTO site blocked). Dec 1-2: the IRGC Navy says five tankers hit mines on Dec 1 (three off Musandam and north of Khasab, two near Khosb and the eastern strait that night), and Iran's navy reports another tanker fire early Dec 2; none independently confirmed, no US or UKMTO comment read. Iran's security council secretary says Iran is preparing to break the US blockade; the US maintains its blockade of Iranian ports. Earlier: CENTCOM said it destroyed an IRGC mine-laying sea drone on Nov 29 and that main routes are clear; Al Jazeera cites EOS Risk data that Hormuz oil traffic was down 40% in two weeks.",
    "sources": [
+    {
+     "id": "tg_irna_42873",
+     "title": "IRNA English Telegram, IRGC Navy: tanker hits sea mine in Strait of Hormuz, Dec 3",
+     "url": "https://t.me/Irna_en/42873"
+    },
     {
      "id": "am_1202_mine",
      "title": "Al-Monitor, Iran says tanker catches fire after hitting sea mine in Strait of Hormuz, Dec 2",
@@ -6743,37 +6954,37 @@
   {
    "label": "Gaza: killed since Oct 2023",
    "category": "casualties",
-   "asOf": "2026-11-29",
-   "asOfNote": "Nov 29, 2026",
+   "asOf": "2026-12-03",
+   "asOfNote": "Dec 3, 2026",
    "status": "DISPUTED",
    "rows": [
     {
-     "who": "Gaza health ministry (via Wafa / Middle East Eye, Nov 29)",
-     "value": "74,793 killed, 176,348 injured (does not separate fighters)",
-     "source": "mee_1129_gazadrone"
+     "who": "Gaza health ministry (Telegram, Dec 3)",
+     "value": "74,809 killed, 176,416 injured (does not separate fighters)",
+     "source": "tg_mohgaza_7786"
     },
     {
      "who": "Israeli military",
      "value": "No comparable total; says many killed were fighters"
     }
    ],
-   "note": "Figure was 74,790 on Nov 28 (MoH Telegram). Cumulative total as reported by Wafa on Nov 29.",
+   "note": "Figure was 74,793 on Nov 29 (via Wafa). Cumulative total as posted by the ministry on Dec 3.",
    "sources": [
-    "mee_1129_gazadrone",
-    "tg_mohgaza_7762"
+    "tg_mohgaza_7786",
+    "mee_1129_gazadrone"
    ]
   },
   {
    "label": "Gaza: killed since the Oct 10, 2025 ceasefire",
    "category": "casualties",
-   "asOf": "2026-11-28",
-   "asOfNote": "Nov 28, 2026 (Gaza health ministry Telegram; OCHA to Nov 16)",
+   "asOf": "2026-12-03",
+   "asOfNote": "Dec 3, 2026 (Gaza health ministry Telegram; OCHA to Nov 16)",
    "status": "DISPUTED",
    "rows": [
     {
-     "who": "Gaza health ministry (Telegram, Nov 28)",
-     "value": "1,720 killed, 6,201 injured since the ceasefire; 854 bodies recovered; 18 killed (15 new, 3 recovered) and 38 injured in the 48 hours to Nov 28",
-     "source": "tg_mohgaza_7762"
+     "who": "Gaza health ministry (Telegram, Dec 3)",
+     "value": "1,736 killed, 6,276 injured since the ceasefire; 859 bodies recovered; in the last 24 hours one person died of wounds and one child drowned in rainwater",
+     "source": "tg_mohgaza_7786"
     },
     {
      "who": "Gaza health ministry (via UN OCHA, report of Nov 18)",
@@ -6792,7 +7003,7 @@
    ],
    "note": "UN verification lags; counts cover different periods. The MoH post dates the ceasefire to Oct 11; the map keeps the Oct 10 label. The Israeli military row dates from Nov 11 (Reuters).",
    "sources": [
-    "tg_mohgaza_7762",
+    "tg_mohgaza_7786",
     "ocha_1118",
     "ocha_1015"
    ]
@@ -6884,8 +7095,8 @@
   {
    "label": "Yemen: since hostilities resumed this year",
    "category": "casualties",
-   "asOf": "2026-12-01",
-   "asOfNote": "WHO to Nov 16 and WFP to Nov 30 (via Al Jazeera, Dec 1)",
+   "asOf": "2026-12-03",
+   "asOfNote": "UN briefing to the Security Council (via Middle East Eye, Dec 3); WHO to Nov 16",
    "status": "CONFIRMED",
    "rows": [
     {
@@ -6897,6 +7108,11 @@
      "who": "WFP (via Al Jazeera, Dec 1)",
      "value": "More than 370,000 displaced, almost 40% women and children; most in Taiz, Lahij and Aden",
      "source": "aj_1201_khamis"
+    },
+    {
+     "who": "UN official to Security Council (via Middle East Eye, Dec 3)",
+     "value": "More than 380,000 people displaced across Yemen since August; Taiz food stocks very low, prices doubled or tripled, 350,000 children there missed a measles-rubella campaign",
+     "source": "mee_1203_unyemen"
     },
     {
      "who": "UN (via Al-Monitor, Nov 22)",
@@ -6912,7 +7128,8 @@
    "sources": [
     "aj_1112_yemen",
     "am_1122_bahrain",
-    "aj_1201_khamis"
+    "aj_1201_khamis",
+    "mee_1203_unyemen"
    ]
   },
   {
@@ -8744,6 +8961,61 @@
    "id": "tg_tasnim_50865",
    "title": "Tasnim English Telegram, citing Israel's Channel 14, shooting at a military post near Kiryat Arba, Dec 2",
    "url": "https://t.me/Tasnimnews_en/50865"
+  },
+  {
+   "id": "tg_mohgaza_7786",
+   "title": "Gaza Ministry of Health Telegram (Arabic), daily statistical report, Dec 3",
+   "url": "https://t.me/MOHMediaGaza/7786"
+  },
+  {
+   "id": "mee_1203_unyemen",
+   "title": "Middle East Eye live blog, UN official says 380,000 Yemenis displaced since August, Dec 3",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/un-official-says-380000-yemenis-displaced-august-fighting-escalates"
+  },
+  {
+   "id": "mee_1203_riyadh",
+   "title": "Middle East Eye live blog, debris from intercepted Houthi missile falls on Riyadh tower, Dec 3",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/four-injured-debris-intercepted-houthi-missile-falls-riyadh-tower"
+  },
+  {
+   "id": "tg_tasnim_50930",
+   "title": "Tasnim English Telegram, on the Saudi interception claim over Riyadh, Dec 3",
+   "url": "https://t.me/Tasnimnews_en/50930"
+  },
+  {
+   "id": "mee_1203_jazan",
+   "title": "Middle East Eye live blog, Saudi civil defence says danger has passed in Jazan province, Dec 3",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-civil-defence-authorities-say-danger-has-passed-jazan-province"
+  },
+  {
+   "id": "mee_1203_lahij",
+   "title": "Middle East Eye live blog, four children killed as Houthi drone strikes displaced family's tent in Lahij, Dec 3",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/four-children-killed-houthi-drone-strikes-yemen-displaced-familys-tent"
+  },
+  {
+   "id": "tg_irna_42873",
+   "title": "IRNA English Telegram, IRGC Navy: tanker hits sea mine in Strait of Hormuz, Dec 3",
+   "url": "https://t.me/Irna_en/42873"
+  },
+  {
+   "id": "aj_1203_flood",
+   "title": "Al Jazeera, five-year-old boy drowns in Gaza as winter storm floods worsen, Dec 3",
+   "url": "https://www.aljazeera.com/news/2026/12/3/five-year-old-boy-drowns-in-gaza-as-winter-storm-floods-worsen"
+  },
+  {
+   "id": "mee_1203_jericho",
+   "title": "Middle East Eye live blog, Israeli forces detain 20 in Jericho and Jordan Valley (via Wafa), Dec 3",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-injured-gaza-strike-succumbs-israeli-forces-detain-20-west"
+  },
+  {
+   "id": "mee_1203_syria",
+   "title": "Middle East Eye live blog (Reuters), Trump clears Syria to receive US military assistance, Dec 3",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-clears-syria-receive-defence-equipment-and-military-assistance"
+  },
+  {
+   "id": "ctp_1202",
+   "title": "Critical Threats / ISW, Iran Update, Dec 2, 2026",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-december-2-2026"
   }
  ]
 }
