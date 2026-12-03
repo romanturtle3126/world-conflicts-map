@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastUpdated": "2026-12-03T12:47:02+00:00",
+  "lastUpdated": "2026-12-03T18:23:10+00:00",
   "note": "Auto-pulled headlines. Unverified until reviewed.",
   "feeds": [
    {
@@ -36,16 +36,34 @@
    {
     "source": "Al Jazeera",
     "ok": true,
-    "count": 2
+    "count": 0
    }
   ]
  },
  "items": [
   {
-   "headline": "Sudan welcomes UAE’s Quad exit, calls for end to ‘interference’ in affairs",
-   "source": "Al Jazeera",
-   "link": "https://www.aljazeera.com/news/2026/12/3/sudan-welcomes-uaes-quad-exit-calls-for-end-to-interference-in-affairs?traffic_source=rss",
-   "date": "2026-12-03T11:26:56.000Z"
+   "headline": "UN Secretary-General António Guterres warns: ‘19m face famine in Sudan’",
+   "source": "Radio Dabanga",
+   "link": "https://www.dabangasudan.org/en/all-news/article/un-secretary-general-antonio-guterres-warns-19m-face-famine-in-sudan",
+   "date": "2026-12-03T14:57:39.000Z"
+  },
+  {
+   "headline": "Sudan: mother of four-year-old rape survivor urges parents to protect their children",
+   "source": "Radio Dabanga",
+   "link": "https://www.dabangasudan.org/en/all-news/article/sudan-mother-of-four-year-old-rape-survivor-urges-parents-to-protect-their-children",
+   "date": "2026-12-03T14:10:00.000Z"
+  },
+  {
+   "headline": "UN condemns drone strike on humanitarian guesthouse in Sudan",
+   "source": "UN News Africa",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168923",
+   "date": "2026-12-03T12:00:00.000Z"
+  },
+  {
+   "headline": "Sudan’s Emergency Ops Centre: 450 dengue cases as malaria affects 12 states in one week",
+   "source": "Radio Dabanga",
+   "link": "https://www.dabangasudan.org/en/all-news/article/sudans-emergency-ops-centre-450-dengue-cases-as-malaria-affects-12-states-in-one-week",
+   "date": "2026-12-03T11:38:00.000Z"
   },
   {
    "headline": "Sudan - Market Prices and Availability Report 21: Essential Commodities Prices, Availability, and Market Actors’ Perceptions (October 2026)",
@@ -72,10 +90,16 @@
    "date": "2026-12-03T10:19:21.000Z"
   },
   {
-   "headline": "Sudan her focus, claims UAE’s Nusseibeh, as she remains in UN chief race",
-   "source": "Al Jazeera",
-   "link": "https://www.aljazeera.com/features/2026/12/3/lana-nusseibehs-un-bid-puts-sudan-war-and-independence-at-heart-of-un-power?traffic_source=rss",
-   "date": "2026-12-03T08:29:58.000Z"
+   "headline": "LTC Sudan (Telecoms) Dashboard - November 2026 | Emergency Telecommunications Cluster (ETC)",
+   "source": "ReliefWeb Sudan",
+   "link": "https://reliefweb.int/map/sudan/ltc-sudan-telecoms-dashboard-november-2026-emergency-telecommunications-cluster-etc",
+   "date": "2026-12-03T08:33:30.000Z"
+  },
+  {
+   "headline": "Sudan: The convergence of the 2026-27 El Niño and conflict on acute food insecurity",
+   "source": "ReliefWeb Sudan",
+   "link": "https://reliefweb.int/report/sudan/convergence-2026-27-el-nino-and-conflict-acute-food-insecurity",
+   "date": "2026-12-03T06:33:09.000Z"
   },
   {
    "headline": "Statement by the United Nations Resident and Humanitarian Coordinator in Sudan, Denise Brown",
@@ -240,28 +264,10 @@
    "date": "2026-11-29T19:41:49.000Z"
   },
   {
-   "headline": "The Church in the Militia’s Line of Fire: Sudan advisory board report documents ‘RSF attacks on churches’, Radio Dabanga cited as a key source",
-   "source": "Radio Dabanga",
-   "link": "https://www.dabangasudan.org/en/all-news/article/the-church-in-the-militias-line-of-fire-sudan-advisory-board-report-documents-rsf-attacks-on-churches-radio-dabanga-cited-as-a-key-source",
-   "date": "2026-11-29T19:05:24.000Z"
-  },
-  {
    "headline": "المنظمة الدولية للهجرة تؤكد ارتفاع اعداد النازحين في اقليم النيل الازرق الي 257 الف فردا",
    "source": "Sudan War Monitor",
    "link": "https://sudanwarmonitor.com/p/257-aa7",
    "date": "2026-11-29T18:42:05.000Z"
-  },
-  {
-   "headline": "14 Sudanese civilians killed in West Kordofan drone strikes",
-   "source": "Radio Dabanga",
-   "link": "https://www.dabangasudan.org/en/all-news/article/14-sudanese-civilians-killed-in-west-kordofan-drone-strikes",
-   "date": "2026-11-29T16:09:00.000Z"
-  },
-  {
-   "headline": "Sudan: Horror and outrage after rape of five-year-old girl in Sennar",
-   "source": "Radio Dabanga",
-   "link": "https://www.dabangasudan.org/en/all-news/article/sudan-horror-and-outrage-after-rape-of-five-year-old-girl-in-sennar",
-   "date": "2026-11-29T15:03:00.000Z"
   },
   {
    "headline": "DTM Sudan Focused Flash Alert: Blue Nile State (Update 006) | Publication Date: 29 November 2026",
@@ -322,18 +328,6 @@
    "source": "ReliefWeb Sudan",
    "link": "https://reliefweb.int/report/sudan/sudan-faser-alert-summary-report-new-arrivals-mershing-tawila-18-november-2026",
    "date": "2026-11-27T14:22:07.000Z"
-  },
-  {
-   "headline": "Sudan FaSER - Alert Summary Report: conflict-induced Displacement, Al Ferdous Locality, East Darfur (18 November 2026)",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/sudan-faser-alert-summary-report-conflict-induced-displacement-al-ferdous-locality-east-darfur-18-november-2026",
-   "date": "2026-11-27T14:19:35.000Z"
-  },
-  {
-   "headline": "Sudan FaSER - Alert Summary Report: Displacement As Salam West Kordofan (18 November 2026)",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/sudan-faser-alert-summary-report-displacement-salam-west-kordofan-18-november-2026",
-   "date": "2026-11-27T14:16:24.000Z"
   },
   {
    "headline": "نزوح 325 شخصا اضافيا من قرية سعاتة بمحلية ابو زبد",
@@ -412,12 +406,6 @@
    "source": "UN News Africa",
    "link": "https://news.un.org/feed/view/en/story/2026/10/1168696",
    "date": "2026-10-28T12:00:00.000Z"
-  },
-  {
-   "headline": "Sudan: Drone strikes killed at least 306 people in three weeks",
-   "source": "UN News Africa",
-   "link": "https://news.un.org/feed/view/en/story/2026/10/1168661",
-   "date": "2026-10-23T12:00:00.000Z"
   },
   {
    "headline": "Doctors tell the BBC about the targeting of Sudanese hospitals by paramilitary fighters",
