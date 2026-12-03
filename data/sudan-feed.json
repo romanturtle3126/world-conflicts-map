@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastUpdated": "2026-12-02T15:43:04+00:00",
+  "lastUpdated": "2026-12-03T11:05:50+00:00",
   "note": "Auto-pulled headlines. Unverified until reviewed.",
   "feeds": [
    {
@@ -36,16 +36,70 @@
    {
     "source": "Al Jazeera",
     "ok": true,
-    "count": 0
+    "count": 2
    }
   ]
  },
  "items": [
   {
+   "headline": "القتال يتسبب في نزوح عشرات الآلاف ويفاقم الاحتياجات الإنسانية في السودان",
+   "source": "Sudan War Monitor",
+   "link": "https://sudanwarmonitor.com/p/a6e",
+   "date": "2026-12-03T10:20:33.000Z"
+  },
+  {
+   "headline": "نزوح 3000 من المجمعات السكنية 8 و 9 في محلية قيسان",
+   "source": "Sudan War Monitor",
+   "link": "https://sudanwarmonitor.com/p/3000-8-9",
+   "date": "2026-12-03T10:19:21.000Z"
+  },
+  {
+   "headline": "Sudan her focus, claims UAE’s Nusseibeh, as she remains in UN chief race",
+   "source": "Al Jazeera",
+   "link": "https://www.aljazeera.com/features/2026/12/3/lana-nusseibehs-un-bid-puts-sudan-war-and-independence-at-heart-of-un-power?traffic_source=rss",
+   "date": "2026-12-03T08:29:58.000Z"
+  },
+  {
+   "headline": "What does the UAE’s Quad withdrawal mean for Sudan’s peace process?",
+   "source": "Al Jazeera",
+   "link": "https://www.aljazeera.com/news/2026/12/3/what-does-the-uaes-quad-withdrawal-mean-for-sudans-peace-process?traffic_source=rss",
+   "date": "2026-12-03T07:11:32.000Z"
+  },
+  {
+   "headline": "Statement by the United Nations Resident and Humanitarian Coordinator in Sudan, Denise Brown",
+   "source": "ReliefWeb Sudan",
+   "link": "https://reliefweb.int/report/sudan/statement-united-nations-resident-and-humanitarian-coordinator-sudan-denise-brown",
+   "date": "2026-12-03T06:23:30.000Z"
+  },
+  {
+   "headline": "Reaction in Sudan mixed as UAE withdraws from Quad group",
+   "source": "Radio Dabanga",
+   "link": "https://www.dabangasudan.org/en/all-news/article/reaction-in-sudan-mixed-as-uae-withdraws-from-quad-group",
+   "date": "2026-12-02T17:55:49.000Z"
+  },
+  {
+   "headline": "UNFPA Sudan Situation Report (October 2026)",
+   "source": "ReliefWeb Sudan",
+   "link": "https://reliefweb.int/report/sudan/unfpa-sudan-situation-report-october-2026",
+   "date": "2026-12-02T16:33:07.000Z"
+  },
+  {
+   "headline": "Alarm at 45% petrol price hike across Sudan",
+   "source": "Radio Dabanga",
+   "link": "https://www.dabangasudan.org/en/all-news/article/alarm-at-45-petrol-price-hike-across-sudan",
+   "date": "2026-12-02T16:16:00.000Z"
+  },
+  {
    "headline": "مبادرة المجتمع المدني بالنيل الأزرق تدين الهجوم بالطائرات المسيرة علي مدينة الدمازين",
    "source": "Sudan War Monitor",
    "link": "https://sudanwarmonitor.com/p/fe1",
    "date": "2026-12-02T15:21:44.000Z"
+  },
+  {
+   "headline": "Sudan war escalates in Blue Nile: At least 18 civilians killed in latest drone strikes",
+   "source": "Radio Dabanga",
+   "link": "https://www.dabangasudan.org/en/all-news/article/sudan-war-escalates-in-blue-nile-at-least-18-civilians-killed-in-latest-drone-strikes",
+   "date": "2026-12-02T12:18:00.000Z"
   },
   {
    "headline": "تجدد الصراع بين المزارعين والرعاة في محلية ياسين يخلف قتلي وجرحي",
@@ -210,18 +264,6 @@
    "date": "2026-11-29T10:39:16.000Z"
   },
   {
-   "headline": "In Radio Dabanga interview, Red Cross Africa director warns of worsening Sudan crisis: ‘Civilians need protection’",
-   "source": "Radio Dabanga",
-   "link": "https://www.dabangasudan.org/en/all-news/article/in-radio-dabanga-interview-icrc-africa-director-warns-of-worsening-sudan-crisis-civilians-need-protection",
-   "date": "2026-11-29T09:59:50.000Z"
-  },
-  {
-   "headline": "Adlan Yousif: the Sudanese sculptor turning ‘iron of tragedy’ into global portraits of resilience",
-   "source": "Radio Dabanga",
-   "link": "https://www.dabangasudan.org/en/all-news/article/adlan-yousif-the-sudanese-sculptor-turning-iron-of-tragedy-into-global-portraits-of-resilience",
-   "date": "2026-11-29T09:00:00.000Z"
-  },
-  {
    "headline": "ادم رجال يحذر من اتساع مخاطر المجاعة وسوء التغذية في السودان",
    "source": "Sudan War Monitor",
    "link": "https://sudanwarmonitor.com/p/502",
@@ -232,12 +274,6 @@
    "source": "Sudan War Monitor",
    "link": "https://sudanwarmonitor.com/p/62f",
    "date": "2026-11-27T21:32:56.000Z"
-  },
-  {
-   "headline": "Int’l partners warn of rising famine risk in Sudan",
-   "source": "Radio Dabanga",
-   "link": "https://www.dabangasudan.org/en/all-news/article/intl-partners-warn-of-rising-famine-risk-in-sudan",
-   "date": "2026-11-27T19:52:55.000Z"
   },
   {
    "headline": "استمرار اعتداءات الرعاة علي المزارعين في مناطق ياسين يتسبب في مقتل 14 شخصا ونزوح 1,000 اسرة",
@@ -300,12 +336,6 @@
    "date": "2026-11-27T10:03:12.000Z"
   },
   {
-   "headline": "Sudan: Protection Cluster Alert : Escalating Conflict, Mass Displacement and Protection Risks in Blue Nile State - 27 November 2026",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/protection-cluster-alert-escalating-conflict-mass-displacement-and-protection-risks-blue-nile-state-27-november-2026",
-   "date": "2026-11-27T09:08:46.000Z"
-  },
-  {
    "headline": "نزوح 325 شخصا اضافيا من قرية سعاتة بمحلية ابو زبد",
    "source": "Sudan War Monitor",
    "link": "https://sudanwarmonitor.com/p/325-fe2",
@@ -330,28 +360,10 @@
    "date": "2026-11-26T18:22:51.000Z"
   },
   {
-   "headline": "Sudan: Plus de 380 000 personnes déplacées dans la région du Kordofan au Soudan alors que la violence pousse des milliers d'autres à fuir",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/plus-de-380-000-personnes-deplacees-dans-la-region-du-kordofan-au-soudan-alors-que-la-violence-pousse-des-milliers-dautres-fuir",
-   "date": "2026-11-26T17:33:10.000Z"
-  },
-  {
    "headline": "نزوح 260 شخصا من قرية ابو قلب بمحلية ابو زبد",
    "source": "Sudan War Monitor",
    "link": "https://sudanwarmonitor.com/p/260",
    "date": "2026-11-26T11:14:57.000Z"
-  },
-  {
-   "headline": "نزوح 210 فردا من منطقة ابو زبد بغرب كردفان",
-   "source": "Sudan War Monitor",
-   "link": "https://sudanwarmonitor.com/p/210-a49",
-   "date": "2026-11-26T11:13:15.000Z"
-  },
-  {
-   "headline": "نزوح 980 من قرية احمر سيدك منطقتي باو وبوك بالنيل الازرق",
-   "source": "Sudan War Monitor",
-   "link": "https://sudanwarmonitor.com/p/980-236",
-   "date": "2026-11-26T11:12:44.000Z"
   },
   {
    "headline": "Aid is the ‘only hope’ for millions in Sudan, WFP chief warns, as funding cuts deepen hunger crisis",
