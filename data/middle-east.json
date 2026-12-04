@@ -2,11 +2,11 @@
  "schemaVersion": 1,
  "map": "middle-east",
  "meta": {
-  "lastUpdated": "2026-12-03T06:42:03-05:00",
-  "coverage": "2026-10-06 to 2026-12-03",
+  "lastUpdated": "2026-12-04T06:42:36-05:00",
+  "coverage": "2026-10-06 to 2026-12-04",
   "notes": [
-   "Refreshed 2026-12-03 (UTC, scheduled run) from the headline leads file, Telegram posts by IRNA, Tasnim, IDF, the Houthi military spokesman and the Gaza Ministry of Health, Middle East Eye live blogs, Al Jazeera and CTP-ISW Iran Update Dec 2.",
-   "Not read: UKMTO (403), UN OCHA oPt (newest report still Nov 26), France 24 live blog (403), CENTCOM on X (two site:x.com searches surfaced no Dec 2-3 posts), Houthi claim on the Riyadh missile, Reuters original on Riyadh. No Brent figure refreshed.",
+   "Refreshed 2026-12-04 (UTC, scheduled run) from the headline leads file, Telegram posts by IDF, IRNA, Tasnim, the Houthi military spokesman and the Gaza Ministry of Health, Middle East Eye live blogs, Al-Monitor, UN News, Al Jazeera and the UN OCHA oPt situation report of Dec 3.",
+   "Not read: UKMTO (403), BBC (blocked), CTP-ISW Iran Update Dec 3 (not indexed or 403), CENTCOM on X (one site:x.com search found no Dec 3-4 posts), Saudi/coalition account of the Houthi claims beyond Al-Monitor. No Brent figure refreshed.",
    "Marker positions are approximate (see coordPrecision)."
   ]
  },
@@ -6327,6 +6327,29 @@
    "read": "full"
   },
   {
+   "id": "nuseirat-1201-2",
+   "date": "2026-12-01",
+   "region": "gaza",
+   "oblast": "Gaza Strip (Nuseirat / Jabalia)",
+   "front": "Gaza & West Bank",
+   "type": "airstrike",
+   "status": "ONE_PARTY",
+   "title": "IDF says it killed two Hamas commanders in strikes in Nuseirat and Jabalia on Dec 1",
+   "caption": "The IDF says that on Tuesday (Dec 1) it struck the Nuseirat area, killing a Hamas cell commander it names Khaled Jaber Jaber Nuwairi, and the Jabalia area, killing a Nukhba platoon deputy commander it names Abd al-Ghani Hussein Ibrahim Abu Habal. The statement was posted Dec 3. No Hamas or Gaza health ministry account of these strikes was read. Marker is at Nuseirat.",
+   "lat": 31.4486,
+   "lon": 34.3925,
+   "coordPrecision": "approx",
+   "place": "Nuseirat",
+   "sources": [
+    {
+     "id": "tg_idf_19573",
+     "title": "IDF Telegram, two Hamas commanders killed in Nuseirat and Jabalia, Dec 3",
+     "url": "https://t.me/idfofficial/19573"
+    }
+   ],
+   "read": "full"
+  },
+  {
    "id": "khasab-1202",
    "date": "2026-12-02",
    "region": "gulf",
@@ -6701,6 +6724,263 @@
     }
    ],
    "read": "full"
+  },
+  {
+   "id": "riyadh-1203-2",
+   "date": "2026-12-03",
+   "region": "gulf",
+   "oblast": "Saudi Arabia (Riyadh)",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "missile",
+   "status": "DISPUTED",
+   "title": "Houthis claim four operations on Saudi targets incl. Riyadh airport; Saudi coalition says it intercepted a missile",
+   "caption": "The Houthi military spokesman says its forces hit Khalid International Airport and a 'sensitive target' in Riyadh, East-West pipeline pumping station No. 10, the Shuqaiq power plant and Saudi forces at camps in Jizan and Asir, killing and wounding many officers. The Saudi-led coalition says air defences intercepted a missile headed for Riyadh and civil defence reported debris injuring four on an office tower (Al-Monitor); no Saudi comment on the other claimed targets was read, and no independent confirmation of damage or casualties was found.",
+   "lat": 24.6877,
+   "lon": 46.7219,
+   "coordPrecision": "city",
+   "place": "Riyadh",
+   "sources": [
+    {
+     "id": "tg_army21ye_4204",
+     "title": "Houthi military spokesman Telegram (English), four operations against Saudi targets, Dec 3",
+     "url": "https://t.me/army21ye/4204"
+    },
+    {
+     "id": "am_1203_riyadh",
+     "title": "Al-Monitor, Attack hits centre of Saudi capital for first time in Houthi war, Dec 3",
+     "url": "https://www.al-monitor.com/originals/2026/12/attack-hits-centre-saudi-capital-first-time-houthi-war"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Houthi military spokesman",
+     "says": "Precise hits on Khalid International Airport and a sensitive target in Riyadh, pumping station No. 10, Shuqaiq power plant and two Saudi camps; many Saudi officers killed or wounded.",
+     "source": "tg_army21ye_4204"
+    },
+    {
+     "who": "Saudi-led coalition / Civil Defence",
+     "says": "Missile heading to Riyadh intercepted and destroyed; debris wounded four people (two Saudis, two Egyptians) at Taawanyah Tower.",
+     "source": "am_1203_riyadh"
+    }
+   ]
+  },
+  {
+   "id": "riyadh-1203-syria",
+   "date": "2026-12-03",
+   "region": "gulf",
+   "oblast": "Saudi Arabia",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "other",
+   "status": "UNVERIFIED",
+   "title": "Syria says four officers incl. naval commander killed in Saudi Arabia; both governments say it was a joint exercise accident",
+   "caption": "Syria's defence minister says naval commander Brig. Gen. Mohammed al-Saud and three other officers died in Saudi Arabia on Dec 3; Syria and Saudi Arabia describe it as an accident during a joint naval exercise (SANA, Saudi defence ministry, via Al-Monitor). Al-Monitor notes two unnamed reports blame a Houthi strike, with no evidence and no Saudi or Syrian comment on that. Site not specified; marker is at Riyadh as a country-level placeholder.",
+   "lat": 24.6877,
+   "lon": 46.7219,
+   "coordPrecision": "oblast",
+   "place": "Riyadh",
+   "sources": [
+    {
+     "id": "am_1203_syrnavy",
+     "title": "Al-Monitor, Syrian naval chief, others killed in Saudi Arabia: What to know, Dec 3",
+     "url": "https://www.al-monitor.com/originals/2026/12/syrian-naval-chief-others-killed-saudi-arabia-what-know"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "saada-1203",
+   "date": "2026-12-03",
+   "region": "yemen",
+   "oblast": "Yemen (Saada)",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "claim",
+   "status": "ONE_PARTY",
+   "title": "Houthis say they shot down a Saudi TB2 drone over Saada and that Saudi jets made 94 strikes in 24 hours",
+   "caption": "The Houthi military spokesman says its forces shot down a Saudi Bayraktar TB2 over Saada, and separately that Saudi F-15 and Typhoon jets and missiles carried out 94 air and missile strikes in 24 hours on civilian sites in Sanaa, Taiz, Lahij, Saada, Ibb, Hodeidah, Amran, Dhamar and al-Jawf. Houthi claims only (posts in Arabic); no Saudi or coalition account was read. Marker is at Sa'dah as an area marker.",
+   "lat": 16.9402,
+   "lon": 43.7639,
+   "coordPrecision": "oblast",
+   "place": "Sa'dah",
+   "sources": [
+    {
+     "id": "tg_army21ye_4209",
+     "title": "Houthi military spokesman Telegram (Arabic), TB2 shot down over Saada, Dec 3",
+     "url": "https://t.me/army21ye/4209"
+    },
+    {
+     "id": "tg_army21ye_4210",
+     "title": "Houthi military spokesman Telegram (Arabic), 94 Saudi strikes in 24 hours, Dec 3",
+     "url": "https://t.me/army21ye/4210"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "beita-1203",
+   "date": "2026-12-03",
+   "region": "westbank",
+   "oblast": "West Bank (Nablus)",
+   "front": "Gaza & West Bank",
+   "type": "unrest",
+   "status": "UNVERIFIED",
+   "title": "Quds Network says settlers burned vehicles and sprayed 'revenge' in Beita, south of Nablus",
+   "caption": "Middle East Eye relays a post by the Quds Network saying Israeli settlers burned several vehicles and spray-painted 'Happy Hanukkah' and 'revenge' in the Bir Qouza area of Beita. No injuries or Israeli statement were reported, and MEE did not independently confirm. Marker is at Nablus as an area marker.",
+   "lat": 32.2211,
+   "lon": 35.2544,
+   "coordPrecision": "approx",
+   "place": "Nablus",
+   "sources": [
+    {
+     "id": "mee_1204_beita",
+     "title": "Middle East Eye live blog, Israeli settlers burn vehicles, spray-paint 'revenge' during Nablus attack, Dec 4",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-settlers-burn-vehicles-spray-paint-revenge-during-nablus-attack"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "rafah-1203",
+   "date": "2026-12-03",
+   "region": "gaza",
+   "oblast": "Gaza Strip (Rafah)",
+   "front": "Gaza & West Bank",
+   "type": "diplomacy",
+   "status": "CONFIRMED",
+   "title": "US general says stabilisation force of up to 500 will deploy in Gaza within 60 days, starting in Rafah",
+   "caption": "Maj. Gen. Jasper Jeffers, head of the International Stabilization Force, said on Dec 3 that up to 500 personnel would deploy within 60 days to Israeli-controlled Rafah, with contingents from Morocco, Kosovo and Albania and no US troops. Israel's Foreign Ministry says the force's sole mission would be disarming Hamas; Jeffers gave no timeline for that (Reuters via Al-Monitor).",
+   "lat": 31.2972,
+   "lon": 34.2436,
+   "coordPrecision": "approx",
+   "place": "Rafah",
+   "sources": [
+    {
+     "id": "am_1203_isf",
+     "title": "Al-Monitor (Reuters), US-backed peacekeeping force to enter Gaza within 60 days, commander says, Dec 3",
+     "url": "https://www.al-monitor.com/originals/2026/12/us-backed-peacekeeping-force-enter-gaza-within-60-days-commander-says"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "taiz-1204",
+   "date": "2026-12-04",
+   "region": "yemen",
+   "oblast": "Yemen (Taiz)",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "airstrike",
+   "status": "ONE_PARTY",
+   "title": "Houthi-run Saba reports an air strike in Taiz governorate with casualties",
+   "caption": "Houthi-aligned Saba news agency says an air strike in Taiz governorate killed an unspecified number of people and blames Saudi-backed pro-government forces. No casualty figure, coalition statement or independent confirmation was read. Marker is at Taiz as an area marker.",
+   "lat": 13.5795,
+   "lon": 44.0209,
+   "coordPrecision": "oblast",
+   "place": "Taiz",
+   "sources": [
+    {
+     "id": "mee_1204_taiz",
+     "title": "Middle East Eye live blog, Air strike on Yemen's Taiz results in casualties: Houthi media, Dec 4",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/airstrike-taiz-takes-casualties-houthi-media"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "khasab-1204",
+   "date": "2026-12-04",
+   "region": "gulf",
+   "oblast": "Strait of Hormuz",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "naval",
+   "status": "ONE_PARTY",
+   "title": "IRGC Navy says three more tankers hit mines north of Khasab and near Musandam",
+   "caption": "The IRGC Navy says three 'violating' oil tankers caught fire and exploded after hitting naval mines north of Khasab and east of the strait near Musandam, while two others turned back to the Gulf, and that it holds full control of the strait. No US, UKMTO, vessel-owner or casualty information was read. Marker is at Khasab as an area marker.",
+   "lat": 26.1799,
+   "lon": 56.2477,
+   "coordPrecision": "oblast",
+   "place": "Khasab",
+   "sources": [
+    {
+     "id": "tg_irna_42884",
+     "title": "IRNA English Telegram, IRGC Navy: three more tankers hit mines in Hormuz, Dec 4",
+     "url": "https://t.me/Irna_en/42884"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "khasab-1204-2",
+   "date": "2026-12-04",
+   "region": "gulf",
+   "oblast": "Gulf of Oman / Strait of Hormuz",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "naval",
+   "status": "UNVERIFIED",
+   "title": "Iran-linked bulk carrier Star Helena reported trying to run the US naval blockade",
+   "caption": "Middle East Eye, citing the MarineTraffic tracking service, says the Marshall Islands-flagged bulk carrier Star Helena, which left Bandar Khomeini for Santos, Brazil, is transiting Hormuz and the Gulf of Oman in an attempt to break the US blockade. No US or Iranian statement on the ship was read. Separately, an IRGC Navy official says countries taking part in the blockade will be treated as a 'single network' (Fars, via Middle East Eye). Marker is at Khasab as an area marker.",
+   "lat": 26.1799,
+   "lon": 56.2477,
+   "coordPrecision": "oblast",
+   "place": "Khasab",
+   "sources": [
+    {
+     "id": "mee_1204_starhelena",
+     "title": "Middle East Eye live blog, Iran-linked bulk carrier attempts to breach US naval blockade, Dec 4",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-linked-bulk-carrier-attempts-breach-us-naval-blockade"
+    },
+    {
+     "id": "mee_1204_network",
+     "title": "Middle East Eye live blog, Countries involved in naval blockade will be treated as 'single network', IRGC says, Dec 4",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/countries-involved-naval-blockade-will-be-treated-single-network-irgc"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "beirut-1204",
+   "date": "2026-12-04",
+   "region": "lebanon",
+   "oblast": "Lebanon (Beirut)",
+   "front": "Lebanon & Syria",
+   "type": "unrest",
+   "status": "ONE_PARTY",
+   "title": "Lebanese army says three soldiers wounded by a grenade and gunfire during protest on the Beirut airport road",
+   "caption": "The Lebanese army says three soldiers were wounded when a hand grenade was thrown and shots were fired during protests on the Beirut airport road; the report read does not say who was responsible. Hezbollah called a 'day of anger' for Dec 4 over the government's referral of a seized explosives case to the Judicial Council.",
+   "lat": 33.8933,
+   "lon": 35.5016,
+   "coordPrecision": "approx",
+   "place": "Beirut",
+   "sources": [
+    {
+     "id": "mee_1204_beirut",
+     "title": "Middle East Eye live blog, Three Lebanese soldiers wounded in grenade attack during Beirut protest, Dec 4",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/three-lebanese-soldiers-wounded-grenade-attack-during-beirut-protest"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "huwara-1204",
+   "date": "2026-12-04",
+   "region": "westbank",
+   "oblast": "West Bank (Nablus)",
+   "front": "Gaza & West Bank",
+   "type": "other",
+   "status": "ONE_PARTY",
+   "title": "IDF and police say three Israeli suspects held after overnight arson and graffiti near Huwara",
+   "caption": "A joint IDF and Israel Police statement says arson and graffiti were reported overnight in the Huwara area and that three suspects in their twenties, residents of the West Bank, were arrested with two handguns and an M-16 rifle. The statement as read does not say who the victims were; no Palestinian account was read.",
+   "lat": 32.1524,
+   "lon": 35.2566,
+   "coordPrecision": "city",
+   "place": "Huwara",
+   "sources": [
+    {
+     "id": "tg_idf_19575",
+     "title": "IDF Telegram, joint IDF and Israel Police statement on three suspects near Huwara, Dec 4",
+     "url": "https://t.me/idfofficial/19575"
+    }
+   ],
+   "read": "full"
   }
  ],
  "lanes": [
@@ -6708,8 +6988,23 @@
    "id": "hormuz-lane",
    "name": "Strait of Hormuz",
    "status": "DISPUTED",
-   "text": "Dec 3: the IRGC Navy says another tanker using an \"unauthorized southern route\" hit a mine in the eastern strait despite US aircraft cover; not independently confirmed, no US or UKMTO comment read (UKMTO site blocked). Dec 1-2: the IRGC Navy says five tankers hit mines on Dec 1 (three off Musandam and north of Khasab, two near Khosb and the eastern strait that night), and Iran's navy reports another tanker fire early Dec 2; none independently confirmed, no US or UKMTO comment read. Iran's security council secretary says Iran is preparing to break the US blockade; the US maintains its blockade of Iranian ports. Earlier: CENTCOM said it destroyed an IRGC mine-laying sea drone on Nov 29 and that main routes are clear; Al Jazeera cites EOS Risk data that Hormuz oil traffic was down 40% in two weeks.",
+   "text": "Dec 4: the IRGC Navy says three more tankers hit mines north of Khasab and near Musandam while two turned back, and an IRGC Navy official says states taking part in the US blockade will be treated as a 'single network'; MarineTraffic-based reporting says the Iran-linked bulk carrier Star Helena is trying to run the blockade. None independently confirmed; no US or UKMTO comment read (UKMTO site blocked). Dec 3: the IRGC Navy says another tanker using an \"unauthorized southern route\" hit a mine in the eastern strait despite US aircraft cover; not independently confirmed, no US or UKMTO comment read (UKMTO site blocked). Dec 1-2: the IRGC Navy says five tankers hit mines on Dec 1 (three off Musandam and north of Khasab, two near Khosb and the eastern strait that night), and Iran's navy reports another tanker fire early Dec 2; none independently confirmed, no US or UKMTO comment read. Iran's security council secretary says Iran is preparing to break the US blockade; the US maintains its blockade of Iranian ports. Earlier: CENTCOM said it destroyed an IRGC mine-laying sea drone on Nov 29 and that main routes are clear; Al Jazeera cites EOS Risk data that Hormuz oil traffic was down 40% in two weeks.",
    "sources": [
+    {
+     "id": "tg_irna_42884",
+     "title": "IRNA English Telegram, IRGC Navy: three more tankers hit mines in Hormuz, Dec 4",
+     "url": "https://t.me/Irna_en/42884"
+    },
+    {
+     "id": "mee_1204_starhelena",
+     "title": "Middle East Eye live blog, Iran-linked bulk carrier attempts to breach US naval blockade, Dec 4",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-linked-bulk-carrier-attempts-breach-us-naval-blockade"
+    },
+    {
+     "id": "mee_1204_network",
+     "title": "Middle East Eye live blog, Countries involved in naval blockade will be treated as 'single network', IRGC says, Dec 4",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/countries-involved-naval-blockade-will-be-treated-single-network-irgc"
+    },
     {
      "id": "tg_irna_42873",
      "title": "IRNA English Telegram, IRGC Navy: tanker hits sea mine in Strait of Hormuz, Dec 3",
@@ -6747,6 +7042,11 @@
     }
    ],
    "claims": [
+    {
+     "who": "Iran (IRGC Navy)",
+     "says": "Three more tankers hit mines on Dec 4 north of Khasab; two turned back; the whole strait is under IRGC Navy control.",
+     "source": "tg_irna_42884"
+    },
     {
      "who": "Iran (IRGC Navy)",
      "says": "Three tankers hit mines on Dec 1 off Musandam while using an unauthorised southern route; strait stays closed until demands met.",
@@ -6992,6 +7292,11 @@
      "source": "ocha_1118"
     },
     {
+     "who": "Gaza health ministry (via UN OCHA situation report of Dec 3)",
+     "value": "1,727 killed, 6,230 injured since the ceasefire (cumulative, to about Nov 30); 51 killed and 136 injured Nov 24-30",
+     "source": "ocha_1203"
+    },
+    {
      "who": "Israeli military",
      "value": "Says four of its soldiers killed in that period; says Hamas is rebuilding"
     },
@@ -7005,7 +7310,8 @@
    "sources": [
     "tg_mohgaza_7786",
     "ocha_1118",
-    "ocha_1015"
+    "ocha_1015",
+    "ocha_1203"
    ]
   },
   {
@@ -9016,6 +9322,81 @@
    "id": "ctp_1202",
    "title": "Critical Threats / ISW, Iran Update, Dec 2, 2026",
    "url": "https://www.criticalthreats.org/analysis/iran-update-december-2-2026"
+  },
+  {
+   "id": "ocha_1203",
+   "title": "UN OCHA oPt, Humanitarian Situation Report, Dec 3, 2026",
+   "url": "https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026"
+  },
+  {
+   "id": "tg_army21ye_4204",
+   "title": "Houthi military spokesman Telegram (English), four operations against Saudi targets, Dec 3",
+   "url": "https://t.me/army21ye/4204"
+  },
+  {
+   "id": "am_1203_riyadh",
+   "title": "Al-Monitor, Attack hits centre of Saudi capital for first time in Houthi war, Dec 3",
+   "url": "https://www.al-monitor.com/originals/2026/12/attack-hits-centre-saudi-capital-first-time-houthi-war"
+  },
+  {
+   "id": "am_1203_syrnavy",
+   "title": "Al-Monitor, Syrian naval chief, others killed in Saudi Arabia: What to know, Dec 3",
+   "url": "https://www.al-monitor.com/originals/2026/12/syrian-naval-chief-others-killed-saudi-arabia-what-know"
+  },
+  {
+   "id": "mee_1204_taiz",
+   "title": "Middle East Eye live blog, Air strike on Yemen's Taiz results in casualties: Houthi media, Dec 4",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/airstrike-taiz-takes-casualties-houthi-media"
+  },
+  {
+   "id": "tg_army21ye_4209",
+   "title": "Houthi military spokesman Telegram (Arabic), TB2 shot down over Saada, Dec 3",
+   "url": "https://t.me/army21ye/4209"
+  },
+  {
+   "id": "tg_army21ye_4210",
+   "title": "Houthi military spokesman Telegram (Arabic), 94 Saudi strikes in 24 hours, Dec 3",
+   "url": "https://t.me/army21ye/4210"
+  },
+  {
+   "id": "tg_irna_42884",
+   "title": "IRNA English Telegram, IRGC Navy: three more tankers hit mines in Hormuz, Dec 4",
+   "url": "https://t.me/Irna_en/42884"
+  },
+  {
+   "id": "mee_1204_starhelena",
+   "title": "Middle East Eye live blog, Iran-linked bulk carrier attempts to breach US naval blockade, Dec 4",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-linked-bulk-carrier-attempts-breach-us-naval-blockade"
+  },
+  {
+   "id": "mee_1204_network",
+   "title": "Middle East Eye live blog, Countries involved in naval blockade will be treated as 'single network', IRGC says, Dec 4",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/countries-involved-naval-blockade-will-be-treated-single-network-irgc"
+  },
+  {
+   "id": "mee_1204_beirut",
+   "title": "Middle East Eye live blog, Three Lebanese soldiers wounded in grenade attack during Beirut protest, Dec 4",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/three-lebanese-soldiers-wounded-grenade-attack-during-beirut-protest"
+  },
+  {
+   "id": "mee_1204_beita",
+   "title": "Middle East Eye live blog, Israeli settlers burn vehicles, spray-paint 'revenge' during Nablus attack, Dec 4",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-settlers-burn-vehicles-spray-paint-revenge-during-nablus-attack"
+  },
+  {
+   "id": "tg_idf_19575",
+   "title": "IDF Telegram, joint IDF and Israel Police statement on three suspects near Huwara, Dec 4",
+   "url": "https://t.me/idfofficial/19575"
+  },
+  {
+   "id": "tg_idf_19573",
+   "title": "IDF Telegram, two Hamas commanders killed in Nuseirat and Jabalia, Dec 3",
+   "url": "https://t.me/idfofficial/19573"
+  },
+  {
+   "id": "am_1203_isf",
+   "title": "Al-Monitor (Reuters), US-backed peacekeeping force to enter Gaza within 60 days, commander says, Dec 3",
+   "url": "https://www.al-monitor.com/originals/2026/12/us-backed-peacekeeping-force-enter-gaza-within-60-days-commander-says"
   }
  ]
 }
