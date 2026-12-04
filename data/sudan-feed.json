@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastUpdated": "2026-12-04T11:43:14+00:00",
+  "lastUpdated": "2026-12-04T16:07:07+00:00",
   "note": "Auto-pulled headlines. Unverified until reviewed.",
   "feeds": [
    {
@@ -15,8 +15,8 @@
    },
    {
     "source": "ReliefWeb Sudan",
-    "ok": true,
-    "count": 20
+    "ok": false,
+    "error": "HTTP 406"
    },
    {
     "source": "BBC News Africa",
@@ -42,16 +42,16 @@
  },
  "items": [
   {
-   "headline": "Sudan INGO Forum Statement: “Nowhere Safe”: INGOs Alarmed as Drone Strike Hits Humanitarian Premises in Nyala",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/sudan-ingo-forum-statement-nowhere-safe-ingos-alarmed-drone-strike-hits-humanitarian-premises-nyala",
-   "date": "2026-12-04T06:38:42.000Z"
+   "headline": "الدمازين تحت النار: كيف تحولت حرب القرى الى حصار بالمسيرات ونزوح جماعي",
+   "source": "Sudan War Monitor",
+   "link": "https://sudanwarmonitor.com/p/46d",
+   "date": "2026-12-04T14:27:06.000Z"
   },
   {
-   "headline": "Sudan: Conflict - LTC Situation Report (Telecoms Area) #46 Reporting period: November 2026",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/sudan-conflict-ltc-situation-report-telecoms-area-46-reporting-period-november-2026",
-   "date": "2026-12-04T06:03:07.000Z"
+   "headline": "Drone strikes kill seven displaced civilians in Blue Nile and damage UN aid workers’ guest house in South Darfur",
+   "source": "Radio Dabanga",
+   "link": "https://www.dabangasudan.org/en/all-news/article/drone-strikes-kill-seven-displaced-civilians-in-blue-nile-and-damage-un-aid-workers-guest-house-in-south-darfur",
+   "date": "2026-12-04T12:58:49.000Z"
   },
   {
    "headline": "نزوح ما يقارب 4,000 اسرة من قرى محلية باو",
@@ -66,12 +66,6 @@
    "date": "2026-12-04T03:14:21.000Z"
   },
   {
-   "headline": "UNHAS Sudan Weekly Flight Schedule - Effective 15 December 2026 - 31 January 2027",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/unhas-sudan-weekly-flight-schedule-effective-15-december-2026-31-january-2027",
-   "date": "2026-12-03T15:10:15.000Z"
-  },
-  {
    "headline": "UN Secretary-General António Guterres warns: ‘19m face famine in Sudan’",
    "source": "Radio Dabanga",
    "link": "https://www.dabangasudan.org/en/all-news/article/un-secretary-general-antonio-guterres-warns-19m-face-famine-in-sudan",
@@ -82,12 +76,6 @@
    "source": "Radio Dabanga",
    "link": "https://www.dabangasudan.org/en/all-news/article/sudan-mother-of-four-year-old-rape-survivor-urges-parents-to-protect-their-children",
    "date": "2026-12-03T14:10:00.000Z"
-  },
-  {
-   "headline": "Direct Drone Strike on CARE Sudan Office in Nyala, South Darfur",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/direct-drone-strike-care-sudan-office-nyala-south-darfur",
-   "date": "2026-12-03T13:03:06.000Z"
   },
   {
    "headline": "UN condemns drone strike on humanitarian guesthouse in Sudan",
@@ -102,18 +90,6 @@
    "date": "2026-12-03T11:38:00.000Z"
   },
   {
-   "headline": "Sudan - Market Prices and Availability Report 21: Essential Commodities Prices, Availability, and Market Actors’ Perceptions (October 2026)",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/sudan-market-prices-and-availability-report-21-essential-commodities-prices-availability-and-market-actors-perceptions-october-2026",
-   "date": "2026-12-03T11:21:41.000Z"
-  },
-  {
-   "headline": "Attacks on Health Care in Sudan, 01-15 November 2026",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/attacks-health-care-sudan-01-15-november-2026",
-   "date": "2026-12-03T11:06:33.000Z"
-  },
-  {
    "headline": "القتال يتسبب في نزوح عشرات الآلاف ويفاقم الاحتياجات الإنسانية في السودان",
    "source": "Sudan War Monitor",
    "link": "https://sudanwarmonitor.com/p/a6e",
@@ -126,34 +102,10 @@
    "date": "2026-12-03T10:19:21.000Z"
   },
   {
-   "headline": "LTC Sudan (Telecoms) Dashboard - November 2026 | Emergency Telecommunications Cluster (ETC)",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/map/sudan/ltc-sudan-telecoms-dashboard-november-2026-emergency-telecommunications-cluster-etc",
-   "date": "2026-12-03T08:33:30.000Z"
-  },
-  {
-   "headline": "Sudan: The convergence of the 2026-27 El Niño and conflict on acute food insecurity",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/convergence-2026-27-el-nino-and-conflict-acute-food-insecurity",
-   "date": "2026-12-03T06:33:09.000Z"
-  },
-  {
-   "headline": "Statement by the United Nations Resident and Humanitarian Coordinator in Sudan, Denise Brown",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/statement-united-nations-resident-and-humanitarian-coordinator-sudan-denise-brown",
-   "date": "2026-12-03T06:23:30.000Z"
-  },
-  {
    "headline": "Reaction in Sudan mixed as UAE withdraws from Quad group",
    "source": "Radio Dabanga",
    "link": "https://www.dabangasudan.org/en/all-news/article/reaction-in-sudan-mixed-as-uae-withdraws-from-quad-group",
    "date": "2026-12-02T17:55:49.000Z"
-  },
-  {
-   "headline": "UNFPA Sudan Situation Report (October 2026)",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/unfpa-sudan-situation-report-october-2026",
-   "date": "2026-12-02T16:33:07.000Z"
   },
   {
    "headline": "Alarm at 45% petrol price hike across Sudan",
@@ -204,22 +156,10 @@
    "date": "2026-12-01T15:54:20.000Z"
   },
   {
-   "headline": "Sudan: Humanitarian Crisis in Blue Nile State - Flash Update No. 1 (As of 2 December 2026)",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/sudan-humanitarian-crisis-blue-nile-state-flash-update-no-1-2-december-2026",
-   "date": "2026-12-01T15:26:39.000Z"
-  },
-  {
    "headline": "Sudanese heritage scholars and community activists: ‘Networks keeping communities alive through war must have a voice in terms of peace’",
    "source": "Radio Dabanga",
    "link": "https://www.dabangasudan.org/en/all-news/article/sudanese-heritage-scholars-and-community-activists-networks-keeping-communities-alive-through-war-must-have-a-voice-in-terms-of-peace",
    "date": "2026-12-01T13:52:00.000Z"
-  },
-  {
-   "headline": "Republic of Sudan: El Niño-related to Composite Drought Index (26 November 2026)",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/map/sudan/republic-sudan-el-nino-related-composite-drought-index-26-november-2026",
-   "date": "2026-12-01T13:03:09.000Z"
   },
   {
    "headline": "People with disabilities in Sudan face compounded suffering as war deepens crisis",
@@ -228,28 +168,10 @@
    "date": "2026-12-01T11:44:00.000Z"
   },
   {
-   "headline": "Sudan Needs Assessment – Khartoum | October 2026",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/sudan-needs-assessment-khartoum-october-2026",
-   "date": "2026-12-01T11:27:35.000Z"
-  },
-  {
-   "headline": "Sudan: Children caught in escalating Blue Nile crisis as 137,000 flee renewed violence",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/sudan-children-caught-escalating-blue-nile-crisis-137000-flee-renewed-violence",
-   "date": "2026-12-01T09:40:01.000Z"
-  },
-  {
    "headline": "European solidarity and calls to dismantle stereotypes about violence against Sudanese women",
    "source": "Radio Dabanga",
    "link": "https://www.dabangasudan.org/en/all-news/article/european-solidarity-and-calls-to-dismantle-stereotypes-about-violence-against-sudanese-women",
    "date": "2026-12-01T09:25:00.000Z"
-  },
-  {
-   "headline": "Stabilization centres: a lifeline for children with complicated severe acute malnutrition in Sudan",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/stabilization-centres-lifeline-children-complicated-severe-acute-malnutrition-sudan",
-   "date": "2026-12-01T01:34:11.000Z"
   },
   {
    "headline": "اتهام السلطة التنفيذية باستغلال السلطة القضائية في تصفية الخصومات السياسية",
@@ -264,28 +186,10 @@
    "date": "2026-11-30T16:26:23.000Z"
   },
   {
-   "headline": "Sudan Receives First Shipments of 50-Truck Land Bridge to Support the Health Sector",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/sudan-receives-first-shipments-50-truck-land-bridge-support-health-sector",
-   "date": "2026-11-30T13:00:37.000Z"
-  },
-  {
    "headline": "Protests erupt in Port Sudan over rising living costs and fuel shortages",
    "source": "Radio Dabanga",
    "link": "https://www.dabangasudan.org/en/all-news/article/protests-erupt-in-port-sudan-over-rising-living-costs-and-fuel-shortages",
    "date": "2026-11-30T12:06:06.000Z"
-  },
-  {
-   "headline": "Fighting intensifies as Sudan’s warring parties both claim control of Blue Nile territories",
-   "source": "Radio Dabanga",
-   "link": "https://www.dabangasudan.org/en/all-news/article/fighting-intensifies-as-sudans-warring-parties-both-claim-control-of-blue-nile-territories",
-   "date": "2026-11-30T11:58:22.000Z"
-  },
-  {
-   "headline": "Sudan Situation Analysis: [16/11/2026] - [22/11/2026]",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/sudan-situation-analysis-16112026-22112026",
-   "date": "2026-11-30T09:43:06.000Z"
   },
   {
    "headline": "اوتشا : 33 مليون شخص يحتاجون الي المساعدة في السودان",
@@ -306,18 +210,6 @@
    "date": "2026-11-29T18:42:05.000Z"
   },
   {
-   "headline": "DTM Sudan Focused Flash Alert: Blue Nile State (Update 006) | Publication Date: 29 November 2026",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/dtm-sudan-focused-flash-alert-blue-nile-state-update-006-publication-date-29-november-2026",
-   "date": "2026-11-29T13:33:06.000Z"
-  },
-  {
-   "headline": "Sudan: WAG Statement Condemning the Abduction of 28 Girls in Blue Nile State",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/wag-statement-condemning-abduction-28-girls-blue-nile-state",
-   "date": "2026-11-29T10:39:16.000Z"
-  },
-  {
    "headline": "ادم رجال يحذر من اتساع مخاطر المجاعة وسوء التغذية في السودان",
    "source": "Sudan War Monitor",
    "link": "https://sudanwarmonitor.com/p/502",
@@ -336,12 +228,6 @@
    "date": "2026-11-27T17:02:38.000Z"
   },
   {
-   "headline": "Sudan FaSER - Alert Summary Report: Displacement Gubo Camp, Sharg aj Jabal, South Darfur (6 October 2026)",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/sudan-faser-alert-summary-report-displacement-gubo-camp-sharg-aj-jabal-south-darfur-6-october-2026",
-   "date": "2026-11-27T15:36:48.000Z"
-  },
-  {
    "headline": "نزوح 325 شخصا اضافيا من قرية سعاتة بمحلية ابو زبد",
    "source": "Sudan War Monitor",
    "link": "https://sudanwarmonitor.com/p/325-fe2",
@@ -352,12 +238,6 @@
    "source": "Sudan War Monitor",
    "link": "https://sudanwarmonitor.com/p/630",
    "date": "2026-11-27T03:19:08.000Z"
-  },
-  {
-   "headline": "الخلية الامنية في مدينة الروصيرص تعتقل ثلاثة اشقاء",
-   "source": "Sudan War Monitor",
-   "link": "https://sudanwarmonitor.com/p/bd6",
-   "date": "2026-11-26T19:41:00.000Z"
   },
   {
    "headline": "Aid is the ‘only hope’ for millions in Sudan, WFP chief warns, as funding cuts deepen hunger crisis",
