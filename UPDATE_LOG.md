@@ -2,6 +2,24 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-04 06:42 Toronto — Middle East — OK
+- Added 11 event(s):
+  - `riyadh-1203-2` 2026-12-03 [DISPUTED] Houthis claim four operations on Saudi targets incl. Riyadh airport; Saudi coalition says it intercepted a missile
+  - `riyadh-1203-syria` 2026-12-03 [UNVERIFIED] Syria says four officers incl. naval commander killed in Saudi Arabia; both governments say it was a joint exercise accident
+  - `taiz-1204` 2026-12-04 [ONE_PARTY] Houthi-run Saba reports an air strike in Taiz governorate with casualties
+  - `saada-1203` 2026-12-03 [ONE_PARTY] Houthis say they shot down a Saudi TB2 drone over Saada and that Saudi jets made 94 strikes in 24 hours
+  - `khasab-1204` 2026-12-04 [ONE_PARTY] IRGC Navy says three more tankers hit mines north of Khasab and near Musandam
+  - `khasab-1204-2` 2026-12-04 [UNVERIFIED] Iran-linked bulk carrier Star Helena reported trying to run the US naval blockade
+  - `beirut-1204` 2026-12-04 [ONE_PARTY] Lebanese army says three soldiers wounded by a grenade and gunfire during protest on the Beirut airport road
+  - `beita-1203` 2026-12-03 [UNVERIFIED] Quds Network says settlers burned vehicles and sprayed 'revenge' in Beita, south of Nablus
+  - `huwara-1204` 2026-12-04 [ONE_PARTY] IDF and police say three Israeli suspects held after overnight arson and graffiti near Huwara
+  - `nuseirat-1201-2` 2026-12-01 [ONE_PARTY] IDF says it killed two Hamas commanders in strikes in Nuseirat and Jabalia on Dec 1
+  - `rafah-1203` 2026-12-03 [CONFIRMED] US general says stabilisation force of up to 500 will deploy in Gaza within 60 days, starting in Rafah
+- Stats: 1 updated, 0 added
+- Lanes: 1 updated
+- 15 new source link(s)
+- Totals: 215 events, 18 stats, 350 sources; coverage 2026-10-06 to 2026-12-04
+
 ## 2026-12-04 06:05 Toronto — Ukraine — OK
 - Added 2 event(s):
   - `dzerzhinsk-1204` 2026-12-04 [ONE_PARTY] Ukraine says it hit the Sverdlov explosives plant in Dzerzhinsk and a GRAU arsenal; no Russian statement
