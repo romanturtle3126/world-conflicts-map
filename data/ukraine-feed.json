@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastUpdated": "2026-12-04T19:19:45+00:00",
+  "lastUpdated": "2026-12-04T23:26:12+00:00",
   "note": "Auto-pulled headlines. Unverified until reviewed.",
   "feeds": [
    {
@@ -21,7 +21,7 @@
    {
     "source": "DW News",
     "ok": true,
-    "count": 15
+    "count": 14
    },
    {
     "source": "BBC News Europe",
@@ -36,7 +36,7 @@
    {
     "source": "Al Jazeera",
     "ok": true,
-    "count": 4
+    "count": 2
    },
    {
     "source": "UK Ministry of Defence (GOV.UK)",
@@ -51,11 +51,133 @@
    {
     "source": "Russian Defence Ministry (Telegram)",
     "ok": true,
-    "count": 20
+    "count": 5
    }
   ]
  },
  "items": [
+  {
+   "headline": "Zaluzhnyi calls fake Macron-Burnham transcript a Kremlin bluff aimed at frightening Europe",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-polytics/4191630-zaluzhnyi-calls-fake-macronburnham-transcript-a-kremlin-bluff-aimed-at-frightening-europe.html",
+   "date": "2026-12-04T22:32:00.000Z"
+  },
+  {
+   "headline": "Explosions heard in Kyiv: Russia launches ballistic missile attack, damage reported in Dniprovskyi district",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/04/8066136/",
+   "date": "2026-12-04T21:35:00.000Z"
+  },
+  {
+   "headline": "Estonia vows to close Baltic Sea to Russian ships if Moscow attacks NATO or EU",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-polytics/4191624-estonia-vows-to-close-baltic-sea-to-russian-ships-if-moscow-attacks-nato-or-eu.html",
+   "date": "2026-12-04T21:26:00.000Z"
+  },
+  {
+   "headline": "Zelensky announces New Year pay raise for soldiers — if government can secure over $2 billion",
+   "source": "Kyiv Independent",
+   "link": "https://kyivindependent.com/zelensky-announces-new-year-pay-raise-for-soldiers-if-government-can-secure-over-2-billion/",
+   "date": "2026-12-04T21:22:56.000Z"
+  },
+  {
+   "headline": "Герои, отстоявшие Москву 🤝 Среди тысяч безымянных героев, ковавших победу под Москвой, были и те, чьи имена вошли в историю благодаря документам наградных листов. 🔹В ноябре 1941 года командир роты средних танков 23-й танковой бригады лейтенант Николай Кретов за 12 дней боёв…",
+   "source": "Russian Defence Ministry (Telegram)",
+   "official": "Russia",
+   "link": "https://t.me/mod_russia/69611",
+   "date": "2026-12-04T21:04:38.000Z"
+  },
+  {
+   "headline": "Агония оккупантов: что оставил после себя вермахт на подмосковной земле ▫️ Откатываясь от Москвы в панике и теряя дисциплину, гитлеровские войска вымещали злобу на тех, кто не мог дать отпор. Рассекреченные акты показывают, что за лживыми обещаниями фашистского «нового…",
+   "source": "Russian Defence Ministry (Telegram)",
+   "official": "Russia",
+   "link": "https://t.me/mod_russia/69608",
+   "date": "2026-12-04T21:04:32.000Z"
+  },
+  {
+   "headline": "Провал не только операции «Тайфун», но и всей стратегии молниеносной войны ➡️ 4 декабря 1941 года немецкая разведка уверяла, что Красная Армия истощена. Поэтому контрудар, начавшийся 5 декабря, застал группу армий «Центр» врасплох. Недавно немцы стояли в нескольких десятках…",
+   "source": "Russian Defence Ministry (Telegram)",
+   "official": "Russia",
+   "link": "https://t.me/mod_russia/69598",
+   "date": "2026-12-04T21:04:25.000Z"
+  },
+  {
+   "headline": "Маршал Жуков – ключевой организатор обороны и последующего контрнаступления В октябре 1941 года, когда враг прорвал оборону на Можайском направлении и возникла реальная угроза захвата столицы, командующим Западным фронтом был назначен Георгий Константинович Жуков. Жуков…",
+   "source": "Russian Defence Ministry (Telegram)",
+   "official": "Russia",
+   "link": "https://t.me/mod_russia/69597",
+   "date": "2026-12-04T21:04:17.000Z"
+  },
+  {
+   "headline": "🗂 К 85-летию начала контрнаступления советских войск под Москвой мы запускаем новый мультимедийный раздел «И врагу никогда не добиться, чтоб склонилась твоя голова». Вот что мы расскажем в серии из четырёх постов: 🔹Маршал Жуков – ключевой организатор обороны и последующего…",
+   "source": "Russian Defence Ministry (Telegram)",
+   "official": "Russia",
+   "link": "https://t.me/mod_russia/69596",
+   "date": "2026-12-04T21:04:09.000Z"
+  },
+  {
+   "headline": "Russian strike damages Suspilne central office in Kyiv",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-ato/4191868-russian-strike-damages-suspilne-central-office-in-kyiv.html",
+   "date": "2026-12-04T20:59:00.000Z"
+  },
+  {
+   "headline": "Підвищення мінімальних щомісячних виплат до 40 тисяч гривень для військовослужбовців усіх складових Сил оборони з 1 січня 2027 року Президент України повідомив про це рішення у своєму вечірньому зверненні. \"Військовослужбовці, які зараз отримують на місяць 20–30 тисяч…",
+   "source": "General Staff of Ukraine (Telegram)",
+   "official": "Ukraine",
+   "link": "https://t.me/GeneralStaffZSU/43080",
+   "date": "2026-12-04T20:39:49.000Z"
+  },
+  {
+   "headline": "Injuries from Russian attack in Kyiv’s Shevchenkivskyi district rise to four",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-ato/4191867-injuries-from-russian-attack-in-kyivs-shevchenkivskyi-district-rise-to-four.html",
+   "date": "2026-12-04T20:28:00.000Z"
+  },
+  {
+   "headline": "Оперативна інформація станом на 22:00 04.12.2026 щодо російського вторгнення Загалом від початку цієї доби відбулося 178 бойових зіткнень. Противник завдав 49 авіаційних ударів, скинув 157 керованих авіабомб. Крім того, залучив для ураження 3819 дронів-камікадзе та здійснив…",
+   "source": "General Staff of Ukraine (Telegram)",
+   "official": "Ukraine",
+   "link": "https://t.me/GeneralStaffZSU/43079",
+   "date": "2026-12-04T20:03:12.000Z"
+  },
+  {
+   "headline": "Russian forces deliberately kill cyclist with drone in Sumy region",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-ato/4191865-russian-forces-deliberately-kill-cyclist-with-drone-in-sumy-region.html",
+   "date": "2026-12-04T19:57:00.000Z"
+  },
+  {
+   "headline": "'Children may be trapped beneath the rubble' — Russian ballistic missiles slam homes in Kyiv, killing at least 2, injuring 12",
+   "source": "Kyiv Independent",
+   "link": "https://kyivindependent.com/ballistic-missiles-slam-kyiv-after-air-raid-alarms-sound/",
+   "date": "2026-12-04T19:37:02.000Z"
+  },
+  {
+   "headline": "Ukraine war latest: Operation Whale 'eliminates' 16,000 Russian troops, Ukraine says",
+   "source": "Kyiv Independent",
+   "link": "https://kyivindependent.com/ukraine-war-latest-operation-whale-eliminates-16-000-russian-troops-ukraine-says/",
+   "date": "2026-12-04T19:36:04.000Z"
+  },
+  {
+   "headline": "Drone debris falls in open area in Kyiv’s Shevchenkivskyi district, casualties reported",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-ato/4191855-drone-debris-falls-in-open-area-in-kyivs-shevchenkivskyi-district-casualties-reported.html",
+   "date": "2026-12-04T19:31:00.000Z"
+  },
+  {
+   "headline": "Важлива була у нас розмова з Премʼєр-міністром України Сергієм Корецьким та міністром оборони України Євгенієм Хмарою – з фінансовим блоком уряду та Міноборони. Ми вирішили, що з 1 січня наступного року в усіх складових Сил оборони мінімальна щомісячна виплата на руки – 40…",
+   "source": "General Staff of Ukraine (Telegram)",
+   "official": "Ukraine",
+   "link": "https://t.me/GeneralStaffZSU/43078",
+   "date": "2026-12-04T19:21:24.000Z"
+  },
+  {
+   "headline": "Explainer: What Ukraine's new investment fund law could mean for investors and businesses",
+   "source": "Kyiv Independent",
+   "link": "https://kyivindependent.com/explainer-what-ukraines-new-investment-fund-law-could-mean-for-investors-and-businesses/",
+   "date": "2026-12-04T19:20:16.000Z"
+  },
   {
    "headline": "▫️ Закрываем рабочую неделю на высоте ✈️ Курс на MAКС!",
    "source": "Russian Defence Ministry (Telegram)",
@@ -76,7 +198,7 @@
    "date": "2026-12-04T18:47:22.000Z"
   },
   {
-   "headline": "Russian drone hits central Kyiv, casualties reported",
+   "headline": "Russian drone hits central Kyiv, injuring 4",
    "source": "Kyiv Independent",
    "link": "https://kyivindependent.com/russian-drone-hits-central-kyiv-casualties-reported/",
    "date": "2026-12-04T18:44:15.000Z"
@@ -113,13 +235,19 @@
    "date": "2026-12-04T18:32:00.000Z"
   },
   {
+   "headline": "Russia may accuse Ukraine of involvement in nuclear centre explosion to justify escalation",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/04/8066125/",
+   "date": "2026-12-04T18:21:00.000Z"
+  },
+  {
    "headline": "Five killed in explosion at Russian nuclear centre, officials say",
    "source": "BBC News Europe",
    "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-04T18:19:52.000Z"
   },
   {
-   "headline": "Russia strikes central Kyiv in the evening – photos",
+   "headline": "Evening Russian strike on central Kyiv: four injured, including teenager, office building damaged – video, photos",
    "source": "Ukrainska Pravda",
    "link": "https://www.pravda.com.ua/eng/news/2026/12/04/8066124/",
    "date": "2026-12-04T18:14:00.000Z"
@@ -398,12 +526,6 @@
    "date": "2026-12-04T14:00:00.000Z"
   },
   {
-   "headline": "'They don't have a plan' — US senator delivers blunt verdict on Trump's Ukraine envoys",
-   "source": "Kyiv Independent",
-   "link": "https://kyivindependent.com/they-dont-have-a-plan-us-senator-delivers-blunt-verdict-on-trumps-ukraine-envoys/",
-   "date": "2026-12-04T13:59:30.000Z"
-  },
-  {
    "headline": "Court orders former Darnytskyi district chief Kovtunov held in custody, sets UAH 10M bail",
    "source": "Ukrinform",
    "link": "https://www.ukrinform.net/rubric-polytics/4191764-court-orders-former-darnytskyi-district-chief-kovtunov-held-in-custody-sets-uah-10m-bail.html",
@@ -416,24 +538,6 @@
    "date": "2026-12-04T13:53:00.000Z"
   },
   {
-   "headline": "EU says alleged Macron-Burnham conversation circulated by Russian media sounds like Russian propaganda playbook",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/04/8066082/",
-   "date": "2026-12-04T13:51:00.000Z"
-  },
-  {
-   "headline": "UK, France ambassadors summoned by Russia after ‘fake’ call",
-   "source": "Al Jazeera",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call?traffic_source=rss",
-   "date": "2026-12-04T13:40:23.000Z"
-  },
-  {
-   "headline": "Russia lost 68,000 soldiers in November to gain 20sq km of Ukraine",
-   "source": "Al Jazeera",
-   "link": "https://www.aljazeera.com/news/2026/12/4/russia-lost-68000-soldiers-in-november-to-gain-20sq-km-of-ukraine?traffic_source=rss",
-   "date": "2026-12-04T13:32:28.000Z"
-  },
-  {
    "headline": "Zelensky approves Sukharevskyi’s appointment as Marine Corps commander",
    "source": "Ukrinform",
    "link": "https://www.ukrinform.net/rubric-ato/4191749-zelensky-approves-sukharevskyis-appointment-as-marine-corps-commander.html",
@@ -444,30 +548,6 @@
    "source": "Ukrinform",
    "link": "https://www.ukrinform.net/rubric-economy/4191739-ukraine-receives-new-eur-18-bln-tranche-from-eu.html",
    "date": "2026-12-04T13:14:00.000Z"
-  },
-  {
-   "headline": "Tilda Swinton joins campaign supporting Ukrainian women held captive by Russia – photos",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/04/8066076/",
-   "date": "2026-12-04T13:14:00.000Z"
-  },
-  {
-   "headline": "Zelensky appoints new commander of Ukraine's Marine Corps",
-   "source": "Kyiv Independent",
-   "link": "https://kyivindependent.com/zelensky-appoints-new-commander-of-ukraines-marine-corps/",
-   "date": "2026-12-04T13:13:47.000Z"
-  },
-  {
-   "headline": "EU slaps back against Russian propaganda plot to exclude bloc from peace talks",
-   "source": "Kyiv Independent",
-   "link": "https://kyivindependent.com/eu-slaps-back-against-russian-propaganda-plot-to-exclude-bloc-from-peace-talks/",
-   "date": "2026-12-04T13:10:26.000Z"
-  },
-  {
-   "headline": "5 reasons to become a member of the Kyiv Independent",
-   "source": "Kyiv Independent",
-   "link": "https://kyivindependent.com/5-reasons-to-become-a-member-of-the-kyiv-independent/",
-   "date": "2026-12-04T13:08:09.000Z"
   },
   {
    "headline": "Drone strikes hospital in Chernihiv region, injuring one man",
@@ -521,47 +601,11 @@
    "date": "2026-12-04T11:01:41.000Z"
   },
   {
-   "headline": "Zelensky confirms strikes on military factories in Russia",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-ato/4191673-zelensky-confirms-strikes-on-military-factories-in-russia.html",
-   "date": "2026-12-04T10:58:00.000Z"
-  },
-  {
    "headline": "⚡Сили оборони уразили одного із найбільших виробників вибухівки в росії: завод ім. Свердлова, а також 53 арсенал ГРАУ, порт «Темрюк» і центр розвідки ГУ ГШ У ніч на 4 грудня Сили оборони України уразили об'єкти, які важливі для виробництва боєприпасів і розвідки армії рф.…",
    "source": "General Staff of Ukraine (Telegram)",
    "official": "Ukraine",
    "link": "https://t.me/GeneralStaffZSU/43066",
    "date": "2026-12-04T10:40:10.000Z"
-  },
-  {
-   "headline": "Defence forces are attempting to cut off supply routes to Russian groups in Kupiansk – spox Trehubov",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-ato/4191667-defence-forces-are-attempting-to-cut-off-supply-routes-to-russian-groups-in-kupiansk-spox-trehubov.html",
-   "date": "2026-12-04T10:35:00.000Z"
-  },
-  {
-   "headline": "Significant outages reported in four regions following Russian attacks – Ukrenergo",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-economy/4191655-significant-outages-reported-in-four-regions-following-russian-attacks-ukrenergo.html",
-   "date": "2026-12-04T10:14:00.000Z"
-  },
-  {
-   "headline": "37 settlements liberated and offensive plans for Zaporizhzhia thwarted, Airborne Forces commander says",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-ato/4191656-37-settlements-liberated-and-offensive-plans-for-zaporizhzhia-thwarted-airborne-forces-commander-says.html",
-   "date": "2026-12-04T10:05:00.000Z"
-  },
-  {
-   "headline": "Russia targets Ukraine's energy infrastructure overnight, damage reported in three regions",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-economy/4191642-russia-targets-ukraines-energy-infrastructure-overnight-damage-reported-in-three-regions.html",
-   "date": "2026-12-04T09:41:00.000Z"
-  },
-  {
-   "headline": "Incident at Russian nuclear centre in Sarov reportedly leaves dead and causes serious consequences",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-emergencies/4191651-incident-at-russian-nuclear-centre-in-sarov-reportedly-leaves-dead-and-causes-serious-consequences.html",
-   "date": "2026-12-04T09:28:00.000Z"
   },
   {
    "headline": "⚡️ Подразделения группировки войск «Центр» в результате активных наступательных действий освободили населенный пункт Петровское Донецкой Народной Республики. Подробнее об успехах наших войск ➡️ в MAКС",
@@ -1086,20 +1130,6 @@
    "date": "2026-12-02T00:23:36.000Z"
   },
   {
-   "headline": "Оперативна інформація станом на 22:00 01.12.2026 щодо російського вторгнення Загалом від початку цієї доби відбулося 110 бойових зіткнень. Противник завдав одного ракетного та 50 авіаційних ударів, скинув 141 керовану авіабомбу. Крім того, залучив для ураження 4954…",
-   "source": "General Staff of Ukraine (Telegram)",
-   "official": "Ukraine",
-   "link": "https://t.me/GeneralStaffZSU/43046",
-   "date": "2026-12-01T20:00:11.000Z"
-  },
-  {
-   "headline": "📆 Главное за день ▫️ С опорой на опыт СВО: в Вооруженных Силах начался новый учебный год. 🗂 Там, где Жуков – там Победа: к 130-летию со дня рождения Маршала Советского Союза Георгия Константиновича Жукова запустили новый проект, в котором впервые широко представлены его…",
-   "source": "Russian Defence Ministry (Telegram)",
-   "official": "Russia",
-   "link": "https://t.me/mod_russia/69531",
-   "date": "2026-12-01T19:26:29.000Z"
-  },
-  {
    "headline": "PM says no evidence of Russia's 'shadow fleet' in Channel - but analysis shows more than 100 tankers",
    "source": "BBC News Europe",
    "link": "https://www.bbc.co.uk/news/articles/cxq6e0lre85zo?at_medium=RSS&at_campaign=rss",
@@ -1164,12 +1194,6 @@
    "source": "DW News",
    "link": "https://www.dw.com/en/can-rassvet-russia-s-starlink-change-the-course-of-the-war-in-ukraine/a-80052579?maca=en-rss-en-all-1573-rdf",
    "date": "2026-11-26T05:45:00.000Z"
-  },
-  {
-   "headline": "Peter Magyar meets Volodymyr Zelenskyy: Hungary and Ukraine make a fresh start after the icy relations of the Viktor Orban era",
-   "source": "DW News",
-   "link": "https://www.dw.com/en/peter-magyar-meets-volodymyr-zelenskyy-hungary-and-ukraine-make-a-fresh-start-after-the-icy-relations-of-the-viktor-orban-era/a-80054175?maca=en-rss-en-all-1573-rdf",
-   "date": "2026-11-25T18:52:00.000Z"
   },
   {
    "headline": "Bombed factories, billion-dollar opportunity: Why German companies are staying in Ukraine",
