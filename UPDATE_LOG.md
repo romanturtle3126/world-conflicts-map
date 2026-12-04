@@ -2,6 +2,19 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-04 06:05 Toronto — Ukraine — OK
+- Added 2 event(s):
+  - `dzerzhinsk-1204` 2026-12-04 [ONE_PARTY] Ukraine says it hit the Sverdlov explosives plant in Dzerzhinsk and a GRAU arsenal; no Russian statement
+  - `nizhnekamsk-1203` 2026-12-03 [ONE_PARTY] Ukraine says it hit the Taneco refinery in Nizhnekamsk, more than 1,000 km from the front
+- Updated 1 event(s):
+  - `kyiv-1203` changed title, caption, sources
+- Stats: 1 updated, 2 added
+- 9 new source link(s)
+- Totals: 244 events, 83 stats, 436 sources; coverage 2026-10-10 to 2026-12-04
+
+## 2026-12-04 06:05 Toronto — FAILED (data not changed)
+- incoming file data/incoming/ukraine.json missing or not valid JSON: ENOENT: no such file or directory, open '/home/user/world-conflicts-map/data/incoming/ukraine.json'
+
 ## 2026-12-03 06:42 Toronto — Middle East — OK
 - Added 8 event(s):
   - `riyadh-1203` 2026-12-03 [ONE_PARTY] Saudi civil defence says debris from an intercepted Houthi cruise missile hurt four in Riyadh

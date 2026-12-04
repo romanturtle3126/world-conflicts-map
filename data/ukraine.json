@@ -2,12 +2,11 @@
  "schemaVersion": 1,
  "map": "ukraine",
  "meta": {
-  "lastUpdated": "2026-12-03T06:05:09-05:00",
-  "coverage": "2026-10-10 to 2026-12-03",
+  "lastUpdated": "2026-12-04T06:05:40-05:00",
+  "coverage": "2026-10-10 to 2026-12-04",
   "notes": [
-   "Refreshed Dec 3, 2026 (~07:00 Toronto, 12:00 UTC) from Telegram channels kpszsu, GeneralStaffZSU and mod_russia (read), Kyiv Independent and Ukrinform articles, and the headline leads file (note: the leads file was last pulled Dec 2 ~15:40 UTC, so Dec 3 items came from the live Kyiv Independent RSS).",
-   "Not read this run: X posts (no X searches done), ISW/Critical Threats, Reuters/AP. Other Dec 2 overnight hits (Odesa, Pryluky, Konotop, Nizhyn, Samar) and the Dec 3 Russian MoD claim to have taken Yuriivka (Donetsk) were seen only as headlines or channel posts and are not added.",
-   "The Kyiv Dec 2 and Dec 3 tolls and the Zaporizhzhia toll may have risen after the cited reports.",
+   "Refreshed Dec 4, 2026 (~06:10 Toronto, 11:10 UTC) from Telegram channels GeneralStaffZSU, mod_russia and kpszsu (read), Kyiv Independent and Ukrinform articles, and the headline leads file (last pulled Dec 3 18:23 UTC, so Dec 4 items came from live Telegram and the Kyiv Independent news feed).",
+   "Not read this run: X posts (no X searches done), ISW/Critical Threats, Reuters/AP. The Air Force's overnight Dec 3-4 launch and interception tally was not found (the kpszsu preview only showed live alerts), so that night's launch stat carries only Russia's MoD claims. A Dec 3 evening incident at the Sarov nuclear research site (5 dead, cause unstated) and the Russian MoD claims to have taken Yurievka (Dec 3) and Petrovske (Dec 4) in Donetsk Oblast were seen only as headlines or channel posts and are not added.",
    "Coordinates are city-level or approximate (see coordPrecision); markers flagged 'oblast' are not geolocated.",
    "Casualty figures are as reported by the cited outlet at time of writing and may have been revised."
   ]
@@ -7052,8 +7051,8 @@
    "front": "Rear (Kyiv)",
    "type": "missile",
    "status": "CONFIRMED",
-   "title": "Russian strike on Kyiv shopping center above a metro station kills at least four, injures 29",
-   "caption": "The Kyiv Independent reports that around 8:50 a.m. on Dec 3 Russia struck a shopping center in Kyiv's Obolonskyi district, killing at least four people and injuring 29, according to Mayor Vitali Klitschko; at least 20 were hospitalised. The mall sits directly above the Heroiv Dnipra metro station, which was closed. Its reporters in the district say no air raid alert was in place at the time. Klitschko later reported a second strike behind another shopping center in the district and a hit on an uninhabited 25-storey building in Shevchenkivskyi district; casualty details for those were not available. The story was still being updated.",
+   "title": "Russian strike on Kyiv shopping center above a metro station: five dead, 36 injured in the city by midday",
+   "caption": "The Kyiv Independent reports that around 8:50 a.m. on Dec 3 Russia struck a shopping center in Kyiv's Obolonskyi district above the Heroiv Dnipra metro station, which was closed; its reporters say no air raid alert was in place. Update: Mayor Vitali Klitschko later put the toll in Kyiv at five dead and 36 injured (two critical), per Ukrinform. The Kyiv Independent's later roundup counts at least six killed and 53 injured across Kyiv and Kyiv Oblast, per Klitschko and Governor Tymur Tkachenko. A second drone hit a car park near another shopping center in Obolonskyi, and an unfinished 25-storey building in Shevchenkivskyi was damaged. The British ambassador's residence and the German embassy in central Kyiv were damaged by the Dec 2-3 attacks. Totals may have risen since.",
    "lat": 50.4547,
    "lon": 30.5238,
    "coordPrecision": "approx",
@@ -7063,6 +7062,86 @@
      "id": "ki_kyiv_mall_1203",
      "title": "Kyiv Independent: Russia strikes shopping center in Kyiv, killing at least 4, injuring 29 (Dec 3)",
      "url": "https://kyivindependent.com/russia-strikes-shopping-center-in-kyiv-at-least-4-dead-12-injured/"
+    },
+    {
+     "id": "ukrinform_kyiv_toll_1203",
+     "title": "Ukrinform: Injury toll from Russian drone attack on Kyiv rises to 36, five dead (Dec 3)",
+     "url": "https://www.ukrinform.net/rubric-ato/4191455-injury-toll-from-russian-drone-attack-on-kyiv-rises-to-36-five-dead.html"
+    },
+    {
+     "id": "ki_latest_1203",
+     "title": "Kyiv Independent: Ukraine war latest: Russia bombards Kyiv Oblast with drones on third day of terror (Dec 3)",
+     "url": "https://kyivindependent.com/ukraine-war-latest-russia-bombards-kyiv-oblast-with-drones-on-third-day-of-terror-kills-6-people-and-injures-over-50/"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "nizhnekamsk-1203",
+   "date": "2026-12-03",
+   "region": "russia",
+   "oblast": "Tatarstan, Russia",
+   "front": "Russia (deep strikes)",
+   "type": "deep-strike",
+   "status": "ONE_PARTY",
+   "title": "Ukraine says it hit the Taneco refinery in Nizhnekamsk, more than 1,000 km from the front",
+   "caption": "Ukraine's General Staff says Defence Forces, working with the 'Chernaya iskra' (Black Spark) resistance movement, hit the Taneco refinery in Nizhnekamsk, Tatarstan overnight into Dec 3, damaging the AVT-9 primary processing unit and an RVS-2000 storage tank. The Kyiv Independent could not verify the strike; it cites Astra as reporting that Nizhnekamsk mayor Radmir Belyayev said the industrial zone was damaged, and residents reported power and water disruptions. No Russian Defence Ministry comment is cited.",
+   "lat": 55.6379,
+   "lon": 51.815,
+   "coordPrecision": "city",
+   "place": "Nizhnekamsk",
+   "sources": [
+    {
+     "id": "ki_taneco_1203",
+     "title": "Kyiv Independent: Ukraine strikes major Russian oil refinery in Tatarstan, General Staff says (Dec 3)",
+     "url": "https://kyivindependent.com/ukraine-strikes-major-russian-oil-refinery-in-tatarstan-general-staff-says/"
+    },
+    {
+     "id": "ukrinform_taneco_1203",
+     "title": "Ukrinform: Ukrainian drones hit oil refinery in Russia's Nizhnekamsk (Dec 3)",
+     "url": "https://www.ukrinform.net/rubric-ato/4191307-ukrainian-drones-hit-oil-refinery-in-russias-nizhnekamsk.html"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Ukraine's General Staff",
+     "says": "Hit the AVT-9 unit and an RVS-2000 tank at the Taneco refinery; hits confirmed.",
+     "source": "ki_taneco_1203"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "dzerzhinsk-1204",
+   "date": "2026-12-04",
+   "region": "russia",
+   "oblast": "Nizhny Novgorod Oblast, Russia",
+   "front": "Russia (deep strikes)",
+   "type": "deep-strike",
+   "status": "ONE_PARTY",
+   "title": "Ukraine says it hit the Sverdlov explosives plant in Dzerzhinsk and a GRAU arsenal; no Russian statement",
+   "caption": "Ukraine's General Staff says Defence Forces struck the Sverdlov plant in Dzerzhinsk, Nizhny Novgorod Oblast, overnight into Dec 4, one of Russia's largest explosives makers, and recorded explosions and fire, with damage still being assessed. It also claims hits on the 53rd Arsenal of Russia's Main Missile and Artillery Directorate near Yuganets, a military intelligence centre in Krasnodar Krai and the port of Temryuk (an oil terminal and fuel depot). President Zelensky confirmed the plant strike on X; the Russian outlet Astra identified the plant and reported damage at the plant and arsenal from photos and videos. The Kyiv Independent found no Russian official statement and no reported casualties. The marker is at Dzerzhinsk.",
+   "lat": 56.2442,
+   "lon": 43.4554,
+   "coordPrecision": "city",
+   "place": "Dzerzhinsk",
+   "sources": [
+    {
+     "id": "ki_dzerzhinsk_1204",
+     "title": "Kyiv Independent: Ukraine strikes 'one of Russia's largest explosives manufacturers,' Zelensky confirms (Dec 4)",
+     "url": "https://kyivindependent.com/fires-explosions-reported-in-russias-nizhny-novgorod-oblast-amid-drone-attack/"
+    },
+    {
+     "id": "gs_strikes_1204",
+     "title": "General Staff of Ukraine (Telegram): strikes on Sverdlov plant, 53rd GRAU arsenal, Temryuk port (Dec 4)",
+     "url": "https://t.me/GeneralStaffZSU/43066"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Ukraine's General Staff",
+     "says": "Hit the Sverdlov explosives plant in Dzerzhinsk, the 53rd GRAU arsenal near Yuganets, a GRU signals-intelligence centre and Temryuk port; explosions and fire recorded.",
+     "source": "gs_strikes_1204"
     }
    ],
    "read": "full"
@@ -7072,11 +7151,11 @@
   {
    "label": "Russian military personnel losses (cumulative, since Feb 24, 2022)",
    "category": "casualties",
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-04",
    "status": "ONE_PARTY",
    "ukraine": {
-    "value": "1,662,706 killed and wounded, including +2,367 over the past day (General Staff figures, Dec 3)",
-    "source": "ki_gs_1203"
+    "value": "1,665,157 killed and wounded, including +2,451 over the past day (General Staff figures, Dec 4)",
+    "source": "ki_gs_1204"
    },
    "russia": {
     "value": "No official cumulative figure published",
@@ -8421,6 +8500,36 @@
    "russia": {
     "value": "MoD claims 918 fixed-wing drones destroyed overnight over 18 regions incl. Belgorod, Bryansk, Volgograd, Voronezh, Kaluga, Kursk, Lipetsk, Oryol, Penza, Rostov, Saratov, Smolensk, Tver, Tula, Ulyanovsk, the Moscow region, Crimea, Tatarstan and the Sea of Azov",
     "source": "mod_pvo_1203"
+   },
+   "independent": []
+  },
+  {
+   "label": "Russian drones and missiles launched at Ukraine (night of Dec 3-4)",
+   "category": "shootdowns",
+   "asOf": "2026-12-04",
+   "status": "ONE_PARTY",
+   "ukraine": {
+    "value": "Air Force overnight tally not found by this run",
+    "source": null
+   },
+   "russia": {
+    "value": "MoD says it struck energy infrastructure with drones, hitting 330 kV substations in Bila Tserkva (Kyiv Oblast) and Dnipro, plus a dry-cargo ship south-west of Odesa",
+    "source": "mod_strikes_1204"
+   },
+   "independent": []
+  },
+  {
+   "label": "Ukrainian drones shot down over Russia (night of Dec 3-4)",
+   "category": "shootdowns",
+   "asOf": "2026-12-04",
+   "status": "ONE_PARTY",
+   "ukraine": {
+    "value": "No count published",
+    "source": null
+   },
+   "russia": {
+    "value": "MoD claims 332 fixed-wing drones destroyed overnight over Belgorod, Bryansk, Voronezh, Kursk, Nizhny Novgorod, Oryol, Rostov and Saratov oblasts, Krasnodar Krai, Crimea and the Black and Azov seas",
+    "source": "mod_pvo_1204"
    },
    "independent": []
   }
@@ -10560,6 +10669,51 @@
    "id": "ki_kyiv_mall_1203",
    "title": "Kyiv Independent: Russia strikes shopping center in Kyiv, killing at least 4, injuring 29 (Dec 3)",
    "url": "https://kyivindependent.com/russia-strikes-shopping-center-in-kyiv-at-least-4-dead-12-injured/"
+  },
+  {
+   "id": "ki_gs_1204",
+   "title": "Kyiv Independent: General Staff: Russia has lost 1,665,157 troops in Ukraine since Feb. 24, 2022 (Dec 4)",
+   "url": "https://kyivindependent.com/general-staff-russia-has-lost-1-665-157-troops-in-ukraine-since-feb-24-2022/"
+  },
+  {
+   "id": "mod_strikes_1204",
+   "title": "Russian MoD (Telegram): drone strikes on Bila Tserkva and Dnipro substations and a cargo ship near Odesa (Dec 4)",
+   "url": "https://t.me/mod_russia/69580"
+  },
+  {
+   "id": "mod_pvo_1204",
+   "title": "Russian MoD (Telegram): 332 Ukrainian drones destroyed overnight (Dec 4)",
+   "url": "https://t.me/mod_russia/69581"
+  },
+  {
+   "id": "ki_dzerzhinsk_1204",
+   "title": "Kyiv Independent: Ukraine strikes 'one of Russia's largest explosives manufacturers,' Zelensky confirms (Dec 4)",
+   "url": "https://kyivindependent.com/fires-explosions-reported-in-russias-nizhny-novgorod-oblast-amid-drone-attack/"
+  },
+  {
+   "id": "gs_strikes_1204",
+   "title": "General Staff of Ukraine (Telegram): strikes on Sverdlov plant, 53rd GRAU arsenal, Temryuk port (Dec 4)",
+   "url": "https://t.me/GeneralStaffZSU/43066"
+  },
+  {
+   "id": "ki_taneco_1203",
+   "title": "Kyiv Independent: Ukraine strikes major Russian oil refinery in Tatarstan, General Staff says (Dec 3)",
+   "url": "https://kyivindependent.com/ukraine-strikes-major-russian-oil-refinery-in-tatarstan-general-staff-says/"
+  },
+  {
+   "id": "ukrinform_taneco_1203",
+   "title": "Ukrinform: Ukrainian drones hit oil refinery in Russia's Nizhnekamsk (Dec 3)",
+   "url": "https://www.ukrinform.net/rubric-ato/4191307-ukrainian-drones-hit-oil-refinery-in-russias-nizhnekamsk.html"
+  },
+  {
+   "id": "ukrinform_kyiv_toll_1203",
+   "title": "Ukrinform: Injury toll from Russian drone attack on Kyiv rises to 36, five dead (Dec 3)",
+   "url": "https://www.ukrinform.net/rubric-ato/4191455-injury-toll-from-russian-drone-attack-on-kyiv-rises-to-36-five-dead.html"
+  },
+  {
+   "id": "ki_latest_1203",
+   "title": "Kyiv Independent: Ukraine war latest: Russia bombards Kyiv Oblast with drones on third day of terror (Dec 3)",
+   "url": "https://kyivindependent.com/ukraine-war-latest-russia-bombards-kyiv-oblast-with-drones-on-third-day-of-terror-kills-6-people-and-injures-over-50/"
   }
  ]
 }
