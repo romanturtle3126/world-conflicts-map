@@ -2,6 +2,14 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-05 06:04 Toronto — Ukraine — OK
+- Added 2 event(s):
+  - `kyiv-1205` 2026-12-05 [CONFIRMED] Russian ballistic missiles and drones hit Kyiv overnight: at least two killed, 17 injured
+  - `kremenchuk-1204` 2026-12-04 [ONE_PARTY] Russian drone strike on a road in Kremenchuk kills two, injures 12
+- Stats: 0 updated, 2 added
+- 4 new source link(s)
+- Totals: 246 events, 85 stats, 440 sources; coverage 2026-10-10 to 2026-12-05
+
 ## 2026-12-04 06:42 Toronto — Middle East — OK
 - Added 11 event(s):
   - `riyadh-1203-2` 2026-12-03 [DISPUTED] Houthis claim four operations on Saudi targets incl. Riyadh airport; Saudi coalition says it intercepted a missile
