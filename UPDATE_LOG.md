@@ -2,6 +2,22 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-05 06:41 Toronto — Middle East — OK
+- Added 7 event(s):
+  - `khasab-1204-3` 2026-12-04 [DISPUTED] US F-16 goes down near Hormuz; pilot rescued, cause disputed
+  - `fujairah-1205` 2026-12-05 [ONE_PARTY] UKMTO: tanker hit by unknown projectile 9 nm east of Fujairah, crew injured
+  - `khasab-1205` 2026-12-05 [ONE_PARTY] IRGC Navy says tanker exploded during ship-to-ship crude transfer east of Hormuz
+  - `khasab-1205-2` 2026-12-04 [ONE_PARTY] IRGC Navy says it seized a US unmanned vessel in Hormuz
+  - `khasab-1203-2` 2026-12-03 [ONE_PARTY] CENTCOM says a US aircraft destroyed a second IRGC mine-laying sea drone in Hormuz
+  - `riyadh-1205` 2026-12-05 [ONE_PARTY] Saudi-led coalition says it intercepted two Houthi ballistic missiles and a drone fired at Riyadh
+  - `quneitra-1204` 2026-12-04 [ONE_PARTY] IDF says it killed six armed men in the southern Syria buffer zone after they tried to down a drone
+- Updated 1 event(s):
+  - `beirut-1204` changed title, caption, sources, claims
+- Stats: 2 updated, 0 added
+- Lanes: 2 updated
+- 19 new source link(s)
+- Totals: 222 events, 18 stats, 369 sources; coverage 2026-10-06 to 2026-12-05
+
 ## 2026-12-05 06:04 Toronto — Ukraine — OK
 - Added 2 event(s):
   - `kyiv-1205` 2026-12-05 [CONFIRMED] Russian ballistic missiles and drones hit Kyiv overnight: at least two killed, 17 injured
