@@ -2,11 +2,11 @@
  "schemaVersion": 1,
  "map": "ukraine",
  "meta": {
-  "lastUpdated": "2026-12-04T06:05:40-05:00",
-  "coverage": "2026-10-10 to 2026-12-04",
+  "lastUpdated": "2026-12-05T06:04:41-05:00",
+  "coverage": "2026-10-10 to 2026-12-05",
   "notes": [
-   "Refreshed Dec 4, 2026 (~06:10 Toronto, 11:10 UTC) from Telegram channels GeneralStaffZSU, mod_russia and kpszsu (read), Kyiv Independent and Ukrinform articles, and the headline leads file (last pulled Dec 3 18:23 UTC, so Dec 4 items came from live Telegram and the Kyiv Independent news feed).",
-   "Not read this run: X posts (no X searches done), ISW/Critical Threats, Reuters/AP. The Air Force's overnight Dec 3-4 launch and interception tally was not found (the kpszsu preview only showed live alerts), so that night's launch stat carries only Russia's MoD claims. A Dec 3 evening incident at the Sarov nuclear research site (5 dead, cause unstated) and the Russian MoD claims to have taken Yurievka (Dec 3) and Petrovske (Dec 4) in Donetsk Oblast were seen only as headlines or channel posts and are not added.",
+   "Refreshed Dec 5, 2026 (~morning UTC) from Telegram channels GeneralStaffZSU, mod_russia and kpszsu (read), Kyiv Independent and Ukrinform articles, and the headline leads file (last pulled Dec 4 23:26 UTC).",
+   "Not read this run: X posts (no direct X reading), ISW/Critical Threats, Reuters/AP. The Air Force's Dec 4-5 numbers come from the Kyiv Independent, not the Air Force channel (the kpszsu preview showed only live alerts); the Air Force tally for the night of Dec 3-4 was still not found. The Kremenchuk strike has only Ukrainian official/Ukrinform sourcing; Ukrainska Pravda's article returned 403.",
    "Coordinates are city-level or approximate (see coordPrecision); markers flagged 'oblast' are not geolocated.",
    "Casualty figures are as reported by the cited outlet at time of writing and may have been revised."
   ]
@@ -7145,6 +7145,69 @@
     }
    ],
    "read": "full"
+  },
+  {
+   "id": "kremenchuk-1204",
+   "date": "2026-12-04",
+   "region": "south",
+   "oblast": "Poltava",
+   "front": "Rear (Poltava)",
+   "type": "drone",
+   "status": "ONE_PARTY",
+   "title": "Russian drone strike on a road in Kremenchuk kills two, injures 12",
+   "caption": "Poltava regional military administration head Vitalii Diakivnych said a Russian drone struck a roadway in Kremenchuk on Dec 4, killing two people and injuring 12, including four children, according to Ukrinform (an earlier report gave 10 injured). No independent report was found.",
+   "lat": 49.0625,
+   "lon": 33.4048,
+   "coordPrecision": "city",
+   "place": "Kremenchuk",
+   "sources": [
+    {
+     "id": "ukrinform_kremenchuk_1204",
+     "title": "Ukrinform: Russian strike on Kremenchuk kills two, injures 12 (Dec 4)",
+     "url": "https://www.ukrinform.net/rubric-ato/4191838-russian-strike-on-kremenchuk-kills-two-injures-12.html"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "kyiv-1205",
+   "date": "2026-12-05",
+   "region": "rear",
+   "oblast": "Kyiv",
+   "front": "Rear (Kyiv)",
+   "type": "missile",
+   "status": "CONFIRMED",
+   "title": "Russian ballistic missiles and drones hit Kyiv overnight: at least two killed, 17 injured",
+   "caption": "The Kyiv Independent reports that ballistic missiles struck Kyiv from about 9:22 p.m. on Dec 4, with further blasts at about 3:45 a.m. and 5 a.m. on Dec 5. Six residential buildings in Dniprovskyi district were hit and fires broke out in Shevchenkivskyi and Holosiivskyi; at least two people died, 17 were injured (13 hospitalized), and Klitschko reported six more injured that morning. Zelensky said four people were killed across Ukraine; Kaniv in Cherkasy Oblast was also attacked. Russia's MoD says it struck military-industrial and transport targets in Kyiv and Cherkasy Oblast.",
+   "lat": 50.4547,
+   "lon": 30.5238,
+   "coordPrecision": "city",
+   "place": "Kyiv",
+   "sources": [
+    {
+     "id": "ki_kyiv_1205",
+     "title": "Kyiv Independent: Russian ballistic missiles slam homes in Kyiv, killing at least 2, injuring 17 (Dec 5)",
+     "url": "https://kyivindependent.com/ballistic-missiles-slam-kyiv-after-air-raid-alarms-sound/"
+    },
+    {
+     "id": "mod_strikes_1205",
+     "title": "Russian Defence Ministry (Telegram): massive strike on Kyiv, Cherkasy Oblast and energy sites (Dec 5)",
+     "url": "https://t.me/mod_russia/69620"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Ukraine (Kyiv city authorities, as reported by Kyiv Independent)",
+     "says": "Residential buildings in Dniprovskyi district were hit; at least two killed and 17 injured.",
+     "source": "ki_kyiv_1205"
+    },
+    {
+     "who": "Russia's MoD",
+     "says": "Struck a drone-component factory and a cold-storage facility said to store long-range drones in Kyiv, plus transport targets in Cherkasy Oblast; no civilian casualties mentioned.",
+     "source": "mod_strikes_1205"
+    }
+   ],
+   "read": "full"
   }
  ],
  "stats": [
@@ -8530,6 +8593,36 @@
    "russia": {
     "value": "MoD claims 332 fixed-wing drones destroyed overnight over Belgorod, Bryansk, Voronezh, Kursk, Nizhny Novgorod, Oryol, Rostov and Saratov oblasts, Krasnodar Krai, Crimea and the Black and Azov seas",
     "source": "mod_pvo_1204"
+   },
+   "independent": []
+  },
+  {
+   "label": "Russian drones and missiles launched at Ukraine (night of Dec 4-5)",
+   "category": "shootdowns",
+   "asOf": "2026-12-05",
+   "status": "DISPUTED",
+   "ukraine": {
+    "value": "Air Force (via Kyiv Independent): ballistic missiles (number not given), Kh-101 cruise missiles (25 downed) and Shahed drones (92 downed, 73 of them jet-powered)",
+    "source": "ki_kyiv_1205"
+   },
+   "russia": {
+    "value": "No launch count published; MoD says a massive strike with high-precision weapons and drones hit military-industrial and transport sites in Kyiv and Cherkasy Oblast and energy sites in Odesa, Kharkiv, Volyn and Sumy Oblasts, plus a dry-cargo ship near Odesa",
+    "source": "mod_strikes_1205"
+   },
+   "independent": []
+  },
+  {
+   "label": "Ukrainian drones shot down over Russia (night of Dec 4-5)",
+   "category": "shootdowns",
+   "asOf": "2026-12-05",
+   "status": "ONE_PARTY",
+   "ukraine": {
+    "value": "No count published",
+    "source": null
+   },
+   "russia": {
+    "value": "MoD claims 92 fixed-wing drones destroyed overnight over Arkhangelsk, Bryansk and Smolensk Oblasts and Crimea",
+    "source": "mod_pvo_1205"
    },
    "independent": []
   }
@@ -10714,6 +10807,26 @@
    "id": "ki_latest_1203",
    "title": "Kyiv Independent: Ukraine war latest: Russia bombards Kyiv Oblast with drones on third day of terror (Dec 3)",
    "url": "https://kyivindependent.com/ukraine-war-latest-russia-bombards-kyiv-oblast-with-drones-on-third-day-of-terror-kills-6-people-and-injures-over-50/"
+  },
+  {
+   "id": "mod_pvo_1205",
+   "title": "Russian Defence Ministry (Telegram): air defence claims, night of Dec 4-5",
+   "url": "https://t.me/mod_russia/69619"
+  },
+  {
+   "id": "ki_kyiv_1205",
+   "title": "Kyiv Independent: Russian ballistic missiles slam homes in Kyiv, killing at least 2, injuring 17 (Dec 5)",
+   "url": "https://kyivindependent.com/ballistic-missiles-slam-kyiv-after-air-raid-alarms-sound/"
+  },
+  {
+   "id": "mod_strikes_1205",
+   "title": "Russian Defence Ministry (Telegram): massive strike on Kyiv, Cherkasy Oblast and energy sites (Dec 5)",
+   "url": "https://t.me/mod_russia/69620"
+  },
+  {
+   "id": "ukrinform_kremenchuk_1204",
+   "title": "Ukrinform: Russian strike on Kremenchuk kills two, injures 12 (Dec 4)",
+   "url": "https://www.ukrinform.net/rubric-ato/4191838-russian-strike-on-kremenchuk-kills-two-injures-12.html"
   }
  ]
 }
