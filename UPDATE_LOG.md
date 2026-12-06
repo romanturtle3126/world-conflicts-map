@@ -2,6 +2,24 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-06 06:41 Toronto — Middle East — OK
+- Added 7 event(s):
+  - `gaza-1206` 2026-12-06 [CONFIRMED] Israeli strike on a Gaza City apartment kills Hamas armed-wing chief Nafez Sbeih and at least five others
+  - `gaza-1205` 2026-12-05 [ONE_PARTY] IDF and Shin Bet say two earlier strikes killed two Hamas operatives, in Khan Younis and Gaza City
+  - `fujairah-1205-2` 2026-12-05 [ONE_PARTY] UKMTO: India-flagged vessel at anchor hit by unknown projectile 18 nm east of Fujairah, fire put out, crew safe
+  - `khasab-1205-3` 2026-12-05 [ONE_PARTY] IRGC Navy says five tankers on an 'unauthorised route' were hit by explosions and fires in eastern Hormuz
+  - `riyadh-1206` 2026-12-06 [ONE_PARTY] Saudi-led coalition says it destroyed two more Houthi drones launched at the Riyadh region on Sunday
+  - `beirut-1205` 2026-12-05 [CONFIRMED] Hezbollah supporters protest for a fifth day in Beirut; PM says 80+ soldiers and police hurt, Aoun urges de-escalation
+  - `taiz-1206` 2026-12-06 [ONE_PARTY] Yemeni government forces claim eight strikes on Houthi positions around Taiz; officials say Houthi snipers hit two ambulances
+- Updated 3 event(s):
+  - `riyadh-1205` changed status, title, caption, sources, claims (status ONE_PARTY → DISPUTED)
+  - `khasab-1204-3` changed caption, sources, claims
+  - `khasab-1205-2` changed caption, sources
+- Stats: 2 updated, 0 added
+- Lanes: 2 updated
+- 17 new source link(s)
+- Totals: 229 events, 18 stats, 386 sources; coverage 2026-10-06 to 2026-12-06
+
 ## 2026-12-06 06:04 Toronto — Ukraine — OK
 - Added 4 event(s):
   - `zaporizhzhia-1205` 2026-12-05 [ONE_PARTY] Russian strikes on Zaporizhzhia: drone at Christmas-tree crowd injures five, residential strike kills at least three
