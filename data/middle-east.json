@@ -2,11 +2,11 @@
  "schemaVersion": 1,
  "map": "middle-east",
  "meta": {
-  "lastUpdated": "2026-12-05T06:41:21-05:00",
-  "coverage": "2026-10-06 to 2026-12-05",
+  "lastUpdated": "2026-12-06T06:41:22-05:00",
+  "coverage": "2026-10-06 to 2026-12-06",
   "notes": [
-   "Refreshed 2026-12-05 (UTC, scheduled run) from the headline leads file, Telegram posts by IDF, IRNA, Tasnim, the Houthi military spokesman and the Gaza Ministry of Health, Middle East Eye live blogs, Al-Monitor (Reuters, AFP), CENTCOM release via DVIDS, the UN OCHA oPt situation report of Dec 3 and the CTP/ISW Iran Update of Dec 4.",
-   "Not read: UKMTO site (403; incidents via Middle East Eye), ISW main site (403), BBC, France 24 (403), CENTCOM on X (not searched successfully, CENTCOM statement read via Reuters and Middle East Eye). No Brent figure refreshed. No Houthi claim found for the Riyadh launches.",
+   "Refreshed 2026-12-06 (UTC, scheduled run) from the headline leads file, Al-Monitor (Reuters, AFP), Al Jazeera, Middle East Eye live blogs, IDF and Gaza Ministry of Health Telegram posts, and the Houthi military spokesman's Telegram channel.",
+   "Not read: UKMTO site (blocked; incidents via AFP in Middle East Eye), ISW/CTP main site blocked and no Iran Update after Dec 4 found, UN OCHA oPt (no report newer than Dec 3 listed, so stats unchanged), France 24 and BBC (blocked), CENTCOM and IDF on X (embed service returned no post text; IDF read via Telegram), IRNA/Tasnim items of Dec 6 were commentary and not used. No Brent or Hormuz-traffic figure refreshed. No Hezbollah or Hamas-wing statement read beyond what outlets relay.",
    "Marker positions are approximate (see coordPrecision)."
   ]
  },
@@ -7031,7 +7031,7 @@
    "type": "airstrike",
    "status": "DISPUTED",
    "title": "US F-16 goes down near Hormuz; pilot rescued, cause disputed",
-   "caption": "CENTCOM says an F-16 pilot was rescued on Dec 4 after an emergency ejection near the coast of Oman and the cause is under investigation. Iran's Khatam al-Anbiya command says the jet was hit by a missile fired by another US F-16, while Iran's Mehr agency says Iranian air defence downed it. President Trump says it may have been hit or had a technical problem; the Washington Post, via Middle East Eye, says the Pentagon treats it as a likely Iranian surface-to-air shoot-down (anonymous official). Reuters's source says a Saronic Corsair drone boat rescued the pilot. Marker is at Khasab as an area marker.",
+   "caption": "CENTCOM says an F-16 pilot was rescued on Dec 4 after an emergency ejection near the coast of Oman and the cause is under investigation. Iran's Khatam al-Anbiya command says the jet was hit by a missile fired by another US F-16, while Iran's Mehr agency says Iranian air defence downed it. President Trump says it may have been hit or had a technical problem; the Washington Post, via Middle East Eye, says the Pentagon treats it as a likely Iranian surface-to-air shoot-down (anonymous official). Reuters's source says a Saronic Corsair drone boat rescued the pilot. Marker is at Khasab as an area marker. Update Dec 5-6: CNN, the New York Times and the Wall Street Journal, citing unnamed sources, report US investigators are examining whether friendly fire downed the jet (via Middle East Eye); on Dec 6 Iran's military released a video it says shows the Saronic Corsair drone boat that rescued the pilot (Al Jazeera).",
    "lat": 26.1799,
    "lon": 56.2477,
    "coordPrecision": "oblast",
@@ -7051,6 +7051,16 @@
      "id": "mee_1205_f16trump",
      "title": "Middle East Eye live blog, Trump says F-16 pilot in 'great shape' as Pentagon 'believes' Iranian missile downed plane, Dec 5",
      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-f-16-pilot-great-shape-pentagon-believes-iranian-missile"
+    },
+    {
+     "id": "mee_1205_ff",
+     "title": "Middle East Eye live blog, US military probes friendly fire in jet downed near Iran, media reports say, Dec 5",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-military-probes-friendly-fire-jet-downed-near-iran-media-reports-say"
+    },
+    {
+     "id": "aj_1206_corsair",
+     "title": "Al Jazeera, Iran says it seized US sea drone that rescued downed F-16 pilot, Dec 6",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/iran-says-it-seized-us-sea-drone-that-rescued-downed-f-16-pilot"
     }
    ],
    "read": "full",
@@ -7074,6 +7084,11 @@
      "who": "US Pentagon official (anonymous, via Washington Post)",
      "says": "Treated as a likely shoot-down by Iran with a surface-to-air missile; Trump says cause unclear.",
      "source": "mee_1205_f16trump"
+    },
+    {
+     "who": "US media (CNN, NYT, WSJ; unnamed sources)",
+     "says": "Investigators are considering whether friendly fire downed the F-16.",
+     "source": "mee_1205_ff"
     }
    ]
   },
@@ -7086,7 +7101,7 @@
    "type": "naval",
    "status": "ONE_PARTY",
    "title": "IRGC Navy says it seized a US unmanned vessel in Hormuz",
-   "caption": "The IRGC Navy says it captured a US unmanned vessel in the Strait of Hormuz on Friday night during an intelligence and operational mission and will release more details later (IRNA). No US statement on the claim was read. Marker is at Khasab as an area marker.",
+   "caption": "The IRGC Navy says it captured a US unmanned vessel in the Strait of Hormuz on Friday night during an intelligence and operational mission and will release more details later (IRNA). No US statement on the claim was read. Marker is at Khasab as an area marker. On Dec 6 Iran's military released a video it says shows the US-made Saronic Corsair drone boat used to rescue the downed F-16 pilot (Al Jazeera); the US has not confirmed a seizure.",
    "lat": 26.1799,
    "lon": 56.2477,
    "coordPrecision": "oblast",
@@ -7101,6 +7116,11 @@
      "id": "mee_1205_seize",
      "title": "Middle East Eye live blog, IRGC claims seizure of US unmanned vessel as questions mount over F-16 crash, Dec 5",
      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-claims-seizure-us-unmanned-vessel-questions-mount-over-f-16-crash"
+    },
+    {
+     "id": "aj_1206_corsair",
+     "title": "Al Jazeera, Iran says it seized US sea drone that rescued downed F-16 pilot, Dec 6",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/iran-says-it-seized-us-sea-drone-that-rescued-downed-f-16-pilot"
     }
    ],
    "read": "full"
@@ -7191,9 +7211,9 @@
    "oblast": "Saudi Arabia (Riyadh)",
    "front": "Iran war / Gulf / Yemen",
    "type": "missile",
-   "status": "ONE_PARTY",
-   "title": "Saudi-led coalition says it intercepted two Houthi ballistic missiles and a drone fired at Riyadh",
-   "caption": "Coalition spokesman Maj. Gen. Turki al-Maliki says Saudi air defences destroyed a Houthi ballistic missile late on Dec 4, another missile and a drone launched towards the Riyadh area on Dec 5; Saudi Civil Defence briefly issued and then lifted a danger alert in Farasan. No Houthi claim for these launches and no damage report were read (Middle East Eye).",
+   "status": "DISPUTED",
+   "title": "Houthis claim strikes on Riyadh's financial centre and Farasan island; Saudi-led coalition says it intercepted two missiles and a drone",
+   "caption": "The Houthi military spokesman says forces hit the financial centre in Riyadh with 'precise' effect and caused heavy damage, and struck 'important and sensitive' targets on Farasan island in reply to Saudi strikes on Yemeni islands; he then warned of attacks on the Faisaliah Tower and the Aramco HQ, told staff to evacuate and warned airlines the kingdom's airspace is unsafe. Coalition spokesman Maj. Gen. Turki al-Maliki says air defences destroyed a Houthi ballistic missile late on Dec 4 and another missile and a drone towards Riyadh on Dec 5; Saudi Civil Defence briefly issued and lifted a danger alert in Farasan. No damage report from Saudi authorities or independent sources was read (Middle East Eye).",
    "lat": 24.6877,
    "lon": 46.7219,
    "coordPrecision": "approx",
@@ -7213,6 +7233,224 @@
      "id": "mee_1205_farasan",
      "title": "Middle East Eye live blog, Saudi Civil Defence issues all-clear in Farasan after danger alert, Dec 5",
      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-civil-defence-issues-all-clear-farasan-after-danger-alert"
+    },
+    {
+     "id": "tg_army21ye_4214",
+     "title": "Houthi military spokesman Telegram, claim of strikes on targets in Farasan island, Dec 5",
+     "url": "https://t.me/army21ye/4214"
+    },
+    {
+     "id": "tg_army21ye_4215",
+     "title": "Houthi military spokesman Telegram, claim of strike on the financial centre in Riyadh, Dec 5",
+     "url": "https://t.me/army21ye/4215"
+    },
+    {
+     "id": "tg_army21ye_4216",
+     "title": "Houthi military spokesman Telegram, warning of strikes on Faisaliah Tower and Aramco HQ in Riyadh, Dec 5",
+     "url": "https://t.me/army21ye/4216"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Houthi military spokesman",
+     "says": "Hit the financial centre in Riyadh accurately with heavy damage, struck sensitive targets on Farasan, and will target the Faisaliah Tower and Aramco HQ.",
+     "source": "tg_army21ye_4215"
+    },
+    {
+     "who": "Saudi-led coalition (Turki al-Maliki)",
+     "says": "Intercepted and destroyed two Houthi ballistic missiles and a drone aimed at the Riyadh area; Farasan alert lifted.",
+     "source": "mee_1205_riyadh"
+    }
+   ]
+  },
+  {
+   "id": "gaza-1205",
+   "date": "2026-12-05",
+   "region": "gaza",
+   "oblast": "Gaza Strip (Khan Younis, Gaza City)",
+   "front": "Gaza & West Bank",
+   "type": "airstrike",
+   "status": "ONE_PARTY",
+   "title": "IDF and Shin Bet say two earlier strikes killed two Hamas operatives, in Khan Younis and Gaza City",
+   "caption": "A joint IDF and ISA statement published Dec 5 says a strike in Khan Younis on Tuesday (Dec 1) killed Netchal Abd al-Ghani Hassan Abu Jazar and a strike in the Gaza City area last Saturday (Nov 28) killed Ahmed Zahayoun, a deputy Nukhba cell head, both described as helping Hamas rebuild its military capacity. No Palestinian or independent account of these two strikes was read. Marker is an area marker for the Strip.",
+   "lat": 31.5016,
+   "lon": 34.4667,
+   "coordPrecision": "oblast",
+   "place": "Gaza",
+   "sources": [
+    {
+     "id": "tg_idf_19581",
+     "title": "IDF Telegram, joint IDF and ISA announcement on two strikes in the Gaza Strip, Dec 5",
+     "url": "https://t.me/idfofficial/19581"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "fujairah-1205-2",
+   "date": "2026-12-05",
+   "region": "gulf",
+   "oblast": "UAE (Gulf of Oman, off Fujairah)",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "naval",
+   "status": "ONE_PARTY",
+   "title": "UKMTO: India-flagged vessel at anchor hit by unknown projectile 18 nm east of Fujairah, fire put out, crew safe",
+   "caption": "UKMTO says a vessel was hit by an 'unknown projectile' in the Gulf of Oman early Saturday, causing a blaze that was later extinguished; all crew are safe and no pollution was reported. The security firm Vanguard says the India-flagged ship was at anchor about 18 nautical miles east of Fujairah; AFP says another vessel was also struck off the UAE on Friday (status unknown). Nobody has claimed it. Reported via AFP in Middle East Eye; the UKMTO site itself was blocked.",
+   "lat": 25.1164,
+   "lon": 56.3414,
+   "coordPrecision": "approx",
+   "place": "Fujairah",
+   "sources": [
+    {
+     "id": "mee_1206_fivetankers",
+     "title": "Middle East Eye live blog (AFP), IRGC says five tankers using 'unauthorised route' catch fire in Hormuz, Dec 6",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-five-tankers-using-unauthorised-route-catch-fire-hormuz"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "khasab-1205-3",
+   "date": "2026-12-05",
+   "region": "gulf",
+   "oblast": "Strait of Hormuz (eastern section)",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "naval",
+   "status": "ONE_PARTY",
+   "title": "IRGC Navy says five tankers on an 'unauthorised route' were hit by explosions and fires in eastern Hormuz",
+   "caption": "In a statement on state TV (via AFP), the IRGC Navy says five 'violating' oil tankers that had switched off positioning systems on a southern route were struck by explosions and intense fires during ship-to-ship transfers to supertankers in the eastern strait. It is not clear whether this includes the Fujairah incidents UKMTO reported; no vessel names, casualty figures or US statement were read. Marker is at Khasab as an area marker.",
+   "lat": 26.1799,
+   "lon": 56.2477,
+   "coordPrecision": "oblast",
+   "place": "Khasab",
+   "sources": [
+    {
+     "id": "mee_1206_fivetankers",
+     "title": "Middle East Eye live blog (AFP), IRGC says five tankers using 'unauthorised route' catch fire in Hormuz, Dec 6",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-five-tankers-using-unauthorised-route-catch-fire-hormuz"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "beirut-1205",
+   "date": "2026-12-05",
+   "region": "lebanon",
+   "oblast": "Lebanon (Beirut)",
+   "front": "Lebanon & Syria",
+   "type": "diplomacy",
+   "status": "CONFIRMED",
+   "title": "Hezbollah supporters protest for a fifth day in Beirut; PM says 80+ soldiers and police hurt, Aoun urges de-escalation",
+   "caption": "Hezbollah leader Naim Qassem vowed on Dec 5 to keep protesting 'indefinitely' against the government after it referred the case of 13 people accused of smuggling explosives for the group to the Judicial Council. Protesters blocked roads including the airport road with burning tyres and threw fireworks at troops, who used rubber-tipped bullets and tear gas (NNA); PM Nawaf Salam says more than 80 soldiers and security personnel have been injured since Tuesday. President Joseph Aoun called for de-escalation on Dec 6. Hezbollah says the explosives were meant for use against Israel; Washington welcomed the referral.",
+   "lat": 33.8933,
+   "lon": 35.5016,
+   "coordPrecision": "city",
+   "place": "Beirut",
+   "sources": [
+    {
+     "id": "am_1205_hzbprotest",
+     "title": "Al-Monitor (AFP), Hezbollah vows to protest Lebanon govt 'indefinitely' as violence flares, Dec 5",
+     "url": "https://www.al-monitor.com/originals/2026/12/hezbollah-vows-protest-lebanon-govt-indefinitely-violence-flares"
+    },
+    {
+     "id": "am_1206_aoun",
+     "title": "Al-Monitor (Reuters), Lebanon's Aoun urges de-escalation after days of protests by Hezbollah supporters, Dec 6",
+     "url": "https://www.al-monitor.com/originals/2026/12/lebanons-aoun-urges-de-escalation-after-days-protests-hezbollah-supporters"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "gaza-1206",
+   "date": "2026-12-06",
+   "region": "gaza",
+   "oblast": "Gaza (Gaza City, al-Sahaba)",
+   "front": "Gaza & West Bank",
+   "type": "airstrike",
+   "status": "CONFIRMED",
+   "title": "Israeli strike on a Gaza City apartment kills Hamas armed-wing chief Nafez Sbeih and at least five others",
+   "caption": "Israel's military says an overnight air strike on Gaza City killed Nafez Sbeih (also spelled Sabih), head of Hamas's armed wing; Netanyahu and Defence Minister Katz say they ordered it. Hamas spokesman Bassem Naim confirmed his death on X, and a relative told Al Jazeera the same. Gaza's health ministry says six people were killed and 12 wounded in the strike on a residential building in the al-Sahaba area, including two children named by the Education Ministry; Hamas sources told Reuters senior official Malek Shubair also died. The IDF says measures were taken to minimise civilian harm. Marker is at Gaza City.",
+   "lat": 31.5016,
+   "lon": 34.4667,
+   "coordPrecision": "city",
+   "place": "Gaza",
+   "sources": [
+    {
+     "id": "am_1206_sbeih",
+     "title": "Al-Monitor (Reuters), Israeli military kills chief of Hamas' armed wing in Gaza strike, Dec 6",
+     "url": "https://www.al-monitor.com/originals/2026/12/israeli-military-kills-chief-hamas-armed-wing-gaza-strike"
+    },
+    {
+     "id": "aj_1206_sabih",
+     "title": "Al Jazeera, Israel says it kills Hamas commander Nafez Sabih in Gaza attack, Dec 6",
+     "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack"
+    },
+    {
+     "id": "mee_1206_sabih",
+     "title": "Middle East Eye live blog, Netanyahu and Katz say Hamas armed wing head Nafiz Sabah targeted, Dec 6",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/netanyahu-and-katz-say-hamas-armed-wing-head-nafiz-sabah-killed"
+    },
+    {
+     "id": "tg_idf_19583",
+     "title": "IDF Telegram, joint IDF and ISA announcement on the elimination of the head of Hamas's military wing, Dec 6",
+     "url": "https://t.me/idfofficial/19583"
+    },
+    {
+     "id": "tg_mohgaza_7797",
+     "title": "Gaza Ministry of Health Telegram, daily report noting 6 killed and 12 wounded in the dawn strike, Dec 6",
+     "url": "https://t.me/MOHMediaGaza/7797"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "riyadh-1206",
+   "date": "2026-12-06",
+   "region": "yemen",
+   "oblast": "Saudi Arabia (Riyadh)",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "drone",
+   "status": "ONE_PARTY",
+   "title": "Saudi-led coalition says it destroyed two more Houthi drones launched at the Riyadh region on Sunday",
+   "caption": "Coalition spokesman Turki al-Maliki says air defences intercepted and destroyed a Houthi drone over the Riyadh region at about 00:57 GMT and a second one at about 07:10 GMT on Dec 6. No Houthi claim for these two launches and no damage report were read (Middle East Eye).",
+   "lat": 24.6877,
+   "lon": 46.7219,
+   "coordPrecision": "approx",
+   "place": "Riyadh",
+   "sources": [
+    {
+     "id": "mee_1206_drone1",
+     "title": "Middle East Eye live blog, Saudi-led coalition air defences intercept Houthi drone over Riyadh region, Dec 6",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-air-defences-intercept-houthi-drone-over-riyadh"
+    },
+    {
+     "id": "mee_1206_drone2",
+     "title": "Middle East Eye live blog, Saudi-led coalition downs another Houthi drone targeting Riyadh region, Dec 6",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-downs-another-houthi-drone-targeting-riyadh-region"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "taiz-1206",
+   "date": "2026-12-06",
+   "region": "yemen",
+   "oblast": "Yemen (Taiz)",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "airstrike",
+   "status": "ONE_PARTY",
+   "title": "Yemeni government forces claim eight strikes on Houthi positions around Taiz; officials say Houthi snipers hit two ambulances",
+   "caption": "Yemeni government forces say eight air strikes on Houthi positions around Taiz city, mostly on the Sabr front, caused casualties and destroyed a tank, four sniper positions, a Grad launcher and a heavy machine gun. Taiz's Office of Blockade Affairs says Houthi snipers targeted two ambulances in al-Majada village, injuring one driver. No Houthi account was read (Middle East Eye, citing posts on X).",
+   "lat": 13.5795,
+   "lon": 44.0209,
+   "coordPrecision": "approx",
+   "place": "Taiz",
+   "sources": [
+    {
+     "id": "mee_1206_taiz",
+     "title": "Middle East Eye live blog, Yemeni forces claim eight Taiz airstrikes, Houthis accused of targeting ambulances, Dec 6",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemeni-forces-claim-eight-taiz-airstrikes-houthis-accused-targeting"
     }
    ],
    "read": "full"
@@ -7223,8 +7461,18 @@
    "id": "hormuz-lane",
    "name": "Strait of Hormuz",
    "status": "DISPUTED",
-   "text": "Dec 5: the IRGC Navy says a tanker exploded during a ship-to-ship crude transfer east of the strait and says it seized a US unmanned vessel; UKMTO (via Middle East Eye) reports a tanker hit by an unknown projectile 9 nm east of Fujairah with crew injured (nobody has claimed it). A US F-16 went down near Hormuz on Dec 4; the pilot was rescued and Iran and the US give conflicting accounts of the cause. Dec 3: CENTCOM says it destroyed a second IRGC mine-laying sea drone and that lanes are clear of mines; CTP/ISW, citing Reuters, counts 21 attacks on vessels off Musandam between Oct 11 and Dec 4. Earlier (Dec 1-4): the IRGC Navy repeatedly says tankers hit mines north of Khasab and off Musandam and that states joining the US blockade will be treated as a 'single network'; none independently confirmed; the US maintains its blockade of Iranian ports.",
+   "text": "Dec 5-6: the IRGC Navy says five tankers on an 'unauthorised route' were hit by explosions and fires in the eastern strait during ship-to-ship transfers, and earlier that a tanker exploded during a transfer; UKMTO (via AFP) says an India-flagged vessel at anchor 18 nm east of Fujairah was hit by an unknown projectile and the fire put out with all crew safe, after a tanker 9 nm east of Fujairah was hit on Dec 5 with crew injured; nobody has claimed the UKMTO incidents. Iran says it seized a US unmanned vessel and on Dec 6 released video of the Saronic Corsair drone boat that rescued the downed F-16 pilot; US media report a friendly-fire probe into the F-16 loss, Iran says friendly fire, the Pentagon reportedly suspects an Iranian missile. Dec 3: CENTCOM says it destroyed a second IRGC mine-laying sea drone and that lanes are clear of mines; CTP/ISW, citing Reuters, counts 21 attacks on vessels off Musandam between Oct 11 and Dec 4. Earlier (Dec 1-4): the IRGC Navy repeatedly says tankers hit mines north of Khasab and off Musandam and that states joining the US blockade will be treated as a 'single network'; none independently confirmed; the US maintains its blockade of Iranian ports.",
    "sources": [
+    {
+     "id": "mee_1206_fivetankers",
+     "title": "Middle East Eye live blog (AFP), IRGC says five tankers using 'unauthorised route' catch fire in Hormuz, Dec 6",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-five-tankers-using-unauthorised-route-catch-fire-hormuz"
+    },
+    {
+     "id": "aj_1206_corsair",
+     "title": "Al Jazeera, Iran says it seized US sea drone that rescued downed F-16 pilot, Dec 6",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/iran-says-it-seized-us-sea-drone-that-rescued-downed-f-16-pilot"
+    },
     {
      "id": "mee_1205_fujairah",
      "title": "Middle East Eye live blog, UKMTO says tanker hit by unknown projectile off UAE coast, crew injured, Dec 5",
@@ -7294,6 +7542,11 @@
    "claims": [
     {
      "who": "Iran (IRGC Navy)",
+     "says": "Five 'violating' tankers on an unauthorised route were struck by explosions and fires in the eastern strait on Dec 5.",
+     "source": "mee_1206_fivetankers"
+    },
+    {
+     "who": "Iran (IRGC Navy)",
      "says": "A tanker exploded during a ship-to-ship transfer east of the strait; exports from the region stay suspended until the US blockade ends; a US unmanned vessel was seized.",
      "source": "tg_irna_42909"
     },
@@ -7354,8 +7607,13 @@
    "id": "red-sea-lane",
    "name": "Red Sea / Bab el-Mandeb",
    "status": "ONE_PARTY",
-   "text": "Dec 4-5: the Saudi-led coalition says it intercepted two Houthi ballistic missiles and a drone fired at Riyadh, and the Houthi military spokesman says Saudi jets made 52 strikes in 24 hours on Saada, Taiz, Lahij, al-Jawf, Hajjah, Marib, Hodeidah and al-Bayda (claims only). Lloyd's List (via Middle East Eye) says Bab al-Mandab traffic hit 1,380 vessels in November, the highest since December 2023, as container lines returned, despite Houthi threats to vessels calling at Saudi Red Sea ports. Nov 24-29: contested Saudi and Houthi claims of strikes on ports and refineries; UKMTO reports no Red Sea ship attacks since Aug 24 (via Middle East Eye).",
+   "text": "Dec 5-6: the Houthi military spokesman claims strikes on Riyadh's financial centre and Farasan island, and says Saudi jets made 91 strikes in 24 hours; the Saudi-led coalition says it intercepted two Houthi missiles and a drone on Dec 4-5 and two more drones on Dec 6 (all claims, no damage report read). the Saudi-led coalition says it intercepted two Houthi ballistic missiles and a drone fired at Riyadh, and the Houthi military spokesman says Saudi jets made 52 strikes in 24 hours on Saada, Taiz, Lahij, al-Jawf, Hajjah, Marib, Hodeidah and al-Bayda (claims only). Lloyd's List (via Middle East Eye) says Bab al-Mandab traffic hit 1,380 vessels in November, the highest since December 2023, as container lines returned, despite Houthi threats to vessels calling at Saudi Red Sea ports. Nov 24-29: contested Saudi and Houthi claims of strikes on ports and refineries; UKMTO reports no Red Sea ship attacks since Aug 24 (via Middle East Eye).",
    "sources": [
+    {
+     "id": "tg_army21ye_4215",
+     "title": "Houthi military spokesman Telegram, claim of strike on the financial centre in Riyadh, Dec 5",
+     "url": "https://t.me/army21ye/4215"
+    },
     {
      "id": "mee_1205_riyadh",
      "title": "Middle East Eye live blog, Saudi-led coalition says Houthi missile fired towards Riyadh intercepted, Dec 5",
@@ -7514,22 +7772,23 @@
   {
    "label": "Gaza: killed since Oct 2023",
    "category": "casualties",
-   "asOf": "2026-12-05",
-   "asOfNote": "Dec 5, 2026",
+   "asOf": "2026-12-06",
+   "asOfNote": "Dec 6, 2026",
    "status": "DISPUTED",
    "rows": [
     {
-     "who": "Gaza health ministry (Telegram, Dec 5)",
-     "value": "74,812 killed, 176,423 injured (does not separate fighters)",
-     "source": "tg_mohgaza_7796"
+     "who": "Gaza health ministry (Telegram, Dec 6)",
+     "value": "74,812 killed, 176,432 injured (does not separate fighters)",
+     "source": "tg_mohgaza_7797"
     },
     {
      "who": "Israeli military",
      "value": "No comparable total; says many killed were fighters"
     }
    ],
-   "note": "Figure was 74,809 on Dec 3 and 74,793 on Nov 29 (via Wafa). Cumulative total as posted by the ministry on Dec 5.",
+   "note": "Figure was 74,812 on Dec 5, 74,809 on Dec 3 and 74,793 on Nov 29 (via Wafa). Cumulative total as posted by the ministry on Dec 6; the Dec 6 report notes six more deaths from the dawn strike reached hospitals.",
    "sources": [
+    "tg_mohgaza_7797",
     "tg_mohgaza_7796",
     "mee_1129_gazadrone",
     "tg_mohgaza_7786"
@@ -7538,14 +7797,14 @@
   {
    "label": "Gaza: killed since the Oct 10, 2025 ceasefire",
    "category": "casualties",
-   "asOf": "2026-12-05",
-   "asOfNote": "Dec 5, 2026 (Gaza health ministry Telegram; OCHA to Nov 30)",
+   "asOf": "2026-12-06",
+   "asOfNote": "Dec 6, 2026 (Gaza health ministry Telegram; OCHA to Nov 30)",
    "status": "DISPUTED",
    "rows": [
     {
-     "who": "Gaza health ministry (Telegram, Dec 5)",
-     "value": "1,739 killed, 6,282 injured since the ceasefire; 859 bodies recovered; 3 deaths (2 new, 1 died of wounds) and 7 injuries reached hospitals in the last 48 hours",
-     "source": "tg_mohgaza_7796"
+     "who": "Gaza health ministry (Telegram, Dec 6)",
+     "value": "1,739 killed, 6,291 injured since the ceasefire; 859 bodies recovered; 9 injuries reached hospitals in the last 24 hours, and the report separately notes 6 killed and 12 injured in the dawn strike",
+     "source": "tg_mohgaza_7797"
     },
     {
      "who": "Gaza health ministry (via UN OCHA, report of Nov 18)",
@@ -7569,6 +7828,7 @@
    ],
    "note": "UN verification lags; counts cover different periods. The MoH post dates the ceasefire to Oct 11; the map keeps the Oct 10 label. The Israeli military row dates from Nov 11 (Reuters).",
    "sources": [
+    "tg_mohgaza_7797",
     "tg_mohgaza_7796",
     "tg_mohgaza_7786",
     "ocha_1118",
@@ -9754,6 +10014,91 @@
    "id": "mee_1205_bab",
    "title": "Middle East Eye live blog, Bab al-Mandab ship traffic hits highest level since December 2023, Dec 5",
    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/bab-al-mandab-ship-traffic-hits-highest-level-december-2023"
+  },
+  {
+   "id": "tg_mohgaza_7797",
+   "title": "Gaza Ministry of Health Telegram, daily report, Dec 6",
+   "url": "https://t.me/MOHMediaGaza/7797"
+  },
+  {
+   "id": "am_1206_sbeih",
+   "title": "Al-Monitor (Reuters), Israeli military kills chief of Hamas' armed wing in Gaza strike, Dec 6",
+   "url": "https://www.al-monitor.com/originals/2026/12/israeli-military-kills-chief-hamas-armed-wing-gaza-strike"
+  },
+  {
+   "id": "aj_1206_sabih",
+   "title": "Al Jazeera, Israel says it kills Hamas commander Nafez Sabih in Gaza attack, Dec 6",
+   "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack"
+  },
+  {
+   "id": "mee_1206_sabih",
+   "title": "Middle East Eye live blog, Netanyahu and Katz say Hamas armed wing head Nafiz Sabah targeted, Dec 6",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/netanyahu-and-katz-say-hamas-armed-wing-head-nafiz-sabah-killed"
+  },
+  {
+   "id": "tg_idf_19583",
+   "title": "IDF Telegram, joint IDF and ISA announcement on the elimination of the head of Hamas's military wing, Dec 6",
+   "url": "https://t.me/idfofficial/19583"
+  },
+  {
+   "id": "tg_idf_19581",
+   "title": "IDF Telegram, joint IDF and ISA announcement on two strikes in the Gaza Strip, Dec 5",
+   "url": "https://t.me/idfofficial/19581"
+  },
+  {
+   "id": "mee_1206_fivetankers",
+   "title": "Middle East Eye live blog (AFP), IRGC says five tankers using 'unauthorised route' catch fire in Hormuz, Dec 6",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-five-tankers-using-unauthorised-route-catch-fire-hormuz"
+  },
+  {
+   "id": "mee_1206_drone1",
+   "title": "Middle East Eye live blog, Saudi-led coalition air defences intercept Houthi drone over Riyadh region, Dec 6",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-air-defences-intercept-houthi-drone-over-riyadh"
+  },
+  {
+   "id": "mee_1206_drone2",
+   "title": "Middle East Eye live blog, Saudi-led coalition downs another Houthi drone targeting Riyadh region, Dec 6",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-downs-another-houthi-drone-targeting-riyadh-region"
+  },
+  {
+   "id": "tg_army21ye_4214",
+   "title": "Houthi military spokesman Telegram, claim of strikes on targets in Farasan island, Dec 5",
+   "url": "https://t.me/army21ye/4214"
+  },
+  {
+   "id": "tg_army21ye_4215",
+   "title": "Houthi military spokesman Telegram, claim of strike on the financial centre in Riyadh, Dec 5",
+   "url": "https://t.me/army21ye/4215"
+  },
+  {
+   "id": "tg_army21ye_4216",
+   "title": "Houthi military spokesman Telegram, warning of strikes on Faisaliah Tower and Aramco HQ in Riyadh, Dec 5",
+   "url": "https://t.me/army21ye/4216"
+  },
+  {
+   "id": "am_1205_hzbprotest",
+   "title": "Al-Monitor (AFP), Hezbollah vows to protest Lebanon govt 'indefinitely' as violence flares, Dec 5",
+   "url": "https://www.al-monitor.com/originals/2026/12/hezbollah-vows-protest-lebanon-govt-indefinitely-violence-flares"
+  },
+  {
+   "id": "am_1206_aoun",
+   "title": "Al-Monitor (Reuters), Lebanon's Aoun urges de-escalation after days of protests by Hezbollah supporters, Dec 6",
+   "url": "https://www.al-monitor.com/originals/2026/12/lebanons-aoun-urges-de-escalation-after-days-protests-hezbollah-supporters"
+  },
+  {
+   "id": "mee_1206_taiz",
+   "title": "Middle East Eye live blog, Yemeni forces claim eight Taiz airstrikes, Houthis accused of targeting ambulances, Dec 6",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemeni-forces-claim-eight-taiz-airstrikes-houthis-accused-targeting"
+  },
+  {
+   "id": "mee_1205_ff",
+   "title": "Middle East Eye live blog, US military probes friendly fire in jet downed near Iran, media reports say, Dec 5",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-military-probes-friendly-fire-jet-downed-near-iran-media-reports-say"
+  },
+  {
+   "id": "aj_1206_corsair",
+   "title": "Al Jazeera, Iran says it seized US sea drone that rescued downed F-16 pilot, Dec 6",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/iran-says-it-seized-us-sea-drone-that-rescued-downed-f-16-pilot"
   }
  ]
 }
