@@ -45,6 +45,13 @@ How to read them (X usually blocks direct reading), exactly as for the Ukraine m
 3. Read a public Telegram channel's preview with Bash: `curl -sL -A "Mozilla/5.0" https://t.me/s/<channel>`. Each post sits in a `tgme_widget_message_text` block, numbered in `data-post="<channel>/<n>"`, with its time in a `datetime` attribute. Cite the single post as `https://t.me/<channel>/<n>`.
 4. Cite the X or Telegram post URL itself. These are **that party's claim**: an event whose only sources are X/Telegram/official sites must be `ONE_PARTY` (or `DISPUTED`), never `CONFIRMED`. The validator enforces this.
 
+**Claims pass: mandatory for every new event.** Before you write any new event, check what each relevant party says about it and record the result in the event. An event whose claims pass is not done must not be written.
+
+- Work out who the relevant parties are for the incident (the side that acted, the side hit, and any authority or party that has publicly commented), then check each one's stated position: the `official` items in the leads file, the party's own channels listed above, and statements carried by the sources you opened. Cite a claim's source the same way as any other source.
+- If a party stated a position, add one `claims` entry per party: `{"who": "<party>", "says": "<their position, in plain words>", "source": "<source id>"}`. Do this even when the parties agree, and even when the event is `CONFIRMED` or `ONE_PARTY` — the claims pass is not only for `DISPUTED` events.
+- If, after checking, **no party claim can be found** for the event, say so explicitly in the event itself: end the `caption` with the sentence `No party claim found.` Never leave the absence of claims silent, and never invent a claim to fill the gap.
+- In your end-of-run summary, list every new event written without `claims` and confirm each one carries the `No party claim found.` note.
+
 **Minimum checklist, every run (report each as read / not read):**
 - [ ] UKMTO advisories (shipping attacks in Hormuz / Red Sea / Gulf of Aden)
 - [ ] UN OCHA oPt latest situation report or flash update
@@ -54,6 +61,7 @@ How to read them (X usually blocks direct reading), exactly as for the Ukraine m
 - [ ] At least one Telegram channel from the other side (Houthi spokesman, IRGC/Tasnim or Gaza MoH)
 - [ ] At least two X searches (`site:x.com ...`) for the night's main events, with any useful post read through the embed service
 - [ ] The headline leads file
+- [ ] A claims pass for every new event (each relevant party's stated position checked; `claims` written, or the caption ends with `No party claim found.`)
 
 What to add: strikes with casualties, missile/drone attacks (with the attacker's claim and the defender's interception claim), ship attacks, ground operations, settler violence, major diplomacy that changes the fighting (ceasefire talks, mediation, IAEA access) as `type: "diplomacy"`.
 
@@ -95,7 +103,7 @@ Create `data/incoming/middle-east.json`:
 ```
 
 - Event ids: `place-MMDD` (e.g. `khan-younis-1109`), add `-2` if taken. Source ids: `<outlet>_<MMDD>` (e.g. `aj_1109`, `ukmto_1109`, `x_centcom_1109`).
-- Each new event needs: id, date, region, oblast, front, type, status, title, caption, lat, lon, coordPrecision, place, sources, `read` (`full` or `snippet`); `claims` where parties differ.
+- Each new event needs: id, date, region, oblast, front, type, status, title, caption, lat, lon, coordPrecision, place, sources, `read` (`full` or `snippet`); `claims` from the mandatory claims pass in Section 1 (one entry per party that stated a position), or a caption ending in `No party claim found.` when no party claim could be found.
 - `region` → `front`: `gaza`, `westbank` → "Gaza & West Bank"; `lebanon`, `syria` → "Lebanon & Syria"; `israel`, `iran-war`, `gulf` (Saudi, UAE, Qatar, Bahrain, Oman, Hormuz), `yemen` (incl. Red Sea / Bab el-Mandeb) → "Iran war / Gulf / Yemen"; `iraq`, `iran-internal` → "Iraq & Iran internal".
 - `date` is the day it happened (local time). If you found nothing new, write `"events": []` with an honest note.
 
