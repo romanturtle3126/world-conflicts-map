@@ -2,6 +2,16 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-06 06:04 Toronto — Ukraine — OK
+- Added 4 event(s):
+  - `zaporizhzhia-1205` 2026-12-05 [ONE_PARTY] Russian strikes on Zaporizhzhia: drone at Christmas-tree crowd injures five, residential strike kills at least three
+  - `rivne-1205` 2026-12-05 [ONE_PARTY] Russian attacks on Rivne region kill two
+  - `enerhodar-1205` 2026-12-05 [CONFIRMED] Localized ceasefire takes effect at Zaporizhzhia nuclear plant to restore off-site power
+  - `redkino-1206` 2026-12-06 [UNVERIFIED] Ukrainian missiles and drones reportedly hit the Redkino chemical plant in Tver Oblast
+- Stats: 1 updated, 1 added
+- 7 new source link(s)
+- Totals: 250 events, 86 stats, 447 sources; coverage 2026-10-10 to 2026-12-06
+
 ## 2026-12-05 18:34 Toronto — Sudan — OK
 - Added 3 event(s):
   - `bau-displacement-1130` 2026-11-30 [CONFIRMED] Up to 4,000 households flee villages in Bau locality, IOM says
