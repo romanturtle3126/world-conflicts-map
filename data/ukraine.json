@@ -2,11 +2,11 @@
  "schemaVersion": 1,
  "map": "ukraine",
  "meta": {
-  "lastUpdated": "2026-12-05T06:04:41-05:00",
-  "coverage": "2026-10-10 to 2026-12-05",
+  "lastUpdated": "2026-12-06T06:04:08-05:00",
+  "coverage": "2026-10-10 to 2026-12-06",
   "notes": [
-   "Refreshed Dec 5, 2026 (~morning UTC) from Telegram channels GeneralStaffZSU, mod_russia and kpszsu (read), Kyiv Independent and Ukrinform articles, and the headline leads file (last pulled Dec 4 23:26 UTC).",
-   "Not read this run: X posts (no direct X reading), ISW/Critical Threats, Reuters/AP. The Air Force's Dec 4-5 numbers come from the Kyiv Independent, not the Air Force channel (the kpszsu preview showed only live alerts); the Air Force tally for the night of Dec 3-4 was still not found. The Kremenchuk strike has only Ukrainian official/Ukrinform sourcing; Ukrainska Pravda's article returned 403.",
+   "Refreshed Dec 6, 2026 (about 06:00 Toronto) from the headline leads, Kyiv Independent, Ukrinform, and Telegram previews of the General Staff, Russian MoD and Air Force (Air Force channel showed only live alerts, no overnight totals for Dec 5-6).",
+   "ISW assessment and X posts were not read this run; Air Force launch totals for the night of Dec 5-6 were not found, so no launch stat was added.",
    "Coordinates are city-level or approximate (see coordPrecision); markers flagged 'oblast' are not geolocated.",
    "Casualty figures are as reported by the cited outlet at time of writing and may have been revised."
   ]
@@ -7208,17 +7208,126 @@
     }
    ],
    "read": "full"
+  },
+  {
+   "id": "zaporizhzhia-1205",
+   "date": "2026-12-05",
+   "region": "south",
+   "oblast": "Zaporizhzhia",
+   "front": "Zaporizhzhia",
+   "type": "drone",
+   "status": "ONE_PARTY",
+   "title": "Russian strikes on Zaporizhzhia: drone at Christmas-tree crowd injures five, residential strike kills at least three",
+   "caption": "Ukrainian officials say a Russian drone hit people gathered by the Christmas tree on Artists' Square in central Zaporizhzhia on Dec 5, injuring at least five, including a two-year-old girl and her baby brother, according to the Kyiv Independent; Zelensky called it deliberate. Acting regional head Mykhailo Semikin said a separate strike in Shevchenkivskyi district partly destroyed two two-storey buildings and killed three, with rescue work continuing (Ukrinform). Not independently verified; no Russian statement on these strikes was found.",
+   "lat": 47.8517,
+   "lon": 35.1171,
+   "coordPrecision": "city",
+   "place": "Zaporizhzhia",
+   "sources": [
+    {
+     "id": "ki_zap_1205",
+     "title": "Kyiv Independent: 'Vile, brutal' - Russian drone targets people gathered around Christmas tree in Zaporizhzhia (Dec 5)",
+     "url": "https://kyivindependent.com/vile-brutal-russian-drone-targets-people-gathered-around-christmas-tree-in-zaporizhzhia/"
+    },
+    {
+     "id": "ukrinform_zap_1205",
+     "title": "Ukrinform: Russian forces strike residential area in Zaporizhzhia, killing three (Dec 5)",
+     "url": "https://www.ukrinform.net/rubric-ato/4192034-russian-forces-strike-residential-area-in-zaporizhzhia-killing-three.html"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Ukraine (Zelensky)",
+     "says": "A drone was sent straight at people by the Christmas tree in a deliberate strike; two children are hospitalized.",
+     "source": "ki_zap_1205"
+    },
+    {
+     "who": "Ukraine (Zaporizhzhia regional military administration)",
+     "says": "A strike on Shevchenkivskyi district killed three and partly destroyed two two-storey buildings.",
+     "source": "ukrinform_zap_1205"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "rivne-1205",
+   "date": "2026-12-05",
+   "region": "rear",
+   "oblast": "Rivne",
+   "front": "Rear (Rivne)",
+   "type": "drone",
+   "status": "ONE_PARTY",
+   "title": "Russian attacks on Rivne region kill two",
+   "caption": "Rivne regional military administration head Oleksandr Koval says Russian strikes on Dec 5 hit a service center in Rivne city, a private house in Rivne district and a site in Kvasyliv, killing two men (47 and 82) and injuring others, per Ukrinform. No independent report or Russian statement was found.",
+   "lat": 50.6204,
+   "lon": 26.237,
+   "coordPrecision": "city",
+   "place": "Rivne",
+   "sources": [
+    {
+     "id": "ukrinform_rivne_1205",
+     "title": "Ukrinform: Death toll from Russian attacks in Rivne region rises to two (Dec 5)",
+     "url": "https://www.ukrinform.net/rubric-ato/4192075-death-toll-from-russian-attacks-in-rivne-region-rises-to-two.html"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "enerhodar-1205",
+   "date": "2026-12-05",
+   "region": "south",
+   "oblast": "Zaporizhzhia",
+   "front": "Zaporizhzhia",
+   "type": "ceasefire",
+   "status": "CONFIRMED",
+   "title": "Localized ceasefire takes effect at Zaporizhzhia nuclear plant to restore off-site power",
+   "caption": "The IAEA says a localized ceasefire took effect on Dec 5 to repair the line restoring off-site power to the Russian-occupied Zaporizhzhia plant, which has relied on diesel generators since its last 330-kV line was cut on Nov 25. It is the plant's 28th loss of external power and the ninth IAEA-brokered ceasefire; Director General Grossi urged maximum military restraint. Ukrinform later reported power restored from Ukraine's grid.",
+   "lat": 47.4905,
+   "lon": 34.662,
+   "coordPrecision": "city",
+   "place": "Enerhodar",
+   "sources": [
+    {
+     "id": "ki_znpp_1205",
+     "title": "Kyiv Independent: Localized ceasefire in effect for crucial Zaporizhzhia Nuclear Power Plant repairs (Dec 5)",
+     "url": "https://kyivindependent.com/localized-ceasefire-in-effect-for-crucial-zaporizhzhia-nuclear-power-plant-repairs/"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "redkino-1206",
+   "date": "2026-12-06",
+   "region": "russia",
+   "oblast": "Tver Oblast, Russia",
+   "front": "Russia (deep strikes)",
+   "type": "deep-strike",
+   "status": "UNVERIFIED",
+   "title": "Ukrainian missiles and drones reportedly hit the Redkino chemical plant in Tver Oblast",
+   "caption": "The Kyiv Independent, citing the Ukrainian monitoring channel Exilenova Plus, reports at least 10 explosions around the sanctioned Redkino Experimental Plant, about 130 km north of Moscow, overnight into Dec 6. Neither Ukraine's military nor Russia had commented in the article and the strike is unconfirmed; no casualties were reported.",
+   "lat": 56.6475,
+   "lon": 36.2967,
+   "coordPrecision": "city",
+   "place": "Redkino",
+   "sources": [
+    {
+     "id": "ki_redkino_1206",
+     "title": "Kyiv Independent: Ukrainian missiles, drones reportedly target Russian chemical plant in Tver Oblast (Dec 6)",
+     "url": "https://kyivindependent.com/ukrainian-missiles-drones-target-russian-chemical-plant-in-tver-oblast/"
+    }
+   ],
+   "read": "full"
   }
  ],
  "stats": [
   {
    "label": "Russian military personnel losses (cumulative, since Feb 24, 2022)",
    "category": "casualties",
-   "asOf": "2026-12-04",
+   "asOf": "2026-12-06",
    "status": "ONE_PARTY",
    "ukraine": {
-    "value": "1,665,157 killed and wounded, including +2,451 over the past day (General Staff figures, Dec 4)",
-    "source": "ki_gs_1204"
+    "value": "1,667,824 killed and wounded, including +2,667 over the past day (General Staff figures, Dec 5); Dec 6 summary adds +2,293 for the day",
+    "source": "ki_gs_1205"
    },
    "russia": {
     "value": "No official cumulative figure published",
@@ -8623,6 +8732,21 @@
    "russia": {
     "value": "MoD claims 92 fixed-wing drones destroyed overnight over Arkhangelsk, Bryansk and Smolensk Oblasts and Crimea",
     "source": "mod_pvo_1205"
+   },
+   "independent": []
+  },
+  {
+   "label": "Ukrainian drones shot down over Russia (night of Dec 5-6)",
+   "category": "shootdowns",
+   "asOf": "2026-12-06",
+   "status": "ONE_PARTY",
+   "ukraine": {
+    "value": "No count published",
+    "source": null
+   },
+   "russia": {
+    "value": "MoD claims 417 fixed-wing drones destroyed overnight over Belgorod, Bryansk, Kaluga, Oryol, Tula, Smolensk, Kursk, Ryazan, Tver, Nizhny Novgorod, Vladimir Oblasts, Moscow region and Crimea; plus 332 claimed during the day Dec 5 (08:00-20:00 Moscow)",
+    "source": "mod_pvo_1206"
    },
    "independent": []
   }
@@ -10827,6 +10951,41 @@
    "id": "ukrinform_kremenchuk_1204",
    "title": "Ukrinform: Russian strike on Kremenchuk kills two, injures 12 (Dec 4)",
    "url": "https://www.ukrinform.net/rubric-ato/4191838-russian-strike-on-kremenchuk-kills-two-injures-12.html"
+  },
+  {
+   "id": "ki_gs_1205",
+   "title": "Kyiv Independent: General Staff: Russia has lost 1,667,824 troops in Ukraine since Feb. 24, 2022 (Dec 5)",
+   "url": "https://kyivindependent.com/general-staff-russia-has-lost-1-667-824-troops-in-ukraine-since-feb-24-2022/"
+  },
+  {
+   "id": "mod_pvo_1206",
+   "title": "Russian Defence Ministry (Telegram): air defence claims, night of Dec 5-6",
+   "url": "https://t.me/mod_russia/69638"
+  },
+  {
+   "id": "ki_zap_1205",
+   "title": "Kyiv Independent: 'Vile, brutal' - Russian drone targets people gathered around Christmas tree in Zaporizhzhia (Dec 5)",
+   "url": "https://kyivindependent.com/vile-brutal-russian-drone-targets-people-gathered-around-christmas-tree-in-zaporizhzhia/"
+  },
+  {
+   "id": "ukrinform_zap_1205",
+   "title": "Ukrinform: Russian forces strike residential area in Zaporizhzhia, killing three (Dec 5)",
+   "url": "https://www.ukrinform.net/rubric-ato/4192034-russian-forces-strike-residential-area-in-zaporizhzhia-killing-three.html"
+  },
+  {
+   "id": "ukrinform_rivne_1205",
+   "title": "Ukrinform: Death toll from Russian attacks in Rivne region rises to two (Dec 5)",
+   "url": "https://www.ukrinform.net/rubric-ato/4192075-death-toll-from-russian-attacks-in-rivne-region-rises-to-two.html"
+  },
+  {
+   "id": "ki_znpp_1205",
+   "title": "Kyiv Independent: Localized ceasefire in effect for crucial Zaporizhzhia Nuclear Power Plant repairs (Dec 5)",
+   "url": "https://kyivindependent.com/localized-ceasefire-in-effect-for-crucial-zaporizhzhia-nuclear-power-plant-repairs/"
+  },
+  {
+   "id": "ki_redkino_1206",
+   "title": "Kyiv Independent: Ukrainian missiles, drones reportedly target Russian chemical plant in Tver Oblast (Dec 6)",
+   "url": "https://kyivindependent.com/ukrainian-missiles-drones-target-russian-chemical-plant-in-tver-oblast/"
   }
  ]
 }
