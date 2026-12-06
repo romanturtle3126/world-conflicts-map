@@ -2,6 +2,16 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-05 18:34 Toronto — Sudan — OK
+- Added 3 event(s):
+  - `bau-displacement-1130` 2026-11-30 [CONFIRMED] Up to 4,000 households flee villages in Bau locality, IOM says
+  - `geissan-displacement-1130` 2026-11-30 [CONFIRMED] 3,000 people flee Geissan residential complexes to Damazin
+  - `nyala-1203` 2026-12-03 [CONFIRMED] Drone strike hits humanitarian premises in Nyala
+- Updated 1 event(s):
+  - `damazin-roseires-drones-1124` changed caption, sources, claims
+- 5 new source link(s)
+- Totals: 20 events, 4 stats, 29 sources; coverage 2026-10-19 to 2026-12-03
+
 ## 2026-12-05 06:41 Toronto — Middle East — OK
 - Added 7 event(s):
   - `khasab-1204-3` 2026-12-04 [DISPUTED] US F-16 goes down near Hormuz; pilot rescued, cause disputed

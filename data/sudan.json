@@ -2,13 +2,14 @@
  "schemaVersion": 1,
  "map": "sudan",
  "meta": {
-  "lastUpdated": "2026-12-02T10:35:30-05:00",
-  "coverage": "2026-10-19 to 2026-12-02",
+  "lastUpdated": "2026-12-05T18:34:28-05:00",
+  "coverage": "2026-10-19 to 2026-12-03",
   "notes": [
-   "Refreshed Dec 2, 2026 (about 7:20 AM Toronto) from Sudan War Monitor (read in full, Arabic translated), UN OCHA via ReliefWeb and Al Jazeera (both read in full via the live browser; ReliefWeb returns 403 and Al Jazeera is blocked to the plain fetcher). Research window Nov 30 16:41 EST to Dec 2 07:20 EST, matching meta.lastUpdated.",
-   "All seven feed sources were ok in the morning pull. Radio Dabanga carried no new battlefield reporting inside the window.",
-   "Added: umm-badr-1130 (UNVERIFIED - single-monitor report, and a possible overlap with west-kordofan-drones-1130 is flagged in its caption) and khartoum-1202 (UAE withdrawal from the Quad; marker at Khartoum as capital, announcement made in Abu Dhabi). Updated: west-kordofan-drones-1129 to DISPUTED after Sudan War Monitor independently matched the Nov 29 toll while the SAF denial stands; yasin-clashes-displacement-1129 extended with the Nov 21-26 clash casualties. Refreshed the Blue Nile displaced stat with OCHA's Dec 2 flash update (257,000+ displaced; 10,000 crossed into South Sudan).",
-   "Considered and not added: IOM DTM small displacements at Qardud Nyama, South Kordofan (~150, Nov 29) and Maraya, Central Darfur (200, Nov 27) - too small for events; Al Jazeera's Bara/El Obeid feature (no dated new facts; Bara's recapture is undated); SWM roundup items on Nov 24 armed robberies in North Darfur and a Nov 25 RSF drone strike injuring two children at Qasimba, Kornoi."
+   "Refreshed Dec 4, 2026 (about 7:20 AM Toronto) from Radio Dabanga, UN News and CARE (all read in full; Dabanga and ReliefWeb via the live browser), the Sudan INGO Forum and OCHA statements via ReliefWeb, and Sudan War Monitor (read in full, Arabic translated). Research window Dec 1 10:35 AM EST to Dec 4 7:20 AM EST (24 hours before the Dec 2 lastUpdated, plus the gap left by the failed Dec 3 run).",
+   "All seven feed sources were ok in the morning pull (DW Africa and Al Jazeera carried no Sudan items).",
+   "Radio Dabanga's Dec 2 headline figure of at least 18 civilians killed in Blue Nile drone strikes is the HUDO Centre's count for the Nov 24 Damazin and Roseires attacks, so it was applied as an update to damazin-roseires-drones-1124 rather than a new event. Also in that article, and not added as events: the SAF Fourth Infantry Division's claim to have repelled an RSF/SPLM-N attack on El Silak on Dec 1 (party claim only, no independent confirmation), and a Tasees drone attack on Damazin on Dec 2 that military sources said was intercepted, with no casualty figure reported.",
+   "Considered and not added: IOM displacement of 1,035 people from Mabsout and Qardud Awlad Adam villages, Abu Karshola locality, South Kordofan (Nov 29-30) - Abu Karshola is not in the gazetteer under any spelling, so no marker could be placed; a Blue Nile civil society initiative's report of a drone strike on Damazin's South Airport neighbourhood (Block 59; house burned, one injured, blamed on the RSF and SPLM-N) - a single local-initiative report; the 45% petrol price hike (economic, no battlefield content).",
+   "No stat refreshed: the Secretary-General's Dec 2 warning that more than 19 million people in Sudan face acute food insecurity carried no new IPC figure (the existing stat records 19.5 million as of Oct 26), and the Blue Nile displaced stat was refreshed on Dec 2."
   ]
  },
  "events": [
@@ -115,7 +116,7 @@
    "type": "drone",
    "status": "DISPUTED",
    "title": "Drone attacks on Damazin and Roseires kill at least 16 civilians",
-   "caption": "More than 40 suicide drones hit Damazin and Roseires on the evening of Nov 24: homes in El Saliha, west of Damazin, where three families were killed; the Okasha Club viewing hall and nearby homes in Roseires; and the Roseires Dam and power facilities. A curfew was imposed in Damazin. The reported toll rose from 15 to 17 over two days, and one count put it at 19; local groups blame the RSF and its SPLM-N allies, who had been advancing in Blue Nile. The UN condemned the strikes.",
+   "caption": "More than 40 suicide drones hit Damazin and Roseires on the evening of Nov 24: homes in El Saliha, west of Damazin, where three families were killed; the Okasha Club viewing hall and nearby homes in Roseires; and the Roseires Dam and power facilities. A curfew was imposed in Damazin. Reported death tolls have ranged from 15 to 19; the HUDO Centre, in a statement reported by Radio Dabanga on Dec 2, put the toll at at least 18 civilians killed and 33 injured. Local groups blame the RSF and its SPLM-N allies, who had been advancing in Blue Nile. The UN condemned the strikes.",
    "lat": 11.7891,
    "lon": 34.3592,
    "coordPrecision": "city",
@@ -135,6 +136,11 @@
      "id": "swm_1125_damazin",
      "title": "Sudan War Monitor, drone attacks on Damazin and Roseires, Nov 25",
      "url": "https://sudanwarmonitor.com/p/0b2"
+    },
+    {
+     "id": "dabanga_1202_bluenile",
+     "title": "Radio Dabanga: Sudan war escalates in Blue Nile — at least 18 civilians killed in latest drone strikes (Dec 2)",
+     "url": "https://www.dabangasudan.org/en/all-news/article/sudan-war-escalates-in-blue-nile-at-least-18-civilians-killed-in-latest-drone-strikes"
     }
    ],
    "read": "full",
@@ -158,6 +164,11 @@
      "who": "UN (Secretary-General's spokesman)",
      "says": "Strongly condemns the strikes; civilians and civilian infrastructure must never be targeted.",
      "source": "dabanga_1126_uncondemns"
+    },
+    {
+     "says": "At least 18 civilians killed and 33 injured in the Nov 24 drone attacks on residential areas in Damazin and Roseires, attributed to Tasees; three families were killed in Damazin's El Salha neighbourhood, and three children died when a drone hit a house in the Rayeeh Balaak area.",
+     "source": "dabanga_1202_bluenile",
+     "who": "HUDO Centre (human rights organisation)"
     }
    ]
   },
@@ -525,6 +536,52 @@
    "read": "full"
   },
   {
+   "caption": "The IOM said an estimated 3,500 to 4,000 households were displaced on Nov 30 from Bau, Maqanza, Maqja, Jam, Deireng and other nearby villages in Bau locality, Blue Nile, because of rising insecurity, moving to other sites within the locality. The flight followed days of fighting around Maqanza, which changed hands between the SAF and Tasees forces in late November.",
+   "coordPrecision": "approx",
+   "date": "2026-11-30",
+   "front": "Blue Nile & the south",
+   "id": "bau-displacement-1130",
+   "lat": 11.3833,
+   "lon": 34.0833,
+   "oblast": "Blue Nile",
+   "place": "Bau",
+   "read": "full",
+   "region": "blue-nile",
+   "sources": [
+    {
+     "id": "swm_1204_bau",
+     "title": "Sudan War Monitor: nearly 4,000 households displaced from villages in Bau locality (IOM), Dec 4",
+     "url": "https://sudanwarmonitor.com/p/4000-0f8"
+    }
+   ],
+   "status": "CONFIRMED",
+   "title": "Up to 4,000 households flee villages in Bau locality, IOM says",
+   "type": "other"
+  },
+  {
+   "caption": "IOM DTM recorded 3,000 people (600 households) displaced on Nov 30 from the Residential Complexes 8 and 9 village in Geissan locality, Blue Nile, fleeing to Damazin as security deteriorated amid the fighting in the state. The marker sits at Qaysan, the gazetteer spelling for the locality's main town.",
+   "coordPrecision": "approx",
+   "date": "2026-11-30",
+   "front": "Blue Nile & the south",
+   "id": "geissan-displacement-1130",
+   "lat": 11.0667,
+   "lon": 34.6667,
+   "oblast": "Blue Nile",
+   "place": "Qaysan",
+   "read": "full",
+   "region": "blue-nile",
+   "sources": [
+    {
+     "id": "swm_1203_geissan",
+     "title": "Sudan War Monitor: 3,000 displaced from Residential Complexes 8 and 9, Geissan locality (IOM DTM), Dec 3",
+     "url": "https://sudanwarmonitor.com/p/3000-8-9"
+    }
+   ],
+   "status": "CONFIRMED",
+   "title": "3,000 people flee Geissan residential complexes to Damazin",
+   "type": "other"
+  },
+  {
    "id": "khartoum-1202",
    "date": "2026-12-02",
    "region": "khartoum",
@@ -546,6 +603,34 @@
     }
    ],
    "read": "full"
+  },
+  {
+   "caption": "A drone struck humanitarian premises in Nyala, South Darfur, at about 2 AM on Dec 3, directly hitting CARE's office and guesthouse and a guesthouse where UN and NGO personnel, including Sudan's Deputy Humanitarian Coordinator, were staying. CARE and the UN said nobody was physically harmed, though the buildings were severely damaged. Secretary-General António Guterres strongly condemned the strike and called for accountability; the UN did not attribute it to either side. Nyala is held by the RSF.",
+   "coordPrecision": "city",
+   "date": "2026-12-03",
+   "front": "Kordofan & Darfur",
+   "id": "nyala-1203",
+   "lat": 12.0489,
+   "lon": 24.8807,
+   "oblast": "South Darfur",
+   "place": "Nyala",
+   "read": "full",
+   "region": "darfur",
+   "sources": [
+    {
+     "id": "unnews_1203",
+     "title": "UN News: UN condemns drone strike on humanitarian guesthouse in Sudan, Dec 3",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1168923"
+    },
+    {
+     "id": "care_1203",
+     "title": "CARE (via ReliefWeb): Direct drone strike on CARE Sudan office in Nyala, South Darfur, Dec 3",
+     "url": "https://reliefweb.int/report/sudan/direct-drone-strike-care-sudan-office-nyala-south-darfur"
+    }
+   ],
+   "status": "CONFIRMED",
+   "title": "Drone strike hits humanitarian premises in Nyala",
+   "type": "drone"
   }
  ],
  "lanes": [],
@@ -771,6 +856,31 @@
    "id": "ocha_1202",
    "title": "UN OCHA, Sudan: Humanitarian Crisis in Blue Nile State - Flash Update No. 1, Dec 2",
    "url": "https://reliefweb.int/report/sudan/sudan-humanitarian-crisis-blue-nile-state-flash-update-no-1-2-december-2026"
+  },
+  {
+   "id": "dabanga_1202_bluenile",
+   "title": "Radio Dabanga: Sudan war escalates in Blue Nile — at least 18 civilians killed in latest drone strikes (Dec 2)",
+   "url": "https://www.dabangasudan.org/en/all-news/article/sudan-war-escalates-in-blue-nile-at-least-18-civilians-killed-in-latest-drone-strikes"
+  },
+  {
+   "id": "swm_1204_bau",
+   "title": "Sudan War Monitor: nearly 4,000 households displaced from villages in Bau locality (IOM), Dec 4",
+   "url": "https://sudanwarmonitor.com/p/4000-0f8"
+  },
+  {
+   "id": "swm_1203_geissan",
+   "title": "Sudan War Monitor: 3,000 displaced from Residential Complexes 8 and 9, Geissan locality (IOM DTM), Dec 3",
+   "url": "https://sudanwarmonitor.com/p/3000-8-9"
+  },
+  {
+   "id": "unnews_1203",
+   "title": "UN News: UN condemns drone strike on humanitarian guesthouse in Sudan, Dec 3",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1168923"
+  },
+  {
+   "id": "care_1203",
+   "title": "CARE (via ReliefWeb): Direct drone strike on CARE Sudan office in Nyala, South Darfur, Dec 3",
+   "url": "https://reliefweb.int/report/sudan/direct-drone-strike-care-sudan-office-nyala-south-darfur"
   }
  ]
 }
