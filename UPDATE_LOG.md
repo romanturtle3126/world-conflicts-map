@@ -2,6 +2,22 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-07 06:42 Toronto — Middle East — OK
+- Added 7 event(s):
+  - `riyadh-1206-2` 2026-12-06 [DISPUTED] Drone hits Faisaliah Tower in Riyadh; Houthis claim "large damage", Saudi civil defence says limited damage, no injuries
+  - `fujairah-1206` 2026-12-06 [ONE_PARTY] CENTCOM says it disabled Angola-flagged tanker Fogas with precision munitions in the Gulf of Oman
+  - `fujairah-1206-2` 2026-12-06 [ONE_PARTY] UKMTO reports attack on a vessel anchored off the UAE, reportedly the US-sanctioned Alexandra
+  - `gaza-1207` 2026-12-07 [CONFIRMED] Israeli strike on a Sheikh Radwan apartment in Gaza City kills at least two, a day after the Hamas armed-wing chief was killed
+  - `beirut-1206` 2026-12-06 [UNVERIFIED] Hezbollah supporters begin withdrawing from Beirut airport road after sixth day of protests
+  - `sanaa-1206` 2026-12-06 [DISPUTED] Houthis say Saudi-led coalition made 128 strikes in 24 hours; Yemeni government forces claim 767 attacks and 101 Houthi dead
+  - `jerusalem-1206` 2026-12-06 [CONFIRMED] Eisenkot tells Israel's president he has formed a government to replace Netanyahu; Katz says it aims to block an attack on Iran
+- Updated 1 event(s):
+  - `khasab-1204-3` changed caption, sources, claims
+- Stats: 2 updated, 0 added
+- Lanes: 2 updated
+- 15 new source link(s)
+- Totals: 236 events, 18 stats, 401 sources; coverage 2026-10-06 to 2026-12-07
+
 ## 2026-12-07 06:03 Toronto — Ukraine — OK
 - Added 2 event(s):
   - `zelenodolsk-1206` 2026-12-06 [ONE_PARTY] Russian drones damage an energy facility in Zelenodolsk during 30+ attacks on Dnipropetrovsk region
