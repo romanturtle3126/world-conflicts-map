@@ -2,6 +2,14 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-07 06:03 Toronto — Ukraine — OK
+- Added 2 event(s):
+  - `zelenodolsk-1206` 2026-12-06 [ONE_PARTY] Russian drones damage an energy facility in Zelenodolsk during 30+ attacks on Dnipropetrovsk region
+  - `kryvyi-rih-1207` 2026-12-07 [ONE_PARTY] Russia's MoD claims drone hits on a boat-repair firm in Kryvyi Rih and a cargo ship at Chornomorsk
+- Stats: 0 updated, 1 added
+- 3 new source link(s)
+- Totals: 252 events, 87 stats, 450 sources; coverage 2026-10-10 to 2026-12-07
+
 ## 2026-12-06 06:41 Toronto — Middle East — OK
 - Added 7 event(s):
   - `gaza-1206` 2026-12-06 [CONFIRMED] Israeli strike on a Gaza City apartment kills Hamas armed-wing chief Nafez Sbeih and at least five others
