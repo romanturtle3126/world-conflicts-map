@@ -2,11 +2,11 @@
  "schemaVersion": 1,
  "map": "middle-east",
  "meta": {
-  "lastUpdated": "2026-12-06T06:41:22-05:00",
-  "coverage": "2026-10-06 to 2026-12-06",
+  "lastUpdated": "2026-12-07T06:42:00-05:00",
+  "coverage": "2026-10-06 to 2026-12-07",
   "notes": [
-   "Refreshed 2026-12-06 (UTC, scheduled run) from the headline leads file, Al-Monitor (Reuters, AFP), Al Jazeera, Middle East Eye live blogs, IDF and Gaza Ministry of Health Telegram posts, and the Houthi military spokesman's Telegram channel.",
-   "Not read: UKMTO site (blocked; incidents via AFP in Middle East Eye), ISW/CTP main site blocked and no Iran Update after Dec 4 found, UN OCHA oPt (no report newer than Dec 3 listed, so stats unchanged), France 24 and BBC (blocked), CENTCOM and IDF on X (embed service returned no post text; IDF read via Telegram), IRNA/Tasnim items of Dec 6 were commentary and not used. No Brent or Hormuz-traffic figure refreshed. No Hezbollah or Hamas-wing statement read beyond what outlets relay.",
+   "Refreshed 2026-12-07 (UTC, scheduled run) from the headline leads file, Al-Monitor (Reuters), Al Jazeera, Middle East Eye live blogs, CENTCOM release via DVIDS, ISW/CTP Iran Update of Dec 6, and Gaza MoH, IDF and Houthi spokesman Telegram posts.",
+   "Not read: UKMTO site and understandingwar.org (blocked 403; Alexandra incident via ISW), UN OCHA oPt (latest report still Dec 3, so no OCHA update), CENTCOM and IDF on X (no post URL found; CENTCOM read via DVIDS release and relayed X post in Middle East Eye), Hezbollah and Lebanese MoPH statements, Tasnim report of explosions at Jeddah airport (unattributed hearsay, not used). IRGC claims of capturing US MQM-170 drones read only as headlines, not added. No Brent or Hormuz-traffic figure refreshed.",
    "Marker positions are approximate (see coordPrecision)."
   ]
  },
@@ -7031,7 +7031,7 @@
    "type": "airstrike",
    "status": "DISPUTED",
    "title": "US F-16 goes down near Hormuz; pilot rescued, cause disputed",
-   "caption": "CENTCOM says an F-16 pilot was rescued on Dec 4 after an emergency ejection near the coast of Oman and the cause is under investigation. Iran's Khatam al-Anbiya command says the jet was hit by a missile fired by another US F-16, while Iran's Mehr agency says Iranian air defence downed it. President Trump says it may have been hit or had a technical problem; the Washington Post, via Middle East Eye, says the Pentagon treats it as a likely Iranian surface-to-air shoot-down (anonymous official). Reuters's source says a Saronic Corsair drone boat rescued the pilot. Marker is at Khasab as an area marker. Update Dec 5-6: CNN, the New York Times and the Wall Street Journal, citing unnamed sources, report US investigators are examining whether friendly fire downed the jet (via Middle East Eye); on Dec 6 Iran's military released a video it says shows the Saronic Corsair drone boat that rescued the pilot (Al Jazeera).",
+   "caption": "CENTCOM says an F-16 pilot was rescued on Dec 4 after an emergency ejection near the coast of Oman and the cause is under investigation. Iran's Khatam al-Anbiya command says the jet was hit by a missile fired by another US F-16, while Iran's Mehr agency says Iranian air defence downed it. President Trump says it may have been hit or had a technical problem; the Washington Post, via Middle East Eye, says the Pentagon treats it as a likely Iranian surface-to-air shoot-down (anonymous official). Reuters's source says a Saronic Corsair drone boat rescued the pilot. Marker is at Khasab as an area marker. Update Dec 5-6: CNN, the New York Times and the Wall Street Journal, citing unnamed sources, report US investigators are examining whether friendly fire downed the jet (via Middle East Eye); on Dec 6 Iran's military released a video it says shows the Saronic Corsair drone boat that rescued the pilot (Al Jazeera). Update Dec 6: CENTCOM's preliminary assessment says the pilot ejected on Dec 4 \"due to incorrect targeting by another US aircraft\" amid IRGC drone and missile threats; a full investigation is ongoing (Reuters).",
    "lat": 26.1799,
    "lon": 56.2477,
    "coordPrecision": "oblast",
@@ -7061,6 +7061,11 @@
      "id": "aj_1206_corsair",
      "title": "Al Jazeera, Iran says it seized US sea drone that rescued downed F-16 pilot, Dec 6",
      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/iran-says-it-seized-us-sea-drone-that-rescued-downed-f-16-pilot"
+    },
+    {
+     "id": "am_1206_f16",
+     "title": "Al-Monitor (Reuters), Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says, Dec 6",
+     "url": "https://www.al-monitor.com/originals/2026/12/another-american-aircraft-brought-down-us-f-16-jet-near-strait-hormuz-us-military"
     }
    ],
    "read": "full",
@@ -7089,6 +7094,11 @@
      "who": "US media (CNN, NYT, WSJ; unnamed sources)",
      "says": "Investigators are considering whether friendly fire downed the F-16.",
      "source": "mee_1205_ff"
+    },
+    {
+     "who": "US CENTCOM (preliminary assessment, Dec 6)",
+     "says": "The F-16 pilot ejected due to incorrect targeting by another US aircraft; investigation ongoing.",
+     "source": "am_1206_f16"
     }
    ]
   },
@@ -7454,6 +7464,233 @@
     }
    ],
    "read": "full"
+  },
+  {
+   "front": "Iran war / Gulf / Yemen",
+   "read": "full",
+   "id": "riyadh-1206-2",
+   "date": "2026-12-06",
+   "region": "yemen",
+   "oblast": "Saudi Arabia (Riyadh)",
+   "type": "drone",
+   "status": "DISPUTED",
+   "title": "Drone hits Faisaliah Tower in Riyadh; Houthis claim \"large damage\", Saudi civil defence says limited damage, no injuries",
+   "caption": "Saudi civil defence says a projectile hit a tower in Riyadh on Sunday evening with limited damage and no injuries, and that several Houthi drones were intercepted. A Reuters reporter saw a drone explode against the facade of the Faisaliah Tower. The Houthi military spokesman claims a direct hit that caused \"great damage\", in reply to a Saudi-led coalition attack on Sanaa; Reuters counts it as the fifth Houthi strike on a Riyadh office tower since November. Canada condemned the attack.",
+   "lat": 24.6877,
+   "lon": 46.7219,
+   "coordPrecision": "city",
+   "place": "Riyadh",
+   "sources": [
+    {
+     "id": "am_1206_faisaliah",
+     "title": "Al-Monitor (Reuters), Riyadh's iconic Faisaliah Tower struck by drone in Houthi attack, Dec 6",
+     "url": "https://www.al-monitor.com/originals/2026/12/riyadhs-iconic-faisaliah-tower-struck-drone-houthi-attack"
+    },
+    {
+     "id": "tg_army21ye_4221",
+     "title": "Houthi military spokesman Telegram, claim of strike on Faisaliah Tower, Dec 6",
+     "url": "https://t.me/army21ye/4221"
+    },
+    {
+     "id": "mee_1207_canada",
+     "title": "Middle East Eye live blog, Canada condemns Houthi attack on Riyadh, Dec 7",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/canada-condemns-houthi-attack-riyadh-urges-protection-civilians"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Houthi military spokesman",
+     "says": "Precise strike on Faisaliah Tower in Riyadh, direct hit, \"great damage\" to the tower.",
+     "source": "tg_army21ye_4221"
+    },
+    {
+     "who": "Saudi civil defence (via Reuters)",
+     "says": "A drone struck a tower in Riyadh, limited damage and no injuries; several other Houthi drones intercepted.",
+     "source": "am_1206_faisaliah"
+    }
+   ]
+  },
+  {
+   "front": "Iran war / Gulf / Yemen",
+   "read": "full",
+   "id": "fujairah-1206",
+   "date": "2026-12-06",
+   "region": "gulf",
+   "oblast": "Gulf of Oman (Gulf of Oman, off Oman/UAE)",
+   "type": "naval",
+   "status": "ONE_PARTY",
+   "title": "CENTCOM says it disabled Angola-flagged tanker Fogas with precision munitions in the Gulf of Oman",
+   "caption": "US Central Command says a US military aircraft disabled the Angola-flagged LPG tanker M/T Fogas in the Gulf of Oman on Dec 6 after the crew ignored warnings while trying to breach the US naval blockade of Iran, striking its engine room; no crew injuries reported. CENTCOM says the ship had left an Iranian port and that US forces have redirected 166 vessels and disabled seven since July. No account from the ship, its owner or Iran was read. Marker at Fujairah is an area marker for the Gulf of Oman.",
+   "lat": 25.1164,
+   "lon": 56.3414,
+   "coordPrecision": "oblast",
+   "place": "Fujairah",
+   "sources": [
+    {
+     "id": "dvids_1206_fogas",
+     "title": "CENTCOM via DVIDS, U.S. Disables Commercial Tanker Attempting to Violate Blockade Against Iran, Dec 6",
+     "url": "https://www.dvidshub.net/news/580826/us-disables-commercial-tanker-attempting-violate-blockade-against-iran"
+    },
+    {
+     "id": "mee_1207_fogas",
+     "title": "Middle East Eye live blog, Centcom says tanker violating naval blockade disabled in Gulf of Oman, Dec 7",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/centcom-says-commercial-tanker-violating-naval-blockade-disabled-gulf"
+    }
+   ]
+  },
+  {
+   "front": "Iran war / Gulf / Yemen",
+   "read": "full",
+   "id": "fujairah-1206-2",
+   "date": "2026-12-06",
+   "region": "gulf",
+   "oblast": "UAE (off the coast)",
+   "type": "naval",
+   "status": "ONE_PARTY",
+   "title": "UKMTO reports attack on a vessel anchored off the UAE, reportedly the US-sanctioned Alexandra",
+   "caption": "ISW/CTP says UKMTO reported an attack on a vessel anchored off the UAE coast on Dec 6, and that the ship is reportedly the Alexandra, sanctioned by the US in 2025 for facilitating Iranian oil exports, the second sanctioned vessel struck in two days. No attacker, casualty or damage details were read; the UKMTO site itself was blocked.",
+   "lat": 25.1164,
+   "lon": 56.3414,
+   "coordPrecision": "oblast",
+   "place": "Fujairah",
+   "sources": [
+    {
+     "id": "isw_1206",
+     "title": "ISW/CTP, Iran Update, December 6, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-6-2026"
+    }
+   ]
+  },
+  {
+   "front": "Lebanon & Syria",
+   "read": "full",
+   "id": "beirut-1206",
+   "date": "2026-12-06",
+   "region": "lebanon",
+   "oblast": "Lebanon (Beirut)",
+   "type": "unrest",
+   "status": "UNVERIFIED",
+   "title": "Hezbollah supporters begin withdrawing from Beirut airport road after sixth day of protests",
+   "caption": "Middle East Eye, citing Al Jazeera, reports Hezbollah supporters started leaving the airport road after the group called for it to be reopened; demonstrations and roadblocks continue elsewhere in the capital. The government says more than 80 soldiers and security personnel were hurt in six days of clashes after the prosecution of a case over a seized Hezbollah explosives cache, with 13 people charged. Only one outlet's relay was read.",
+   "lat": 33.8933,
+   "lon": 35.5016,
+   "coordPrecision": "city",
+   "place": "Beirut",
+   "sources": [
+    {
+     "id": "mee_1207_beirut",
+     "title": "Middle East Eye live blog, Hezbollah supporters begin withdrawing from Beirut airport road, Dec 7",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-supporters-begin-withdrawing-beirut-airport-road"
+    }
+   ]
+  },
+  {
+   "front": "Iran war / Gulf / Yemen",
+   "read": "full",
+   "id": "sanaa-1206",
+   "date": "2026-12-06",
+   "region": "yemen",
+   "oblast": "Yemen (Sanaa and six other governorates)",
+   "type": "airstrike",
+   "status": "DISPUTED",
+   "title": "Houthis say Saudi-led coalition made 128 strikes in 24 hours; Yemeni government forces claim 767 attacks and 101 Houthi dead",
+   "caption": "The Houthi military spokesman says Saudi jets and missiles made 128 attacks on Sanaa and the governorates of al-Jawf, Taiz, Saada, Marib, Lahij and al-Bayda, causing civilian casualties including women and children. Separately, Yemeni government military spokesman Majed al-Nuzaili says forces carried out 767 attacks on the Houthis on Sunday, including 30 air strikes and 61 drone strikes, killing at least 101 Houthi fighters. Neither casualty figure has been independently verified (Middle East Eye). Marker is at Sanaa.",
+   "lat": 15.3545,
+   "lon": 44.2065,
+   "coordPrecision": "approx",
+   "place": "Sanaa",
+   "sources": [
+    {
+     "id": "mee_1207_128",
+     "title": "Middle East Eye live blog, Saudi-led coalition carried out 128 attacks in seven governorates, Houthis say, Dec 7",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-carried-out-128-attacks-seven-governorates-houthis"
+    },
+    {
+     "id": "tg_army21ye_4222",
+     "title": "Houthi military spokesman Telegram, claim of 128 Saudi strikes in 24 hours, Dec 6",
+     "url": "https://t.me/army21ye/4222"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Houthi military spokesman",
+     "says": "Saudi jets and missiles made 128 attacks in seven governorates in 24 hours, with civilian casualties.",
+     "source": "tg_army21ye_4222"
+    },
+    {
+     "who": "Yemeni government military (Majed al-Nuzaili)",
+     "says": "767 attacks on the Houthis on Sunday, 30 air strikes and 61 drone strikes, at least 101 Houthi fighters killed.",
+     "source": "mee_1207_128"
+    }
+   ]
+  },
+  {
+   "front": "Iran war / Gulf / Yemen",
+   "read": "full",
+   "id": "jerusalem-1206",
+   "date": "2026-12-06",
+   "region": "israel",
+   "oblast": "Israel",
+   "type": "diplomacy",
+   "status": "CONFIRMED",
+   "title": "Eisenkot tells Israel's president he has formed a government to replace Netanyahu; Katz says it aims to block an attack on Iran",
+   "caption": "Gadi Eisenkot informed President Herzog on Dec 6 that he has formed a government, with a Knesset confidence vote expected within days (Reuters). Defence Minister Israel Katz claims on X that Eisenkot announced it \"solely to prevent\" a joint Israeli-American attack on Iran, and that a government reliant on Arab parties would rule such an attack out; Eisenkot's side was not read on that claim. Iran's foreign minister said a change in Israeli leadership would make no difference (Middle East Eye).",
+   "lat": 31.769,
+   "lon": 35.2163,
+   "coordPrecision": "city",
+   "place": "Jerusalem",
+   "sources": [
+    {
+     "id": "am_1206_eisenkot",
+     "title": "Al-Monitor (Reuters), Israel's Eisenkot announces new government, set to unseat Netanyahu, Dec 6",
+     "url": "https://www.al-monitor.com/originals/2026/12/israels-eisenkot-announces-new-government-set-unseat-netanyahu-0"
+    },
+    {
+     "id": "mee_1207_katz",
+     "title": "Middle East Eye live blog, Israeli defence minister accuses Eisenkot of trying to block joint US-Israeli attack on Iran, Dec 7",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-defence-ministe-accuses-eisenkot-trying-block-joint-us-israeli"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Israeli Defence Minister Israel Katz",
+     "says": "Eisenkot announced the government solely to prevent a joint US-Israeli attack on Iran.",
+     "source": "mee_1207_katz"
+    }
+   ]
+  },
+  {
+   "front": "Gaza & West Bank",
+   "read": "full",
+   "id": "gaza-1207",
+   "date": "2026-12-07",
+   "region": "gaza",
+   "oblast": "Gaza (Gaza City, Sheikh Radwan)",
+   "type": "airstrike",
+   "status": "CONFIRMED",
+   "title": "Israeli strike on a Sheikh Radwan apartment in Gaza City kills at least two, a day after the Hamas armed-wing chief was killed",
+   "caption": "Medics at al-Shifa Hospital told Reuters at least two people were killed and several wounded in an Israeli strike on a residential apartment in Sheikh Radwan early Monday; Gaza Civil Defence recovered two bodies. Israel's public broadcaster Kan says the target was the deputy commander of Hamas's Jabalia Battalion; no Israeli military statement was read. The Gaza health ministry's daily report put 6 new deaths and 16 injuries in the last 24 hours. Marker is at Gaza City.",
+   "lat": 31.5016,
+   "lon": 34.4667,
+   "coordPrecision": "approx",
+   "place": "Gaza",
+   "sources": [
+    {
+     "id": "aj_1207_sheikhradwan",
+     "title": "Al Jazeera, Israeli air strike in Gaza kills at least two Palestinians, Dec 7",
+     "url": "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians"
+    },
+    {
+     "id": "mee_1207_sheikhradwan",
+     "title": "Middle East Eye live blog (Reuters), Israeli strike on Gaza kills two, wounds several others, Dec 7",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-strike-gaza-kills-two-wounds-several-others"
+    },
+    {
+     "id": "tg_mohgaza_7800",
+     "title": "Gaza Ministry of Health Telegram, daily report, Dec 7",
+     "url": "https://t.me/MOHMediaGaza/7800"
+    }
+   ]
   }
  ],
  "lanes": [
@@ -7461,7 +7698,7 @@
    "id": "hormuz-lane",
    "name": "Strait of Hormuz",
    "status": "DISPUTED",
-   "text": "Dec 5-6: the IRGC Navy says five tankers on an 'unauthorised route' were hit by explosions and fires in the eastern strait during ship-to-ship transfers, and earlier that a tanker exploded during a transfer; UKMTO (via AFP) says an India-flagged vessel at anchor 18 nm east of Fujairah was hit by an unknown projectile and the fire put out with all crew safe, after a tanker 9 nm east of Fujairah was hit on Dec 5 with crew injured; nobody has claimed the UKMTO incidents. Iran says it seized a US unmanned vessel and on Dec 6 released video of the Saronic Corsair drone boat that rescued the downed F-16 pilot; US media report a friendly-fire probe into the F-16 loss, Iran says friendly fire, the Pentagon reportedly suspects an Iranian missile. Dec 3: CENTCOM says it destroyed a second IRGC mine-laying sea drone and that lanes are clear of mines; CTP/ISW, citing Reuters, counts 21 attacks on vessels off Musandam between Oct 11 and Dec 4. Earlier (Dec 1-4): the IRGC Navy repeatedly says tankers hit mines north of Khasab and off Musandam and that states joining the US blockade will be treated as a 'single network'; none independently confirmed; the US maintains its blockade of Iranian ports.",
+   "text": "Dec 6: CENTCOM says a US aircraft disabled the Angola-flagged tanker Fogas in the Gulf of Oman for trying to breach the blockade (seven vessels disabled since July, it says), and ISW/CTP says UKMTO reported an attack on a vessel anchored off the UAE, reportedly the sanctioned Alexandra; CENTCOM's preliminary assessment says the F-16 lost on Dec 4 was brought down by incorrect targeting by another US aircraft. Dec 5-6: the IRGC Navy says five tankers on an 'unauthorised route' were hit by explosions and fires in the eastern strait during ship-to-ship transfers, and earlier that a tanker exploded during a transfer; UKMTO (via AFP) says an India-flagged vessel at anchor 18 nm east of Fujairah was hit by an unknown projectile and the fire put out with all crew safe, after a tanker 9 nm east of Fujairah was hit on Dec 5 with crew injured; nobody has claimed the UKMTO incidents. Earlier: Iran says it seized a US unmanned vessel; the IRGC Navy says tankers hit mines north of Khasab; the US maintains its blockade of Iranian ports.",
    "sources": [
     {
      "id": "mee_1206_fivetankers",
@@ -7537,6 +7774,21 @@
      "id": "am_1123_blockade",
      "title": "Al-Monitor (Reuters), Iran says it will use all its tools to confront US naval blockade, Nov 23",
      "url": "https://www.al-monitor.com/originals/2026/11/iran-says-it-will-use-all-its-tools-confront-us-naval-blockade"
+    },
+    {
+     "id": "dvids_1206_fogas",
+     "title": "CENTCOM via DVIDS, U.S. Disables Commercial Tanker Attempting to Violate Blockade Against Iran, Dec 6",
+     "url": "https://www.dvidshub.net/news/580826/us-disables-commercial-tanker-attempting-violate-blockade-against-iran"
+    },
+    {
+     "id": "isw_1206",
+     "title": "ISW/CTP, Iran Update, December 6, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-6-2026"
+    },
+    {
+     "id": "am_1206_f16",
+     "title": "Al-Monitor (Reuters), Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says, Dec 6",
+     "url": "https://www.al-monitor.com/originals/2026/12/another-american-aircraft-brought-down-us-f-16-jet-near-strait-hormuz-us-military"
     }
    ],
    "claims": [
@@ -7607,7 +7859,7 @@
    "id": "red-sea-lane",
    "name": "Red Sea / Bab el-Mandeb",
    "status": "ONE_PARTY",
-   "text": "Dec 5-6: the Houthi military spokesman claims strikes on Riyadh's financial centre and Farasan island, and says Saudi jets made 91 strikes in 24 hours; the Saudi-led coalition says it intercepted two Houthi missiles and a drone on Dec 4-5 and two more drones on Dec 6 (all claims, no damage report read). the Saudi-led coalition says it intercepted two Houthi ballistic missiles and a drone fired at Riyadh, and the Houthi military spokesman says Saudi jets made 52 strikes in 24 hours on Saada, Taiz, Lahij, al-Jawf, Hajjah, Marib, Hodeidah and al-Bayda (claims only). Lloyd's List (via Middle East Eye) says Bab al-Mandab traffic hit 1,380 vessels in November, the highest since December 2023, as container lines returned, despite Houthi threats to vessels calling at Saudi Red Sea ports. Nov 24-29: contested Saudi and Houthi claims of strikes on ports and refineries; UKMTO reports no Red Sea ship attacks since Aug 24 (via Middle East Eye).",
+   "text": "Dec 6-7: the Houthis claim a direct hit on Riyadh's Faisaliah Tower (Saudi civil defence says limited damage, no injuries) and say Saudi jets made 128 strikes in 24 hours; Yemeni government forces claim 767 attacks and 101 Houthi fighters killed (all claims). Dec 5-6: the Houthi military spokesman claims strikes on Riyadh's financial centre and Farasan island, and says Saudi jets made 91 strikes in 24 hours; the Saudi-led coalition says it intercepted two Houthi missiles and a drone on Dec 4-5 and two more drones on Dec 6 (all claims, no damage report read). the Saudi-led coalition says it intercepted two Houthi ballistic missiles and a drone fired at Riyadh, and the Houthi military spokesman says Saudi jets made 52 strikes in 24 hours on Saada, Taiz, Lahij, al-Jawf, Hajjah, Marib, Hodeidah and al-Bayda (claims only). Lloyd's List (via Middle East Eye) says Bab al-Mandab traffic hit 1,380 vessels in November, the highest since December 2023, as container lines returned, despite Houthi threats to vessels calling at Saudi Red Sea ports. Nov 24-29: contested Saudi and Houthi claims of strikes on ports and refineries; UKMTO reports no Red Sea ship attacks since Aug 24 (via Middle East Eye).",
    "sources": [
     {
      "id": "tg_army21ye_4215",
@@ -7673,6 +7925,21 @@
      "id": "mee_1128_khamis",
      "title": "Middle East Eye live blog, Saudi coalition reports Houthi ballistic missile launch towards kingdom's south, Nov 28",
      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-coalition-says-it-intercepts-houthi-ballistic-missile-targeting"
+    },
+    {
+     "id": "am_1206_faisaliah",
+     "title": "Al-Monitor (Reuters), Riyadh's iconic Faisaliah Tower struck by drone in Houthi attack, Dec 6",
+     "url": "https://www.al-monitor.com/originals/2026/12/riyadhs-iconic-faisaliah-tower-struck-drone-houthi-attack"
+    },
+    {
+     "id": "tg_army21ye_4221",
+     "title": "Houthi military spokesman Telegram, claim of strike on Faisaliah Tower, Dec 6",
+     "url": "https://t.me/army21ye/4221"
+    },
+    {
+     "id": "mee_1207_128",
+     "title": "Middle East Eye live blog, Saudi-led coalition carried out 128 attacks in seven governorates, Houthis say, Dec 7",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-carried-out-128-attacks-seven-governorates-houthis"
     }
    ],
    "claims": [
@@ -7772,22 +8039,23 @@
   {
    "label": "Gaza: killed since Oct 2023",
    "category": "casualties",
-   "asOf": "2026-12-06",
-   "asOfNote": "Dec 6, 2026",
+   "asOf": "2026-12-07",
+   "asOfNote": "Dec 7, 2026",
    "status": "DISPUTED",
    "rows": [
     {
-     "who": "Gaza health ministry (Telegram, Dec 6)",
-     "value": "74,812 killed, 176,432 injured (does not separate fighters)",
-     "source": "tg_mohgaza_7797"
+     "who": "Gaza health ministry (Telegram, Dec 7)",
+     "value": "74,818 killed, 176,448 injured (does not separate fighters)",
+     "source": "tg_mohgaza_7800"
     },
     {
      "who": "Israeli military",
      "value": "No comparable total; says many killed were fighters"
     }
    ],
-   "note": "Figure was 74,812 on Dec 5, 74,809 on Dec 3 and 74,793 on Nov 29 (via Wafa). Cumulative total as posted by the ministry on Dec 6; the Dec 6 report notes six more deaths from the dawn strike reached hospitals.",
+   "note": "Figure was 74,812 on Dec 6, 74,812 on Dec 5 and 74,793 on Nov 29 (via Wafa). Cumulative total as posted by the ministry on Dec 7.",
    "sources": [
+    "tg_mohgaza_7800",
     "tg_mohgaza_7797",
     "tg_mohgaza_7796",
     "mee_1129_gazadrone",
@@ -7797,14 +8065,14 @@
   {
    "label": "Gaza: killed since the Oct 10, 2025 ceasefire",
    "category": "casualties",
-   "asOf": "2026-12-06",
-   "asOfNote": "Dec 6, 2026 (Gaza health ministry Telegram; OCHA to Nov 30)",
+   "asOf": "2026-12-07",
+   "asOfNote": "Dec 7, 2026 (Gaza health ministry Telegram; OCHA to Nov 30)",
    "status": "DISPUTED",
    "rows": [
     {
-     "who": "Gaza health ministry (Telegram, Dec 6)",
-     "value": "1,739 killed, 6,291 injured since the ceasefire; 859 bodies recovered; 9 injuries reached hospitals in the last 24 hours, and the report separately notes 6 killed and 12 injured in the dawn strike",
-     "source": "tg_mohgaza_7797"
+     "who": "Gaza health ministry (Telegram, Dec 7)",
+     "value": "1,745 killed, 6,307 injured since the ceasefire; 859 bodies recovered; 6 killed and 16 injured reached hospitals in the last 24 hours",
+     "source": "tg_mohgaza_7800"
     },
     {
      "who": "Gaza health ministry (via UN OCHA, report of Nov 18)",
@@ -7828,6 +8096,7 @@
    ],
    "note": "UN verification lags; counts cover different periods. The MoH post dates the ceasefire to Oct 11; the map keeps the Oct 10 label. The Israeli military row dates from Nov 11 (Reuters).",
    "sources": [
+    "tg_mohgaza_7800",
     "tg_mohgaza_7797",
     "tg_mohgaza_7796",
     "tg_mohgaza_7786",
@@ -10099,6 +10368,81 @@
    "id": "aj_1206_corsair",
    "title": "Al Jazeera, Iran says it seized US sea drone that rescued downed F-16 pilot, Dec 6",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/iran-says-it-seized-us-sea-drone-that-rescued-downed-f-16-pilot"
+  },
+  {
+   "id": "am_1206_faisaliah",
+   "title": "Al-Monitor (Reuters), Riyadh's iconic Faisaliah Tower struck by drone in Houthi attack, Dec 6",
+   "url": "https://www.al-monitor.com/originals/2026/12/riyadhs-iconic-faisaliah-tower-struck-drone-houthi-attack"
+  },
+  {
+   "id": "tg_army21ye_4221",
+   "title": "Houthi military spokesman Telegram, claim of strike on Faisaliah Tower, Dec 6",
+   "url": "https://t.me/army21ye/4221"
+  },
+  {
+   "id": "mee_1207_canada",
+   "title": "Middle East Eye live blog, Canada condemns Houthi attack on Riyadh, Dec 7",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/canada-condemns-houthi-attack-riyadh-urges-protection-civilians"
+  },
+  {
+   "id": "dvids_1206_fogas",
+   "title": "CENTCOM via DVIDS, U.S. Disables Commercial Tanker Attempting to Violate Blockade Against Iran, Dec 6",
+   "url": "https://www.dvidshub.net/news/580826/us-disables-commercial-tanker-attempting-violate-blockade-against-iran"
+  },
+  {
+   "id": "mee_1207_fogas",
+   "title": "Middle East Eye live blog, Centcom says tanker violating naval blockade disabled in Gulf of Oman, Dec 7",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/centcom-says-commercial-tanker-violating-naval-blockade-disabled-gulf"
+  },
+  {
+   "id": "aj_1207_sheikhradwan",
+   "title": "Al Jazeera, Israeli air strike in Gaza kills at least two Palestinians, Dec 7",
+   "url": "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians"
+  },
+  {
+   "id": "mee_1207_sheikhradwan",
+   "title": "Middle East Eye live blog (Reuters), Israeli strike on Gaza kills two, wounds several others, Dec 7",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-strike-gaza-kills-two-wounds-several-others"
+  },
+  {
+   "id": "isw_1206",
+   "title": "ISW/CTP, Iran Update, December 6, 2026",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-december-6-2026"
+  },
+  {
+   "id": "mee_1207_beirut",
+   "title": "Middle East Eye live blog, Hezbollah supporters begin withdrawing from Beirut airport road, Dec 7",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-supporters-begin-withdrawing-beirut-airport-road"
+  },
+  {
+   "id": "mee_1207_128",
+   "title": "Middle East Eye live blog, Saudi-led coalition carried out 128 attacks in seven governorates, Houthis say, Dec 7",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-carried-out-128-attacks-seven-governorates-houthis"
+  },
+  {
+   "id": "tg_army21ye_4222",
+   "title": "Houthi military spokesman Telegram, claim of 128 Saudi strikes in 24 hours, Dec 6",
+   "url": "https://t.me/army21ye/4222"
+  },
+  {
+   "id": "am_1206_eisenkot",
+   "title": "Al-Monitor (Reuters), Israel's Eisenkot announces new government, set to unseat Netanyahu, Dec 6",
+   "url": "https://www.al-monitor.com/originals/2026/12/israels-eisenkot-announces-new-government-set-unseat-netanyahu-0"
+  },
+  {
+   "id": "mee_1207_katz",
+   "title": "Middle East Eye live blog, Israeli defence minister accuses Eisenkot of trying to block joint US-Israeli attack on Iran, Dec 7",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-defence-ministe-accuses-eisenkot-trying-block-joint-us-israeli"
+  },
+  {
+   "id": "am_1206_f16",
+   "title": "Al-Monitor (Reuters), Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says, Dec 6",
+   "url": "https://www.al-monitor.com/originals/2026/12/another-american-aircraft-brought-down-us-f-16-jet-near-strait-hormuz-us-military"
+  },
+  {
+   "id": "tg_mohgaza_7800",
+   "title": "Gaza Ministry of Health Telegram, daily report, Dec 7",
+   "url": "https://t.me/MOHMediaGaza/7800"
   }
  ]
 }
