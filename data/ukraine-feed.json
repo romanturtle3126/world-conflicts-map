@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastUpdated": "2026-12-07T11:04:22+00:00",
+  "lastUpdated": "2026-12-07T11:42:32+00:00",
   "note": "Auto-pulled headlines. Unverified until reviewed.",
   "feeds": [
    {
@@ -21,7 +21,7 @@
    {
     "source": "DW News",
     "ok": true,
-    "count": 10
+    "count": 11
    },
    {
     "source": "BBC News Europe",
@@ -36,7 +36,7 @@
    {
     "source": "Al Jazeera",
     "ok": true,
-    "count": 0
+    "count": 1
    },
    {
     "source": "UK Ministry of Defence (GOV.UK)",
@@ -57,6 +57,36 @@
  },
  "items": [
   {
+   "headline": "Zelensky warns UK that Russia 'hates you'",
+   "source": "BBC News Europe",
+   "link": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-07T11:38:45.000Z"
+  },
+  {
+   "headline": "Ukraine: Zelenskyy to meet with UK's Andy Burnham in London",
+   "source": "DW News",
+   "link": "https://www.dw.com/en/ukraine-zelenskyy-to-meet-with-uk-s-andy-burnham-in-london/live-80155178?maca=en-rss-en-all-1573-rdf",
+   "date": "2026-12-07T11:34:00.000Z"
+  },
+  {
+   "headline": "Zelensky arrives at 5th Parliamentary Summit of Crimean Platform",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-polytics/4192560-zelensky-arrives-at-5th-parliamentary-summit-of-crimean-platform.html",
+   "date": "2026-12-07T11:30:00.000Z"
+  },
+  {
+   "headline": "Ukraine hopes to hold prisoner exchange involving over 1,000 people by end of week, Budanov says",
+   "source": "Kyiv Independent",
+   "link": "https://kyivindependent.com/ukraine-hopes-to-hold-prisoner-exchange-involving-over-1-000-people-by-end-of-week-budanov-says/",
+   "date": "2026-12-07T11:14:06.000Z"
+  },
+  {
+   "headline": "European arms firms grow faster than US peers after Trump’s Ukraine shift",
+   "source": "Al Jazeera",
+   "link": "https://www.aljazeera.com/news/2026/12/7/european-arms-firms-grow-faster-than-us-peers-amid-trumps-ukraine-shift?traffic_source=rss",
+   "date": "2026-12-07T11:02:46.000Z"
+  },
+  {
    "headline": "Russian shelling damages residential buildings in Rivne region",
    "source": "Ukrinform",
    "link": "https://www.ukrinform.net/rubric-ato/4192541-russian-shelling-damages-residential-buildings-in-rivne-region.html",
@@ -67,6 +97,12 @@
    "source": "Kyiv Independent",
    "link": "https://kyivindependent.com/i-know-that-we-will-win-commander-in-chief-drapatyi-wants-to-reclaim-all-of-ukraine/",
    "date": "2026-12-07T10:46:02.000Z"
+  },
+  {
+   "headline": "Ukrainian intelligence shows Russian Molniya drone manufacturer and components connected to US",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/07/8066435/",
+   "date": "2026-12-07T10:46:00.000Z"
   },
   {
    "headline": "У противника сносит крышу 🌪 Расчет РСЗО «Торнадо-С» 232-й гвардейской реактивной артиллерийской бригады группировки «Центр» накрыл боевиков ВСУ в пункте временной дислокации. 📍 Днепропетровское направление Мы на французском 🗣",
@@ -109,6 +145,12 @@
    "headline": "Pletenchuk: Russia still has five ships, two submarines capable of launching up to 50 missiles",
    "source": "Ukrinform",
    "link": "https://www.ukrinform.net/rubric-ato/4192528-pletenchuk-russia-still-has-five-ships-two-submarines-capable-of-launching-up-to-50-missiles.html",
+   "date": "2026-12-07T10:00:00.000Z"
+  },
+  {
+   "headline": "Global arms producers earned record US$766bn in 2025, Ukraine's Ukroboronprom among top 100 – SIPRI",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/07/8066427/",
    "date": "2026-12-07T10:00:00.000Z"
   },
   {
@@ -247,12 +289,6 @@
    "date": "2026-12-07T08:02:00.000Z"
   },
   {
-   "headline": "Zelensky warns UK that Russia 'hates you'",
-   "source": "BBC News Europe",
-   "link": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-07T07:41:57.000Z"
-  },
-  {
    "headline": "War update: 203 clashes over past day, heaviest fighting in Kostiantynivka, Pokrovsk sectors",
    "source": "Ukrinform",
    "link": "https://www.ukrinform.net/rubric-ato/4192447-war-update-203-clashes-over-past-day-heaviest-fighting-in-kostiantynivka-pokrovsk-sectors.html",
@@ -327,22 +363,10 @@
    "date": "2026-12-07T06:30:00.000Z"
   },
   {
-   "headline": "Zelenskyy warns UK of threat of Russian hybrid attacks on London's financial markets",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/07/8066385/",
-   "date": "2026-12-07T06:24:00.000Z"
-  },
-  {
    "headline": "Russia’s war casualty toll in Ukraine up by 2,667 over past day",
    "source": "Ukrinform",
    "link": "https://www.ukrinform.net/rubric-ato/4192423-russias-war-casualty-toll-in-ukraine-up-by-2667-over-past-day.html",
    "date": "2026-12-07T06:15:00.000Z"
-  },
-  {
-   "headline": "From sanctions against Russia to direct arms sales to Ukraine – Politico details negotiations in the US Congress",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/07/8066384/",
-   "date": "2026-12-07T06:14:00.000Z"
   },
   {
    "headline": "CinC Drapatyi outlines expectations from NATO partners",
@@ -453,12 +477,6 @@
    "date": "2026-12-07T01:25:00.000Z"
   },
   {
-   "headline": "Ukrainian youth abroad launch joint platform as organizations from four countries unite",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-society/4192248-ukrainian-youth-abroad-launch-joint-platform-as-organizations-from-four-countries-unite.html",
-   "date": "2026-12-07T00:33:00.000Z"
-  },
-  {
    "headline": "Ukraine expected to receive upgraded Ruta cruise missiles by year's end, manufacturer says",
    "source": "Kyiv Independent",
    "link": "https://kyivindependent.com/ukraine-expected-to-receive-upgraded-ruta-cruise-missiles-by-years-end-manufacturer-says/",
@@ -553,12 +571,6 @@
    "source": "DW News",
    "link": "https://www.dw.com/en/ukraine-volodymyr-zelenskyy-in-uk-to-strengthen-cooperation/live-80149246?maca=en-rss-en-all-1573-rdf",
    "date": "2026-12-06T16:28:00.000Z"
-  },
-  {
-   "headline": "Ukraine destroyed 29 Russian warplanes in 2026, Zelensky says",
-   "source": "Kyiv Independent",
-   "link": "https://kyivindependent.com/ukraine-destroyed-29-russian-warplanes-in-2026-zelensky-says/",
-   "date": "2026-12-06T16:05:16.000Z"
   },
   {
    "headline": "Крупный улов «Рубикона» Дроноводы Центра перспективных технологий продолжают уничтожать цели в зоне спецоперации. Под удар попали👇: ▫️ немецкий танк Leopard 1A5 ▫️ автомобильная техника ▫️ наземные робототехнические комплексы ▫️ элементы системы связи и РЭБ ▫️ полевой пункт…",
