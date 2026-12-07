@@ -2,11 +2,11 @@
  "schemaVersion": 1,
  "map": "ukraine",
  "meta": {
-  "lastUpdated": "2026-12-06T06:04:08-05:00",
-  "coverage": "2026-10-10 to 2026-12-06",
+  "lastUpdated": "2026-12-07T06:03:47-05:00",
+  "coverage": "2026-10-10 to 2026-12-07",
   "notes": [
-   "Refreshed Dec 6, 2026 (about 06:00 Toronto) from the headline leads, Kyiv Independent, Ukrinform, and Telegram previews of the General Staff, Russian MoD and Air Force (Air Force channel showed only live alerts, no overnight totals for Dec 5-6).",
-   "ISW assessment and X posts were not read this run; Air Force launch totals for the night of Dec 5-6 were not found, so no launch stat was added.",
+   "Refreshed Dec 7, 2026 (about 06:00 Toronto) from the headline leads, Kyiv Independent, Ukrinform, and Telegram previews of the General Staff, Russian MoD and Air Force (Air Force channel showed only live alerts, no overnight totals for Dec 6-7).",
+   "ISW assessment and X posts were not read this run; Air Force launch totals for the night of Dec 6-7 were not found, so no launch stat was added.",
    "Coordinates are city-level or approximate (see coordPrecision); markers flagged 'oblast' are not geolocated.",
    "Casualty figures are as reported by the cited outlet at time of writing and may have been revised."
   ]
@@ -7317,6 +7317,52 @@
     }
    ],
    "read": "full"
+  },
+  {
+   "id": "zelenodolsk-1206",
+   "date": "2026-12-06",
+   "region": "south",
+   "oblast": "Dnipropetrovsk",
+   "front": "South (Dnipropetrovsk)",
+   "type": "drone",
+   "status": "ONE_PARTY",
+   "title": "Russian drones damage an energy facility in Zelenodolsk during 30+ attacks on Dnipropetrovsk region",
+   "caption": "Dnipropetrovsk regional military administration head Oleksandr Hanzha says Russian forces made more than 30 attacks on four districts on Dec 6. In Zelenodolsk (Kryvyi Rih district) drones damaged an energy facility; in Nikopol district dozens of FPV drones damaged infrastructure, a house and a car; in Synelnykove district a truck burned and five houses were damaged; Pavlohrad district reported no casualties. No deaths or injuries were reported in the article. The account is Ukrainian officials' only.",
+   "lat": 47.555,
+   "lon": 33.6591,
+   "coordPrecision": "city",
+   "place": "Zelenodolsk",
+   "sources": [
+    {
+     "id": "ukrinform_dnipro_1206",
+     "title": "Ukrinform: Russian forces attack Dnipropetrovsk region, damaging energy facility and residential areas (Dec 6)",
+     "url": "https://www.ukrinform.net/rubric-ato/4192352-russian-forces-attack-dnipropetrovsk-region-damaging-energy-facility-and-residential-areas.html"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "kryvyi-rih-1207",
+   "date": "2026-12-07",
+   "region": "south",
+   "oblast": "Dnipropetrovsk",
+   "front": "South (Dnipropetrovsk)",
+   "type": "drone",
+   "status": "ONE_PARTY",
+   "title": "Russia's MoD claims drone hits on a boat-repair firm in Kryvyi Rih and a cargo ship at Chornomorsk",
+   "caption": "Russia's Defence Ministry says that overnight its drones struck the 'Marine Systems' enterprise in Kryvyi Rih, which it says repairs landing and assault boats, and a cargo ship allegedly carrying weapons and military property in the port of Chornomorsk, south-west of Odesa. This is Russia's claim only; no Ukrainian account or independent confirmation of damage or casualties was found.",
+   "lat": 47.9057,
+   "lon": 33.394,
+   "coordPrecision": "city",
+   "place": "Kryvyy Rih",
+   "sources": [
+    {
+     "id": "mod_strikes_1207",
+     "title": "Russian Defence Ministry (Telegram): overnight drone strikes on Kryvyi Rih enterprise and ship at Chornomorsk (Dec 7)",
+     "url": "https://t.me/mod_russia/69670"
+    }
+   ],
+   "read": "full"
   }
  ],
  "stats": [
@@ -8747,6 +8793,21 @@
    "russia": {
     "value": "MoD claims 417 fixed-wing drones destroyed overnight over Belgorod, Bryansk, Kaluga, Oryol, Tula, Smolensk, Kursk, Ryazan, Tver, Nizhny Novgorod, Vladimir Oblasts, Moscow region and Crimea; plus 332 claimed during the day Dec 5 (08:00-20:00 Moscow)",
     "source": "mod_pvo_1206"
+   },
+   "independent": []
+  },
+  {
+   "label": "Ukrainian drones shot down over Russia (night of Dec 6-7)",
+   "category": "shootdowns",
+   "asOf": "2026-12-07",
+   "status": "ONE_PARTY",
+   "ukraine": {
+    "value": "No count published",
+    "source": null
+   },
+   "russia": {
+    "value": "MoD claims 210 fixed-wing drones destroyed overnight over Belgorod, Bryansk, Volgograd, Voronezh, Kursk, Rostov, Samara, Saratov and Ulyanovsk Oblasts, Bashkortostan, Crimea and the Black Sea; plus 56 claimed during the day Dec 6 (08:00-20:00 Moscow) over Belgorod, Bryansk and Kursk",
+    "source": "mod_pvo_1207"
    },
    "independent": []
   }
@@ -10986,6 +11047,21 @@
    "id": "ki_redkino_1206",
    "title": "Kyiv Independent: Ukrainian missiles, drones reportedly target Russian chemical plant in Tver Oblast (Dec 6)",
    "url": "https://kyivindependent.com/ukrainian-missiles-drones-target-russian-chemical-plant-in-tver-oblast/"
+  },
+  {
+   "id": "mod_pvo_1207",
+   "title": "Russian Defence Ministry (Telegram): air defence claims, night of Dec 6-7",
+   "url": "https://t.me/mod_russia/69668"
+  },
+  {
+   "id": "ukrinform_dnipro_1206",
+   "title": "Ukrinform: Russian forces attack Dnipropetrovsk region, damaging energy facility and residential areas (Dec 6)",
+   "url": "https://www.ukrinform.net/rubric-ato/4192352-russian-forces-attack-dnipropetrovsk-region-damaging-energy-facility-and-residential-areas.html"
+  },
+  {
+   "id": "mod_strikes_1207",
+   "title": "Russian Defence Ministry (Telegram): overnight drone strikes on Kryvyi Rih enterprise and ship at Chornomorsk (Dec 7)",
+   "url": "https://t.me/mod_russia/69670"
   }
  ]
 }
