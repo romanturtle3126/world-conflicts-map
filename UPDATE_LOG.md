@@ -2,6 +2,16 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-08 10:41 Toronto — Sudan — OK
+- Added 5 event(s):
+  - `ad-dibab-1204` 2026-12-04 [UNVERIFIED] SAF drone strike on family truck at Kilo 50 kills 25, monitor reports
+  - `geisan-drone-1202` 2026-12-02 [UNVERIFIED] Drone strike kills seven displaced civilians in Geisan locality, civil society group says
+  - `bau-displacement-1204` 2026-12-04 [CONFIRMED] 8,300 more households flee Bau locality villages, IOM says
+  - `um-baru-displacement-1202` 2026-12-02 [CONFIRMED] About 780 people flee Um Baru villages to Chad, IOM says
+  - `ad-damazin-1204` 2026-12-04 [UNVERIFIED] Emergency Lawyers document over 50,000 displaced families in Blue Nile
+- 5 new source link(s)
+- Totals: 25 events, 4 stats, 34 sources; coverage 2026-10-19 to 2026-12-04
+
 ## 2026-12-08 06:41 Toronto — Middle East — OK
 - Added 9 event(s):
   - `khasab-1207` 2026-12-07 [UNVERIFIED] UKMTO says LNG tanker hit by 'unknown projectile' near Oman in Hormuz; fire not fully contained
