@@ -2,14 +2,14 @@
  "schemaVersion": 1,
  "map": "sudan",
  "meta": {
-  "lastUpdated": "2026-12-05T18:34:28-05:00",
-  "coverage": "2026-10-19 to 2026-12-03",
+  "lastUpdated": "2026-12-08T10:41:48-05:00",
+  "coverage": "2026-10-19 to 2026-12-04",
   "notes": [
-   "Refreshed Dec 4, 2026 (about 7:20 AM Toronto) from Radio Dabanga, UN News and CARE (all read in full; Dabanga and ReliefWeb via the live browser), the Sudan INGO Forum and OCHA statements via ReliefWeb, and Sudan War Monitor (read in full, Arabic translated). Research window Dec 1 10:35 AM EST to Dec 4 7:20 AM EST (24 hours before the Dec 2 lastUpdated, plus the gap left by the failed Dec 3 run).",
+   "Refreshed Dec 8, 2026 (about 7:20 AM Toronto) from Sudan War Monitor and Radio Dabanga (both read in full; Dabanga read through the live browser), UNHCR's Blue Nile flash update via ReliefWeb, and an MSF release via ReliefWeb (read in full through the live browser). Research window Dec 4 6:34 PM EST (24 hours before the Dec 5 lastUpdated) to Dec 8 7:20 AM EST, plus the Dec 4 morning gap left after the previous run.",
    "All seven feed sources were ok in the morning pull (DW Africa and Al Jazeera carried no Sudan items).",
-   "Radio Dabanga's Dec 2 headline figure of at least 18 civilians killed in Blue Nile drone strikes is the HUDO Centre's count for the Nov 24 Damazin and Roseires attacks, so it was applied as an update to damazin-roseires-drones-1124 rather than a new event. Also in that article, and not added as events: the SAF Fourth Infantry Division's claim to have repelled an RSF/SPLM-N attack on El Silak on Dec 1 (party claim only, no independent confirmation), and a Tasees drone attack on Damazin on Dec 2 that military sources said was intercepted, with no casualty figure reported.",
-   "Considered and not added: IOM displacement of 1,035 people from Mabsout and Qardud Awlad Adam villages, Abu Karshola locality, South Kordofan (Nov 29-30) - Abu Karshola is not in the gazetteer under any spelling, so no marker could be placed; a Blue Nile civil society initiative's report of a drone strike on Damazin's South Airport neighbourhood (Block 59; house burned, one injured, blamed on the RSF and SPLM-N) - a single local-initiative report; the 45% petrol price hike (economic, no battlefield content).",
-   "No stat refreshed: the Secretary-General's Dec 2 warning that more than 19 million people in Sudan face acute food insecurity carried no new IPC figure (the existing stat records 19.5 million as of Oct 26), and the Blue Nile displaced stat was refreshed on Dec 2."
+   "Considered and not added: local-source reports of a second drone attack in the En Nahud area of West Kordofan on Dec 4-5, with no toll or location detail (Sudan War Monitor, Dec 8); the Bau locality governor's claim, relayed by Radio Dabanga on Dec 4, that the SAF had retaken Madim El Jabal (party claim only, no independent confirmation); the UN Secretary-General's Doha Forum remarks on foreign meddling in the war (statement only, no battlefield content); MSF's Dec 7 hunger and malnutrition release (its figures cover Jan-Oct 2026 and support no new stat).",
+   "No stat refreshed: UNHCR's Dec 7 flash update repeats the IOM total of about 257,000 people displaced in Blue Nile as of Nov 25, and no new IPC, OCHA or IOM state total was published in the window. The Emergency Lawyers count is carried as an UNVERIFIED event rather than folded into the IOM-based stat.",
+   "The Kilo 50 strike sits at oblast precision on Al Fula, the West Kordofan state capital: the gazetteer's only Ad Dibab point is a different place east of Khartoum, and no West Kordofan spelling of Ad Dibab is listed."
   ]
  },
  "events": [
@@ -605,6 +605,52 @@
    "read": "full"
   },
   {
+   "caption": "Radio Dabanga reported that a drone strike on the evening of Dec 2 killed seven displaced civilians at Diwana, in Danden El Sheikh village, Geisan locality, Blue Nile. The Blue Nile Civil Society Initiative, which reported the deaths, attributed the strike to the SAF; the victims belonged to three displaced families who had fled City 11 and were eating dinner when the drone struck, local sources said. The same evening, the Ed Damazin Resistance Committees said three RSF drones fell unexploded on a residential neighbourhood south of Blue Nile University in Damazin, causing no casualties. Both reports rest on local groups, with no independent confirmation.",
+   "coordPrecision": "approx",
+   "date": "2026-12-02",
+   "front": "Blue Nile & the south",
+   "id": "geisan-drone-1202",
+   "lat": 11.0667,
+   "lon": 34.6667,
+   "oblast": "Blue Nile",
+   "place": "Qaysan",
+   "read": "full",
+   "region": "blue-nile",
+   "sources": [
+    {
+     "id": "dabanga_1204",
+     "title": "Radio Dabanga: Drone strikes kill seven displaced civilians in Blue Nile and damage UN aid workers' guest house in South Darfur, Dec 4",
+     "url": "https://www.dabangasudan.org/en/all-news/article/drone-strikes-kill-seven-displaced-civilians-in-blue-nile-and-damage-un-aid-workers-guest-house-in-south-darfur"
+    }
+   ],
+   "status": "UNVERIFIED",
+   "title": "Drone strike kills seven displaced civilians in Geisan locality, civil society group says",
+   "type": "drone"
+  },
+  {
+   "caption": "The IOM's Displacement Tracking Matrix reported on Dec 2 that about 780 people had been displaced from Tarba and Jaktora villages in Um Baru locality, North Darfur, as security deteriorated, and that most of the affected families crossed the border into neighbouring Chad.",
+   "coordPrecision": "approx",
+   "date": "2026-12-02",
+   "front": "Kordofan & Darfur",
+   "id": "um-baru-displacement-1202",
+   "lat": 15.02,
+   "lon": 23.705,
+   "oblast": "North Darfur",
+   "place": "Um Baru",
+   "read": "full",
+   "region": "north-darfur",
+   "sources": [
+    {
+     "id": "swm_1207_umbaru",
+     "title": "Sudan War Monitor: hundreds displaced from Tarba and Jaktora villages, Um Baru locality, North Darfur (IOM DTM) (Arabic), Dec 7",
+     "url": "https://sudanwarmonitor.com/p/033"
+    }
+   ],
+   "status": "CONFIRMED",
+   "title": "About 780 people flee Um Baru villages to Chad, IOM says",
+   "type": "other"
+  },
+  {
    "caption": "A drone struck humanitarian premises in Nyala, South Darfur, at about 2 AM on Dec 3, directly hitting CARE's office and guesthouse and a guesthouse where UN and NGO personnel, including Sudan's Deputy Humanitarian Coordinator, were staying. CARE and the UN said nobody was physically harmed, though the buildings were severely damaged. Secretary-General António Guterres strongly condemned the strike and called for accountability; the UN did not attribute it to either side. Nyala is held by the RSF.",
    "coordPrecision": "city",
    "date": "2026-12-03",
@@ -631,6 +677,76 @@
    "status": "CONFIRMED",
    "title": "Drone strike hits humanitarian premises in Nyala",
    "type": "drone"
+  },
+  {
+   "caption": "Sudan War Monitor reported that a Sudanese army (SAF) drone bombed a civilian truck at dawn on Dec 4 at the Kilo 50 area of Ad Dibab locality, West Kordofan, killing 25 civilians and wounding 27. The truck was carrying members of one family back towards Ad Dibab town from a social gathering at Al Shurrab; lawyer Mohammed Ibrahim told the Monitor that six of the dead were women and seven were children, and that some of the wounded were taken to Ad Dibab hospital in critical condition. Ad Dibab's chamber of commerce condemned the strike on Dec 5 and demanded a transparent investigation. The report rests on local sources relayed by the Monitor, with no independent confirmation.",
+   "coordPrecision": "oblast",
+   "date": "2026-12-04",
+   "front": "Kordofan & Darfur",
+   "id": "ad-dibab-1204",
+   "lat": 11.7329,
+   "lon": 28.3579,
+   "oblast": "West Kordofan",
+   "place": "Al Fula",
+   "read": "full",
+   "region": "kordofan",
+   "sources": [
+    {
+     "id": "swm_1205_kilo50",
+     "title": "Sudan War Monitor: SAF drone bombs civilian truck at Kilo 50, Ad Dibab locality — 25 killed, 27 wounded (Arabic), Dec 5",
+     "url": "https://sudanwarmonitor.com/p/50-d4a"
+    }
+   ],
+   "status": "UNVERIFIED",
+   "title": "SAF drone strike on family truck at Kilo 50 kills 25, monitor reports",
+   "type": "drone"
+  },
+  {
+   "caption": "The IOM said a further 8,300 households were displaced between Nov 30 and Dec 4 from Jao, Bau, Maqia, Dirang, Maqanza and other nearby villages in Bau locality, Blue Nile, because of deteriorating security, moving to scattered sites within the locality. The new displacement follows the Nov 30 flight of 3,500 to 4,000 households from the same villages.",
+   "coordPrecision": "approx",
+   "date": "2026-12-04",
+   "dateNote": "Nov 30 – Dec 4, 2026",
+   "front": "Blue Nile & the south",
+   "id": "bau-displacement-1204",
+   "lat": 11.3833,
+   "lon": 34.0833,
+   "oblast": "Blue Nile",
+   "place": "Bau",
+   "read": "full",
+   "region": "blue-nile",
+   "sources": [
+    {
+     "id": "swm_1207_bau",
+     "title": "Sudan War Monitor: 8,300 households displaced from villages in Bau locality, Blue Nile (IOM) (Arabic), Dec 7",
+     "url": "https://sudanwarmonitor.com/p/8300"
+    }
+   ],
+   "status": "CONFIRMED",
+   "title": "8,300 more households flee Bau locality villages, IOM says",
+   "type": "other"
+  },
+  {
+   "caption": "The Emergency Lawyers group said its field assessment of 22 displacement sites between Nov 27 and Dec 4 documented more than 50,000 displaced families across Damazin, Roseires, Wad El Mahi and El Tadamon localities in Blue Nile, including 21,474 families in Damazin locality and 14,900 in Roseires locality's Nusaiba and El Azaza camps, and described severe shortages of food, drinking water, shelter and healthcare at the sites. The count is the group's own documentation and has not been independently verified; the IOM's state total stood at 257,020 people (52,141 households) as of Nov 25.",
+   "coordPrecision": "oblast",
+   "date": "2026-12-04",
+   "front": "Blue Nile & the south",
+   "id": "ad-damazin-1204",
+   "lat": 11.7891,
+   "lon": 34.3592,
+   "oblast": "Blue Nile",
+   "place": "Ad-Damazin",
+   "read": "full",
+   "region": "blue-nile",
+   "sources": [
+    {
+     "id": "dabanga_1206",
+     "title": "Radio Dabanga: Emergency Lawyers — 50,000 families displaced in Sudan's Blue Nile state, Dec 6",
+     "url": "https://www.dabangasudan.org/en/all-news/article/emergency-lawyers-50000-families-displaced-in-sudans-blue-nile-state"
+    }
+   ],
+   "status": "UNVERIFIED",
+   "title": "Emergency Lawyers document over 50,000 displaced families in Blue Nile",
+   "type": "other"
   }
  ],
  "lanes": [],
@@ -881,6 +997,31 @@
    "id": "care_1203",
    "title": "CARE (via ReliefWeb): Direct drone strike on CARE Sudan office in Nyala, South Darfur, Dec 3",
    "url": "https://reliefweb.int/report/sudan/direct-drone-strike-care-sudan-office-nyala-south-darfur"
+  },
+  {
+   "id": "swm_1205_kilo50",
+   "title": "Sudan War Monitor: SAF drone bombs civilian truck at Kilo 50, Ad Dibab locality — 25 killed, 27 wounded (Arabic), Dec 5",
+   "url": "https://sudanwarmonitor.com/p/50-d4a"
+  },
+  {
+   "id": "dabanga_1204",
+   "title": "Radio Dabanga: Drone strikes kill seven displaced civilians in Blue Nile and damage UN aid workers' guest house in South Darfur, Dec 4",
+   "url": "https://www.dabangasudan.org/en/all-news/article/drone-strikes-kill-seven-displaced-civilians-in-blue-nile-and-damage-un-aid-workers-guest-house-in-south-darfur"
+  },
+  {
+   "id": "swm_1207_bau",
+   "title": "Sudan War Monitor: 8,300 households displaced from villages in Bau locality, Blue Nile (IOM) (Arabic), Dec 7",
+   "url": "https://sudanwarmonitor.com/p/8300"
+  },
+  {
+   "id": "swm_1207_umbaru",
+   "title": "Sudan War Monitor: hundreds displaced from Tarba and Jaktora villages, Um Baru locality, North Darfur (IOM DTM) (Arabic), Dec 7",
+   "url": "https://sudanwarmonitor.com/p/033"
+  },
+  {
+   "id": "dabanga_1206",
+   "title": "Radio Dabanga: Emergency Lawyers — 50,000 families displaced in Sudan's Blue Nile state, Dec 6",
+   "url": "https://www.dabangasudan.org/en/all-news/article/emergency-lawyers-50000-families-displaced-in-sudans-blue-nile-state"
   }
  ]
 }
