@@ -2,6 +2,25 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-08 06:41 Toronto — Middle East — OK
+- Added 9 event(s):
+  - `khasab-1207` 2026-12-07 [UNVERIFIED] UKMTO says LNG tanker hit by 'unknown projectile' near Oman in Hormuz; fire not fully contained
+  - `khasab-1207-2` 2026-12-07 [ONE_PARTY] Iranian Navy says an oil tanker caught fire after hitting a naval mine east of Hormuz
+  - `khasab-1208` 2026-12-08 [ONE_PARTY] Iranian Army Navy says another 'violating' tanker hit a naval mine east of Hormuz and caught fire
+  - `riyadh-1207` 2026-12-07 [ONE_PARTY] Saudi-led coalition says it intercepted a Houthi ballistic missile aimed at Riyadh; AFP reports an explosion and alert
+  - `sanaa-1207` 2026-12-07 [ONE_PARTY] Houthi media say Saudi strikes killed nine in Yemen, including a Sanaa market; Houthis claim 93 raids and five Saudi drones downed
+  - `gaza-1207-2` 2026-12-07 [UNVERIFIED] Palestinian woman killed when a bombardment-damaged building collapses on tents in eastern Gaza City
+  - `jenin-1208` 2026-12-08 [UNVERIFIED] Israeli forces raid Arqa and Silat al-Harithiya in Jenin governorate, local media say
+  - `jerusalem-1208` 2026-12-08 [CONFIRMED] Eisenkot works to hold his coalition together before a Knesset vote; Tropper reportedly to resign over draft-exemption concessions
+  - `tehran-1207` 2026-12-07 [CONFIRMED] UN Security Council meets on Iran's nuclear programme; Iran protests the session
+- Updated 1 event(s):
+  - `khasab-1204-3` changed status, title, caption, sources, claims (status DISPUTED → CONFIRMED)
+- Stats: 3 updated, 0 added
+- Lanes: 1 updated
+- 15 new source link(s)
+- Totals: 245 events, 18 stats, 416 sources; coverage 2026-10-06 to 2026-12-08
+- warning: link https://www.bbc.co.uk/news/articles/cje39dnq1lplo returned 403 (site may block bots)
+
 ## 2026-12-08 06:03 Toronto — Ukraine — OK
 - Added 2 event(s):
   - `dnipro-1207` 2026-12-07 [ONE_PARTY] Russian daytime strike on central Dnipro injures four
