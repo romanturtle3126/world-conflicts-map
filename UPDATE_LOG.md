@@ -2,6 +2,14 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-08 06:03 Toronto — Ukraine — OK
+- Added 2 event(s):
+  - `dnipro-1207` 2026-12-07 [ONE_PARTY] Russian daytime strike on central Dnipro injures four
+  - `bila-tserkva-1207` 2026-12-07 [ONE_PARTY] Russian attack sets a car park on fire in Bila Tserkva
+- Stats: 0 updated, 1 added
+- 3 new source link(s)
+- Totals: 254 events, 88 stats, 453 sources; coverage 2026-10-10 to 2026-12-07
+
 ## 2026-12-07 06:42 Toronto — Middle East — OK
 - Added 7 event(s):
   - `riyadh-1206-2` 2026-12-06 [DISPUTED] Drone hits Faisaliah Tower in Riyadh; Houthis claim "large damage", Saudi civil defence says limited damage, no injuries
