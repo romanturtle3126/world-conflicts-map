@@ -2,11 +2,11 @@
  "schemaVersion": 1,
  "map": "ukraine",
  "meta": {
-  "lastUpdated": "2026-12-07T06:03:47-05:00",
+  "lastUpdated": "2026-12-08T06:03:54-05:00",
   "coverage": "2026-10-10 to 2026-12-07",
   "notes": [
-   "Refreshed Dec 7, 2026 (about 06:00 Toronto) from the headline leads, Kyiv Independent, Ukrinform, and Telegram previews of the General Staff, Russian MoD and Air Force (Air Force channel showed only live alerts, no overnight totals for Dec 6-7).",
-   "ISW assessment and X posts were not read this run; Air Force launch totals for the night of Dec 6-7 were not found, so no launch stat was added.",
+   "Refreshed Dec 8, 2026 (about 06:00 Toronto) from the headline leads, Ukrinform, and Telegram previews of the General Staff, Russian MoD and Air Force.",
+   "Air Force launch totals for the night of Dec 7-8, ISW and X posts were not found or read this run, so no launch stat was added; Kyiv Independent and Ukrainska Pravda articles were not opened (Ukrainska Pravda blocked automated access).",
    "Coordinates are city-level or approximate (see coordPrecision); markers flagged 'oblast' are not geolocated.",
    "Casualty figures are as reported by the cited outlet at time of writing and may have been revised."
   ]
@@ -7363,6 +7363,52 @@
     }
    ],
    "read": "full"
+  },
+  {
+   "id": "dnipro-1207",
+   "date": "2026-12-07",
+   "region": "south",
+   "oblast": "Dnipropetrovsk",
+   "front": "South (Dnipropetrovsk)",
+   "type": "drone",
+   "status": "ONE_PARTY",
+   "title": "Russian daytime strike on central Dnipro injures four",
+   "caption": "Dnipropetrovsk regional military administration head Oleksandr Hanzha says a Russian strike on Dnipro damaged a business facility and vehicles and injured four people, up from an initial three. Ukrinform relays the official account; no independent confirmation was found.",
+   "lat": 48.4666,
+   "lon": 35.0407,
+   "coordPrecision": "city",
+   "place": "Dnipro",
+   "sources": [
+    {
+     "id": "ukrinform_dnipro_1207",
+     "title": "Ukrinform: Russian drone strike on Dnipro injures four, damages business (Dec 7)",
+     "url": "https://www.ukrinform.net/rubric-ato/4192693-russian-drone-strike-on-dnipro-injures-four-damages-business.html"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "bila-tserkva-1207",
+   "date": "2026-12-07",
+   "region": "rear",
+   "oblast": "Kyiv",
+   "front": "Rear (Kyiv)",
+   "type": "drone",
+   "status": "ONE_PARTY",
+   "title": "Russian attack sets a car park on fire in Bila Tserkva",
+   "caption": "Kyiv regional military administration says an enemy attack caused a large fire at a vehicle parking lot in Bila Tserkva, damaging three trucks and one car. Casualty information was still being clarified, and earlier in the day a school, businesses and homes were reported damaged in the city. Official account only.",
+   "lat": 49.7994,
+   "lon": 30.1165,
+   "coordPrecision": "city",
+   "place": "Bila Tserkva",
+   "sources": [
+    {
+     "id": "ukrinform_btserkva_1207",
+     "title": "Ukrinform: Russian attack sparks large fire at car park in Bila Tserkva (Dec 7)",
+     "url": "https://www.ukrinform.net/rubric-ato/4192741-russian-attack-sparks-large-fire-at-car-park-in-bila-tserkva.html"
+    }
+   ],
+   "read": "full"
   }
  ],
  "stats": [
@@ -8808,6 +8854,21 @@
    "russia": {
     "value": "MoD claims 210 fixed-wing drones destroyed overnight over Belgorod, Bryansk, Volgograd, Voronezh, Kursk, Rostov, Samara, Saratov and Ulyanovsk Oblasts, Bashkortostan, Crimea and the Black Sea; plus 56 claimed during the day Dec 6 (08:00-20:00 Moscow) over Belgorod, Bryansk and Kursk",
     "source": "mod_pvo_1207"
+   },
+   "independent": []
+  },
+  {
+   "label": "Ukrainian drones shot down over Russia (night of Dec 7-8)",
+   "category": "shootdowns",
+   "asOf": "2026-12-08",
+   "status": "ONE_PARTY",
+   "ukraine": {
+    "value": "No count published",
+    "source": null
+   },
+   "russia": {
+    "value": "MoD claims 59 fixed-wing drones destroyed overnight over Belgorod, Voronezh, Kursk, Rostov, Ryazan, Samara, Saratov and Ulyanovsk Oblasts, Krasnodar Krai, Tatarstan and the Black Sea",
+    "source": "mod_pvo_1208"
    },
    "independent": []
   }
@@ -11062,6 +11123,21 @@
    "id": "mod_strikes_1207",
    "title": "Russian Defence Ministry (Telegram): overnight drone strikes on Kryvyi Rih enterprise and ship at Chornomorsk (Dec 7)",
    "url": "https://t.me/mod_russia/69670"
+  },
+  {
+   "id": "mod_pvo_1208",
+   "title": "Russian Defence Ministry (Telegram): air defence claims, night of Dec 7-8",
+   "url": "https://t.me/mod_russia/69688"
+  },
+  {
+   "id": "ukrinform_dnipro_1207",
+   "title": "Ukrinform: Russian drone strike on Dnipro injures four, damages business (Dec 7)",
+   "url": "https://www.ukrinform.net/rubric-ato/4192693-russian-drone-strike-on-dnipro-injures-four-damages-business.html"
+  },
+  {
+   "id": "ukrinform_btserkva_1207",
+   "title": "Ukrinform: Russian attack sparks large fire at car park in Bila Tserkva (Dec 7)",
+   "url": "https://www.ukrinform.net/rubric-ato/4192741-russian-attack-sparks-large-fire-at-car-park-in-bila-tserkva.html"
   }
  ]
 }
