@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastUpdated": "2026-12-08T15:41:53+00:00",
+  "lastUpdated": "2026-12-08T15:45:19+00:00",
   "note": "Auto-pulled headlines. Unverified until reviewed.",
   "feeds": [
    {
@@ -25,8 +25,8 @@
    },
    {
     "source": "France 24 Middle East",
-    "ok": false,
-    "error": "HTTP 403"
+    "ok": true,
+    "count": 25
    },
    {
     "source": "Al-Monitor",
@@ -105,6 +105,12 @@
    "source": "Al-Monitor",
    "link": "https://www.al-monitor.com/originals/2026/12/syrians-rally-streets-celebrate-two-years-assads-fall",
    "date": "2026-12-08T15:30:37.000Z"
+  },
+  {
+   "headline": "Thousands of Syrians rally in streets to celebrate two years since fall of Assad",
+   "source": "France 24 Middle East",
+   "link": "https://www.france24.com/en/middle-east/20261208-thousands-of-syrians-rally-in-streets-to-celebrate-two-years-since-fall-of-assad",
+   "date": "2026-12-08T15:17:23.000Z"
   },
   {
    "headline": "IDF: A short while ago, several Israeli civilians arrived in the eastern Golan Heights area and crossed into Syrian territory. IDF soldiers were dispatched to the area and operated to locate them and returned the civilians to Israeli territory. The detained civilians will be…",
@@ -272,6 +278,12 @@
    "source": "Middle East Eye",
    "link": "https://www.middleeasteye.net/news/could-turkey-russian-s-400-missile-systems-offer-saudi-arabia-defensive-lifeline",
    "date": "2026-12-08T13:00:23.000Z"
+  },
+  {
+   "headline": "‘Crimson Thread’: How an Israeli barrier in the West Bank is disrupting Palestinian life",
+   "source": "France 24 Middle East",
+   "link": "https://www.france24.com/en/middle-east/20261208-crimson-thread-israeli-barrier-west-bank-disrupting-palestinian-life",
+   "date": "2026-12-08T12:55:10.000Z"
   },
   {
    "headline": "Saudi Arabia launches another attack on Yemen’s capital, Sanaa 🔹Yemeni media report a new Saudi attack on Sanaa, with explosions heard following the assault. @TasnimNews",
@@ -477,6 +489,12 @@
    "date": "2026-12-08T08:25:03.000Z"
   },
   {
+   "headline": "'Eisenkot must be on his guard at all times: Master politician Netanyahu will fight to topple govt'",
+   "source": "France 24 Middle East",
+   "link": "https://www.france24.com/en/tv-shows/spotlight/20261208-eisenkot-must-be-on-his-guard-at-all-times-master-politician-netanyahu-will-fight-to-topple-govt",
+   "date": "2026-12-08T08:10:52.000Z"
+  },
+  {
    "headline": "🖥 Baqaei: End to war and blockade prerequisite for any talks 📌 Tehran, IRNA – Foreign Ministry spokesperson Esmaeil Baqaei says economic pressure will not weaken Iran’s resolve to defend its dignity, territorial integrity, and sovereignty, stressing that Tehran’s demands…",
    "source": "IRNA English (Telegram)",
    "official": "Iran (state agency IRNA)",
@@ -504,10 +522,22 @@
    "date": "2026-12-08T07:33:59.000Z"
   },
   {
+   "headline": "Two years after Assad’s fall, Syrians face rebuilding challenges",
+   "source": "France 24 Middle East",
+   "link": "https://www.france24.com/en/middle-east/20261208-two-years-after-assad-fall-syrians-face-rebuilding-challenges",
+   "date": "2026-12-08T07:28:42.000Z"
+  },
+  {
    "headline": "Freedom monitor downgrades Kuwait over Gulf state’s citizenship crackdown",
    "source": "Middle East Eye",
    "link": "https://www.middleeasteye.net/news/freedom-monitor-downgrades-kuwait-over-gulf-state-citizenship-crackdown",
    "date": "2026-12-08T07:16:21.000Z"
+  },
+  {
+   "headline": "Two years after Assad’s fall, rebuilding Syria remains a daunting task",
+   "source": "France 24 Middle East",
+   "link": "https://www.france24.com/en/video/20261208-two-years-after-assad-s-fall-syrians-rebuild-largely-on-their-own",
+   "date": "2026-12-08T07:04:51.000Z"
   },
   {
    "headline": "IDF: The Chief of the General Staff at a Hanukkah Candle-Lighting Ceremony With Wounded IDF Troops From the Loewenstein Rehabilitation Medical Center: “The story of the Maccabees teaches us that the strength of the people of Israel and its warriors has never been measured by…",
@@ -613,6 +643,12 @@
    "date": "2026-12-08T04:30:23.000Z"
   },
   {
+   "headline": "Amnesty honours ‘extraordinary conscience’ of Israel's Gaza war critics",
+   "source": "France 24 Middle East",
+   "link": "https://www.france24.com/en/middle-east/20261208-amnesty-hands-rights-prize-to-critics-of-israel-s-gaza-war",
+   "date": "2026-12-08T03:55:23.000Z"
+  },
+  {
    "headline": "Security Council plans 11th poll in effort to agree on new UN chief",
    "source": "Al-Monitor",
    "link": "https://www.al-monitor.com/originals/2026/12/security-council-plans-11th-poll-effort-agree-new-un-chief",
@@ -691,11 +727,23 @@
    "date": "2026-12-07T22:21:56.000Z"
   },
   {
+   "headline": "Ultra-Orthodox demand for military exemptions places Eisenkot in bind",
+   "source": "France 24 Middle East",
+   "link": "https://www.france24.com/en/tv-shows/a-propos/20261207-military-exemptions-demand-by-ultra-orthodox-places-eisenkot-in-bind",
+   "date": "2026-12-07T22:07:32.000Z"
+  },
+  {
    "headline": "Saudi Arabia attacks a domestic gas distribution station in Yemen’s Taiz province 🔹 Al-Masirah: Saudi forces targeted a commercial domestic gas distribution station located in Al-Zakrah, Taiz governorate, Yemen. @TasnimNews",
    "source": "Tasnim English (Telegram)",
    "official": "Iran (IRGC-affiliated Tasnim)",
    "link": "https://t.me/Tasnimnews_en/51922",
    "date": "2026-12-07T22:07:01.000Z"
+  },
+  {
+   "headline": "Ultra-Orthodox demand for military exemptions places Eisenkot in bind",
+   "source": "France 24 Middle East",
+   "link": "https://www.france24.com/en/military-exemptions-demand-by-ultra-orthodox-places-eisenkot-in-bind",
+   "date": "2026-12-07T22:05:57.000Z"
   },
   {
    "headline": "Israeli forces raid towns in occupied West Bank, local media reports",
@@ -800,6 +848,12 @@
    "date": "2026-12-07T19:41:02.000Z"
   },
   {
+   "headline": "'Open political confrontation between Hezbollah and the Lebanese government'",
+   "source": "France 24 Middle East",
+   "link": "https://www.france24.com/en/open-political-confrontation-between-hezbollah-and-the-lebanese-government",
+   "date": "2026-12-07T18:46:23.000Z"
+  },
+  {
    "headline": "Turkey financial regulator vows new penalties, AI surveillance amid $20B fund crisis",
    "source": "Al-Monitor",
    "link": "https://www.al-monitor.com/originals/2026/12/turkey-financial-regulator-vows-new-penalties-ai-surveillance-amid-20b-fund",
@@ -838,6 +892,12 @@
    "official": "Iran (state agency IRNA)",
    "link": "https://t.me/Irna_en/43065",
    "date": "2026-12-07T16:28:15.000Z"
+  },
+  {
+   "headline": "Israel: Who is Gadi Eisenkot?",
+   "source": "France 24 Middle East",
+   "link": "https://www.france24.com/en/video/20261207-israel-who-is-gadi-eisenkot",
+   "date": "2026-12-07T16:27:16.000Z"
   },
   {
    "headline": "🖥 Baqaei says coordination in Tehran remains intact despite wartime conditions 📌 Tehran, IRNA – Foreign Ministry spokesperson Esmaeil Baqaei says national unity and coordination among Iranian political, military and diplomatic institutions have remained strong amid wartime…",
@@ -983,6 +1043,12 @@
    "date": "2026-12-07T12:00:00.000Z"
   },
   {
+   "headline": "Lebanon: Hezbollah supporters block Beirut airport road",
+   "source": "France 24 Middle East",
+   "link": "https://www.france24.com/en/video/20261207-lebanon-hezbollah-supporters-block-beirut-airport-road",
+   "date": "2026-12-07T11:37:55.000Z"
+  },
+  {
    "headline": "🔻How did Tehrani-Moghadam’s assassination plot get exposed? Reported for the first time on RadioChe ↩️The fourth and final episode in RadioChe’s “Missile Quartet” series, titled “Negotiating with the Warrior – The Final Story of Hassan Tehrani; Iran’s Lasting Security,”…",
    "source": "Tasnim English (Telegram)",
    "official": "Iran (IRGC-affiliated Tasnim)",
@@ -1080,6 +1146,30 @@
    "date": "2026-12-07T09:58:41.000Z"
   },
   {
+   "headline": "Israel’s Eisenkot seeks to consolidate coalition after announcing minority govt",
+   "source": "France 24 Middle East",
+   "link": "https://www.france24.com/en/middle-east/20261207-middle-east-live-israel-s-eisenkot-seeks-to-consolidate-coalition-after-announcing-minority-govt",
+   "date": "2026-12-07T09:34:43.000Z"
+  },
+  {
+   "headline": "Gaza documentary ‘NAZA’ streams online worldwide for free after fierce Israeli response",
+   "source": "France 24 Middle East",
+   "link": "https://www.france24.com/en/middle-east/20261207-gaza-documentary-naza-streams-online-worldwide-for-free-after-fierce-israeli-response",
+   "date": "2026-12-07T09:14:19.000Z"
+  },
+  {
+   "headline": "'Irresponsible rhetoric: Netanyahu accuses Eisenkot of treason for proposing a minority government'",
+   "source": "France 24 Middle East",
+   "link": "https://www.france24.com/en/tv-shows/the-interview/20261207-irresponsible-rhetoric-netanyahu-accuses-eisenkot-of-treason-for-proposing-a-minority-government",
+   "date": "2026-12-07T09:09:22.000Z"
+  },
+  {
+   "headline": "'Irresponsible rhetoric: Netanyahu accuses Eisenkot of treason for proposing a minority government'",
+   "source": "France 24 Middle East",
+   "link": "https://www.france24.com/en/video/20261207-irresponsible-rhetoric-netanyahu-accuses-eisenkot-of-treason-for-proposing-a-minority-government",
+   "date": "2026-12-07T08:46:03.000Z"
+  },
+  {
    "headline": "A ceremony marking Iran’s Student Day was held at Iran University of Science and Technology on December 7, 2026, attended by President Masoud Pezeshkian and several university students and academics. 📲 @Irna_en",
    "source": "IRNA English (Telegram)",
    "official": "Iran (state agency IRNA)",
@@ -1126,6 +1216,12 @@
    "official": "Iran (IRGC-affiliated Tasnim)",
    "link": "https://t.me/Tasnimnews_en/51642",
    "date": "2026-12-06T22:34:06.000Z"
+  },
+  {
+   "headline": "Hezbollah supporters block Beirut airport route amid government clashes",
+   "source": "France 24 Middle East",
+   "link": "https://www.france24.com/en/middle-east/20261206-hezbollah-supporters-block-beirut-airport-route-amid-government-clashes",
+   "date": "2026-12-06T21:46:25.000Z"
   },
   {
    "headline": "The Ministry of Foreign Affairs of the Islamic Republic of Iran summoned the Azerbaijani ambassador 🔹 Ali Alizadeh, Ambassador of the Republic of Azerbaijan in Tehran, was summoned to the Ministry of Foreign Affairs following recent statements made by the President of…",
@@ -1252,16 +1348,70 @@
    "date": "2026-12-06T16:45:42.000Z"
   },
   {
+   "headline": "Israeli military kills chief of Hamas' armed wing in Gaza strike",
+   "source": "France 24 Middle East",
+   "link": "https://www.france24.com/en/israeli-military-kills-chief-of-hamas-armed-wing-in-gaza-strike",
+   "date": "2026-12-06T16:37:53.000Z"
+  },
+  {
+   "headline": "Israel : Opposition parties devided over how to end Netanyahu's rule",
+   "source": "France 24 Middle East",
+   "link": "https://www.france24.com/en/israel-opposition-parties-devided-over-how-to-end-netanyahu-s-rule",
+   "date": "2026-12-06T15:43:36.000Z"
+  },
+  {
+   "headline": "Eisenkot faces deadline to form a new Israeli government and unseat Netanyahu",
+   "source": "France 24 Middle East",
+   "link": "https://www.france24.com/en/eisenkot-faces-deadline-to-form-a-new-israeli-government-and-unseat-netanyahu",
+   "date": "2026-12-06T14:29:20.000Z"
+  },
+  {
    "headline": "Hamas military chief killed in overnight Gaza strike",
    "source": "BBC News Middle East",
    "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-06T12:17:02.000Z"
   },
   {
+   "headline": "Hezbollah vows to protest Lebanon govt 'indefinitely' as violence flares",
+   "source": "France 24 Middle East",
+   "link": "https://www.france24.com/en/hezbollah-vows-to-protest-lebanon-govt-indefinitely-as-violence-flares",
+   "date": "2026-12-06T09:55:01.000Z"
+  },
+  {
+   "headline": "Iran says war with US remains volatile as leaders attend Doha Forum",
+   "source": "France 24 Middle East",
+   "link": "https://www.france24.com/en/iran-says-war-with-us-remains-volatile-as-leaders-attend-doha-forum",
+   "date": "2026-12-06T09:47:29.000Z"
+  },
+  {
+   "headline": "Israel's Eisenkot announces he has enough votes to form a government",
+   "source": "France 24 Middle East",
+   "link": "https://www.france24.com/en/middle-east/20261206-israel-eisenkot-races-to-form-government-sunday-deadline-looms-netanyahu",
+   "date": "2026-12-06T08:32:22.000Z"
+  },
+  {
+   "headline": "Hezbollah chief vows to protest Lebanese government 'indefinitely' as violence flares",
+   "source": "France 24 Middle East",
+   "link": "https://www.france24.com/en/middle-east/20261205-hezbollah-chief-vows-to-protest-lebanese-government-indefinitely-as-violence-flares",
+   "date": "2026-12-05T19:27:20.000Z"
+  },
+  {
    "headline": "Hezbollah says it is launching political campaign to defend its existence",
    "source": "BBC News Middle East",
    "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-05T18:55:01.000Z"
+  },
+  {
+   "headline": "Is friendly fire to blame for the US F-16 crash in the Strait of Hormuz?",
+   "source": "France 24 Middle East",
+   "link": "https://www.france24.com/en/is-friendly-fire-to-blame-for-the-us-f-16-crash-in-the-strait-of-hormuz",
+   "date": "2026-12-05T16:25:48.000Z"
+  },
+  {
+   "headline": "Iran's military blames friendly fire for US F-16 crash in the Strait of Hormuz",
+   "source": "France 24 Middle East",
+   "link": "https://www.france24.com/en/iran-s-military-blames-friendly-fire-for-us-f-16-crash-in-the-strait-of-hormuz",
+   "date": "2026-12-05T14:37:16.000Z"
   },
   {
    "headline": "CENTCOM Forces Destroy 2nd IRGC Mine-laying Sea Drone",
