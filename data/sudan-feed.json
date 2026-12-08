@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastUpdated": "2026-12-08T15:41:56+00:00",
+  "lastUpdated": "2026-12-08T22:00:01+00:00",
   "note": "Auto-pulled headlines. Unverified until reviewed.",
   "feeds": [
    {
@@ -31,27 +31,39 @@
    {
     "source": "UN News Africa",
     "ok": true,
-    "count": 8
+    "count": 7
    },
    {
     "source": "Al Jazeera",
     "ok": true,
-    "count": 1
+    "count": 0
    }
   ]
  },
  "items": [
   {
+   "headline": "حاكم ولاية غرب كردفان ينفى دخول قوات العمل الخاص إلى الولاية",
+   "source": "Sudan War Monitor",
+   "link": "https://sudanwarmonitor.com/p/b0b",
+   "date": "2026-12-08T18:55:31.000Z"
+  },
+  {
+   "headline": "نزوح المئات من قريتي قردود نياما ولبان بمحلية العباسية",
+   "source": "Sudan War Monitor",
+   "link": "https://sudanwarmonitor.com/p/86c",
+   "date": "2026-12-08T16:06:57.000Z"
+  },
+  {
+   "headline": "نزوح 1,075 فردا من قري محلية الرهد بشمال كردفان",
+   "source": "Sudan War Monitor",
+   "link": "https://sudanwarmonitor.com/p/1075",
+   "date": "2026-12-08T16:06:10.000Z"
+  },
+  {
    "headline": "طائرة مسيرة للجيش السوداني تخلف قتلى واصابات باقليم دارفور",
    "source": "Sudan War Monitor",
    "link": "https://sudanwarmonitor.com/p/618",
    "date": "2026-12-08T14:52:48.000Z"
-  },
-  {
-   "headline": "RSF raids in South Kordofan kill 14 civilians, force thousands to flee",
-   "source": "Al Jazeera",
-   "link": "https://www.aljazeera.com/news/2026/12/8/rsf-raids-in-south-kordofan-kill-14-civilians-force-thousands-to-flee?traffic_source=rss",
-   "date": "2026-12-08T14:11:31.000Z"
   },
   {
    "headline": "Sudan | Joint Market Monitoring Initiative (JMMI) 01 - 10 October 2026",
@@ -66,9 +78,9 @@
    "date": "2026-12-08T06:50:41.000Z"
   },
   {
-   "headline": "Sudan: Hunger drives displacement along with conflict as drought and aid cuts worsen malnutrition in Darfur and eastern Chad",
+   "headline": "Drought and aid cuts worsen malnutrition in Darfur, Sudan",
    "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/sudan-hunger-drives-displacement-along-conflict-drought-and-aid-cuts-worsen-malnutrition-darfur-and-eastern-chad",
+   "link": "https://reliefweb.int/report/sudan/drought-and-aid-cuts-worsen-malnutrition-darfur-sudan",
    "date": "2026-12-08T05:01:00.000Z"
   },
   {
@@ -348,24 +360,6 @@
    "date": "2026-12-01T11:27:35.000Z"
   },
   {
-   "headline": "اتهام السلطة التنفيذية باستغلال السلطة القضائية في تصفية الخصومات السياسية",
-   "source": "Sudan War Monitor",
-   "link": "https://sudanwarmonitor.com/p/3d6",
-   "date": "2026-11-30T21:34:31.000Z"
-  },
-  {
-   "headline": "تجدد نزوح المئات من قرية ابو قلب بولاية غرب كردفان",
-   "source": "Sudan War Monitor",
-   "link": "https://sudanwarmonitor.com/p/584",
-   "date": "2026-11-30T16:26:23.000Z"
-  },
-  {
-   "headline": "اوتشا : 33 مليون شخص يحتاجون الي المساعدة في السودان",
-   "source": "Sudan War Monitor",
-   "link": "https://sudanwarmonitor.com/p/33-63a",
-   "date": "2026-11-30T07:01:36.000Z"
-  },
-  {
    "headline": "Aid is the ‘only hope’ for millions in Sudan, WFP chief warns, as funding cuts deepen hunger crisis",
    "source": "UN News Africa",
    "link": "https://news.un.org/feed/view/en/story/2026/11/1168793",
@@ -406,12 +400,6 @@
    "source": "UN News Africa",
    "link": "https://news.un.org/feed/view/en/story/2026/11/1168731",
    "date": "2026-11-03T12:00:00.000Z"
-  },
-  {
-   "headline": "Civilians in Sudan’s El Obeid trapped between drones and incarceration",
-   "source": "UN News Africa",
-   "link": "https://news.un.org/feed/view/en/story/2026/10/1168696",
-   "date": "2026-10-28T12:00:00.000Z"
   },
   {
    "headline": "Doctors tell the BBC about the targeting of Sudanese hospitals by paramilitary fighters",
