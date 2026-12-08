@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastUpdated": "2026-12-08T11:04:41+00:00",
+  "lastUpdated": "2026-12-08T11:42:25+00:00",
   "note": "Auto-pulled headlines. Unverified until reviewed.",
   "feeds": [
    {
@@ -71,7 +71,7 @@
    {
     "source": "Tasnim English (Telegram)",
     "ok": true,
-    "count": 6
+    "count": 4
    },
    {
     "source": "IRNA English (Telegram)",
@@ -81,6 +81,19 @@
   ]
  },
  "items": [
+  {
+   "headline": "'Born in Ukraine': Kyiv's drone expertise hits defence market",
+   "source": "Al-Monitor",
+   "link": "https://www.al-monitor.com/originals/2026/12/born-ukraine-kyivs-drone-expertise-hits-defence-market",
+   "date": "2026-12-08T11:30:25.000Z"
+  },
+  {
+   "headline": "Postponement of the capital gains tax implementation until the year 1407 Iranian Tax Organization: 🔹The law on speculation and arbitrage tax, aimed at curbing speculative activities in asset markets including real estate, automobiles, gold, and foreign exchange, has been…",
+   "source": "Tasnim English (Telegram)",
+   "official": "Iran (IRGC-affiliated Tasnim)",
+   "link": "https://t.me/Tasnimnews_en/52054",
+   "date": "2026-12-08T11:04:22.000Z"
+  },
   {
    "headline": "Qalibaf: Throughout my life, I have always obeyed the Leader in practice, and I still do today. Speaker of the Parliament: 🔹We must not abandon the political arena. As someone who must stand up, I aim to uphold and pursue the rights of the people, and to declare those rights…",
    "source": "Tasnim English (Telegram)",
@@ -274,6 +287,12 @@
    "source": "Middle East Eye",
    "link": "https://www.middleeasteye.net/news/freedom-monitor-downgrades-kuwait-over-gulf-state-citizenship-crackdown",
    "date": "2026-12-08T07:16:21.000Z"
+  },
+  {
+   "headline": "Two years after Assad’s fall, rebuilding Syria remains a daunting task",
+   "source": "France 24 Middle East",
+   "link": "https://www.france24.com/en/video/20261208-two-years-after-assad-s-fall-syrians-rebuild-largely-on-their-own",
+   "date": "2026-12-08T07:04:51.000Z"
   },
   {
    "headline": "IDF: The Chief of the General Staff at a Hanukkah Candle-Lighting Ceremony With Wounded IDF Troops From the Loewenstein Rehabilitation Medical Center: “The story of the Maccabees teaches us that the strength of the people of Israel and its warriors has never been measured by…",
@@ -1281,13 +1300,6 @@
    "date": "2026-12-06T13:44:42.000Z"
   },
   {
-   "headline": "🔻 Iranian, Qatari foreign ministers hold talks on sidelines of Doha Forum 📌 Tehran, IRNA – Foreign Minister Abbas Araghchi and his Qatari counterpart, Sheikh Mohammed bin Abdulrahman bin Jassim Al Thani, have held talks on the sidelines of the Doha Forum 2026 in Qatar. The…",
-   "source": "IRNA English (Telegram)",
-   "official": "Iran (state agency IRNA)",
-   "link": "https://t.me/Irna_en/42988",
-   "date": "2026-12-06T13:32:53.000Z"
-  },
-  {
    "headline": "Hamas military chief killed in overnight Gaza strike",
    "source": "BBC News Middle East",
    "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
@@ -1346,12 +1358,6 @@
    "source": "France 24 Middle East",
    "link": "https://www.france24.com/en/video/20261205-our-reporters-look-back-at-the-arab-springs-%E2%80%93-france-24-s-20th-anniversary",
    "date": "2026-12-05T12:25:02.000Z"
-  },
-  {
-   "headline": "Hezbollah supporters block Beirut roads and clash with Lebanese police over weapons case",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/hezbollah-supporters-block-beirut-roads-and-clash-with-lebanese-police-over-weapons-case",
-   "date": "2026-12-05T10:38:55.000Z"
   },
   {
    "headline": "CENTCOM Forces Destroy 2nd IRGC Mine-laying Sea Drone",
