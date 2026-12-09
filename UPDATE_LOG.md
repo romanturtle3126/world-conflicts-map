@@ -2,6 +2,22 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-09 06:41 Toronto — Middle East — OK
+- Added 9 event(s):
+  - `riyadh-1209` 2026-12-09 [CONFIRMED] Houthi projectile hits Riyadh's Kingdom Tower area, 13 injured; coalition says it downed two ballistic missiles
+  - `sanaa-1209` 2026-12-08 [ONE_PARTY] Houthi health ministry says Saudi strike on Sanaa's al-Hafa power station killed eight; Houthis claim 133 Saudi raids in 24 hours
+  - `khamis-mushait-1208` 2026-12-08 [ONE_PARTY] Saudi energy ministry says an LPG station in Khamis Mushait was targeted, injuring four workers
+  - `khasab-1208-2` 2026-12-08 [ONE_PARTY] IRGC Navy says two more tankers hit mines in eastern Hormuz, accuses US of air cover for 'unauthorised' route
+  - `beirut-1209` 2026-12-09 [CONFIRMED] Hezbollah supporters widen Beirut road closures over explosives case; army reopens roads later in the day
+  - `jerusalem-1209` 2026-12-09 [CONFIRMED] Knesset to hold confidence vote on Eisenkot's government on Thursday; vote may hinge on one member
+  - `baghdad-1209` 2026-12-09 [CONFIRMED] Iran's Araghchi visits Baghdad as US presses Iraq to curb ties with Iran
+  - `baghdad-1209-2` 2026-12-09 [UNVERIFIED] Reuters: Iraqi PM Zaidi agrees Kataib Hezbollah can stay in Jurf al-Sakhar under government oversight
+  - `quneitra-1208-2` 2026-12-08 [ONE_PARTY] IDF says Israeli civilians crossed into Syrian territory in the eastern Golan and were returned
+- Stats: 2 updated, 0 added
+- 14 new source link(s)
+- Totals: 254 events, 18 stats, 430 sources; coverage 2026-10-06 to 2026-12-09
+- warning: link https://www.bbc.co.uk/news/articles/cr782q4gv2glo returned 403 (site may block bots)
+
 ## 2026-12-09 06:04 Toronto — Ukraine — OK
 - Added 5 event(s):
   - `vinnytsia-1208` 2026-12-08 [ONE_PARTY] Russian strike on infrastructure facility on outskirts of Vinnytsia kills three, injures 13
