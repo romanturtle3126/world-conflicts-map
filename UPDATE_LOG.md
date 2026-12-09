@@ -2,6 +2,17 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-09 06:04 Toronto — Ukraine — OK
+- Added 5 event(s):
+  - `vinnytsia-1208` 2026-12-08 [ONE_PARTY] Russian strike on infrastructure facility on outskirts of Vinnytsia kills three, injures 13
+  - `poltava-1208` 2026-12-08 [ONE_PARTY] Russian drone hits a Poltava apartment block; 11 injured
+  - `dnipro-1208` 2026-12-08 [ONE_PARTY] Russian attack on DTEK energy facility leaves Dnipro and two districts without power
+  - `dinskaya-1208` 2026-12-08 [UNVERIFIED] Large fire reported after reported Ukrainian strike on Dinskaya oil depot in Krasnodar Krai
+  - `brovary-1209` 2026-12-09 [DISPUTED] Russia claims massive strike on Brovary plant and Zaporizhzhia; Ukraine reports hits at 24 locations
+- Stats: 1 updated, 2 added
+- 8 new source link(s)
+- Totals: 259 events, 90 stats, 461 sources; coverage 2026-10-10 to 2026-12-09
+
 ## 2026-12-08 10:41 Toronto — Sudan — OK
 - Added 5 event(s):
   - `ad-dibab-1204` 2026-12-04 [UNVERIFIED] SAF drone strike on family truck at Kilo 50 kills 25, monitor reports
