@@ -2,11 +2,11 @@
  "schemaVersion": 1,
  "map": "ukraine",
  "meta": {
-  "lastUpdated": "2026-12-08T06:03:54-05:00",
-  "coverage": "2026-10-10 to 2026-12-07",
+  "lastUpdated": "2026-12-09T06:04:01-05:00",
+  "coverage": "2026-10-10 to 2026-12-09",
   "notes": [
-   "Refreshed Dec 8, 2026 (about 06:00 Toronto) from the headline leads, Ukrinform, and Telegram previews of the General Staff, Russian MoD and Air Force.",
-   "Air Force launch totals for the night of Dec 7-8, ISW and X posts were not found or read this run, so no launch stat was added; Kyiv Independent and Ukrainska Pravda articles were not opened (Ukrainska Pravda blocked automated access).",
+   "Refreshed Dec 9, 2026 (about 07:00 Toronto) from the headline leads, Ukrinform and Kyiv Independent articles, and Telegram previews of the Air Force (kpszsu), General Staff and Russian MoD.",
+   "ISW's latest assessment and X posts were not read this run; the Air Force's figures for the night of Dec 8-9 are preliminary (as of 07:30 Kyiv) and the attack was still under way.",
    "Coordinates are city-level or approximate (see coordPrecision); markers flagged 'oblast' are not geolocated.",
    "Casualty figures are as reported by the cited outlet at time of writing and may have been revised."
   ]
@@ -7409,17 +7409,149 @@
     }
    ],
    "read": "full"
+  },
+  {
+   "id": "vinnytsia-1208",
+   "date": "2026-12-08",
+   "region": "rear",
+   "oblast": "Vinnytsia",
+   "front": "Rear (Vinnytsia)",
+   "type": "missile",
+   "status": "ONE_PARTY",
+   "title": "Russian strike on infrastructure facility on outskirts of Vinnytsia kills three, injures 13",
+   "caption": "Vinnytsia regional administration head Natalia Zabolotna says a Russian attack on a civilian infrastructure facility on the outskirts of Vinnytsia on Dec 8 killed three people and injured 13, one in critical condition; nearby buildings and vehicles were damaged. Earlier that morning a drone attack injured a 21-year-old woman and damaged lorries. Official account relayed by Ukrinform; no independent confirmation or Russian statement was found.",
+   "lat": 49.2322,
+   "lon": 28.4687,
+   "coordPrecision": "approx",
+   "place": "Vinnytsya",
+   "sources": [
+    {
+     "id": "ukrinform_vinnytsia_1208",
+     "title": "Ukrinform: Death toll from Russian strike on outskirts of Vinnytsia rises to three, with 13 injured (Dec 8)",
+     "url": "https://www.ukrinform.net/rubric-ato/4193071-death-toll-from-russian-strike-on-outskirts-of-vinnytsia-rises-to-three-with-13-injured.html"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "poltava-1208",
+   "date": "2026-12-08",
+   "region": "rear",
+   "oblast": "Poltava",
+   "front": "Rear (Poltava)",
+   "type": "drone",
+   "status": "ONE_PARTY",
+   "title": "Russian drone hits a Poltava apartment block; 11 injured",
+   "caption": "Poltava regional military administration head Vitalii Diakivnych says the number injured in the morning drone strike on a multi-storey residential block in Poltava rose to 11, including one child; three women are in moderately serious condition. Official account relayed by Ukrinform; no independent confirmation or Russian statement was found.",
+   "lat": 49.5893,
+   "lon": 34.5537,
+   "coordPrecision": "city",
+   "place": "Poltava",
+   "sources": [
+    {
+     "id": "ukrinform_poltava_1208",
+     "title": "Ukrinform: Casualties from explosion at Poltava high-rise rise to 11 (Dec 8)",
+     "url": "https://www.ukrinform.net/rubric-ato/4193111-casualties-from-explosion-at-poltava-highrise-rise-to-11.html"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "dnipro-1208",
+   "date": "2026-12-08",
+   "region": "south",
+   "oblast": "Dnipropetrovsk",
+   "front": "South (Dnipropetrovsk)",
+   "type": "energy",
+   "status": "ONE_PARTY",
+   "title": "Russian attack on DTEK energy facility leaves Dnipro and two districts without power",
+   "caption": "DTEK says a Russian attack on one of its energy facilities on Dec 8 caused a large-scale power cut in the city of Dnipro and the Dniprovskyi and Samarivskyi districts; engineers began restoring supply, prioritising critical infrastructure and homes. Account relayed by Ukrinform; no casualties were mentioned and no Russian statement or independent confirmation was found.",
+   "lat": 48.4666,
+   "lon": 35.0407,
+   "coordPrecision": "city",
+   "place": "Dnipro",
+   "sources": [
+    {
+     "id": "ukrinform_dnipro_1208",
+     "title": "Ukrinform: Russian attack causes large-scale power outage in Dnipropetrovsk region (Dec 8)",
+     "url": "https://www.ukrinform.net/rubric-ato/4193108-russian-attack-causes-largescale-power-outage-in-dnipropetrovsk-region.html"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "dinskaya-1208",
+   "date": "2026-12-08",
+   "region": "russia",
+   "oblast": "Krasnodar Krai, Russia",
+   "front": "Russia (deep strikes)",
+   "type": "deep-strike",
+   "status": "UNVERIFIED",
+   "title": "Large fire reported after reported Ukrainian strike on Dinskaya oil depot in Krasnodar Krai",
+   "caption": "The Kyiv Independent, citing Telegram monitoring channels, reports explosions and a large fire at an oil depot in Dinskaya late on Dec 8; Russian Telegram channel ASTRA's OSINT analysis identified it as the Rosneft-owned Dinskaya depot. Krasnodar Krai's regional operational headquarters said five people were injured. Ukraine's military had not commented and the Kyiv Independent could not verify the reports; the story was still developing.",
+   "lat": 45.2167,
+   "lon": 39.2259,
+   "coordPrecision": "city",
+   "place": "Dinskaya",
+   "sources": [
+    {
+     "id": "ki_dinskaya_1208",
+     "title": "Kyiv Independent: Large fire reported following Ukrainian strike on oil depot (Dec 8)",
+     "url": "https://kyivindependent.com/large-fire-reported-following-ukrainian-strike-on-oil-depot/"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "brovary-1209",
+   "date": "2026-12-09",
+   "region": "rear",
+   "oblast": "Kyiv",
+   "front": "Rear (Kyiv)",
+   "type": "missile",
+   "status": "DISPUTED",
+   "title": "Russia claims massive strike on Brovary plant and Zaporizhzhia; Ukraine reports hits at 24 locations",
+   "caption": "Russia's MoD says it carried out a massive strike overnight on Dec 9 with ground-launched high-precision weapons and drones on military-industrial and metallurgical enterprises and a transport site in Zaporizhzhia and Kyiv Oblast, naming a munitions-components plant in Brovary. Ukraine's Air Force says Russia used Iskander-M/S-400/Zircon ballistic missiles and 76 jet-powered Shahed drones, with hits recorded at 24 locations; the targets and damage are not independently confirmed and casualty figures were not yet available.",
+   "lat": 50.511,
+   "lon": 30.7911,
+   "coordPrecision": "city",
+   "place": "Brovary",
+   "sources": [
+    {
+     "id": "mod_strikes_1209",
+     "title": "Russian Defence Ministry (Telegram): massive strike on Zaporizhzhia and Kyiv Oblast, incl. Brovary (Dec 9)",
+     "url": "https://t.me/mod_russia/69719"
+    },
+    {
+     "id": "kpszsu_1209",
+     "title": "Ukraine Air Force (Telegram): night of Dec 8-9 attack summary (prelim., 07:30)",
+     "url": "https://t.me/kpszsu/103235"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Russia's MoD",
+     "says": "Massive strike with ground-launched high-precision weapons and strike drones hit military-industrial and metallurgy enterprises and a transport site in Zaporizhzhia and Kyiv Oblast, including a munitions components plant in Brovary.",
+     "source": "mod_strikes_1209"
+    },
+    {
+     "who": "Ukraine's Air Force",
+     "says": "Ballistic missiles (Iskander-M/S-400/Zircon) and 76 jet-powered Shaheds; 50 drones downed/suppressed as of 07:30, hits at 24 locations, debris fell at 4.",
+     "source": "kpszsu_1209"
+    }
+   ],
+   "read": "snippet"
   }
  ],
  "stats": [
   {
    "label": "Russian military personnel losses (cumulative, since Feb 24, 2022)",
    "category": "casualties",
-   "asOf": "2026-12-06",
+   "asOf": "2026-12-09",
    "status": "ONE_PARTY",
    "ukraine": {
-    "value": "1,667,824 killed and wounded, including +2,667 over the past day (General Staff figures, Dec 5); Dec 6 summary adds +2,293 for the day",
-    "source": "ki_gs_1205"
+    "value": "1,674,637 killed and wounded as of Dec 8, including +1,853 over the past day (General Staff via Kyiv Independent); Dec 9 summary adds +1,728 for the day",
+    "source": "ki_gs_1208"
    },
    "russia": {
     "value": "No official cumulative figure published",
@@ -8869,6 +9001,36 @@
    "russia": {
     "value": "MoD claims 59 fixed-wing drones destroyed overnight over Belgorod, Voronezh, Kursk, Rostov, Ryazan, Samara, Saratov and Ulyanovsk Oblasts, Krasnodar Krai, Tatarstan and the Black Sea",
     "source": "mod_pvo_1208"
+   },
+   "independent": []
+  },
+  {
+   "label": "Russian drones and missiles launched at Ukraine (night of Dec 8-9)",
+   "category": "shootdowns",
+   "asOf": "2026-12-09",
+   "status": "DISPUTED",
+   "ukraine": {
+    "value": "Air Force (preliminary, as of 07:30): ballistic missiles (Iskander-M/S-400/Zircon, number not given) and 76 Shahed drones (all jet-powered); 50 drones downed or suppressed; hits at 24 locations, debris at 4; attack still under way",
+    "source": "kpszsu_1209"
+   },
+   "russia": {
+    "value": "No launch count published; MoD says a massive strike hit military-industrial and metallurgy enterprises and a transport site in Zaporizhzhia and Kyiv Oblast",
+    "source": "mod_strikes_1209"
+   },
+   "independent": []
+  },
+  {
+   "label": "Ukrainian drones shot down over Russia (night of Dec 8-9)",
+   "category": "shootdowns",
+   "asOf": "2026-12-09",
+   "status": "ONE_PARTY",
+   "ukraine": {
+    "value": "No count published",
+    "source": null
+   },
+   "russia": {
+    "value": "MoD claims 125 fixed-wing drones destroyed overnight over Belgorod, Bryansk, Voronezh, Volgograd, Orenburg, Rostov, Samara, Saratov, Tambov and Ulyanovsk Oblasts, Krasnodar Krai, Bashkortostan and Crimea",
+    "source": "mod_pvo_1209"
    },
    "independent": []
   }
@@ -11138,6 +11300,46 @@
    "id": "ukrinform_btserkva_1207",
    "title": "Ukrinform: Russian attack sparks large fire at car park in Bila Tserkva (Dec 7)",
    "url": "https://www.ukrinform.net/rubric-ato/4192741-russian-attack-sparks-large-fire-at-car-park-in-bila-tserkva.html"
+  },
+  {
+   "id": "mod_pvo_1209",
+   "title": "Russian Defence Ministry (Telegram): air defence claims, night of Dec 8-9",
+   "url": "https://t.me/mod_russia/69717"
+  },
+  {
+   "id": "ki_gs_1208",
+   "title": "Kyiv Independent: General Staff: Russia has lost 1,674,637 troops in Ukraine since Feb. 24, 2022 (Dec 8)",
+   "url": "https://kyivindependent.com/general-staff-russia-has-lost-1-674-637-troops-in-ukraine-since-feb-24-2022/"
+  },
+  {
+   "id": "kpszsu_1209",
+   "title": "Ukraine Air Force (Telegram): night of Dec 8-9 attack summary (prelim., 07:30)",
+   "url": "https://t.me/kpszsu/103235"
+  },
+  {
+   "id": "mod_strikes_1209",
+   "title": "Russian Defence Ministry (Telegram): massive strike on Zaporizhzhia and Kyiv Oblast, incl. Brovary (Dec 9)",
+   "url": "https://t.me/mod_russia/69719"
+  },
+  {
+   "id": "ukrinform_vinnytsia_1208",
+   "title": "Ukrinform: Death toll from Russian strike on outskirts of Vinnytsia rises to three, with 13 injured (Dec 8)",
+   "url": "https://www.ukrinform.net/rubric-ato/4193071-death-toll-from-russian-strike-on-outskirts-of-vinnytsia-rises-to-three-with-13-injured.html"
+  },
+  {
+   "id": "ukrinform_poltava_1208",
+   "title": "Ukrinform: Casualties from explosion at Poltava high-rise rise to 11 (Dec 8)",
+   "url": "https://www.ukrinform.net/rubric-ato/4193111-casualties-from-explosion-at-poltava-highrise-rise-to-11.html"
+  },
+  {
+   "id": "ukrinform_dnipro_1208",
+   "title": "Ukrinform: Russian attack causes large-scale power outage in Dnipropetrovsk region (Dec 8)",
+   "url": "https://www.ukrinform.net/rubric-ato/4193108-russian-attack-causes-largescale-power-outage-in-dnipropetrovsk-region.html"
+  },
+  {
+   "id": "ki_dinskaya_1208",
+   "title": "Kyiv Independent: Large fire reported following Ukrainian strike on oil depot (Dec 8)",
+   "url": "https://kyivindependent.com/large-fire-reported-following-ukrainian-strike-on-oil-depot/"
   }
  ]
 }
