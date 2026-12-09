@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastUpdated": "2026-12-09T11:41:53+00:00",
+  "lastUpdated": "2026-12-09T18:15:05+00:00",
   "note": "Auto-pulled headlines. Unverified until reviewed.",
   "feeds": [
    {
@@ -21,7 +21,7 @@
    {
     "source": "BBC News Africa",
     "ok": true,
-    "count": 3
+    "count": 4
    },
    {
     "source": "DW Africa",
@@ -36,22 +36,40 @@
    {
     "source": "Al Jazeera",
     "ok": true,
-    "count": 1
+    "count": 0
    }
   ]
  },
  "items": [
   {
+   "headline": "From two players and a custom ball, South Sudan's blind footballers target LA 2028",
+   "source": "BBC News Africa",
+   "link": "https://www.bbc.co.uk/sport/articles/c8lyd3r063d0o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-09T16:55:02.000Z"
+  },
+  {
+   "headline": "Sudanese refugees demand protection after family attacked in Uganda camp",
+   "source": "Radio Dabanga",
+   "link": "https://www.dabangasudan.org/en/all-news/article/sudanese-refugees-demand-protection-after-family-attacked-in-uganda-camp",
+   "date": "2026-12-09T14:28:06.000Z"
+  },
+  {
+   "headline": "Darfur families face famine and displacement as drone strikes kill civilians",
+   "source": "Radio Dabanga",
+   "link": "https://www.dabangasudan.org/en/all-news/article/darfur-families-face-famine-and-displacement-as-drone-strikes-kill-civilians",
+   "date": "2026-12-09T13:17:58.000Z"
+  },
+  {
+   "headline": "اقتحام جامعة النيل الأزرق واقتياد مديرها من قبل قوة تابعة للمشتركة",
+   "source": "Sudan War Monitor",
+   "link": "https://sudanwarmonitor.com/p/652",
+   "date": "2026-12-09T11:40:33.000Z"
+  },
+  {
    "headline": "Sudan: Eastern Africa: Regional Cash and Voucher Assistance Overview (July - September 2026)",
    "source": "ReliefWeb Sudan",
    "link": "https://reliefweb.int/report/sudan/eastern-africa-regional-cash-and-voucher-assistance-overview-july-september-2026",
    "date": "2026-12-09T11:21:18.000Z"
-  },
-  {
-   "headline": "RSF warns 20-year low in journalist deaths hides growing global risks",
-   "source": "Al Jazeera",
-   "link": "https://www.aljazeera.com/news/2026/12/9/number-of-journalists-killed-worldwide-falls-but-progress-deceptive-rsf?traffic_source=rss",
-   "date": "2026-12-09T10:49:38.000Z"
   },
   {
    "headline": "Humanitarian Mine Action in Sudan (November 2026)",
@@ -352,24 +370,6 @@
    "source": "Sudan War Monitor",
    "link": "https://sudanwarmonitor.com/p/a57",
    "date": "2026-12-02T08:25:37.000Z"
-  },
-  {
-   "headline": "World AIDS Day: People living with HIV in Sudan face stigma, social isolation, government neglect",
-   "source": "Radio Dabanga",
-   "link": "https://www.dabangasudan.org/en/all-news/article/world-aids-day-people-living-with-hiv-in-sudan-face-stigma-social-isolation-government-neglect",
-   "date": "2026-12-01T22:14:00.000Z"
-  },
-  {
-   "headline": "طائرة مسيرة للجيش السوداني تستهدف سيارة نقل في منطقة بأم بادر تخلف 5 قتلى من المواطنين",
-   "source": "Sudan War Monitor",
-   "link": "https://sudanwarmonitor.com/p/917",
-   "date": "2026-12-01T18:09:16.000Z"
-  },
-  {
-   "headline": "Sudanese heritage scholars and community activists: ‘Networks keeping communities alive through war must have a voice in terms of peace’",
-   "source": "Radio Dabanga",
-   "link": "https://www.dabangasudan.org/en/all-news/article/sudanese-heritage-scholars-and-community-activists-networks-keeping-communities-alive-through-war-must-have-a-voice-in-terms-of-peace",
-   "date": "2026-12-01T13:52:00.000Z"
   },
   {
    "headline": "Aid is the ‘only hope’ for millions in Sudan, WFP chief warns, as funding cuts deepen hunger crisis",
