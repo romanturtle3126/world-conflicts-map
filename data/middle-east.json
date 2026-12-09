@@ -2,11 +2,11 @@
  "schemaVersion": 1,
  "map": "middle-east",
  "meta": {
-  "lastUpdated": "2026-12-08T06:41:48-05:00",
-  "coverage": "2026-10-06 to 2026-12-08",
+  "lastUpdated": "2026-12-09T06:41:16-05:00",
+  "coverage": "2026-10-06 to 2026-12-09",
   "notes": [
-   "Refreshed 2026-12-08 (UTC, scheduled run) from the headline leads file, ISW/CTP Iran Update of Dec 7, UN News, BBC, Al-Monitor (AFP), Middle East Eye live blogs, and Gaza MoH, Houthi spokesman, IRNA and Tasnim Telegram posts.",
-   "Not read: UKMTO site (blocked 403; LNG tanker incident via Middle East Eye), UN OCHA oPt (latest report still Dec 3, no update), CENTCOM and IDF on X (two site:x.com searches returned no Dec 7-8 posts; no X post read through the embed service), Hezbollah and Lebanese MoPH statements, IDF Telegram items in the feed were non-operational. No Brent figure refreshed. Hormuz traffic stat not refreshed.",
+   "Refreshed 2026-12-09 (UTC, scheduled run) from the headline leads file, BBC, Al-Monitor (Reuters/AFP), Al Jazeera, and Gaza MoH, Houthi spokesman, IDF, IRNA and Tasnim Telegram posts.",
+   "Not read: UKMTO site (403), ISW/CTP (403), CENTCOM and IDF on X (no useful X posts found or read through the embed service), Hezbollah and Lebanese MoPH statements, France 24 pages (blocked). UN OCHA oPt latest is still the Dec 3 report, no update. Brent and Hormuz traffic stats not refreshed.",
    "Marker positions are approximate (see coordPrecision)."
   ]
  },
@@ -7971,6 +7971,293 @@
      "url": "https://www.al-monitor.com/originals/2026/12/israels-eisenkot-strives-keep-his-coalition-together"
     }
    ]
+  },
+  {
+   "id": "sanaa-1209",
+   "date": "2026-12-08",
+   "region": "yemen",
+   "oblast": "Yemen (Sanaa)",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "airstrike",
+   "status": "ONE_PARTY",
+   "title": "Houthi health ministry says Saudi strike on Sanaa's al-Hafa power station killed eight; Houthis claim 133 Saudi raids in 24 hours",
+   "caption": "The Houthi-run health ministry says a Saudi strike on the al-Hafa power station in southern Sanaa killed eight people, including two women and a girl, and wounded 51 (AFP via BBC). It also says Saudi forces hit the perimeter of al-Khamsin hospital on Dec 8; BBC verified footage of a fire outside the hospital but no casualties were reported there. The Houthi military spokesman separately claims 133 Saudi air raids and missiles in 24 hours on Sanaa and eight other governorates. The coalition did not immediately comment (BBC). Casualty figures are not independently verified.",
+   "lat": 15.3545,
+   "lon": 44.2065,
+   "coordPrecision": "approx",
+   "place": "Sanaa",
+   "sources": [
+    {
+     "id": "bbc_1209_kingdom",
+     "title": "BBC, Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say, Dec 9",
+     "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo"
+    },
+    {
+     "id": "tg_army21ye_4225",
+     "title": "Houthi military spokesman Telegram, claim of 133 Saudi air raids and missiles in 24 hours, Dec 8",
+     "url": "https://t.me/army21ye/4225"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Houthi health ministry / military spokesman",
+     "says": "Saudi strike on al-Hafa power station killed 8 and wounded 51; 133 Saudi raids in 24 hours.",
+     "source": "tg_army21ye_4225"
+    },
+    {
+     "who": "Saudi-led coalition",
+     "says": "No comment on these strikes was read (BBC: no immediate comment).",
+     "source": "bbc_1209_kingdom"
+    }
+   ]
+  },
+  {
+   "id": "khamis-mushait-1208",
+   "date": "2026-12-08",
+   "region": "yemen",
+   "oblast": "Saudi Arabia (Khamis Mushait)",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "drone",
+   "status": "ONE_PARTY",
+   "title": "Saudi energy ministry says an LPG station in Khamis Mushait was targeted, injuring four workers",
+   "caption": "Saudi Arabia's energy ministry said on Dec 8 that an LPG station in the south-western city of Khamis Mushait was targeted, injuring four workers, some critically, and causing a fire that briefly suspended some operations (BBC). The ministry's statement as relayed did not name the attacker in the text read; the attack comes amid near-daily Houthi strikes on Saudi infrastructure. No independent account was read.",
+   "lat": 18.3,
+   "lon": 42.7333,
+   "coordPrecision": "city",
+   "place": "Khamis Mushait",
+   "sources": [
+    {
+     "id": "bbc_1209_kingdom",
+     "title": "BBC, Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say, Dec 9",
+     "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Saudi energy ministry",
+     "says": "An LPG station was targeted; four workers injured, some critically; fire caused some operations to be suspended.",
+     "source": "bbc_1209_kingdom"
+    }
+   ]
+  },
+  {
+   "id": "khasab-1208-2",
+   "date": "2026-12-08",
+   "region": "gulf",
+   "oblast": "Strait of Hormuz / Oman coast",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "naval",
+   "status": "ONE_PARTY",
+   "title": "IRGC Navy says two more tankers hit mines in eastern Hormuz, accuses US of air cover for 'unauthorised' route",
+   "caption": "The IRGC Navy's public relations office says an oil tanker caught fire after striking a naval mine on the coastal route north of Khasab on Dec 8, and later that two tankers in eastern Hormuz exploded and caught fire after hitting mines while trying an 'unauthorised' southern route with US air cover (IRNA, Tasnim). No independent report, ship names, casualties or US response were read, and it is not clear whether these overlap with the tankers in khasab-1208. The UKMTO site was blocked. Marker at Khasab is an area marker.",
+   "lat": 26.1799,
+   "lon": 56.2477,
+   "coordPrecision": "oblast",
+   "place": "Khasab",
+   "sources": [
+    {
+     "id": "tg_irna_43084",
+     "title": "IRNA English Telegram, Oil tanker suffers explosion, catches fire north of Khasab port: IRGC, Dec 8",
+     "url": "https://t.me/Irna_en/43084"
+    },
+    {
+     "id": "tg_tasnim_52129",
+     "title": "Tasnim English Telegram, IRGC Navy: two rogue tankers explode after hitting mines in eastern Hormuz, Dec 8",
+     "url": "https://t.me/Tasnimnews_en/52129"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "IRGC Navy",
+     "says": "Two rogue tankers hit mines and burned after taking an unauthorised route under US air cover; the strait is not an unrestricted passage.",
+     "source": "tg_tasnim_52129"
+    }
+   ]
+  },
+  {
+   "id": "quneitra-1208-2",
+   "date": "2026-12-08",
+   "region": "syria",
+   "oblast": "Syria (Quneitra, Golan)",
+   "front": "Lebanon & Syria",
+   "type": "other",
+   "status": "ONE_PARTY",
+   "title": "IDF says Israeli civilians crossed into Syrian territory in the eastern Golan and were returned",
+   "caption": "The IDF says several Israeli civilians entered Syrian territory in the eastern Golan Heights on Dec 8; soldiers located them and returned them to Israel, and they will be handed to police. The IDF condemned the incident as a danger to troops. No independent account was read.",
+   "lat": 33.126,
+   "lon": 35.8246,
+   "coordPrecision": "approx",
+   "place": "Quneitra",
+   "sources": [
+    {
+     "id": "tg_idf_19588",
+     "title": "IDF Telegram, Israeli civilians crossed into Syrian territory in the eastern Golan, Dec 8",
+     "url": "https://t.me/idfofficial/19588"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "IDF",
+     "says": "Civilians crossed into Syria and were returned; the incident disturbs operations and endangers soldiers.",
+     "source": "tg_idf_19588"
+    }
+   ]
+  },
+  {
+   "id": "riyadh-1209",
+   "date": "2026-12-09",
+   "region": "yemen",
+   "oblast": "Saudi Arabia (Riyadh)",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "missile",
+   "status": "CONFIRMED",
+   "title": "Houthi projectile hits Riyadh's Kingdom Tower area, 13 injured; coalition says it downed two ballistic missiles",
+   "caption": "Around 1:20 am on Dec 9 a projectile struck near the base of the 300-metre Kingdom Tower in Riyadh's Olaya district, wounding 13 people (seven Saudis, six foreign residents) and causing material damage, Saudi Civil Defence said. The Houthis had issued an evacuation warning for the tower hours earlier. The Saudi-led coalition said it intercepted two ballistic missiles and that a Riyadh tower was damaged without naming it; BBC says it was unclear whether the hit came from debris or another missile, and the type of projectile was still being determined. Reuters counts it as the third Olaya building hit in under a week.",
+   "lat": 24.6877,
+   "lon": 46.7219,
+   "coordPrecision": "city",
+   "place": "Riyadh",
+   "sources": [
+    {
+     "id": "bbc_1209_kingdom",
+     "title": "BBC, Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say, Dec 9",
+     "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo"
+    },
+    {
+     "id": "am_1209_kingdom",
+     "title": "Al-Monitor (Reuters), Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark, Dec 9",
+     "url": "https://www.al-monitor.com/originals/2026/12/saudi-kingdom-tower-damaged-13-injured-latest-houthi-attack-riyadh-landmark"
+    },
+    {
+     "id": "am_1209_kingdom_afp",
+     "title": "Al-Monitor (AFP), Houthis hit Saudi landmark after warning, Dec 8-9",
+     "url": "https://www.al-monitor.com/originals/2026/12/houthis-hit-saudi-landmark-after-warning"
+    },
+    {
+     "id": "tg_army21ye_4226",
+     "title": "Houthi military spokesman Telegram, call to evacuate Kingdom Tower, Dec 8",
+     "url": "https://t.me/army21ye/4226"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Houthi military spokesman",
+     "says": "Warned residents on Dec 8 to evacuate Kingdom Tower, calling it a legitimate target in response to Saudi strikes in Yemen; a Houthi politburo member said forces targeted the tower.",
+     "source": "tg_army21ye_4226"
+    },
+    {
+     "who": "Saudi-led coalition",
+     "says": "Intercepted and destroyed two ballistic missiles fired at Riyadh; a tower sustained material damage.",
+     "source": "bbc_1209_kingdom"
+    },
+    {
+     "who": "Saudi Civil Defence",
+     "says": "A projectile launched by the Houthis hit a tower; 13 injured; type of projectile being determined.",
+     "source": "am_1209_kingdom"
+    }
+   ]
+  },
+  {
+   "id": "beirut-1209",
+   "date": "2026-12-09",
+   "region": "lebanon",
+   "oblast": "Lebanon (Beirut)",
+   "front": "Lebanon & Syria",
+   "type": "unrest",
+   "status": "CONFIRMED",
+   "title": "Hezbollah supporters widen Beirut road closures over explosives case; army reopens roads later in the day",
+   "caption": "Hezbollah supporters blocked key roads in Beirut and in south and north-east Lebanon on Dec 9, pressing the government to reverse its Dec 1 decision to refer 13 people to the Judicial Council over suspected smuggling of explosives for the group; President Aoun signed the referral decree on Dec 8 and Speaker Nabih Berri voiced 'deep concern' (Reuters). Al Jazeera reports security forces began reopening streets after the morning protest ended, with no sign of the standoff ending. Hezbollah has called for a nationwide strike.",
+   "lat": 33.8933,
+   "lon": 35.5016,
+   "coordPrecision": "city",
+   "place": "Beirut",
+   "sources": [
+    {
+     "id": "am_1209_beirut",
+     "title": "Al-Monitor (Reuters), Beirut road closures widen as Hezbollah supporters keep up pressure, Dec 9",
+     "url": "https://www.al-monitor.com/originals/2026/12/beirut-road-closures-widen-hezbollah-supporters-keep-pressure"
+    },
+    {
+     "id": "aj_1209_lebanon",
+     "title": "Al Jazeera live, Lebanon roads reopen but no sign of an end to Hezbollah standoff, Dec 9",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/9/lebanon-live-pro-hezbollah-protesters-block-roads-after-calls-for-shutdown"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "jerusalem-1209",
+   "date": "2026-12-09",
+   "region": "israel",
+   "oblast": "Israel",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "diplomacy",
+   "status": "CONFIRMED",
+   "title": "Knesset to hold confidence vote on Eisenkot's government on Thursday; vote may hinge on one member",
+   "caption": "Speaker Matan Kahana called the Knesset session for 2 pm on Dec 10, four days before a Monday deadline. Eisenkot says his coalition of Yashar, Yesh Atid, Yisrael Beiteinu and the Democrats needs partners to reach 61 of 120 seats, and the outcome could come down to a single member (Al Jazeera/Reuters). Netanyahu has called a protest outside the Knesset.",
+   "lat": 31.769,
+   "lon": 35.2163,
+   "coordPrecision": "city",
+   "place": "Jerusalem",
+   "sources": [
+    {
+     "id": "aj_1209_knesset",
+     "title": "Al Jazeera (Reuters), Israel's Knesset to hold confidence vote on new Eisenkot government, Dec 9",
+     "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "baghdad-1209",
+   "date": "2026-12-09",
+   "region": "iraq",
+   "oblast": "Iraq (Baghdad)",
+   "front": "Iraq & Iran internal",
+   "type": "diplomacy",
+   "status": "CONFIRMED",
+   "title": "Iran's Araghchi visits Baghdad as US presses Iraq to curb ties with Iran",
+   "caption": "Foreign Minister Abbas Araghchi arrived in Baghdad on Dec 8 and met parliament speaker Haibat al-Halbousi and Iraqi counterpart Fuad Hussein, saying he is confident Iraq will not join US pressure to tighten the blockade and sanctions on Iran (Al Jazeera, citing Iranian state TV). Washington has been pressing Baghdad to curb its economic and strategic ties with Tehran.",
+   "lat": 33.3406,
+   "lon": 44.4009,
+   "coordPrecision": "city",
+   "place": "Baghdad",
+   "sources": [
+    {
+     "id": "aj_1209_araghchi",
+     "title": "Al Jazeera, Iran's Araghchi visits Iraq amid US war: Why it matters, Dec 9",
+     "url": "https://www.aljazeera.com/news/2026/12/9/irans-araghchi-visits-iraq-amid-us-war-why-it-matters"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "baghdad-1209-2",
+   "date": "2026-12-09",
+   "region": "iraq",
+   "oblast": "Iraq (Jurf al-Sakhar, south of Baghdad)",
+   "front": "Iraq & Iran internal",
+   "type": "other",
+   "status": "UNVERIFIED",
+   "title": "Reuters: Iraqi PM Zaidi agrees Kataib Hezbollah can stay in Jurf al-Sakhar under government oversight",
+   "caption": "Three Shi'ite politicians told Reuters that leaders of the ruling alliance, including PM Ali al-Zaidi, agreed not to use force to make Kataib Hezbollah leave Jurf al-Sakhar, about 60 km south of Baghdad, and instead let its fighters stay under the scrutiny of government troops who arrived on Nov 20. Security sources say at least 2,000 fighters still hold four locations in the town. Zaidi's office and Kataib did not comment in the text read. Anonymous sourcing; marker at Baghdad is an area marker.",
+   "lat": 33.3406,
+   "lon": 44.4009,
+   "coordPrecision": "oblast",
+   "place": "Baghdad",
+   "sources": [
+    {
+     "id": "am_1209_jurf",
+     "title": "Al-Monitor (Reuters), Iraqi leader Zaidi agrees to let Iran-backed militia sit tight for now, Dec 9",
+     "url": "https://www.al-monitor.com/originals/2026/12/exclusive-iraqi-leader-zaidi-agrees-let-iran-backed-militia-sit-tight-now"
+    }
+   ],
+   "read": "full"
   }
  ],
  "lanes": [
@@ -8344,41 +8631,41 @@
   {
    "label": "Gaza: killed since Oct 2023",
    "category": "casualties",
-   "asOf": "2026-12-08",
-   "asOfNote": "Dec 8, 2026",
+   "asOf": "2026-12-09",
+   "asOfNote": "Dec 9, 2026",
    "status": "DISPUTED",
    "rows": [
     {
-     "who": "Gaza health ministry (Telegram, Dec 8)",
-     "value": "74,820 killed, 176,457 injured (does not separate fighters)",
-     "source": "tg_mohgaza_7805"
+     "who": "Gaza health ministry (Telegram, Dec 9)",
+     "value": "74,822 killed, 176,472 injured (does not separate fighters)",
+     "source": "tg_mohgaza_7807"
     },
     {
      "who": "Israeli military",
      "value": "No comparable total; says many killed were fighters"
     }
    ],
-   "note": "Figure was 74,818 on Dec 7, 74,812 on Dec 6 and 74,793 on Nov 29 (via Wafa). Cumulative total as posted by the ministry on Dec 8.",
+   "note": "Figure was 74,820 on Dec 8, 74,818 on Dec 7 and 74,812 on Dec 6. Cumulative total as posted by the ministry on Dec 9.",
    "sources": [
+    "tg_mohgaza_7807",
     "tg_mohgaza_7805",
     "tg_mohgaza_7800",
     "tg_mohgaza_7797",
     "tg_mohgaza_7796",
-    "mee_1129_gazadrone",
-    "tg_mohgaza_7786"
+    "mee_1129_gazadrone"
    ]
   },
   {
    "label": "Gaza: killed since the Oct 10, 2025 ceasefire",
    "category": "casualties",
-   "asOf": "2026-12-08",
-   "asOfNote": "Dec 8, 2026 (Gaza health ministry Telegram; OCHA to Nov 30)",
+   "asOf": "2026-12-09",
+   "asOfNote": "Dec 9, 2026 (Gaza health ministry Telegram; OCHA to Nov 30)",
    "status": "DISPUTED",
    "rows": [
     {
-     "who": "Gaza health ministry (Telegram, Dec 8)",
-     "value": "1,747 killed, 6,316 injured since the ceasefire; 859 bodies recovered; 2 killed and 9 injured reached hospitals in the last 24 hours",
-     "source": "tg_mohgaza_7805"
+     "who": "Gaza health ministry (Telegram, Dec 9)",
+     "value": "1,749 killed, 6,331 injured since the ceasefire; 859 bodies recovered; 2 killed and 15 injured reached hospitals in the last 24 hours",
+     "source": "tg_mohgaza_7807"
     },
     {
      "who": "Gaza health ministry (via UN OCHA, report of Nov 18)",
@@ -8402,6 +8689,7 @@
    ],
    "note": "UN verification lags; counts cover different periods. The MoH post dates the ceasefire to Oct 11; the map keeps the Oct 10 label. The Israeli military row dates from Nov 11 (Reuters).",
    "sources": [
+    "tg_mohgaza_7807",
     "tg_mohgaza_7805",
     "tg_mohgaza_7800",
     "tg_mohgaza_7797",
@@ -10831,6 +11119,76 @@
    "id": "bbc_1207_f16",
    "title": "BBC, Fighter jet downed near Hormuz was 'friendly fire' incident, US military says, Dec 7",
    "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo"
+  },
+  {
+   "id": "bbc_1209_kingdom",
+   "title": "BBC, Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say, Dec 9",
+   "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo"
+  },
+  {
+   "id": "am_1209_kingdom",
+   "title": "Al-Monitor (Reuters), Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark, Dec 9",
+   "url": "https://www.al-monitor.com/originals/2026/12/saudi-kingdom-tower-damaged-13-injured-latest-houthi-attack-riyadh-landmark"
+  },
+  {
+   "id": "am_1209_kingdom_afp",
+   "title": "Al-Monitor (AFP), Houthis hit Saudi landmark after warning, Dec 8-9",
+   "url": "https://www.al-monitor.com/originals/2026/12/houthis-hit-saudi-landmark-after-warning"
+  },
+  {
+   "id": "tg_army21ye_4226",
+   "title": "Houthi military spokesman Telegram, call to evacuate Kingdom Tower, Dec 8",
+   "url": "https://t.me/army21ye/4226"
+  },
+  {
+   "id": "tg_army21ye_4225",
+   "title": "Houthi military spokesman Telegram, claim of 133 Saudi air raids and missiles in 24 hours, Dec 8",
+   "url": "https://t.me/army21ye/4225"
+  },
+  {
+   "id": "tg_tasnim_52129",
+   "title": "Tasnim English Telegram, IRGC Navy: two rogue tankers explode after hitting mines in eastern Hormuz, Dec 8",
+   "url": "https://t.me/Tasnimnews_en/52129"
+  },
+  {
+   "id": "tg_irna_43084",
+   "title": "IRNA English Telegram, Oil tanker suffers explosion, catches fire north of Khasab port: IRGC, Dec 8",
+   "url": "https://t.me/Irna_en/43084"
+  },
+  {
+   "id": "am_1209_beirut",
+   "title": "Al-Monitor (Reuters), Beirut road closures widen as Hezbollah supporters keep up pressure, Dec 9",
+   "url": "https://www.al-monitor.com/originals/2026/12/beirut-road-closures-widen-hezbollah-supporters-keep-pressure"
+  },
+  {
+   "id": "aj_1209_lebanon",
+   "title": "Al Jazeera live, Lebanon roads reopen but no sign of an end to Hezbollah standoff, Dec 9",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/9/lebanon-live-pro-hezbollah-protesters-block-roads-after-calls-for-shutdown"
+  },
+  {
+   "id": "aj_1209_knesset",
+   "title": "Al Jazeera (Reuters), Israel's Knesset to hold confidence vote on new Eisenkot government, Dec 9",
+   "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government"
+  },
+  {
+   "id": "am_1209_jurf",
+   "title": "Al-Monitor (Reuters), Iraqi leader Zaidi agrees to let Iran-backed militia sit tight for now, Dec 9",
+   "url": "https://www.al-monitor.com/originals/2026/12/exclusive-iraqi-leader-zaidi-agrees-let-iran-backed-militia-sit-tight-now"
+  },
+  {
+   "id": "aj_1209_araghchi",
+   "title": "Al Jazeera, Iran's Araghchi visits Iraq amid US war: Why it matters, Dec 9",
+   "url": "https://www.aljazeera.com/news/2026/12/9/irans-araghchi-visits-iraq-amid-us-war-why-it-matters"
+  },
+  {
+   "id": "tg_idf_19588",
+   "title": "IDF Telegram, Israeli civilians crossed into Syrian territory in the eastern Golan, Dec 8",
+   "url": "https://t.me/idfofficial/19588"
+  },
+  {
+   "id": "tg_mohgaza_7807",
+   "title": "Gaza Ministry of Health Telegram, daily report, Dec 9",
+   "url": "https://t.me/MOHMediaGaza/7807"
   }
  ]
 }
