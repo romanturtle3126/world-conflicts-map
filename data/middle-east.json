@@ -2,11 +2,11 @@
  "schemaVersion": 1,
  "map": "middle-east",
  "meta": {
-  "lastUpdated": "2026-12-09T06:41:16-05:00",
-  "coverage": "2026-10-06 to 2026-12-09",
+  "lastUpdated": "2026-12-10T06:41:18-05:00",
+  "coverage": "2026-10-06 to 2026-12-10",
   "notes": [
-   "Refreshed 2026-12-09 (UTC, scheduled run) from the headline leads file, BBC, Al-Monitor (Reuters/AFP), Al Jazeera, and Gaza MoH, Houthi spokesman, IDF, IRNA and Tasnim Telegram posts.",
-   "Not read: UKMTO site (403), ISW/CTP (403), CENTCOM and IDF on X (no useful X posts found or read through the embed service), Hezbollah and Lebanese MoPH statements, France 24 pages (blocked). UN OCHA oPt latest is still the Dec 3 report, no update. Brent and Hormuz traffic stats not refreshed.",
+   "Refreshed 2026-12-10 (UTC, scheduled run, about 11:50 UTC) from the headline leads file, BBC, Al Jazeera, Middle East Eye (Wafa/Al Jazeera relays), CTP-ISW Iran Update of Dec 9, and IDF, Gaza MoH, Houthi spokesman and IRNA Telegram posts.",
+   "Not read: UKMTO site (403), ISW site (403; CTP copy read), CENTCOM and IDF on X (no X posts read through the embed service), Hezbollah and Lebanese MoPH statements, Reuters/AP direct. UN OCHA oPt latest is still the Dec 3 report. Brent and Hormuz traffic stats not refreshed. The Knesset vote on the Eisenkot government (Dec 10, 2 pm Israel time) had not been reported yet.",
    "Marker positions are approximate (see coordPrecision)."
   ]
  },
@@ -8108,6 +8108,36 @@
    ]
   },
   {
+   "id": "gaza-1208",
+   "date": "2026-12-08",
+   "region": "gaza",
+   "oblast": "Gaza Strip (Gaza City)",
+   "front": "Gaza & West Bank",
+   "type": "airstrike",
+   "status": "ONE_PARTY",
+   "title": "IDF and Shin Bet say two Gaza City strikes on Dec 8 killed two Hamas military-wing commanders",
+   "caption": "In a joint announcement on Dec 9 the IDF and Shin Bet (ISA) say they struck twice in the Gaza City area on Tuesday, killing Muhammad As'ad Dib Tabil, a commander in Hamas's Military Intelligence Unit, and Abdellatif Arafat al-Abd Abu Qamar, a commander in the armed wing responsible for developing drones in northern Gaza. No Hamas statement, casualty figures from the Gaza Ministry of Health for these strikes, or independent report was read. Marker is the city centre.",
+   "lat": 31.5016,
+   "lon": 34.4667,
+   "coordPrecision": "approx",
+   "place": "Gaza",
+   "sources": [
+    {
+     "id": "tg_idf_19590",
+     "title": "IDF Telegram, joint IDF and ISA announcement on two Hamas commanders, Dec 9",
+     "url": "https://t.me/idfofficial/19590"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "IDF and Shin Bet",
+     "says": "Eliminated two Hamas military-wing commanders in two strikes in the Gaza City area on Dec 8.",
+     "source": "tg_idf_19590"
+    }
+   ]
+  },
+  {
    "id": "riyadh-1209",
    "date": "2026-12-09",
    "region": "yemen",
@@ -8243,9 +8273,9 @@
    "oblast": "Iraq (Jurf al-Sakhar, south of Baghdad)",
    "front": "Iraq & Iran internal",
    "type": "other",
-   "status": "UNVERIFIED",
-   "title": "Reuters: Iraqi PM Zaidi agrees Kataib Hezbollah can stay in Jurf al-Sakhar under government oversight",
-   "caption": "Three Shi'ite politicians told Reuters that leaders of the ruling alliance, including PM Ali al-Zaidi, agreed not to use force to make Kataib Hezbollah leave Jurf al-Sakhar, about 60 km south of Baghdad, and instead let its fighters stay under the scrutiny of government troops who arrived on Nov 20. Security sources say at least 2,000 fighters still hold four locations in the town. Zaidi's office and Kataib did not comment in the text read. Anonymous sourcing; marker at Baghdad is an area marker.",
+   "status": "DISPUTED",
+   "title": "Kataib Hezbollah in Jurf al-Sakhar: Reuters sources say it can stay; a senior Iraqi military official says it must leave by Dec 15",
+   "caption": "Three Shi'ite politicians told Reuters that leaders of the ruling alliance, including PM Ali al-Zaidi, agreed not to use force to make Kataib Hezbollah leave Jurf al-Sakhar, about 60 km south of Baghdad, and instead let its fighters stay under the scrutiny of government troops who arrived on Nov 20. Security sources say at least 2,000 fighters still hold four locations in the town. Zaidi's office and Kataib did not comment in the text read. CTP-ISW cites a Reuters interview on Dec 9 in which a senior Iraqi military official said Zaidi did not agree to let Kataib Hezbollah stay and that the militia will withdraw by Dec 15. Both accounts are anonymous; marker at Baghdad is an area marker.",
    "lat": 33.3406,
    "lon": 44.4009,
    "coordPrecision": "oblast",
@@ -8255,6 +8285,267 @@
      "id": "am_1209_jurf",
      "title": "Al-Monitor (Reuters), Iraqi leader Zaidi agrees to let Iran-backed militia sit tight for now, Dec 9",
      "url": "https://www.al-monitor.com/originals/2026/12/exclusive-iraqi-leader-zaidi-agrees-let-iran-backed-militia-sit-tight-now"
+    },
+    {
+     "id": "ctp_1209",
+     "title": "CTP-ISW, Iran Update, December 9, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-9-2026"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Three Shi'ite politicians (Reuters)",
+     "says": "Ruling-alliance leaders, including PM Zaidi, agreed not to use force and to let Kataib Hezbollah stay under government oversight.",
+     "source": "am_1209_jurf"
+    },
+    {
+     "who": "Senior Iraqi military official (Reuters, via CTP-ISW)",
+     "says": "Zaidi did not agree to the militia staying; it will withdraw from Jurf al-Sakhar by Dec 15.",
+     "source": "ctp_1209"
+    }
+   ]
+  },
+  {
+   "id": "bethlehem-1209",
+   "date": "2026-12-09",
+   "region": "westbank",
+   "oblast": "West Bank (Bethlehem governorate)",
+   "front": "Gaza & West Bank",
+   "type": "other",
+   "status": "ONE_PARTY",
+   "title": "Wafa says settlers shot dead a Palestinian man near Efrat, a day after he was detained by Israeli forces",
+   "caption": "Middle East Eye, relaying Wafa and local sources, reports Israeli settlers shot and killed Rani Yousef Ibrahim Shtayyeh, 33, on Wednesday night near the Efrat settlement south of Bethlehem; local sources say Israeli forces had detained him at his home in Beit Ummar the day before. No Israeli military or police statement was read. Marker at Bethlehem is approximate.",
+   "lat": 31.7049,
+   "lon": 35.2038,
+   "coordPrecision": "approx",
+   "place": "Bethlehem",
+   "sources": [
+    {
+     "id": "mee_1209_efrat",
+     "title": "Middle East Eye live blog, Israeli settlers kill Palestinian near Bethlehem, Dec 9",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-settlers-kill-palestinian-near-bethlehem"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Wafa / local sources (via Middle East Eye)",
+     "says": "Settlers shot and killed a 33-year-old man near Efrat; he had been detained from his Beit Ummar home the day before.",
+     "source": "mee_1209_efrat"
+    },
+    {
+     "who": "Israeli authorities",
+     "says": "No statement was read.",
+     "source": null
+    }
+   ]
+  },
+  {
+   "id": "khan-younis-1209",
+   "date": "2026-12-09",
+   "region": "gaza",
+   "oblast": "Gaza Strip (Khan Younis)",
+   "front": "Gaza & West Bank",
+   "type": "other",
+   "status": "UNVERIFIED",
+   "title": "Al Jazeera reports, citing medical sources, that Israeli fire killed a Palestinian in Khan Younis",
+   "caption": "Middle East Eye relays an Al Jazeera report, citing medical sources, that Israeli military fire killed a Palestinian in Khan Younis in southern Gaza on Dec 9. Only a one-line summary was read: no name, circumstances or Israeli statement. Marker at Khan Younis is approximate.",
+   "lat": 31.3402,
+   "lon": 34.3063,
+   "coordPrecision": "approx",
+   "place": "Khan Younis",
+   "sources": [
+    {
+     "id": "mee_1209_khanyounis",
+     "title": "Middle East Eye live blog, Israeli forces kill Palestinian in Khan Younis, report says, Dec 9",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-kill-palestinian-khan-younis-report-says"
+    }
+   ],
+   "read": "snippet"
+  },
+  {
+   "id": "khasab-1209",
+   "date": "2026-12-09",
+   "region": "gulf",
+   "oblast": "Strait of Hormuz / Oman coast",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "naval",
+   "status": "ONE_PARTY",
+   "title": "IRGC Navy says two more tankers exploded during a ship-to-ship crude transfer in eastern Hormuz",
+   "caption": "The IRGC Navy's public relations office said on the evening of Dec 9 that two tankers, with navigation systems off and attempting covert transit by unauthorised routes, exploded and caught fire during a ship-to-ship crude transfer in the eastern Strait of Hormuz (IRNA). No independent report, ship names, casualty figures or US response were read, and it is not clear whether these are the same vessels as in earlier IRGC claims. Marker at Khasab is an area marker.",
+   "lat": 26.1799,
+   "lon": 56.2477,
+   "coordPrecision": "oblast",
+   "place": "Khasab",
+   "sources": [
+    {
+     "id": "tg_irna_43113",
+     "title": "IRNA English Telegram, Two tankers explode during crude oil transfer east of Hormuz Strait: IRGC Navy, Dec 9",
+     "url": "https://t.me/Irna_en/43113"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "IRGC Navy",
+     "says": "Two tankers on unauthorised routes exploded and burned during a crude transfer east of Hormuz.",
+     "source": "tg_irna_43113"
+    }
+   ]
+  },
+  {
+   "id": "sanaa-1209-2",
+   "date": "2026-12-09",
+   "region": "yemen",
+   "oblast": "Yemen (Sanaa and eight governorates)",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "airstrike",
+   "status": "ONE_PARTY",
+   "title": "Houthis claim 68 Saudi air raids and missile strikes in 24 hours on Sanaa and other governorates",
+   "caption": "The Houthi military spokesman says Saudi aircraft and missiles carried out 68 raids in the past 24 hours on Sanaa and the governorates of Lahij, al-Jawf, Marib, Saada, Hajjah, Amran, Taiz and Hodeidah, causing \"dozens\" of dead and wounded, mostly women and children, and puts the total since the escalation at 7,155. The figures are the Houthis' own; the coalition's account was not read. Down from 133 claimed on Dec 8.",
+   "lat": 15.3545,
+   "lon": 44.2065,
+   "coordPrecision": "oblast",
+   "place": "Sanaa",
+   "sources": [
+    {
+     "id": "tg_army21ye_4235",
+     "title": "Houthi military spokesman Telegram, claim of 68 Saudi air raids and missiles in 24 hours, Dec 9",
+     "url": "https://t.me/army21ye/4235"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Houthi military spokesman",
+     "says": "68 Saudi air raids and missiles in 24 hours; dozens killed and wounded; 7,155 raids since the escalation.",
+     "source": "tg_army21ye_4235"
+    },
+    {
+     "who": "Saudi-led coalition",
+     "says": "No statement on these figures was read.",
+     "source": null
+    }
+   ]
+  },
+  {
+   "id": "jizan-1209",
+   "date": "2026-12-09",
+   "region": "yemen",
+   "oblast": "Saudi Arabia (Riyadh, Jeddah, Jizan, Khamis Mushait, Farasan)",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "missile",
+   "status": "ONE_PARTY",
+   "title": "Houthi military spokesman claims five strikes on Saudi targets, including Kingdom Tower, Jeddah port and Jizan and Farasan power plants",
+   "caption": "The Houthi military statement of Dec 9 claims five strikes in response to Saudi attacks on Yemen: the Kingdom Tower in Riyadh (direct hits, \"significant damage\"), Jeddah port, the Jizan power plant, a gas plant in Khamis Mushait (large fires) and the Farasan power station. A Kingdom Tower hit and injuries are confirmed in riyadh-1209 and a Khamis Mushait LPG station incident in khamis-mushait-1208; no Saudi account of damage at Jeddah, Jizan or Farasan was read, so those claims are unverified. Marker at Jizan is an area marker for targets across western Saudi Arabia.",
+   "lat": 16.8892,
+   "lon": 42.5511,
+   "coordPrecision": "oblast",
+   "place": "Jizan",
+   "sources": [
+    {
+     "id": "tg_army21ye_4230",
+     "title": "Houthi military spokesman Telegram (English), five operations in Saudi Arabia, Dec 9",
+     "url": "https://t.me/army21ye/4230"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Houthi military spokesman",
+     "says": "Five operations hit the Kingdom Tower, Jeddah port, Jizan power plant, Khamis Mushait gas plant and Farasan power station.",
+     "source": "tg_army21ye_4230"
+    },
+    {
+     "who": "Saudi authorities",
+     "says": "Saudi sources read confirm only the Riyadh tower damage (13 injured) and an LPG station incident in Khamis Mushait; nothing was read on the other claimed targets.",
+     "source": null
+    }
+   ]
+  },
+  {
+   "id": "gaza-1210",
+   "date": "2026-12-10",
+   "region": "gaza",
+   "oblast": "Gaza Strip (Gaza City)",
+   "front": "Gaza & West Bank",
+   "type": "other",
+   "status": "ONE_PARTY",
+   "title": "Gaza authorities say storms and weakened buildings killed a child and an elderly woman in Gaza City; at least 15 storm deaths",
+   "caption": "Al Jazeera, citing Gaza's Winter Emergency Committee and civil defence, reports a child was killed when a wall collapsed on a tent sheltering displaced people, hours after the body of an elderly woman was recovered from the Tel al-Hawa building whose top two floors caved in under rainwater (the building was damaged earlier by Israeli bombardment); two men are believed trapped. Al Jazeera's correspondent says at least 15 people have died from the storms, and the committee says about 187,000 people were affected. The Gaza Ministry of Health daily report separately lists three deaths from a building collapse. Figures come from Gaza authorities and were not independently verified.",
+   "lat": 31.5016,
+   "lon": 34.4667,
+   "coordPrecision": "city",
+   "place": "Gaza",
+   "sources": [
+    {
+     "id": "aj_1210_storms",
+     "title": "Al Jazeera, Storms claim more victims as they batter Gaza's displaced population, Dec 10",
+     "url": "https://www.aljazeera.com/news/2026/12/10/storms-claim-more-victims-as-they-batter-gazas-displaced-population"
+    },
+    {
+     "id": "tg_mohgaza_7808",
+     "title": "Gaza Ministry of Health Telegram, daily report, Dec 10",
+     "url": "https://t.me/MOHMediaGaza/7808"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Gaza Winter Emergency Committee / civil defence (via Al Jazeera)",
+     "says": "A child died in a wall collapse on a tent; an elderly woman was recovered from the Tel al-Hawa building; at least 15 storm deaths; 187,000 people affected.",
+     "source": "aj_1210_storms"
+    },
+    {
+     "who": "Gaza Ministry of Health",
+     "says": "Three citizens died and others were injured in a building collapse in the past 24 hours.",
+     "source": "tg_mohgaza_7808"
+    }
+   ]
+  },
+  {
+   "id": "beirut-1210",
+   "date": "2026-12-10",
+   "region": "lebanon",
+   "oblast": "Lebanon (Beirut)",
+   "front": "Lebanon & Syria",
+   "type": "unrest",
+   "status": "UNVERIFIED",
+   "title": "Hezbollah calls a day of protest in Beirut timed with a cabinet meeting, after a night of clashes near government headquarters",
+   "caption": "Al Jazeera reports Hezbollah called supporters onto the streets of Beirut on Dec 10, timed to a cabinet meeting, and that its correspondents see supporters gathering in downtown Beirut and near the government headquarters after a night of clashes between supporters and the army and security forces. Protests have run daily since the Dec 1 cabinet decision to refer 13 suspects over explosives smuggling to the Judicial Council. Single-outlet report; no casualty figures or army statement read.",
+   "lat": 33.8933,
+   "lon": 35.5016,
+   "coordPrecision": "city",
+   "place": "Beirut",
+   "sources": [
+    {
+     "id": "aj_1210_hezbollah",
+     "title": "Al Jazeera, Hezbollah calls for day of protest against the government in Lebanon, Dec 10",
+     "url": "https://www.aljazeera.com/news/2026/12/10/hezbollah-calls-for-day-of-protest-against-the-government-in-lebanon"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "jerusalem-1210",
+   "date": "2026-12-10",
+   "region": "israel",
+   "oblast": "Israel",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "diplomacy",
+   "status": "CONFIRMED",
+   "title": "Eisenkot coalition at 54 of 120 seats after ultra-Orthodox deal; Knesset confidence vote due Thursday, outcome expected to favour him",
+   "caption": "BBC reports Israel's parliament is expected to approve a minority government led by Gadi Eisenkot in a confidence vote on Dec 10. His prospective coalition holds 54 of 120 seats after a last-minute deal with United Torah Judaism, and the two Arab-led parties, outside the coalition, are expected to vote in favour or abstain (one has said it will vote in favour). Netanyahu's bloc has 46 seats; he and far-right partners have vowed to fight and protest. The vote had not been reported at the time of this update.",
+   "lat": 31.769,
+   "lon": 35.2163,
+   "coordPrecision": "city",
+   "place": "Jerusalem",
+   "sources": [
+    {
+     "id": "bbc_1210_knesset",
+     "title": "BBC, Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM, Dec 10",
+     "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo"
     }
    ],
    "read": "full"
@@ -8265,8 +8556,13 @@
    "id": "hormuz-lane",
    "name": "Strait of Hormuz",
    "status": "DISPUTED",
-   "text": "Dec 7-8: UKMTO says an LNG tanker was hit by an unknown projectile and caught fire near Oman (fire not contained; no casualties reported); Iran's Navy says an oil tanker hit a naval mine and caught fire east of the strait on Dec 7 and another on Dec 8, and that the strait stays closed until its demands are met. CENTCOM says the F-16 lost on Dec 4 was brought down by incorrect targeting by another US aircraft. Dec 6: CENTCOM says a US aircraft disabled the Angola-flagged tanker Fogas in the Gulf of Oman for trying to breach the blockade (seven vessels disabled since July, it says), and ISW/CTP says UKMTO reported an attack on a vessel anchored off the UAE, reportedly the sanctioned Alexandra; CENTCOM's preliminary assessment says the F-16 lost on Dec 4 was brought down by incorrect targeting by another US aircraft. Dec 5-6: the IRGC Navy says five tankers on an 'unauthorised route' were hit by explosions and fires in the eastern strait during ship-to-ship transfers, and earlier that a tanker exploded during a transfer; UKMTO (via AFP) says an India-flagged vessel at anchor 18 nm east of Fujairah was hit by an unknown projectile and the fire put out with all crew safe, after a tanker 9 nm east of Fujairah was hit on Dec 5 with crew injured; nobody has claimed the UKMTO incidents. Earlier: Iran says it seized a US unmanned vessel; the IRGC Navy says tankers hit mines north of Khasab; the US maintains its blockade of Iranian ports.",
+   "text": "Dec 9: the IRGC Navy says two more tankers exploded and burned during a ship-to-ship crude transfer in eastern Hormuz (IRNA); no independent report or ship names. Dec 7-8: UKMTO says an LNG tanker was hit by an unknown projectile and caught fire near Oman (fire not contained; no casualties reported); Iran's Navy says an oil tanker hit a naval mine and caught fire east of the strait on Dec 7 and another on Dec 8, and that the strait stays closed until its demands are met. CENTCOM says the F-16 lost on Dec 4 was brought down by incorrect targeting by another US aircraft. Dec 6: CENTCOM says a US aircraft disabled the Angola-flagged tanker Fogas in the Gulf of Oman for trying to breach the blockade (seven vessels disabled since July, it says), and ISW/CTP says UKMTO reported an attack on a vessel anchored off the UAE, reportedly the sanctioned Alexandra; CENTCOM's preliminary assessment says the F-16 lost on Dec 4 was brought down by incorrect targeting by another US aircraft. Dec 5-6: the IRGC Navy says five tankers on an 'unauthorised route' were hit by explosions and fires in the eastern strait during ship-to-ship transfers, and earlier that a tanker exploded during a transfer;",
    "sources": [
+    {
+     "id": "tg_irna_43113",
+     "title": "IRNA English Telegram, Two tankers explode during crude oil transfer east of Hormuz Strait: IRGC Navy, Dec 9",
+     "url": "https://t.me/Irna_en/43113"
+    },
     {
      "id": "mee_1208_lng",
      "title": "Middle East Eye live blog, UKMTO: LNG tanker hit by 'unknown projectile' in Hormuz, Dec 7",
@@ -8379,6 +8675,11 @@
     }
    ],
    "claims": [
+    {
+     "who": "Iran (IRGC Navy)",
+     "says": "Two tankers with navigation systems off exploded during a ship-to-ship crude transfer in eastern Hormuz on Dec 9, on unauthorised routes.",
+     "source": "tg_irna_43113"
+    },
     {
      "who": "Iran (Navy)",
      "says": "Tankers hit mines in a restricted area east of Hormuz on Dec 7 and Dec 8; strait closed until demands met.",
@@ -8631,41 +8932,41 @@
   {
    "label": "Gaza: killed since Oct 2023",
    "category": "casualties",
-   "asOf": "2026-12-09",
-   "asOfNote": "Dec 9, 2026",
+   "asOf": "2026-12-10",
+   "asOfNote": "Dec 10, 2026",
    "status": "DISPUTED",
    "rows": [
     {
-     "who": "Gaza health ministry (Telegram, Dec 9)",
-     "value": "74,822 killed, 176,472 injured (does not separate fighters)",
-     "source": "tg_mohgaza_7807"
+     "who": "Gaza health ministry (Telegram, Dec 10)",
+     "value": "74,826 killed, 176,485 injured (does not separate fighters)",
+     "source": "tg_mohgaza_7808"
     },
     {
      "who": "Israeli military",
      "value": "No comparable total; says many killed were fighters"
     }
    ],
-   "note": "Figure was 74,820 on Dec 8, 74,818 on Dec 7 and 74,812 on Dec 6. Cumulative total as posted by the ministry on Dec 9.",
+   "note": "Figure was 74,822 on Dec 9, 74,820 on Dec 8, 74,818 on Dec 7 and 74,812 on Dec 6. Cumulative total as posted by the ministry on Dec 10.",
    "sources": [
+    "tg_mohgaza_7808",
     "tg_mohgaza_7807",
     "tg_mohgaza_7805",
     "tg_mohgaza_7800",
     "tg_mohgaza_7797",
-    "tg_mohgaza_7796",
-    "mee_1129_gazadrone"
+    "tg_mohgaza_7796"
    ]
   },
   {
    "label": "Gaza: killed since the Oct 10, 2025 ceasefire",
    "category": "casualties",
-   "asOf": "2026-12-09",
-   "asOfNote": "Dec 9, 2026 (Gaza health ministry Telegram; OCHA to Nov 30)",
+   "asOf": "2026-12-10",
+   "asOfNote": "Dec 10, 2026 (Gaza health ministry Telegram; OCHA to Nov 30)",
    "status": "DISPUTED",
    "rows": [
     {
-     "who": "Gaza health ministry (Telegram, Dec 9)",
-     "value": "1,749 killed, 6,331 injured since the ceasefire; 859 bodies recovered; 2 killed and 15 injured reached hospitals in the last 24 hours",
-     "source": "tg_mohgaza_7807"
+     "who": "Gaza health ministry (Telegram, Dec 10)",
+     "value": "1,752 killed, 6,344 injured since the ceasefire; 860 bodies recovered; 4 deaths (3 new, 1 recovered) and 13 injured reached hospitals in the last 24 hours",
+     "source": "tg_mohgaza_7808"
     },
     {
      "who": "Gaza health ministry (via UN OCHA, report of Nov 18)",
@@ -8689,6 +8990,7 @@
    ],
    "note": "UN verification lags; counts cover different periods. The MoH post dates the ceasefire to Oct 11; the map keeps the Oct 10 label. The Israeli military row dates from Nov 11 (Reuters).",
    "sources": [
+    "tg_mohgaza_7808",
     "tg_mohgaza_7807",
     "tg_mohgaza_7805",
     "tg_mohgaza_7800",
@@ -11189,6 +11491,61 @@
    "id": "tg_mohgaza_7807",
    "title": "Gaza Ministry of Health Telegram, daily report, Dec 9",
    "url": "https://t.me/MOHMediaGaza/7807"
+  },
+  {
+   "id": "tg_mohgaza_7808",
+   "title": "Gaza Ministry of Health Telegram, daily report, Dec 10",
+   "url": "https://t.me/MOHMediaGaza/7808"
+  },
+  {
+   "id": "aj_1210_storms",
+   "title": "Al Jazeera, Storms claim more victims as they batter Gaza's displaced population, Dec 10",
+   "url": "https://www.aljazeera.com/news/2026/12/10/storms-claim-more-victims-as-they-batter-gazas-displaced-population"
+  },
+  {
+   "id": "tg_idf_19590",
+   "title": "IDF Telegram, joint IDF and ISA announcement on two Hamas commanders, Dec 9",
+   "url": "https://t.me/idfofficial/19590"
+  },
+  {
+   "id": "mee_1209_efrat",
+   "title": "Middle East Eye live blog, Israeli settlers kill Palestinian near Bethlehem, Dec 9",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-settlers-kill-palestinian-near-bethlehem"
+  },
+  {
+   "id": "mee_1209_khanyounis",
+   "title": "Middle East Eye live blog, Israeli forces kill Palestinian in Khan Younis, report says, Dec 9",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-kill-palestinian-khan-younis-report-says"
+  },
+  {
+   "id": "tg_irna_43113",
+   "title": "IRNA English Telegram, Two tankers explode during crude oil transfer east of Hormuz Strait: IRGC Navy, Dec 9",
+   "url": "https://t.me/Irna_en/43113"
+  },
+  {
+   "id": "tg_army21ye_4230",
+   "title": "Houthi military spokesman Telegram (English), five operations in Saudi Arabia, Dec 9",
+   "url": "https://t.me/army21ye/4230"
+  },
+  {
+   "id": "tg_army21ye_4235",
+   "title": "Houthi military spokesman Telegram, claim of 68 Saudi air raids and missiles in 24 hours, Dec 9",
+   "url": "https://t.me/army21ye/4235"
+  },
+  {
+   "id": "aj_1210_hezbollah",
+   "title": "Al Jazeera, Hezbollah calls for day of protest against the government in Lebanon, Dec 10",
+   "url": "https://www.aljazeera.com/news/2026/12/10/hezbollah-calls-for-day-of-protest-against-the-government-in-lebanon"
+  },
+  {
+   "id": "bbc_1210_knesset",
+   "title": "BBC, Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM, Dec 10",
+   "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo"
+  },
+  {
+   "id": "ctp_1209",
+   "title": "CTP-ISW, Iran Update, December 9, 2026",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-december-9-2026"
   }
  ]
 }
