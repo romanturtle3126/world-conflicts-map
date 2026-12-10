@@ -2,6 +2,16 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-10 07:25 Toronto — Sudan — OK
+- Added 5 event(s):
+  - `er-rahad-1206` 2026-12-06 [CONFIRMED] 1,075 people flee three villages in Er Rahad locality, IOM says
+  - `abbassiya-1207` 2026-12-07 [UNVERIFIED] Armed attacks on at least 10 Abbassiya villages kill more than 20, UN relays
+  - `kutum-1207` 2026-12-07 [UNVERIFIED] Drone strike on Kutum-Mellit commercial vehicles kills at least 10, monitors report
+  - `abbassiya-1208` 2026-12-08 [CONFIRMED] Three IOM-recorded flights from Abbassiya villages total 3,025 people
+  - `abu-zueima-1208` 2026-12-08 [DISPUTED] Army-aligned sources claim Abu Zueima; RSF-affiliated media deny it
+- 8 new source link(s)
+- Totals: 30 events, 4 stats, 42 sources; coverage 2026-10-19 to 2026-12-08
+
 ## 2026-12-10 06:41 Toronto — Middle East — OK
 - Added 1 event(s):
   - `jizan-1209` 2026-12-09 [ONE_PARTY] Houthi military spokesman claims five strikes on Saudi targets, including Kingdom Tower, Jeddah port and Jizan and Farasan power plants
