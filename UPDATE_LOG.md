@@ -2,6 +2,16 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-10 06:04 Toronto — Ukraine — OK
+- Added 3 event(s):
+  - `chernihiv-1209` 2026-12-09 [CONFIRMED] Russian strike on shopping centre in Chernihiv kills one, injures about 32
+  - `ternopil-1210` 2026-12-10 [DISPUTED] Overnight drone strike on Ternopil energy infrastructure cuts power and water
+  - `orikhiv-1209` 2026-12-09 [DISPUTED] Russia claims capture of Orikhiv; Ukraine denies it
+- Stats: 1 updated, 3 added
+- 9 new source link(s)
+- Totals: 262 events, 93 stats, 470 sources; coverage 2026-10-10 to 2026-12-10
+- warning: link https://www.pravda.com.ua/eng/news/2026/12/10/8066998/ returned 403 (site may block bots)
+
 ## 2026-12-09 06:41 Toronto — Middle East — OK
 - Added 9 event(s):
   - `riyadh-1209` 2026-12-09 [CONFIRMED] Houthi projectile hits Riyadh's Kingdom Tower area, 13 injured; coalition says it downed two ballistic missiles
