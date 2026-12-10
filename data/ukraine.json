@@ -2,11 +2,11 @@
  "schemaVersion": 1,
  "map": "ukraine",
  "meta": {
-  "lastUpdated": "2026-12-09T06:04:01-05:00",
-  "coverage": "2026-10-10 to 2026-12-09",
+  "lastUpdated": "2026-12-10T06:04:51-05:00",
+  "coverage": "2026-10-10 to 2026-12-10",
   "notes": [
-   "Refreshed Dec 9, 2026 (about 07:00 Toronto) from the headline leads, Ukrinform and Kyiv Independent articles, and Telegram previews of the Air Force (kpszsu), General Staff and Russian MoD.",
-   "ISW's latest assessment and X posts were not read this run; the Air Force's figures for the night of Dec 8-9 are preliminary (as of 07:30 Kyiv) and the attack was still under way.",
+   "Refreshed Dec 10, 2026 (about 06:00 Toronto) from the headline leads, Kyiv Independent, Ukrinform and UN News articles, and Telegram previews of the Air Force (kpszsu), General Staff and Russian MoD.",
+   "ISW's assessment for Dec 9 was not yet indexed and was not read; direct X posts were not found by search, so no X post is cited. The Air Force's final figures for the night of Dec 9-10 are preliminary (as of 08:00 Kyiv).",
    "Coordinates are city-level or approximate (see coordPrecision); markers flagged 'oblast' are not geolocated.",
    "Casualty figures are as reported by the cited outlet at time of writing and may have been revised."
   ]
@@ -7541,17 +7541,120 @@
     }
    ],
    "read": "snippet"
+  },
+  {
+   "id": "chernihiv-1209",
+   "date": "2026-12-09",
+   "region": "rear",
+   "oblast": "Chernihiv",
+   "front": "Chernihiv",
+   "type": "drone",
+   "status": "CONFIRMED",
+   "title": "Russian strike on shopping centre in Chernihiv kills one, injures about 32",
+   "caption": "Ukrainian authorities say a Russian drone strike hit a shopping centre in central Chernihiv on the evening of Dec 9, starting a fire. A woman's body was found in the rubble after midnight; the injury count was revised several times (33, 35, then 32 after the rescue operation), including children, with four people in serious condition. The governor reported 37 injured across the region as drones also hit a house, a lumber yard and a kindergarten. The Kyiv Independent found no Russian statement on the strike; Ukrainian officials say there were no military targets.",
+   "lat": 51.5054,
+   "lon": 31.2866,
+   "coordPrecision": "city",
+   "place": "Chernihiv",
+   "sources": [
+    {
+     "id": "ki_chernihiv_1209",
+     "title": "Kyiv Independent: 'Vile war crime' - Russia attacks shopping mall in Chernihiv (Dec 9-10)",
+     "url": "https://kyivindependent.com/russia-attacks-central-chernihiv-injurs-17-including-4-year-old-child/"
+    },
+    {
+     "id": "up_chernihiv_1210",
+     "title": "Ukrainska Pravda: Russian strike on shopping centre in Chernihiv: woman killed, 35 people injured",
+     "url": "https://www.pravda.com.ua/eng/news/2026/12/10/8066998/"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "orikhiv-1209",
+   "date": "2026-12-09",
+   "region": "south",
+   "oblast": "Zaporizhzhia",
+   "front": "Zaporizhzhia",
+   "type": "claim",
+   "status": "DISPUTED",
+   "title": "Russia claims capture of Orikhiv; Ukraine denies it",
+   "caption": "Russia's Chief of General Staff Valery Gerasimov told Putin on Dec 9 that Russian troops had captured Orikhiv, were about 2 km from Zaporizhzhia's outskirts and planned an operation to take the city in December (via TASS, repeated by the MoD). Ukraine's General Staff mocked the report and the acting Zaporizhzhia regional head said Orikhiv is not captured and Ukrainian forces hold their lines. The Kyiv Independent, citing the DeepState map, says some areas Russia claims lie over 25 km inside Ukrainian-held ground; Russian infiltrators have been recorded in Orikhiv but are being cleared.",
+   "lat": 47.5761,
+   "lon": 35.7833,
+   "coordPrecision": "city",
+   "place": "Orikhiv",
+   "sources": [
+    {
+     "id": "ki_orikhiv_1209",
+     "title": "Kyiv Independent: Russian military claims capture of Orikhiv, gets mocked by Ukraine's General Staff (Dec 9)",
+     "url": "https://kyivindependent.com/russian-military-claims-capture-of-orikhiv-gets-mocked-by-ukraines-general-staff/"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Russia's General Staff chief Gerasimov",
+     "says": "Orikhiv captured; troops about 2 km from Zaporizhzhia's outskirts; operation to take the city planned for December.",
+     "source": "ki_orikhiv_1209"
+    },
+    {
+     "who": "Ukraine's General Staff and Zaporizhzhia regional administration",
+     "says": "Orikhiv is not captured; Ukrainian defenders hold their lines; Gerasimov inflates results.",
+     "source": "ki_orikhiv_1209"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "ternopil-1210",
+   "date": "2026-12-10",
+   "region": "rear",
+   "oblast": "Ternopil",
+   "front": "Rear (west)",
+   "type": "energy",
+   "status": "DISPUTED",
+   "title": "Overnight drone strike on Ternopil energy infrastructure cuts power and water",
+   "caption": "Ternopil's mayor says Russia hit critical infrastructure overnight on Dec 10, leaving parts of the city without power and water and disabling the air-raid siren in some districts; no casualties were reported. Russia's MoD says drones hit 330 kV and 110 kV substations in Ternopil, plus substations in Velyka Berezovytsia and Burshtyn. Ukraine did not name the targets, so the Russian target list is not independently confirmed.",
+   "lat": 49.554,
+   "lon": 25.5907,
+   "coordPrecision": "city",
+   "place": "Ternopil",
+   "sources": [
+    {
+     "id": "ki_ternopil_1210",
+     "title": "Kyiv Independent: Russian attack against Ternopil damages critical infrastructure, causing blackout (Dec 10)",
+     "url": "https://kyivindependent.com/russian-attack-against-western-ukraines-ternopil-damages-critical-infrastructure-causing-blackout/"
+    },
+    {
+     "id": "mod_strikes_1210",
+     "title": "Russian Defence Ministry (Telegram): overnight drone strikes on industrial and energy sites (Dec 10)",
+     "url": "https://t.me/mod_russia/69756"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Ternopil mayor (Ukraine)",
+     "says": "Critical infrastructure was hit; parts of the city lost power and water, backup power in use.",
+     "source": "ki_ternopil_1210"
+    },
+    {
+     "who": "Russia's MoD",
+     "says": "Drones hit 330 kV and 110 kV substations in Ternopil and substations in Velyka Berezovytsia and Burshtyn, a paint/chemical plant in Repky and a locomotive in Zaporizhzhia.",
+     "source": "mod_strikes_1210"
+    }
+   ],
+   "read": "full"
   }
  ],
  "stats": [
   {
    "label": "Russian military personnel losses (cumulative, since Feb 24, 2022)",
    "category": "casualties",
-   "asOf": "2026-12-09",
+   "asOf": "2026-12-10",
    "status": "ONE_PARTY",
    "ukraine": {
-    "value": "1,674,637 killed and wounded as of Dec 8, including +1,853 over the past day (General Staff via Kyiv Independent); Dec 9 summary adds +1,728 for the day",
-    "source": "ki_gs_1208"
+    "value": "1,678,639 killed and wounded as of Dec 10, including +2,274 over the past day (General Staff)",
+    "source": "gs_1210"
    },
    "russia": {
     "value": "No official cumulative figure published",
@@ -9033,6 +9136,56 @@
     "source": "mod_pvo_1209"
    },
    "independent": []
+  },
+  {
+   "label": "Russian drones and missiles launched at Ukraine (night of Dec 9-10)",
+   "category": "shootdowns",
+   "asOf": "2026-12-10",
+   "status": "ONE_PARTY",
+   "ukraine": {
+    "value": "Air Force (preliminary, 08:00): 105 strike drones (87 jet-powered Shaheds plus Gerbera and Parodiya decoys), no missiles reported; 81 downed or suppressed; hits at 14 locations, debris at 7",
+    "source": "ukrinform_air_1210"
+   },
+   "russia": {
+    "value": "No launch count published; MoD says drones hit substations, a chemical plant, a locomotive and two cargo ships at Chornomorsk",
+    "source": "mod_strikes_1210"
+   },
+   "independent": []
+  },
+  {
+   "label": "Ukrainian drones shot down over Russia (night of Dec 9-10)",
+   "category": "shootdowns",
+   "asOf": "2026-12-10",
+   "status": "ONE_PARTY",
+   "ukraine": {
+    "value": "No count published",
+    "source": null
+   },
+   "russia": {
+    "value": "MoD claims 122 fixed-wing drones destroyed overnight over Bryansk, Belgorod and Rostov Oblasts, Krasnodar and Stavropol Krais, Crimea, Adygea and the Black and Azov Seas",
+    "source": "mod_pvo_1210"
+   },
+   "independent": []
+  },
+  {
+   "label": "Civilian casualties in Ukraine, June-November 2026 (UN)",
+   "category": "casualties",
+   "asOf": "2026-12-10",
+   "status": "CONFIRMED",
+   "ukraine": {
+    "value": "See regional authority reports",
+    "source": null
+   },
+   "russia": {
+    "value": "Russian authorities reported 427 civilians killed and 2,935 injured; the UN could not verify these figures",
+    "source": "un_civ_1209"
+   },
+   "independent": [
+    {
+     "value": "UN human rights office (Dec 9): at least 2,087 civilians killed and 12,390 injured in government-controlled Ukraine, 1 Jun-30 Nov 2026, up 76% on the same period of 2025; glide bombs killed 446 and injured 2,319; 108 killed and 274 injured verified in Russian-occupied areas",
+     "source": "un_civ_1209"
+    }
+   ]
   }
  ],
  "sources": [
@@ -11340,6 +11493,51 @@
    "id": "ki_dinskaya_1208",
    "title": "Kyiv Independent: Large fire reported following Ukrainian strike on oil depot (Dec 8)",
    "url": "https://kyivindependent.com/large-fire-reported-following-ukrainian-strike-on-oil-depot/"
+  },
+  {
+   "id": "ukrinform_air_1210",
+   "title": "Ukrinform: Air defenses down 81 of 105 Russian drones launched at Ukraine overnight (Dec 10)",
+   "url": "https://www.ukrinform.net/rubric-ato/4193627-air-defenses-downs-81-of-105-russian-drones-launched-at-ukraine-overnight.html"
+  },
+  {
+   "id": "mod_pvo_1210",
+   "title": "Russian Defence Ministry (Telegram): 122 Ukrainian drones destroyed overnight (Dec 10)",
+   "url": "https://t.me/mod_russia/69757"
+  },
+  {
+   "id": "un_civ_1209",
+   "title": "UN News: Civilian harm in Ukraine at highest level since early 2022, new report finds (Dec 9)",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1168969"
+  },
+  {
+   "id": "gs_1210",
+   "title": "General Staff of Ukraine (Telegram): operational information as of 08:00 Dec 10",
+   "url": "https://t.me/GeneralStaffZSU/43126"
+  },
+  {
+   "id": "ki_chernihiv_1209",
+   "title": "Kyiv Independent: 'Vile war crime' - Russia attacks shopping mall in Chernihiv (Dec 9-10)",
+   "url": "https://kyivindependent.com/russia-attacks-central-chernihiv-injurs-17-including-4-year-old-child/"
+  },
+  {
+   "id": "up_chernihiv_1210",
+   "title": "Ukrainska Pravda: Russian strike on shopping centre in Chernihiv: woman killed, 35 people injured",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/10/8066998/"
+  },
+  {
+   "id": "ki_ternopil_1210",
+   "title": "Kyiv Independent: Russian attack against Ternopil damages critical infrastructure, causing blackout (Dec 10)",
+   "url": "https://kyivindependent.com/russian-attack-against-western-ukraines-ternopil-damages-critical-infrastructure-causing-blackout/"
+  },
+  {
+   "id": "mod_strikes_1210",
+   "title": "Russian Defence Ministry (Telegram): overnight drone strikes on industrial and energy sites (Dec 10)",
+   "url": "https://t.me/mod_russia/69756"
+  },
+  {
+   "id": "ki_orikhiv_1209",
+   "title": "Kyiv Independent: Russian military claims capture of Orikhiv, gets mocked by Ukraine's General Staff (Dec 9)",
+   "url": "https://kyivindependent.com/russian-military-claims-capture-of-orikhiv-gets-mocked-by-ukraines-general-staff/"
   }
  ]
 }
