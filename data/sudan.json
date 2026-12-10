@@ -2,14 +2,14 @@
  "schemaVersion": 1,
  "map": "sudan",
  "meta": {
-  "lastUpdated": "2026-12-08T10:41:48-05:00",
-  "coverage": "2026-10-19 to 2026-12-04",
+  "lastUpdated": "2026-12-10T07:25:11-05:00",
+  "coverage": "2026-10-19 to 2026-12-08",
   "notes": [
-   "Refreshed Dec 8, 2026 (about 7:20 AM Toronto) from Sudan War Monitor and Radio Dabanga (both read in full; Dabanga read through the live browser), UNHCR's Blue Nile flash update via ReliefWeb, and an MSF release via ReliefWeb (read in full through the live browser). Research window Dec 4 6:34 PM EST (24 hours before the Dec 5 lastUpdated) to Dec 8 7:20 AM EST, plus the Dec 4 morning gap left after the previous run.",
-   "All seven feed sources were ok in the morning pull (DW Africa and Al Jazeera carried no Sudan items).",
-   "Considered and not added: local-source reports of a second drone attack in the En Nahud area of West Kordofan on Dec 4-5, with no toll or location detail (Sudan War Monitor, Dec 8); the Bau locality governor's claim, relayed by Radio Dabanga on Dec 4, that the SAF had retaken Madim El Jabal (party claim only, no independent confirmation); the UN Secretary-General's Doha Forum remarks on foreign meddling in the war (statement only, no battlefield content); MSF's Dec 7 hunger and malnutrition release (its figures cover Jan-Oct 2026 and support no new stat).",
-   "No stat refreshed: UNHCR's Dec 7 flash update repeats the IOM total of about 257,000 people displaced in Blue Nile as of Nov 25, and no new IPC, OCHA or IOM state total was published in the window. The Emergency Lawyers count is carried as an UNVERIFIED event rather than folded into the IOM-based stat.",
-   "The Kilo 50 strike sits at oblast precision on Al Fula, the West Kordofan state capital: the gazetteer's only Ad Dibab point is a different place east of Khartoum, and no West Kordofan spelling of Ad Dibab is listed."
+   "Refreshed Dec 10, 2026 (about 7:20 AM Toronto) from Sudan War Monitor (Arabic, read in full), Radio Dabanga (read in full through the live browser), UN News and a Dec 9 UN briefing update, and MSF releases via ReliefWeb. Research window Dec 7 10:41 AM EST (24 hours before the Dec 8 lastUpdated) to Dec 10 7:20 AM EST, plus Dec 6 gap items first reported in that window; the Dec 9 run had not updated the data.",
+   "All seven feed sources were ok in the morning pull (DW Africa and Al Jazeera carried no Sudan items). ReliefWeb's November mine-action report could not be opened; no BBC Sudan-war article was found for Dec 7-10, and Al Jazeera items surfaced only as syndicated snippets, so none was cited.",
+   "Considered and not added: reported drone strikes at Damra El Ferdous in Central Darfur (Sudan War Monitor's date wording is internally inconsistent and Dabanga gives no date or toll) and in Foro Baranga locality (no toll); undated Birgid-Rizeigat clashes in Yassin locality (more than 27 killed, Dabanga Dec 9; likely the fighting behind the Nov 29 displacement event); smaller IOM displacements of 315 people in Abu Zabad locality (Dec 6) and 350 in Basunda locality, Gedaref (Dec 7); the detention of Blue Nile University's director (no battlefield content); a Tasees governor's Dec 5 denial that Special Operations Forces entered West Kordofan (party statement only); Kalma camp hunger appeals with no new totals; and a reported SAF claim of attacks on En Nahud found only in secondary snippets.",
+   "No stat refreshed: MSF's Dec 10 Blue Nile release repeats the IOM mid-October to Nov 25 displacement and gives a broader total-uprooted figure whose definition conflicts with UN News wording, so the exact 257,020 stat stands; IOM's 439,791 displaced from Kordofan (Oct 25, 2025 to Nov 30, 2026, reported Dec 9) matches no existing stat label. No correction to Dec 2-4 events was found; UN News on Dec 7 corroborated the Al Dibab and An Nuhud drone strikes without exact tolls.",
+   "Abu Zueima is not in the gazetteer, so that marker sits at Sodari, its locality town, at approx precision."
   ]
  },
  "events": [
@@ -747,6 +747,149 @@
    "status": "UNVERIFIED",
    "title": "Emergency Lawyers document over 50,000 displaced families in Blue Nile",
    "type": "other"
+  },
+  {
+   "id": "er-rahad-1206",
+   "date": "2026-12-06",
+   "region": "kordofan",
+   "oblast": "North Kordofan",
+   "front": "Kordofan & Darfur",
+   "type": "other",
+   "status": "CONFIRMED",
+   "title": "1,075 people flee three villages in Er Rahad locality, IOM says",
+   "caption": "The IOM Displacement Tracking Matrix confirmed that 1,075 people were displaced on Dec 6 from Qardud Abu Zaida, Zarni and Qardud For villages in Er Rahad locality, North Kordofan, because of deteriorating security, moving to other locations within the locality. No attacker or specific clash was identified.",
+   "lat": 12.7167,
+   "lon": 30.65,
+   "coordPrecision": "approx",
+   "place": "Ar Rahad",
+   "sources": [
+    {
+     "id": "swm_1208_rahad",
+     "title": "Sudan War Monitor: 1,075 people displaced from villages in Er Rahad locality, North Kordofan (IOM) (Arabic), Dec 8",
+     "url": "https://sudanwarmonitor.com/p/1075"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "abbassiya-1207",
+   "date": "2026-12-07",
+   "region": "kordofan",
+   "oblast": "South Kordofan",
+   "front": "Kordofan & Darfur",
+   "type": "ground",
+   "status": "UNVERIFIED",
+   "title": "Armed attacks on at least 10 Abbassiya villages kill more than 20, UN relays",
+   "caption": "The UN said on Dec 9 that, according to local sources, armed attacks on at least 10 villages in Abbassiya locality, South Kordofan, on Dec 7 reportedly killed more than 20 civilians and hundreds of livestock were looted. The UN text does not name the attacker, and the toll rests on unnamed local sources, so it is not independently confirmed. IOM estimated some 1,400 people were displaced within Abbassiya the same day.",
+   "lat": 12.1648,
+   "lon": 31.303,
+   "coordPrecision": "approx",
+   "place": "Al Abbassiya",
+   "sources": [
+    {
+     "id": "un_1209_abbassiya",
+     "title": "UN briefing update: Abbassiya village attacks and displacement, Dec 9",
+     "url": "https://media.un.org/unifeed/en/asset/d370/d3701378"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "kutum-1207",
+   "date": "2026-12-07",
+   "region": "north-darfur",
+   "oblast": "North Darfur",
+   "front": "Kordofan & Darfur",
+   "type": "drone",
+   "status": "UNVERIFIED",
+   "title": "Drone strike on Kutum-Mellit commercial vehicles kills at least 10, monitors report",
+   "caption": "Sudan War Monitor reported that a drone its field sources attributed to the Sudanese army struck three commercial vehicles loaded with goods on the evening of Dec 7 in the Ab Sakin area southeast of Kutum, on the Kutum-Mellit road, killing at least 10 citizens, mostly traders; it said it had obtained videos of burned vehicles and goods. Radio Dabanga, citing the Darfur Victims Advocacy Organisation, put the dead at 20, including women and children, and blamed no party. The tolls differ and neither account is independently confirmed.",
+   "lat": 14.2,
+   "lon": 24.6667,
+   "coordPrecision": "approx",
+   "place": "Kutum",
+   "sources": [
+    {
+     "id": "swm_1208_darfur",
+     "title": "Sudan War Monitor: SAF drone casualties in Darfur, including Kutum-Mellit convoy (Arabic), Dec 8",
+     "url": "https://sudanwarmonitor.com/p/618"
+    },
+    {
+     "id": "dabanga_1209",
+     "title": "Radio Dabanga: Darfur families face famine and displacement as drone strikes kill civilians, Dec 9",
+     "url": "https://www.dabangasudan.org/en/all-news/article/darfur-families-face-famine-and-displacement-as-drone-strikes-kill-civilians"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "abbassiya-1208",
+   "date": "2026-12-08",
+   "dateNote": "Dec 6-8, 2026",
+   "region": "kordofan",
+   "oblast": "South Kordofan",
+   "front": "Kordofan & Darfur",
+   "type": "other",
+   "status": "CONFIRMED",
+   "title": "Three IOM-recorded flights from Abbassiya villages total 3,025 people",
+   "caption": "IOM recorded three separate displacement incidents from Qardud Niama and al-Labana villages and nearby villages in El Abbassiya locality, South Kordofan, because of deteriorating security: 440 people on Dec 6, who went to Umm Rawaba locality in North Kordofan; 1,400 on Dec 7, who moved elsewhere within El Abbassiya; and 1,185 more on Dec 8, who moved within El Abbassiya and to Umm Rawaba. The 3,025 total is the sum of the three separate IOM reports, not a single IOM figure.",
+   "lat": 12.1648,
+   "lon": 31.303,
+   "coordPrecision": "approx",
+   "place": "Al Abbassiya",
+   "sources": [
+    {
+     "id": "swm_1208_abbassiya",
+     "title": "Sudan War Monitor: hundreds displaced from Qardud Niama and Laban, El Abbassiya (IOM) (Arabic), Dec 8",
+     "url": "https://sudanwarmonitor.com/p/86c"
+    },
+    {
+     "id": "swm_1209_abbassiya",
+     "title": "Sudan War Monitor: 1,400 displaced from Qardud Niama and al-Labana, South Kordofan (IOM) (Arabic), Dec 9",
+     "url": "https://sudanwarmonitor.com/p/1400-818"
+    },
+    {
+     "id": "swm_1210_abbassiya",
+     "title": "Sudan War Monitor: 1,185 more displaced from Qardud Niama and al-Labana, El Abbassiya (IOM) (Arabic), Dec 10",
+     "url": "https://sudanwarmonitor.com/p/1185"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "abu-zueima-1208",
+   "date": "2026-12-08",
+   "region": "kordofan",
+   "oblast": "North Kordofan",
+   "front": "Kordofan & Darfur",
+   "type": "claim",
+   "status": "DISPUTED",
+   "title": "Army-aligned sources claim Abu Zueima; RSF-affiliated media deny it",
+   "caption": "Sudan War Monitor reported competing claims over Abu Zueima in Sodri locality, northwest of El Obeid, on Dec 8. Close military sources and Mohamed Didan, spokesperson for the army-allied Special Operations Forces, said the army and its allies had taken complete control after expelling the RSF. Some RSF-affiliated media platforms denied the takeover and claimed RSF fighters repelled a Joint Forces attack and drove the attackers back as far as Sodri. The Monitor said neither warring party had issued an official statement, and there is no independent confirmation.",
+   "lat": 14.4167,
+   "lon": 29.0833,
+   "coordPrecision": "approx",
+   "place": "Sodari",
+   "sources": [
+    {
+     "id": "swm_1209_abu_zueima",
+     "title": "Sudan War Monitor: army and allies said to control Abu Zueima, North Kordofan; RSF media deny it (Arabic), Dec 9",
+     "url": "https://sudanwarmonitor.com/p/a50"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Army-aligned military sources and the Special Operations Forces spokesperson",
+     "says": "The army and its allies secured complete control of Abu Zueima after expelling the RSF.",
+     "source": "swm_1209_abu_zueima"
+    },
+    {
+     "who": "RSF-affiliated media platforms",
+     "says": "The army and allies do not control Abu Zueima; RSF fighters repelled the attack and drove the attackers back as far as Sodri.",
+     "source": "swm_1209_abu_zueima"
+    }
+   ],
+   "read": "full"
   }
  ],
  "lanes": [],
@@ -1022,6 +1165,46 @@
    "id": "dabanga_1206",
    "title": "Radio Dabanga: Emergency Lawyers — 50,000 families displaced in Sudan's Blue Nile state, Dec 6",
    "url": "https://www.dabangasudan.org/en/all-news/article/emergency-lawyers-50000-families-displaced-in-sudans-blue-nile-state"
+  },
+  {
+   "id": "swm_1208_rahad",
+   "title": "Sudan War Monitor: 1,075 people displaced from villages in Er Rahad locality, North Kordofan (IOM) (Arabic), Dec 8",
+   "url": "https://sudanwarmonitor.com/p/1075"
+  },
+  {
+   "id": "un_1209_abbassiya",
+   "title": "UN briefing update: Abbassiya village attacks and displacement, Dec 9",
+   "url": "https://media.un.org/unifeed/en/asset/d370/d3701378"
+  },
+  {
+   "id": "swm_1208_darfur",
+   "title": "Sudan War Monitor: SAF drone casualties in Darfur, including Kutum-Mellit convoy (Arabic), Dec 8",
+   "url": "https://sudanwarmonitor.com/p/618"
+  },
+  {
+   "id": "dabanga_1209",
+   "title": "Radio Dabanga: Darfur families face famine and displacement as drone strikes kill civilians, Dec 9",
+   "url": "https://www.dabangasudan.org/en/all-news/article/darfur-families-face-famine-and-displacement-as-drone-strikes-kill-civilians"
+  },
+  {
+   "id": "swm_1208_abbassiya",
+   "title": "Sudan War Monitor: hundreds displaced from Qardud Niama and Laban, El Abbassiya (IOM) (Arabic), Dec 8",
+   "url": "https://sudanwarmonitor.com/p/86c"
+  },
+  {
+   "id": "swm_1209_abbassiya",
+   "title": "Sudan War Monitor: 1,400 displaced from Qardud Niama and al-Labana, South Kordofan (IOM) (Arabic), Dec 9",
+   "url": "https://sudanwarmonitor.com/p/1400-818"
+  },
+  {
+   "id": "swm_1210_abbassiya",
+   "title": "Sudan War Monitor: 1,185 more displaced from Qardud Niama and al-Labana, El Abbassiya (IOM) (Arabic), Dec 10",
+   "url": "https://sudanwarmonitor.com/p/1185"
+  },
+  {
+   "id": "swm_1209_abu_zueima",
+   "title": "Sudan War Monitor: army and allies said to control Abu Zueima, North Kordofan; RSF media deny it (Arabic), Dec 9",
+   "url": "https://sudanwarmonitor.com/p/a50"
   }
  ]
 }
