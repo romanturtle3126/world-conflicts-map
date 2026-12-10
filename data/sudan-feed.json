@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastUpdated": "2026-12-10T11:41:53+00:00",
+  "lastUpdated": "2026-12-10T13:34:22+00:00",
   "note": "Auto-pulled headlines. Unverified until reviewed.",
   "feeds": [
    {
@@ -31,16 +31,28 @@
    {
     "source": "UN News Africa",
     "ok": true,
-    "count": 7
+    "count": 6
    },
    {
     "source": "Al Jazeera",
     "ok": true,
-    "count": 0
+    "count": 1
    }
   ]
  },
  "items": [
+  {
+   "headline": "Several areas of South Sudan face risk of famine in 2027: Hunger monitor",
+   "source": "Al Jazeera",
+   "link": "https://www.aljazeera.com/news/2026/12/10/several-areas-of-south-sudan-face-risk-of-famine-in-2027-hunger-monitor?traffic_source=rss",
+   "date": "2026-12-10T13:01:21.000Z"
+  },
+  {
+   "headline": "Centre for Information Resilience: ‘Sudan’s warring parties using starvation as a weapon of war’",
+   "source": "Radio Dabanga",
+   "link": "https://www.dabangasudan.org/en/all-news/article/centre-for-information-resilience-sudans-warring-parties-using-starvation-as-a-weapon-of-war",
+   "date": "2026-12-10T12:30:13.000Z"
+  },
   {
    "headline": "South Darfur camp residents warn of worsening hunger",
    "source": "Radio Dabanga",
@@ -366,12 +378,6 @@
    "date": "2026-12-03T06:33:09.000Z"
   },
   {
-   "headline": "Reaction in Sudan mixed as UAE withdraws from Quad group",
-   "source": "Radio Dabanga",
-   "link": "https://www.dabangasudan.org/en/all-news/article/reaction-in-sudan-mixed-as-uae-withdraws-from-quad-group",
-   "date": "2026-12-02T17:55:49.000Z"
-  },
-  {
    "headline": "Aid is the ‘only hope’ for millions in Sudan, WFP chief warns, as funding cuts deepen hunger crisis",
    "source": "UN News Africa",
    "link": "https://news.un.org/feed/view/en/story/2026/11/1168793",
@@ -406,12 +412,6 @@
    "source": "UN News Africa",
    "link": "https://news.un.org/feed/view/en/story/2026/11/1168749",
    "date": "2026-11-05T12:00:00.000Z"
-  },
-  {
-   "headline": "‘This is not about politics. This is about people’: UN warns of impact of deadly drone strikes in Sudan",
-   "source": "UN News Africa",
-   "link": "https://news.un.org/feed/view/en/story/2026/11/1168731",
-   "date": "2026-11-03T12:00:00.000Z"
   },
   {
    "headline": "Doctors tell the BBC about the targeting of Sudanese hospitals by paramilitary fighters",
