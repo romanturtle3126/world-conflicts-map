@@ -2,6 +2,35 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-10 06:41 Toronto — Middle East — OK
+- Added 1 event(s):
+  - `jizan-1209` 2026-12-09 [ONE_PARTY] Houthi military spokesman claims five strikes on Saudi targets, including Kingdom Tower, Jeddah port and Jizan and Farasan power plants
+- Updated 1 event(s):
+  - `baghdad-1209-2` changed status, title, caption, sources, claims (status UNVERIFIED → DISPUTED)
+- Lanes: 1 updated
+- Totals: 263 events, 18 stats, 441 sources; coverage 2026-10-06 to 2026-12-10
+
+## 2026-12-10 06:41 Toronto — Middle East — OK (partial — 3 quarantined)
+- Added 8 event(s):
+  - `gaza-1210` 2026-12-10 [ONE_PARTY] Gaza authorities say storms and weakened buildings killed a child and an elderly woman in Gaza City; at least 15 storm deaths
+  - `gaza-1208` 2026-12-08 [ONE_PARTY] IDF and Shin Bet say two Gaza City strikes on Dec 8 killed two Hamas military-wing commanders
+  - `bethlehem-1209` 2026-12-09 [ONE_PARTY] Wafa says settlers shot dead a Palestinian man near Efrat, a day after he was detained by Israeli forces
+  - `khan-younis-1209` 2026-12-09 [UNVERIFIED] Al Jazeera reports, citing medical sources, that Israeli fire killed a Palestinian in Khan Younis
+  - `khasab-1209` 2026-12-09 [ONE_PARTY] IRGC Navy says two more tankers exploded during a ship-to-ship crude transfer in eastern Hormuz
+  - `sanaa-1209-2` 2026-12-09 [ONE_PARTY] Houthis claim 68 Saudi air raids and missile strikes in 24 hours on Sanaa and other governorates
+  - `beirut-1210` 2026-12-10 [UNVERIFIED] Hezbollah calls a day of protest in Beirut timed with a cabinet meeting, after a night of clashes near government headquarters
+  - `jerusalem-1210` 2026-12-10 [CONFIRMED] Eisenkot coalition at 54 of 120 seats after ultra-Orthodox deal; Knesset confidence vote due Thursday, outcome expected to favour him
+- Stats: 2 updated, 0 added
+- Quarantined 3 item(s) — NOT merged:
+  - event "jizan-1209": title missing or longer than 140 characters
+  - event "baghdad-1209-2": title missing or longer than 140 characters
+  - lane "hormuz-lane": missing text
+- 11 new source link(s)
+- Totals: 262 events, 18 stats, 441 sources; coverage 2026-10-06 to 2026-12-10
+- warning: link https://www.bbc.co.uk/news/articles/ck868dxzxpgyo returned 403 (site may block bots)
+- warning: source "tg_army21ye_4230" is not used by any event or stat
+- warning: source "ctp_1209" is not used by any event or stat
+
 ## 2026-12-10 06:04 Toronto — Ukraine — OK
 - Added 3 event(s):
   - `chernihiv-1209` 2026-12-09 [CONFIRMED] Russian strike on shopping centre in Chernihiv kills one, injures about 32
