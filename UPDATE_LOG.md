@@ -2,6 +2,33 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-11 06:41 Toronto — Middle East — OK (no new information)
+- Totals: 273 events, 18 stats, 455 sources; coverage 2026-10-06 to 2026-12-11
+
+## 2026-12-11 06:41 Toronto — Middle East — OK
+- Lanes: 1 updated
+- Totals: 273 events, 18 stats, 455 sources; coverage 2026-10-06 to 2026-12-11
+
+## 2026-12-11 06:41 Toronto — Middle East — OK (partial — 1 quarantined)
+- Added 10 event(s):
+  - `jerusalem-1210-2` 2026-12-10 [CONFIRMED] Knesset approves Eisenkot government 58-50, ending Netanyahu's premiership; Eisenkot sworn in and holds first cabinet meeting
+  - `khasab-1210` 2026-12-10 [ONE_PARTY] IRGC Navy says it seized a third US underwater drone, a REMUS 600, in the Strait of Hormuz
+  - `bandar-abbas-1211` 2026-12-11 [ONE_PARTY] Iranian Army says its air defence downed a US MQM-170 drone over the Persian Gulf and Hormuz
+  - `khasab-1211` 2026-12-11 [ONE_PARTY] IRGC Navy says two more tankers exploded after hitting mines, one north of Qeshm and one in eastern Hormuz
+  - `aden-1211` 2026-12-11 [UNVERIFIED] UKMTO reportedly says a small boat fired at an oil tanker 60 nm south-west of Aden; crew and ship unharmed
+  - `khasab-1210-2` 2026-12-10 [ONE_PARTY] Iran's shipping body says vessels docking at ports it calls Palestinian after Jan 1, 2027 will be barred from Hormuz for 24 months
+  - `sanaa-1210` 2026-12-10 [ONE_PARTY] Houthis claim 80 Saudi air raids and missile strikes in 24 hours on Sanaa and six other governorates
+  - `jizan-1210` 2026-12-10 [ONE_PARTY] Houthis claim a strike on a Saudi 11th Brigade camp at Samtah in Jizan with many dead and wounded
+  - `quneitra-1210` 2026-12-10 [ONE_PARTY] IDF says it launched an interceptor at a suspicious aerial target over southern Syria; no sirens sounded
+  - `gaza-1210-2` 2026-12-10 [ONE_PARTY] Gaza Ministry of Health says an 11-day-old infant died of cold at Nasser Medical Complex; second child cold death this winter
+- Updated 1 event(s):
+  - `beirut-1210` changed status, title, caption, sources (status UNVERIFIED → CONFIRMED)
+- Quarantined 1 item(s) — NOT merged:
+  - lane "hormuz-lane": missing text
+- 14 new source link(s)
+- Totals: 273 events, 18 stats, 455 sources; coverage 2026-10-06 to 2026-12-11
+- warning: link https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o returned 403 (site may block bots)
+
 ## 2026-12-11 06:04 Toronto — Ukraine — OK
 - Added 8 event(s):
   - `kyiv-1210` 2026-12-10 [DISPUTED] Russian ballistic missiles hit area around Kyiv's Southern Bridge and water infrastructure; Russia says it struck a military-use bridge
