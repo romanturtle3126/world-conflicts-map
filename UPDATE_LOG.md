@@ -2,6 +2,21 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-11 06:04 Toronto — Ukraine — OK
+- Added 8 event(s):
+  - `kyiv-1210` 2026-12-10 [DISPUTED] Russian ballistic missiles hit area around Kyiv's Southern Bridge and water infrastructure; Russia says it struck a military-use bridge
+  - `bucha-1211` 2026-12-11 [ONE_PARTY] Russian overnight attack on Kyiv Oblast kills two and injures seven in Bucha district
+  - `dnipro-1211` 2026-12-11 [DISPUTED] Missile strike on Dnipro kills two; Russia says it hit the Yuzhmash missile and drone assembly plant
+  - `odesa-1210` 2026-12-10 [ONE_PARTY] Russian strike damages several apartment buildings in Odesa; three injured
+  - `ust-luga-1211` 2026-12-11 [ONE_PARTY] Drone attack sets fire at Russia's Ust-Luga Baltic port
+  - `veliky-novgorod-1211` 2026-12-11 [UNVERIFIED] Fire reported near Acron chemical plant in Veliky Novgorod during drone attack
+  - `taganrog-1209` 2026-12-09 [DISPUTED] Ukrainian strike on Taganrog kills 14 per Russian governor; Ukraine says target was a drone plant
+  - `enerhodar-1209` 2026-12-09 [CONFIRMED] Zaporizhzhia nuclear plant loses external power for two hours, four days after repairs
+- Stats: 1 updated, 2 added
+- 12 new source link(s)
+- Totals: 270 events, 95 stats, 482 sources; coverage 2026-10-10 to 2026-12-11
+- warning: link https://www.bbc.co.uk/news/articles/cme87k3j64w9o returned 403 (site may block bots)
+
 ## 2026-12-10 07:25 Toronto — Sudan — OK
 - Added 5 event(s):
   - `er-rahad-1206` 2026-12-06 [CONFIRMED] 1,075 people flee three villages in Er Rahad locality, IOM says
