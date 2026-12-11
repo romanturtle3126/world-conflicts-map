@@ -2,11 +2,11 @@
  "schemaVersion": 1,
  "map": "ukraine",
  "meta": {
-  "lastUpdated": "2026-12-10T06:04:51-05:00",
-  "coverage": "2026-10-10 to 2026-12-10",
+  "lastUpdated": "2026-12-11T06:04:38-05:00",
+  "coverage": "2026-10-10 to 2026-12-11",
   "notes": [
-   "Refreshed Dec 10, 2026 (about 06:00 Toronto) from the headline leads, Kyiv Independent, Ukrinform and UN News articles, and Telegram previews of the Air Force (kpszsu), General Staff and Russian MoD.",
-   "ISW's assessment for Dec 9 was not yet indexed and was not read; direct X posts were not found by search, so no X post is cited. The Air Force's final figures for the night of Dec 9-10 are preliminary (as of 08:00 Kyiv).",
+   "Refreshed 2026-12-11 (about 06:00 Toronto) from Ukrainian General Staff, Air Force and Russian MoD Telegram channels, Kyiv Independent, Ukrinform and BBC.",
+   "ISW/Critical Threats assessments for Dec 9 and Dec 10 were not retrievable; X posts could not be located through search (oEmbed needs exact status URLs), so X was not used. Pravda.com.ua articles were blocked and only used as leads.",
    "Coordinates are city-level or approximate (see coordPrecision); markers flagged 'oblast' are not geolocated.",
    "Casualty figures are as reported by the cited outlet at time of writing and may have been revised."
   ]
@@ -7606,6 +7606,64 @@
    "read": "full"
   },
   {
+   "id": "taganrog-1209",
+   "date": "2026-12-09",
+   "region": "russia",
+   "oblast": "Rostov Oblast, Russia",
+   "front": "Russia (rear)",
+   "type": "drone",
+   "status": "DISPUTED",
+   "title": "Ukrainian strike on Taganrog kills 14 per Russian governor; Ukraine says target was a drone plant",
+   "caption": "Rostov governor Yuri Slyusar says 14 people died, nine are missing and 69 were hospitalised after Wednesday's strike on Taganrog. Ukraine's military says it targeted the Altant-Aero combat-drone factory; Russian authorities say homes, commercial buildings, vehicles and a Taganrog Mechanical College building were damaged. The BBC could not verify either account; it calls this one of the deadliest Ukrainian strikes on Russia of the war.",
+   "lat": 47.2363,
+   "lon": 38.9053,
+   "coordPrecision": "city",
+   "place": "Taganrog",
+   "sources": [
+    {
+     "id": "bbc_taganrog_1210",
+     "title": "BBC: Ukrainian strike on Russian city of Taganrog kills 14, authorities say (Dec 10)",
+     "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Rostov governor Slyusar",
+     "says": "14 dead, nine unaccounted for, 69 hospitalised; houses, commercial property, vehicles and a college building damaged.",
+     "source": "bbc_taganrog_1210"
+    },
+    {
+     "who": "Ukraine's military",
+     "says": "The target was the Altant-Aero drone plant, which produces combat drones.",
+     "source": "bbc_taganrog_1210"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "enerhodar-1209",
+   "date": "2026-12-09",
+   "region": "south",
+   "oblast": "Zaporizhzhia",
+   "front": "Zaporizhzhia",
+   "type": "energy",
+   "status": "CONFIRMED",
+   "title": "Zaporizhzhia nuclear plant loses external power for two hours, four days after repairs",
+   "caption": "The IAEA says the plant lost its 330 kV Ferosplavna-1 connection on Dec 9 for about two hours, the 29th loss of off-site power, caused by military activity; it did not say which side was responsible. The plant relied on diesel generators meanwhile; Grossi warned fuel supplies remain a concern in sub-zero temperatures.",
+   "lat": 47.4905,
+   "lon": 34.662,
+   "coordPrecision": "city",
+   "place": "Enerhodar",
+   "sources": [
+    {
+     "id": "ki_znpp_1209",
+     "title": "Kyiv Independent: Zaporizhzhia Nuclear Power Plant loses external power again (IAEA, Dec 10)",
+     "url": "https://kyivindependent.com/zaporizhzhia-nuclear-power-plant-loses-external-power-again-four-days-after-repairs-completed/"
+    }
+   ],
+   "read": "full"
+  },
+  {
    "id": "ternopil-1210",
    "date": "2026-12-10",
    "region": "rear",
@@ -7644,17 +7702,194 @@
     }
    ],
    "read": "full"
+  },
+  {
+   "id": "kyiv-1210",
+   "date": "2026-12-10",
+   "region": "rear",
+   "oblast": "Kyiv",
+   "front": "Rear (Kyiv)",
+   "type": "missile",
+   "status": "DISPUTED",
+   "title": "Russian ballistic missiles hit area around Kyiv's Southern Bridge and water infrastructure; Russia says it struck a military-use bridge",
+   "caption": "Kyiv Independent reports two waves of ballistic missiles on the evening of Dec 10 (about 12 per monitoring channels; Zelensky says 16 ballistic missiles hit Kyiv and Dnipro in under an hour). Mayor Klitschko said an infrastructure facility near the Southern Bridge was hit and at least four people were injured; metro infrastructure and Kyivvodakanal water facilities were damaged, causing water outages and emergency power cuts in Desnianskyi district. Russia's MoD says it hit the Southern road-rail bridge, which it says carries military cargo, plus the 750 kV 'Kyivska' substation in Kyiv Oblast.",
+   "lat": 50.4547,
+   "lon": 30.5238,
+   "coordPrecision": "city",
+   "place": "Kyiv",
+   "sources": [
+    {
+     "id": "ki_kyiv_1210",
+     "title": "Kyiv Independent: Russian ballistic missiles rock Kyiv, damage critical water infrastructure (Dec 10-11)",
+     "url": "https://kyivindependent.com/russian-ballistic-missiles-rock-kyiv-infrastructure-facility-reportedly-hit/"
+    },
+    {
+     "id": "mod_strikes_1211",
+     "title": "Russian Defence Ministry (Telegram): overnight massive strike on Kyiv, Kyiv, Dnipropetrovsk and Volyn Oblasts (Dec 11)",
+     "url": "https://t.me/mod_russia/69787"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Ukraine (Kyiv city authorities, per Kyiv Independent)",
+     "says": "Ballistic missiles hit an infrastructure facility near the Southern Bridge and water and metro infrastructure; at least four injured and traffic on the bridge suspended overnight.",
+     "source": "ki_kyiv_1210"
+    },
+    {
+     "who": "Russia's MoD",
+     "says": "Struck the Southern road-rail bridge used to move military cargo, and the 750 kV Kyivska substation in Kyiv Oblast.",
+     "source": "mod_strikes_1211"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "odesa-1210",
+   "date": "2026-12-10",
+   "region": "south",
+   "oblast": "Odesa",
+   "front": "South (Odesa)",
+   "type": "missile",
+   "status": "ONE_PARTY",
+   "title": "Russian strike damages several apartment buildings in Odesa; three injured",
+   "caption": "Odesa City Military Administration head Serhii Lysak says several multi-storey residential buildings were damaged in a Russian attack on the evening of Dec 10 and three people were injured and receiving medical help; the attack weapon was not specified.",
+   "lat": 46.4857,
+   "lon": 30.7438,
+   "coordPrecision": "city",
+   "place": "Odesa",
+   "sources": [
+    {
+     "id": "ukrinform_odesa_1210",
+     "title": "Ukrinform: Russian strike damages several apartment buildings in Odesa, three injured (Dec 10)",
+     "url": "https://www.ukrinform.net/rubric-ato/4193990-russian-strike-damages-several-apartment-buildings-in-odesa-three-injured.html"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "bucha-1211",
+   "date": "2026-12-11",
+   "region": "rear",
+   "oblast": "Kyiv",
+   "front": "Rear (Kyiv)",
+   "type": "missile",
+   "status": "ONE_PARTY",
+   "title": "Russian overnight attack on Kyiv Oblast kills two and injures seven in Bucha district",
+   "caption": "Ukraine's State Emergency Service says the Russian attack on Kyiv Oblast on the night of Dec 10-11 destroyed two private houses and two cars in the Bucha district and damaged more homes; two people were killed and seven injured, including two children. In the Bila Tserkva district seven truck trailers caught fire. Kyiv Independent also reports renewed ballistic strikes around Makariv after midnight.",
+   "lat": 50.5474,
+   "lon": 30.2088,
+   "coordPrecision": "approx",
+   "place": "Bucha",
+   "sources": [
+    {
+     "id": "ukrinform_kyivoblast_1211",
+     "title": "Ukrinform: Russian attacks on Kyiv region kill two, injure seven (Dec 11)",
+     "url": "https://www.ukrinform.net/rubric-ato/4194054-russian-attacks-on-kyiv-region-kill-two-injure-seven.html"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "dnipro-1211",
+   "date": "2026-12-11",
+   "region": "south",
+   "oblast": "Dnipropetrovsk",
+   "front": "South (Dnipropetrovsk)",
+   "type": "missile",
+   "status": "DISPUTED",
+   "title": "Missile strike on Dnipro kills two; Russia says it hit the Yuzhmash missile and drone assembly plant",
+   "caption": "Dnipropetrovsk governor Oleksandr Hanzha says a missile strike damaged an industrial facility, two houses and a car in Dnipro and a drone strike set an apartment building on fire; two people were killed and four injured. Elsewhere in the region a 74-year-old woman was killed in Pavlohrad and a man and his son were injured in Marhanets. Russia's MoD says it hit the Yuzhmash assembly plant producing Sapsan and Grom-2 missiles and drones; this is not independently confirmed.",
+   "lat": 48.4666,
+   "lon": 35.0407,
+   "coordPrecision": "city",
+   "place": "Dnipro",
+   "sources": [
+    {
+     "id": "ukrinform_dnipro_1211",
+     "title": "Ukrinform: Three killed, nine injured in Russian attacks on Dnipro and region (Dec 11)",
+     "url": "https://www.ukrinform.net/rubric-ato/4194061-three-killed-nine-injured-in-russian-attacks-on-dnipro-and-region.html"
+    },
+    {
+     "id": "mod_strikes_1211",
+     "title": "Russian Defence Ministry (Telegram): overnight massive strike on Kyiv, Kyiv, Dnipropetrovsk and Volyn Oblasts (Dec 11)",
+     "url": "https://t.me/mod_russia/69787"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Dnipropetrovsk governor Hanzha",
+     "says": "Missile strike damaged an industrial facility, two homes and a car in Dnipro; two killed, four injured.",
+     "source": "ukrinform_dnipro_1211"
+    },
+    {
+     "who": "Russia's MoD",
+     "says": "Struck the Yuzhmash (Makarov) assembly plant producing Sapsan and Grom-2 missiles and drones.",
+     "source": "mod_strikes_1211"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "ust-luga-1211",
+   "date": "2026-12-11",
+   "region": "russia",
+   "oblast": "Leningrad Oblast, Russia",
+   "front": "Russia (deep strikes)",
+   "type": "deep-strike",
+   "status": "ONE_PARTY",
+   "title": "Drone attack sets fire at Russia's Ust-Luga Baltic port",
+   "caption": "Leningrad Oblast governor Alexander Drozdenko said a fire broke out near the port of Ust-Luga after a drone strike and that 69 drones were shot down over the region since the previous evening, with debris in the Gatchina area. Kyiv Independent could not independently verify the extent of the damage; the port's last confirmed Ukrainian strike was Nov 11.",
+   "lat": 59.6676,
+   "lon": 28.2871,
+   "coordPrecision": "city",
+   "place": "Ust-Luga",
+   "sources": [
+    {
+     "id": "ki_ustluga_1211",
+     "title": "Kyiv Independent: Fires reported at Russian Baltic Sea port, near chemical plant amid overnight drone attacks (Dec 11)",
+     "url": "https://kyivindependent.com/fires-reported-at-russian-baltic-sea-port-near-chemical-plant-amid-overnight-drone-attacks/"
+    },
+    {
+     "id": "ukrinform_ustluga_1211",
+     "title": "Ukrinform: Drones attack Russia's Ust-Luga port, explosives-producing chemical plant (Dec 11)",
+     "url": "https://www.ukrinform.net/rubric-ato/4194065-drones-attack-russias-ustluga-port-explosivesproducing-chemical-plant-media.html"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "veliky-novgorod-1211",
+   "date": "2026-12-11",
+   "region": "russia",
+   "oblast": "Novgorod Oblast, Russia",
+   "front": "Russia (deep strikes)",
+   "type": "deep-strike",
+   "status": "UNVERIFIED",
+   "title": "Fire reported near Acron chemical plant in Veliky Novgorod during drone attack",
+   "caption": "Independent Russian outlet ASTRA and the Ukrainian monitor Exilenova Plus report a fire near the Acron fertilizer and ammonia plant overnight, with residents reporting explosions and power and water disruptions. Kyiv Independent says the extent of damage is unclear and it could not verify the reports.",
+   "lat": 58.5213,
+   "lon": 31.271,
+   "coordPrecision": "city",
+   "place": "Veliky Novgorod",
+   "sources": [
+    {
+     "id": "ki_ustluga_1211",
+     "title": "Kyiv Independent: Fires reported at Russian Baltic Sea port, near chemical plant amid overnight drone attacks (Dec 11)",
+     "url": "https://kyivindependent.com/fires-reported-at-russian-baltic-sea-port-near-chemical-plant-amid-overnight-drone-attacks/"
+    }
+   ],
+   "read": "full"
   }
  ],
  "stats": [
   {
    "label": "Russian military personnel losses (cumulative, since Feb 24, 2022)",
    "category": "casualties",
-   "asOf": "2026-12-10",
+   "asOf": "2026-12-11",
    "status": "ONE_PARTY",
    "ukraine": {
-    "value": "1,678,639 killed and wounded as of Dec 10, including +2,274 over the past day (General Staff)",
-    "source": "gs_1210"
+    "value": "1,680,914 killed and wounded as of Dec 11, including +2,275 over the past day (General Staff)",
+    "source": "gs_1211"
    },
    "russia": {
     "value": "No official cumulative figure published",
@@ -9186,6 +9421,36 @@
      "source": "un_civ_1209"
     }
    ]
+  },
+  {
+   "label": "Russian drones and missiles launched at Ukraine (night of Dec 10-11)",
+   "category": "shootdowns",
+   "asOf": "2026-12-11",
+   "status": "DISPUTED",
+   "ukraine": {
+    "value": "Air Force (prelim., 12:00): 3 Kh-22/32 cruise missiles, 33 Kh-101 cruise missiles, Iskander-M/S-400 ballistic and Zircon missiles (number not given) and 158 strike drones (107 jet-powered); 164 targets downed/suppressed (2 Kh-22/32, 3 ballistic, 29 Kh-101, 130 drones); hits at 23 locations, debris at 11; 7 missiles unaccounted",
+    "source": "kpszsu_1211"
+   },
+   "russia": {
+    "value": "No launch count; MoD says a massive strike hit Kyiv's Southern Bridge, the Kyivska 750 kV substation, Yuzhmash in Dnipro, substations in Kovel and a cargo ship NE of Odesa",
+    "source": "mod_strikes_1211"
+   },
+   "independent": []
+  },
+  {
+   "label": "Ukrainian drones shot down over Russia (night of Dec 10-11)",
+   "category": "shootdowns",
+   "asOf": "2026-12-11",
+   "status": "ONE_PARTY",
+   "ukraine": {
+    "value": "No count published",
+    "source": null
+   },
+   "russia": {
+    "value": "MoD claims 482 fixed-wing drones destroyed overnight over Belgorod, Bryansk, Kaluga, Kursk, Leningrad, Novgorod, Pskov, Ryazan, Smolensk, Tver and Tula Oblasts, Moscow region, Krasnodar Krai, Crimea and the Azov and Black Seas",
+    "source": "mod_pvo_1211"
+   },
+   "independent": []
   }
  ],
  "sources": [
@@ -11538,6 +11803,66 @@
    "id": "ki_orikhiv_1209",
    "title": "Kyiv Independent: Russian military claims capture of Orikhiv, gets mocked by Ukraine's General Staff (Dec 9)",
    "url": "https://kyivindependent.com/russian-military-claims-capture-of-orikhiv-gets-mocked-by-ukraines-general-staff/"
+  },
+  {
+   "id": "kpszsu_1211",
+   "title": "Ukraine Air Force (Telegram): night of Dec 10-11 attack summary (prelim., 12:00)",
+   "url": "https://t.me/kpszsu/104043"
+  },
+  {
+   "id": "mod_pvo_1211",
+   "title": "Russian Defence Ministry (Telegram): 482 Ukrainian drones destroyed overnight (Dec 11)",
+   "url": "https://t.me/mod_russia/69786"
+  },
+  {
+   "id": "gs_1211",
+   "title": "General Staff of Ukraine (Telegram): operational information as of 08:00 Dec 11",
+   "url": "https://t.me/GeneralStaffZSU/43140"
+  },
+  {
+   "id": "ki_kyiv_1210",
+   "title": "Kyiv Independent: Russian ballistic missiles rock Kyiv, damage critical water infrastructure (Dec 10-11)",
+   "url": "https://kyivindependent.com/russian-ballistic-missiles-rock-kyiv-infrastructure-facility-reportedly-hit/"
+  },
+  {
+   "id": "mod_strikes_1211",
+   "title": "Russian Defence Ministry (Telegram): overnight massive strike on Kyiv, Kyiv, Dnipropetrovsk and Volyn Oblasts (Dec 11)",
+   "url": "https://t.me/mod_russia/69787"
+  },
+  {
+   "id": "ukrinform_kyivoblast_1211",
+   "title": "Ukrinform: Russian attacks on Kyiv region kill two, injure seven (Dec 11)",
+   "url": "https://www.ukrinform.net/rubric-ato/4194054-russian-attacks-on-kyiv-region-kill-two-injure-seven.html"
+  },
+  {
+   "id": "ukrinform_dnipro_1211",
+   "title": "Ukrinform: Three killed, nine injured in Russian attacks on Dnipro and region (Dec 11)",
+   "url": "https://www.ukrinform.net/rubric-ato/4194061-three-killed-nine-injured-in-russian-attacks-on-dnipro-and-region.html"
+  },
+  {
+   "id": "ukrinform_odesa_1210",
+   "title": "Ukrinform: Russian strike damages several apartment buildings in Odesa, three injured (Dec 10)",
+   "url": "https://www.ukrinform.net/rubric-ato/4193990-russian-strike-damages-several-apartment-buildings-in-odesa-three-injured.html"
+  },
+  {
+   "id": "ki_ustluga_1211",
+   "title": "Kyiv Independent: Fires reported at Russian Baltic Sea port, near chemical plant amid overnight drone attacks (Dec 11)",
+   "url": "https://kyivindependent.com/fires-reported-at-russian-baltic-sea-port-near-chemical-plant-amid-overnight-drone-attacks/"
+  },
+  {
+   "id": "ukrinform_ustluga_1211",
+   "title": "Ukrinform: Drones attack Russia's Ust-Luga port, explosives-producing chemical plant (Dec 11)",
+   "url": "https://www.ukrinform.net/rubric-ato/4194065-drones-attack-russias-ustluga-port-explosivesproducing-chemical-plant-media.html"
+  },
+  {
+   "id": "bbc_taganrog_1210",
+   "title": "BBC: Ukrainian strike on Russian city of Taganrog kills 14, authorities say (Dec 10)",
+   "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o"
+  },
+  {
+   "id": "ki_znpp_1209",
+   "title": "Kyiv Independent: Zaporizhzhia Nuclear Power Plant loses external power again (IAEA, Dec 10)",
+   "url": "https://kyivindependent.com/zaporizhzhia-nuclear-power-plant-loses-external-power-again-four-days-after-repairs-completed/"
   }
  ]
 }
