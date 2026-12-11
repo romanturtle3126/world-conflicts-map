@@ -2,11 +2,11 @@
  "schemaVersion": 1,
  "map": "middle-east",
  "meta": {
-  "lastUpdated": "2026-12-10T06:41:18-05:00",
-  "coverage": "2026-10-06 to 2026-12-10",
+  "lastUpdated": "2026-12-11T06:41:59-05:00",
+  "coverage": "2026-10-06 to 2026-12-11",
   "notes": [
-   "Refreshed 2026-12-10 (UTC, scheduled run, about 11:50 UTC) from the headline leads file, BBC, Al Jazeera, Middle East Eye (Wafa/Al Jazeera relays), CTP-ISW Iran Update of Dec 9, and IDF, Gaza MoH, Houthi spokesman and IRNA Telegram posts.",
-   "Not read: UKMTO site (403), ISW site (403; CTP copy read), CENTCOM and IDF on X (no X posts read through the embed service), Hezbollah and Lebanese MoPH statements, Reuters/AP direct. UN OCHA oPt latest is still the Dec 3 report. Brent and Hormuz traffic stats not refreshed. The Knesset vote on the Eisenkot government (Dec 10, 2 pm Israel time) had not been reported yet.",
+   "Refreshed 2026-12-11 (UTC, scheduled run, about 12:00 UTC) from the headline leads file, BBC, Al Jazeera, Al-Monitor, CTP-ISW Iran Update of Dec 10, and IRNA, Tasnim, Houthi spokesman, Gaza MoH and IDF Telegram posts.",
+   "Not read: UKMTO site (403; the Gulf of Aden incident is relayed via Tasnim only), ISW site (403; CTP copy read), CENTCOM and IDF on X (embed service returns no posts), Hezbollah and Lebanese MoPH statements, Reuters/AP direct, France 24 (blocked). UN OCHA oPt latest is still the Dec 3 report. No Gaza MoH daily report after Dec 10 was out; Brent, Hormuz traffic and Yemen stats not refreshed. The US House vote of Dec 10 (213-208) to end US involvement in the Iran war was read (Al Jazeera) but has no marker on this map.",
    "Marker positions are approximate (see coordPrecision)."
   ]
  },
@@ -8511,9 +8511,9 @@
    "oblast": "Lebanon (Beirut)",
    "front": "Lebanon & Syria",
    "type": "unrest",
-   "status": "UNVERIFIED",
-   "title": "Hezbollah calls a day of protest in Beirut timed with a cabinet meeting, after a night of clashes near government headquarters",
-   "caption": "Al Jazeera reports Hezbollah called supporters onto the streets of Beirut on Dec 10, timed to a cabinet meeting, and that its correspondents see supporters gathering in downtown Beirut and near the government headquarters after a night of clashes between supporters and the army and security forces. Protests have run daily since the Dec 1 cabinet decision to refer 13 suspects over explosives smuggling to the Judicial Council. Single-outlet report; no casualty figures or army statement read.",
+   "status": "CONFIRMED",
+   "title": "Pro-Hezbollah protests reach a 10th day in Beirut; roadblocks force the Lebanese cabinet to postpone its Dec 10 meeting",
+   "caption": "Al Jazeera reports pro-Hezbollah protests entered a tenth day on Dec 11, with roadblocks forcing a cabinet meeting to be postponed, and that the army fired flares; Lebanon appointed Judge Naji al-Dahdah to lead the explosives-smuggling probe. ISW/CTP says Hezbollah officials said on Dec 9-10 they will escalate protests until the government halts prosecution of its members, called for mobilisation on Dec 12, and reportedly rejected government offers to delay one referral to the Judicial Council; CTP counted 12 protests on Dec 10 and says the cabinet meeting was delayed to next week. Hezbollah's demands and the army's handling are as reported by those outlets; no casualty figures or army statement were read.",
    "lat": 33.8933,
    "lon": 35.5016,
    "coordPrecision": "city",
@@ -8523,6 +8523,16 @@
      "id": "aj_1210_hezbollah",
      "title": "Al Jazeera, Hezbollah calls for day of protest against the government in Lebanon, Dec 10",
      "url": "https://www.aljazeera.com/news/2026/12/10/hezbollah-calls-for-day-of-protest-against-the-government-in-lebanon"
+    },
+    {
+     "id": "aj_1211_beirut",
+     "title": "Al Jazeera, Lebanese army launch flares as pro-Hezbollah protests enter 10th day, Dec 11",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_lebanese-army-launch-flares-pro-hezbollah-protests-111226"
+    },
+    {
+     "id": "isw_1210",
+     "title": "ISW/CTP, Iran Update, December 10, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-10-2026-6b1b51ec97cf7"
     }
    ],
    "read": "full"
@@ -8549,6 +8559,318 @@
     }
    ],
    "read": "full"
+  },
+  {
+   "id": "jerusalem-1210-2",
+   "date": "2026-12-10",
+   "region": "israel",
+   "oblast": "Israel",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "diplomacy",
+   "status": "CONFIRMED",
+   "title": "Knesset approves Eisenkot government 58-50, ending Netanyahu's premiership; Eisenkot sworn in and holds first cabinet meeting",
+   "caption": "BBC reports Gadi Eisenkot won a Knesset confidence vote on Dec 10 (58 in favour) for a minority government of right-wing, ultra-Orthodox, centrist and left parties, six weeks after an inconclusive election; Netanyahu called it a 'government of fraud and lies', vowed a daily struggle to bring it down and called a protest in Tel Aviv on Saturday. Eisenkot chaired a first cabinet meeting hours later, and BBC says the government is expected to act on settler violence in the West Bank and show more flexibility on the Gaza peace plan. Al Jazeera lists Avigdor Lieberman as defence minister, replacing Israel Katz. Trump congratulated Eisenkot and invited him to the White House (via Axios, per BBC). Iran's security council secretary Mohsen Rezaei called the ouster a defeat for Netanyahu (IRNA). Marker is Jerusalem.",
+   "lat": 31.769,
+   "lon": 35.2163,
+   "coordPrecision": "city",
+   "place": "Jerusalem",
+   "sources": [
+    {
+     "id": "bbc_1211_eisenkot",
+     "title": "BBC, Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on, Dec 10-11",
+     "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o"
+    },
+    {
+     "id": "aj_1211_cabinet",
+     "title": "Al Jazeera, Who's who in Israeli Prime Minister Gadi Eisenkot's new cabinet, Dec 11",
+     "url": "https://www.aljazeera.com/news/2026/12/11/whos-who-in-israeli-prime-minister-gadi-eisenkots-new-cabinet"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "khasab-1210",
+   "date": "2026-12-10",
+   "region": "gulf",
+   "oblast": "Strait of Hormuz / Persian Gulf",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "naval",
+   "status": "ONE_PARTY",
+   "title": "IRGC Navy says it seized a third US underwater drone, a REMUS 600, in the Strait of Hormuz",
+   "caption": "The IRGC Navy's public relations office said on the night of Dec 10 that it seized a REMUS 600 autonomous underwater vehicle and acoustic navigation and communications equipment, and that data on it covers the vehicle's San Diego storage base, its European deployment history and its Persian Gulf activity (IRNA). Al-Monitor notes it is Iran's third such claim since September and is unverified; after the Sept 8 claim, the US military acknowledged losing an older underwater drone with no sensitive data. No US statement on this claim was read. Marker at Khasab is an area marker for the strait.",
+   "lat": 26.1799,
+   "lon": 56.2477,
+   "coordPrecision": "oblast",
+   "place": "Khasab",
+   "sources": [
+    {
+     "id": "tg_irna_43135",
+     "title": "IRNA English Telegram, Iran captures third US underwater vehicle in Strait of Hormuz, Dec 11",
+     "url": "https://t.me/Irna_en/43135"
+    },
+    {
+     "id": "am_1210_uuv",
+     "title": "Al-Monitor, Iran's IRGC claims it captured US underwater drone: What to know, Dec 10",
+     "url": "https://www.al-monitor.com/originals/2026/12/irans-irgc-claims-it-captured-us-underwater-drone-what-know"
+    }
+   ],
+   "read": "snippet",
+   "claims": [
+    {
+     "who": "IRGC Navy",
+     "says": "Seized a REMUS 600 underwater vehicle and acoustic equipment in Hormuz; says it holds data on the drone's San Diego base and Persian Gulf activity.",
+     "source": "tg_irna_43135"
+    },
+    {
+     "who": "US military",
+     "says": "No statement on this claim was read; after the Sept 8 claim it said it lost an older drone with no sensitive data.",
+     "source": null
+    }
+   ]
+  },
+  {
+   "id": "khasab-1210-2",
+   "date": "2026-12-10",
+   "region": "gulf",
+   "oblast": "Strait of Hormuz",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "claim",
+   "status": "ONE_PARTY",
+   "title": "Iran's shipping body says vessels docking at ports it calls Palestinian after Jan 1, 2027 will be barred from Hormuz for 24 months",
+   "caption": "Tasnim relays a statement from Iran's Persian Gulf Shipping Management Organization that vessels docking at ports it calls Palestinian after Jan 1, 2027 will be barred from passing the Strait of Hormuz for 24 months, and that vessels whose origin, destination, ownership or lease is linked to Israel stay completely banned. Whether and how it would be enforced, and any Israeli, US or shipping-industry response, was not read. Marker at Khasab is an area marker.",
+   "lat": 26.1799,
+   "lon": 56.2477,
+   "coordPrecision": "oblast",
+   "place": "Khasab",
+   "sources": [
+    {
+     "id": "tg_tasnim_52533",
+     "title": "Tasnim English Telegram, Persian Gulf Shipping Management Organization: Hormuz ban on vessels linked to Israel, Dec 10",
+     "url": "https://t.me/Tasnimnews_en/52533"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Iran's Persian Gulf Shipping Management Organization",
+     "says": "Ships docking at ports it calls Palestinian after Jan 1, 2027 barred from Hormuz for 24 months; Israel-linked ships remain banned.",
+     "source": "tg_tasnim_52533"
+    },
+    {
+     "who": "US / Israel",
+     "says": "No response read.",
+     "source": null
+    }
+   ]
+  },
+  {
+   "id": "sanaa-1210",
+   "date": "2026-12-10",
+   "region": "yemen",
+   "oblast": "Yemen (Sanaa and six governorates)",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "airstrike",
+   "status": "ONE_PARTY",
+   "title": "Houthis claim 80 Saudi air raids and missile strikes in 24 hours on Sanaa and six other governorates",
+   "caption": "The Houthi military spokesman says Saudi F-15 and Typhoon jets from Khamis Mushait and Taif and missiles from Najran carried out 80 raids in 24 hours on Sanaa and the governorates of Taiz, al-Jawf, Marib, Hajjah, Hodeidah and Saada, leaving dead and wounded civilians including women and children, and puts the total since the escalation at 7,235 (Arabic post). The figures are the Houthis' own; no casualty count or coalition account was read. Down from 133 claimed on Dec 8 and 68 on Dec 9.",
+   "lat": 15.3545,
+   "lon": 44.2065,
+   "coordPrecision": "oblast",
+   "place": "Sanaa",
+   "sources": [
+    {
+     "id": "tg_army21ye_4238",
+     "title": "Houthi military spokesman Telegram (Arabic), claim of 80 Saudi raids in 24 hours, Dec 10",
+     "url": "https://t.me/army21ye/4238"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Houthi military spokesman",
+     "says": "80 Saudi raids in 24 hours; civilians including women and children killed or wounded; 7,235 raids since the escalation.",
+     "source": "tg_army21ye_4238"
+    },
+    {
+     "who": "Saudi-led coalition",
+     "says": "No statement on these figures was read.",
+     "source": null
+    }
+   ]
+  },
+  {
+   "id": "jizan-1210",
+   "date": "2026-12-10",
+   "region": "yemen",
+   "oblast": "Saudi Arabia (Jizan region)",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "missile",
+   "status": "ONE_PARTY",
+   "title": "Houthis claim a strike on a Saudi 11th Brigade camp at Samtah in Jizan with many dead and wounded",
+   "caption": "The Houthi military spokesman says its forces hit the 11th Brigade (Saud) camp at Samtah in Jizan on Dec 10, with 'accurate and direct' hits and many Saudi officers and soldiers killed or wounded (Arabic post). No Saudi statement, damage or casualty report was read. Marker at Jizan is an area marker; Samtah is not in the place list.",
+   "lat": 16.8892,
+   "lon": 42.5511,
+   "coordPrecision": "approx",
+   "place": "Jizan",
+   "sources": [
+    {
+     "id": "tg_army21ye_4237",
+     "title": "Houthi military spokesman Telegram (Arabic), claim of strike on Saudi 11th Brigade camp at Samtah, Dec 10",
+     "url": "https://t.me/army21ye/4237"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Houthi military spokesman",
+     "says": "Direct hits on the 11th Brigade camp at Samtah; many Saudi officers and soldiers killed or wounded.",
+     "source": "tg_army21ye_4237"
+    },
+    {
+     "who": "Saudi authorities",
+     "says": "No statement was read.",
+     "source": null
+    }
+   ]
+  },
+  {
+   "id": "quneitra-1210",
+   "date": "2026-12-10",
+   "region": "syria",
+   "oblast": "Syria (south)",
+   "front": "Lebanon & Syria",
+   "type": "other",
+   "status": "ONE_PARTY",
+   "title": "IDF says it launched an interceptor at a suspicious aerial target over southern Syria; no sirens sounded",
+   "caption": "An IDF Telegram post on Dec 10 says an interceptor was launched a short while earlier at a suspicious aerial target identified in southern Syria and that no sirens were sounded in line with protocol. No description of the target, wreckage or any Syrian account was read. Marker at Quneitra is an area marker.",
+   "lat": 33.126,
+   "lon": 35.8246,
+   "coordPrecision": "oblast",
+   "place": "Quneitra",
+   "sources": [
+    {
+     "id": "tg_idf_19595",
+     "title": "IDF Telegram, interceptor launched at a suspicious aerial target in southern Syria, Dec 10",
+     "url": "https://t.me/idfofficial/19595"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "gaza-1210-2",
+   "date": "2026-12-10",
+   "region": "gaza",
+   "oblast": "Gaza Strip (Khan Younis area)",
+   "front": "Gaza & West Bank",
+   "type": "other",
+   "status": "ONE_PARTY",
+   "title": "Gaza Ministry of Health says an 11-day-old infant died of cold at Nasser Medical Complex; second child cold death this winter",
+   "caption": "In an urgent statement the Gaza Ministry of Health said an 11-day-old child died at Nasser Medical Complex from the severe cold, raising child deaths from cold since the start of winter to two, and warned of more deaths among children and patients without an urgent humanitarian response in camps and shelters lacking heating (Arabic post). This is the ministry's own account; the cause was not independently verified. Marker at Gaza is an area marker for the strip.",
+   "lat": 31.5016,
+   "lon": 34.4667,
+   "coordPrecision": "oblast",
+   "place": "Gaza",
+   "sources": [
+    {
+     "id": "tg_mohgaza_7809",
+     "title": "Gaza Ministry of Health Telegram (Arabic), infant dies of cold at Nasser Medical Complex, Dec 10",
+     "url": "https://t.me/MOHMediaGaza/7809"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "bandar-abbas-1211",
+   "date": "2026-12-11",
+   "region": "iran-war",
+   "oblast": "Iran (south-east, Persian Gulf)",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "drone",
+   "status": "ONE_PARTY",
+   "title": "Iranian Army says its air defence downed a US MQM-170 drone over the Persian Gulf and Hormuz",
+   "caption": "In a statement early on Dec 11, the Iranian Army's public relations office said air defence forces in south-eastern Iran detected and destroyed a US MQM-170 drone over the Persian Gulf and the Strait of Hormuz using an electronic warfare system (IRNA). No location, wreckage image or US statement was read. Marker at Bandar Abbas is an area marker.",
+   "lat": 27.1865,
+   "lon": 56.2808,
+   "coordPrecision": "oblast",
+   "place": "Bandar Abbas",
+   "sources": [
+    {
+     "id": "tg_irna_43133",
+     "title": "IRNA English Telegram, Iranian Army says it has downed US MQM-170 over Persian Gulf, Dec 11",
+     "url": "https://t.me/Irna_en/43133"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Iranian Army",
+     "says": "Air defence downed a US MQM-170 drone using electronic warfare.",
+     "source": "tg_irna_43133"
+    },
+    {
+     "who": "US military",
+     "says": "No statement was read.",
+     "source": null
+    }
+   ]
+  },
+  {
+   "id": "khasab-1211",
+   "date": "2026-12-11",
+   "region": "gulf",
+   "oblast": "Strait of Hormuz / north of Qeshm",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "naval",
+   "status": "ONE_PARTY",
+   "title": "IRGC Navy says two more tankers exploded after hitting mines, one north of Qeshm and one in eastern Hormuz",
+   "caption": "The IRGC Navy's public relations office said that in recent hours two oil tankers deviating from designated routes exploded and caught fire after striking naval mines, one north of Qeshm Island and the other in the eastern strait, and warned that tankers with positioning systems off on unauthorised routes risk mines (Tasnim). This differs from its Dec 9 claim of explosions during ship-to-ship transfers. No independent report, ship names or casualties were read, and it is not clear whether these are vessels from earlier claims. Marker at Khasab is an area marker.",
+   "lat": 26.1799,
+   "lon": 56.2477,
+   "coordPrecision": "oblast",
+   "place": "Khasab",
+   "sources": [
+    {
+     "id": "tg_tasnim_52580",
+     "title": "Tasnim English Telegram, IRGC Navy: two oil tankers exploded after hitting naval mines in and near Hormuz, Dec 11",
+     "url": "https://t.me/Tasnimnews_en/52580"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "IRGC Navy",
+     "says": "Two tankers off designated routes hit mines and burned, one north of Qeshm and one in eastern Hormuz.",
+     "source": "tg_tasnim_52580"
+    },
+    {
+     "who": "US CENTCOM",
+     "says": "Has said main lanes are clear of mines; no statement on this claim was read.",
+     "source": null
+    }
+   ]
+  },
+  {
+   "id": "aden-1211",
+   "date": "2026-12-11",
+   "region": "yemen",
+   "oblast": "Gulf of Aden",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "naval",
+   "status": "UNVERIFIED",
+   "title": "UKMTO reportedly says a small boat fired at an oil tanker 60 nm south-west of Aden; crew and ship unharmed",
+   "caption": "Tasnim, citing the UK Maritime Trade Operations, says it received reports of a small boat approaching an oil tanker in the Gulf of Aden and firing at it about 60 nautical miles south-west of Aden, with crew and ship unharmed. The UKMTO site was blocked to this run, so the advisory itself was not read and no attacker is named. Marker at Aden is an area marker.",
+   "lat": 12.7796,
+   "lon": 45.0385,
+   "coordPrecision": "oblast",
+   "place": "Aden",
+   "sources": [
+    {
+     "id": "tg_tasnim_52581",
+     "title": "Tasnim English Telegram, relaying UKMTO: small boat fired at an oil tanker in the Gulf of Aden, Dec 11",
+     "url": "https://t.me/Tasnimnews_en/52581"
+    }
+   ],
+   "read": "snippet"
   }
  ],
  "lanes": [
@@ -8556,8 +8878,28 @@
    "id": "hormuz-lane",
    "name": "Strait of Hormuz",
    "status": "DISPUTED",
-   "text": "Dec 9: the IRGC Navy says two more tankers exploded and burned during a ship-to-ship crude transfer in eastern Hormuz (IRNA); no independent report or ship names. Dec 7-8: UKMTO says an LNG tanker was hit by an unknown projectile and caught fire near Oman (fire not contained; no casualties reported); Iran's Navy says an oil tanker hit a naval mine and caught fire east of the strait on Dec 7 and another on Dec 8, and that the strait stays closed until its demands are met. CENTCOM says the F-16 lost on Dec 4 was brought down by incorrect targeting by another US aircraft. Dec 6: CENTCOM says a US aircraft disabled the Angola-flagged tanker Fogas in the Gulf of Oman for trying to breach the blockade (seven vessels disabled since July, it says), and ISW/CTP says UKMTO reported an attack on a vessel anchored off the UAE, reportedly the sanctioned Alexandra; CENTCOM's preliminary assessment says the F-16 lost on Dec 4 was brought down by incorrect targeting by another US aircraft. Dec 5-6: the IRGC Navy says five tankers on an 'unauthorised route' were hit by explosions and fires in the eastern strait during ship-to-ship transfers, and earlier that a tanker exploded during a transfer;",
+   "text": "Dec 11: the IRGC Navy says two more tankers hit mines and burned, north of Qeshm and in eastern Hormuz; Iran's Army says it downed a US MQM-170 drone; the IRGC says it seized a third US underwater drone (all Iranian claims, no US response read). UKMTO, as relayed by Tasnim, reports a small boat firing at a tanker 60 nm south-west of Aden. Dec 10: Iran's shipping body says ships docking at ports it calls Palestinian after Jan 1, 2027 will be barred from Hormuz for 24 months. Dec 9: the IRGC says two tankers exploded during a ship-to-ship transfer in eastern Hormuz (no independent report). Dec 7-8: UKMTO says an LNG tanker was hit by an unknown projectile near Oman; Iran says tankers hit mines on Dec 7 and 8 and the strait stays closed until its demands are met. Dec 6: CENTCOM says it disabled the tanker Fogas for trying to breach the blockade; CENTCOM says the F-16 lost Dec 4 was brought down by another US aircraft. Dec 5-6: the IRGC says five tankers on an 'unauthorised route' burned in the eastern strait.",
    "sources": [
+    {
+     "id": "tg_tasnim_52580",
+     "title": "Tasnim English Telegram, IRGC Navy: two oil tankers exploded after hitting naval mines in and near Hormuz, Dec 11",
+     "url": "https://t.me/Tasnimnews_en/52580"
+    },
+    {
+     "id": "tg_irna_43135",
+     "title": "IRNA English Telegram, Iran captures third US underwater vehicle in Strait of Hormuz, Dec 11",
+     "url": "https://t.me/Irna_en/43135"
+    },
+    {
+     "id": "tg_irna_43133",
+     "title": "IRNA English Telegram, Iranian Army says it has downed US MQM-170 over Persian Gulf, Dec 11",
+     "url": "https://t.me/Irna_en/43133"
+    },
+    {
+     "id": "tg_tasnim_52533",
+     "title": "Tasnim English Telegram, Persian Gulf Shipping Management Organization: Hormuz ban on vessels linked to Israel, Dec 10",
+     "url": "https://t.me/Tasnimnews_en/52533"
+    },
     {
      "id": "tg_irna_43113",
      "title": "IRNA English Telegram, Two tankers explode during crude oil transfer east of Hormuz Strait: IRGC Navy, Dec 9",
@@ -8675,6 +9017,16 @@
     }
    ],
    "claims": [
+    {
+     "who": "Iran (IRGC Navy)",
+     "says": "Two tankers hit mines north of Qeshm and in eastern Hormuz on Dec 11; a third US underwater drone seized.",
+     "source": "tg_tasnim_52580"
+    },
+    {
+     "who": "Iran (Army)",
+     "says": "Downed a US MQM-170 drone over the Gulf and Hormuz on Dec 11.",
+     "source": "tg_irna_43133"
+    },
     {
      "who": "Iran (IRGC Navy)",
      "says": "Two tankers with navigation systems off exploded during a ship-to-ship crude transfer in eastern Hormuz on Dec 9, on unauthorised routes.",
@@ -11546,6 +11898,76 @@
    "id": "ctp_1209",
    "title": "CTP-ISW, Iran Update, December 9, 2026",
    "url": "https://www.criticalthreats.org/analysis/iran-update-december-9-2026"
+  },
+  {
+   "id": "bbc_1211_eisenkot",
+   "title": "BBC, Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on, Dec 10-11",
+   "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o"
+  },
+  {
+   "id": "aj_1211_cabinet",
+   "title": "Al Jazeera, Who's who in Israeli Prime Minister Gadi Eisenkot's new cabinet, Dec 11",
+   "url": "https://www.aljazeera.com/news/2026/12/11/whos-who-in-israeli-prime-minister-gadi-eisenkots-new-cabinet"
+  },
+  {
+   "id": "aj_1211_beirut",
+   "title": "Al Jazeera, Lebanese army launch flares as pro-Hezbollah protests enter 10th day, Dec 11",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_lebanese-army-launch-flares-pro-hezbollah-protests-111226"
+  },
+  {
+   "id": "isw_1210",
+   "title": "ISW/CTP, Iran Update, December 10, 2026",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-december-10-2026-6b1b51ec97cf7"
+  },
+  {
+   "id": "tg_irna_43135",
+   "title": "IRNA English Telegram, Iran captures third US underwater vehicle in Strait of Hormuz, Dec 11",
+   "url": "https://t.me/Irna_en/43135"
+  },
+  {
+   "id": "am_1210_uuv",
+   "title": "Al-Monitor, Iran's IRGC claims it captured US underwater drone: What to know, Dec 10",
+   "url": "https://www.al-monitor.com/originals/2026/12/irans-irgc-claims-it-captured-us-underwater-drone-what-know"
+  },
+  {
+   "id": "tg_irna_43133",
+   "title": "IRNA English Telegram, Iranian Army says it has downed US MQM-170 over Persian Gulf, Dec 11",
+   "url": "https://t.me/Irna_en/43133"
+  },
+  {
+   "id": "tg_tasnim_52580",
+   "title": "Tasnim English Telegram, IRGC Navy: two oil tankers exploded after hitting naval mines in and near Hormuz, Dec 11",
+   "url": "https://t.me/Tasnimnews_en/52580"
+  },
+  {
+   "id": "tg_tasnim_52581",
+   "title": "Tasnim English Telegram, relaying UKMTO: small boat fired at an oil tanker in the Gulf of Aden, Dec 11",
+   "url": "https://t.me/Tasnimnews_en/52581"
+  },
+  {
+   "id": "tg_tasnim_52533",
+   "title": "Tasnim English Telegram, Persian Gulf Shipping Management Organization: Hormuz ban on vessels linked to Israel, Dec 10",
+   "url": "https://t.me/Tasnimnews_en/52533"
+  },
+  {
+   "id": "tg_army21ye_4238",
+   "title": "Houthi military spokesman Telegram (Arabic), claim of 80 Saudi raids in 24 hours, Dec 10",
+   "url": "https://t.me/army21ye/4238"
+  },
+  {
+   "id": "tg_army21ye_4237",
+   "title": "Houthi military spokesman Telegram (Arabic), claim of strike on Saudi 11th Brigade camp at Samtah, Dec 10",
+   "url": "https://t.me/army21ye/4237"
+  },
+  {
+   "id": "tg_idf_19595",
+   "title": "IDF Telegram, interceptor launched at a suspicious aerial target in southern Syria, Dec 10",
+   "url": "https://t.me/idfofficial/19595"
+  },
+  {
+   "id": "tg_mohgaza_7809",
+   "title": "Gaza Ministry of Health Telegram (Arabic), infant dies of cold at Nasser Medical Complex, Dec 10",
+   "url": "https://t.me/MOHMediaGaza/7809"
   }
  ]
 }
