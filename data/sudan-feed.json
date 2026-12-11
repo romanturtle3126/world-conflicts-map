@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastUpdated": "2026-12-10T13:47:11+00:00",
+  "lastUpdated": "2026-12-11T03:42:48+00:00",
   "note": "Auto-pulled headlines. Unverified until reviewed.",
   "feeds": [
    {
@@ -31,16 +31,40 @@
    {
     "source": "UN News Africa",
     "ok": true,
-    "count": 6
+    "count": 7
    },
    {
     "source": "Al Jazeera",
     "ok": true,
-    "count": 1
+    "count": 0
    }
   ]
  },
  "items": [
+  {
+   "headline": "Rights of Children Born as a Result of Rape in Sudan: An Analytical Study Reviewing the Legal Framework",
+   "source": "ReliefWeb Sudan",
+   "link": "https://reliefweb.int/report/sudan/rights-children-born-result-rape-sudan-analytical-study-reviewing-legal-framework",
+   "date": "2026-12-11T02:18:01.000Z"
+  },
+  {
+   "headline": "نزوح 440 الف شخص من اقليم كردفان منذ اواخر اكتوبر من العام الماضي",
+   "source": "Sudan War Monitor",
+   "link": "https://sudanwarmonitor.com/p/440-f2d",
+   "date": "2026-12-10T18:48:40.000Z"
+  },
+  {
+   "headline": "نزوح 2535 شخصا قري محلية الرهد بشمال كردفان",
+   "source": "Sudan War Monitor",
+   "link": "https://sudanwarmonitor.com/p/2535",
+   "date": "2026-12-10T18:47:51.000Z"
+  },
+  {
+   "headline": "نزوح 1,025 من قري محلية كلمندو",
+   "source": "Sudan War Monitor",
+   "link": "https://sudanwarmonitor.com/p/1025",
+   "date": "2026-12-10T18:45:27.000Z"
+  },
   {
    "headline": "Rubio calls for 90-day humanitarian ceasefire in Sudan",
    "source": "Radio Dabanga",
@@ -48,16 +72,16 @@
    "date": "2026-12-10T13:43:31.000Z"
   },
   {
-   "headline": "Several areas of South Sudan face risk of famine in 2027: Hunger monitor",
-   "source": "Al Jazeera",
-   "link": "https://www.aljazeera.com/news/2026/12/10/several-areas-of-south-sudan-face-risk-of-famine-in-2027-hunger-monitor?traffic_source=rss",
-   "date": "2026-12-10T13:01:21.000Z"
-  },
-  {
    "headline": "Centre for Information Resilience: ‘Sudan’s warring parties using starvation as a weapon of war’",
    "source": "Radio Dabanga",
    "link": "https://www.dabangasudan.org/en/all-news/article/centre-for-information-resilience-sudans-warring-parties-using-starvation-as-a-weapon-of-war",
    "date": "2026-12-10T12:30:13.000Z"
+  },
+  {
+   "headline": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties",
+   "source": "UN News Africa",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168980",
+   "date": "2026-12-10T12:00:00.000Z"
   },
   {
    "headline": "South Darfur camp residents warn of worsening hunger",
@@ -288,18 +312,6 @@
    "date": "2026-12-05T09:03:12.000Z"
   },
   {
-   "headline": "المفوضية السامية للأمم المتحدة لشؤون اللاجئين تشير إلى نزوح 10 آلاف من اقليم النيل الازرق الي جنوب السودان",
-   "source": "Sudan War Monitor",
-   "link": "https://sudanwarmonitor.com/p/10-6a8",
-   "date": "2026-12-05T06:19:37.000Z"
-  },
-  {
-   "headline": "الدمازين تحت النار: كيف تحولت حرب القرى الى حصار بالمسيرات ونزوح جماعي",
-   "source": "Sudan War Monitor",
-   "link": "https://sudanwarmonitor.com/p/46d",
-   "date": "2026-12-04T14:27:06.000Z"
-  },
-  {
    "headline": "Drone strikes kill seven displaced civilians in Blue Nile and damage UN aid workers’ guest house in South Darfur",
    "source": "Radio Dabanga",
    "link": "https://www.dabangasudan.org/en/all-news/article/drone-strikes-kill-seven-displaced-civilians-in-blue-nile-and-damage-un-aid-workers-guest-house-in-south-darfur",
@@ -316,12 +328,6 @@
    "source": "ReliefWeb Sudan",
    "link": "https://reliefweb.int/report/sudan/sudan-conflict-ltc-situation-report-telecoms-area-46-reporting-period-november-2026",
    "date": "2026-12-04T06:03:07.000Z"
-  },
-  {
-   "headline": "نزوح ما يقارب 4,000 اسرة من قرى محلية باو",
-   "source": "Sudan War Monitor",
-   "link": "https://sudanwarmonitor.com/p/4000-0f8",
-   "date": "2026-12-04T03:15:33.000Z"
   },
   {
    "headline": "UNHAS Sudan Weekly Flight Schedule - Effective 15 December 2026 - 31 January 2027",
@@ -370,12 +376,6 @@
    "source": "ReliefWeb Sudan",
    "link": "https://reliefweb.int/map/sudan/ltc-sudan-telecoms-dashboard-november-2026-emergency-telecommunications-cluster-etc",
    "date": "2026-12-03T08:33:30.000Z"
-  },
-  {
-   "headline": "Sudan: The convergence of the 2026-27 El Niño and conflict on acute food insecurity",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/convergence-2026-27-el-nino-and-conflict-acute-food-insecurity",
-   "date": "2026-12-03T06:33:09.000Z"
   },
   {
    "headline": "Aid is the ‘only hope’ for millions in Sudan, WFP chief warns, as funding cuts deepen hunger crisis",
