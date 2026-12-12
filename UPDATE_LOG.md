@@ -2,6 +2,13 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-12 07:28 Toronto — Sudan — OK
+- Added 2 event(s):
+  - `er-rahad-1208` 2026-12-08 [CONFIRMED] 2,535 more people flee Er Rahad locality villages, IOM says
+  - `kereneik-1208` 2026-12-08 [CONFIRMED] 1,405 people flee Maqshasha after Arab-Tama conflict, IOM says
+- 2 new source link(s)
+- Totals: 32 events, 4 stats, 44 sources; coverage 2026-10-19 to 2026-12-08
+
 ## 2026-12-12 06:37 Toronto — Middle East — OK (partial — 4 quarantined)
 - Added 10 event(s):
   - `khasab-1211-2` 2026-12-11 [UNVERIFIED] UKMTO reportedly says an outbound tanker was struck by an unknown projectile 15 nm north-east of Khasab; crew safe
