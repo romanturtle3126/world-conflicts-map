@@ -2,11 +2,11 @@
  "schemaVersion": 1,
  "map": "middle-east",
  "meta": {
-  "lastUpdated": "2026-12-11T06:41:59-05:00",
-  "coverage": "2026-10-06 to 2026-12-11",
+  "lastUpdated": "2026-12-12T06:37:54-05:00",
+  "coverage": "2026-10-06 to 2026-12-12",
   "notes": [
-   "Refreshed 2026-12-11 (UTC, scheduled run, about 12:00 UTC) from the headline leads file, BBC, Al Jazeera, Al-Monitor, CTP-ISW Iran Update of Dec 10, and IRNA, Tasnim, Houthi spokesman, Gaza MoH and IDF Telegram posts.",
-   "Not read: UKMTO site (403; the Gulf of Aden incident is relayed via Tasnim only), ISW site (403; CTP copy read), CENTCOM and IDF on X (embed service returns no posts), Hezbollah and Lebanese MoPH statements, Reuters/AP direct, France 24 (blocked). UN OCHA oPt latest is still the Dec 3 report. No Gaza MoH daily report after Dec 10 was out; Brent, Hormuz traffic and Yemen stats not refreshed. The US House vote of Dec 10 (213-208) to end US involvement in the Iran war was read (Al Jazeera) but has no marker on this map.",
+   "Refreshed 2026-12-12 (UTC, scheduled run, about 12:00 UTC) from the headline leads file, Al Jazeera, Al-Monitor (AFP), Middle East Eye, CTP-ISW Iran Update of Dec 11, UN OCHA oPt situation report of Dec 10, and IDF, State of Israel, Gaza MoH, Houthi spokesman, Tasnim and IRNA Telegram posts.",
+   "Not read: UKMTO site (403; the Khasab tanker incident is read via Middle East Eye and Tasnim only), CENTCOM site (403), IDF and CENTCOM on X, ISW site (CTP copy read), Hezbollah and Lebanese MoPH statements, Reuters/AP direct. The IRGC supertanker post was readable only as an opening snippet. Brent, Hormuz traffic and Lebanon stats were not refreshed. No X posts were found through the embed service.",
    "Marker positions are approximate (see coordPrecision)."
   ]
  },
@@ -8871,6 +8871,331 @@
     }
    ],
    "read": "snippet"
+  },
+  {
+   "id": "khasab-1211-2",
+   "date": "2026-12-11",
+   "region": "gulf",
+   "oblast": "Strait of Hormuz (15 nm north-east of Khasab)",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "naval",
+   "status": "UNVERIFIED",
+   "title": "UKMTO reportedly says an outbound tanker was struck by an unknown projectile 15 nm north-east of Khasab; crew safe",
+   "caption": "Middle East Eye, citing UKMTO, reports the tanker was hit while sailing outbound in the Strait of Hormuz on Friday, Dec 11; all crew were reported safe and no pollution was reported. Tasnim relayed the same notice. The UKMTO site could not be read (403) and no ship name or attacker was given. Marker at Khasab is an approximate position.",
+   "lat": 26.1799,
+   "lon": 56.2477,
+   "coordPrecision": "approx",
+   "place": "Khasab",
+   "sources": [
+    {
+     "id": "mee_1212_tanker",
+     "title": "Middle East Eye live blog: Tanker struck by unknown projectile near Strait of Hormuz, UKMTO says (Dec 12)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-struck-unknown-projectile-near-strait-hormuz-ukmto-says"
+    },
+    {
+     "id": "tg_tasnim_52682",
+     "title": "Tasnim English Telegram, oil tanker hit near Oman's Khasab port, relaying UKMTO, Dec 12",
+     "url": "https://t.me/Tasnimnews_en/52682"
+    }
+   ],
+   "read": "snippet"
+  },
+  {
+   "id": "khasab-1211-3",
+   "date": "2026-12-11",
+   "region": "gulf",
+   "oblast": "Strait of Hormuz (south of the strait)",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "naval",
+   "status": "ONE_PARTY",
+   "title": "IRGC Navy says a supertanker with about two million barrels of crude hit a mine south of the Strait of Hormuz overnight",
+   "caption": "The IRGC Navy public relations office, in a post carried by Tasnim on Dec 12, says an \"illegal\" supertanker carrying about two million barrels of crude hit a mine \"last night\" while on a false route and caught fire. Only the opening of the statement was readable; no ship name, location or independent report was found, and it is not known whether this is the incident UKMTO reported near Khasab. No US or shipping-body statement was read.",
+   "lat": 26.1799,
+   "lon": 56.2477,
+   "coordPrecision": "oblast",
+   "place": "Khasab",
+   "sources": [
+    {
+     "id": "tg_tasnim_52724",
+     "title": "Tasnim English Telegram, IRGC Navy: explosion and fire on a supertanker south of the Strait of Hormuz, Dec 12",
+     "url": "https://t.me/Tasnimnews_en/52724"
+    }
+   ],
+   "read": "snippet",
+   "claims": [
+    {
+     "who": "Iran (IRGC Navy)",
+     "says": "A supertanker with about 2 million barrels hit a mine south of Hormuz and burned.",
+     "source": "tg_tasnim_52724"
+    },
+    {
+     "who": "US military / shipping bodies",
+     "says": "No statement on this incident was read.",
+     "source": null
+    }
+   ]
+  },
+  {
+   "id": "bandar-abbas-1211-2",
+   "date": "2026-12-11",
+   "region": "iran-war",
+   "oblast": "Iran (south)",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "drone",
+   "status": "ONE_PARTY",
+   "title": "IRGC Ground Forces say they brought down three US \"Red Dragon\" loitering munitions over southern Iran",
+   "caption": "In a statement issued Friday night, Dec 11, and carried by IRNA, the IRGC Ground Forces' Electronic Warfare Command says it took control of and brought down three US Red Dragon one-way attack drones over southern Iran, and that it \"reserves the right to respond\". No location, wreckage image or US statement was read. Marker at Bandar Abbas is an area marker.",
+   "lat": 27.1865,
+   "lon": 56.2808,
+   "coordPrecision": "oblast",
+   "place": "Bandar Abbas",
+   "sources": [
+    {
+     "id": "tg_irna_43159",
+     "title": "IRNA English Telegram, IRGC intercepts three US Red Dragon attack drones in southern Iran, Dec 12",
+     "url": "https://t.me/Irna_en/43159"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Iran (IRGC Ground Forces)",
+     "says": "Three US Red Dragon loitering munitions downed over southern Iran by electronic warfare.",
+     "source": "tg_irna_43159"
+    },
+    {
+     "who": "US military",
+     "says": "No statement was read.",
+     "source": null
+    }
+   ]
+  },
+  {
+   "id": "jeddah-1211",
+   "date": "2026-12-11",
+   "region": "yemen",
+   "oblast": "Saudi Arabia (Jeddah port, Riyadh financial district)",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "claim",
+   "status": "ONE_PARTY",
+   "title": "Houthi spokesman tells shipping to keep away from Jeddah port and warns staff to leave Riyadh financial-district towers",
+   "caption": "In two Telegram posts on Dec 11 the Houthi military spokesman calls Jeddah port a \"legitimate target\" and urges shipping companies to stay away, and warns people to evacuate the towers of the King Abdullah Financial Centre in Riyadh, framing both as retaliation for Saudi strikes including one on a Saada prison. AFP says Houthi-reported Saudi-coalition strikes killed more than 50 people on Friday; this was not independently verified. Marker at Jeddah is a city-level marker.",
+   "lat": 21.4901,
+   "lon": 39.1862,
+   "coordPrecision": "city",
+   "place": "Jeddah",
+   "sources": [
+    {
+     "id": "tg_army21ye_4239",
+     "title": "Houthi military spokesman Telegram (Arabic), call to evacuate Jeddah port, Dec 11",
+     "url": "https://t.me/army21ye/4239"
+    },
+    {
+     "id": "tg_army21ye_4240",
+     "title": "Houthi military spokesman Telegram (Arabic), warning to evacuate King Abdullah Financial District towers in Riyadh, Dec 11",
+     "url": "https://t.me/army21ye/4240"
+    },
+    {
+     "id": "am_1212_riyadh",
+     "title": "Al-Monitor (AFP): Saudi-led coalition intercepts two Houthi missiles, drones fired at Riyadh (Dec 12)",
+     "url": "https://www.al-monitor.com/originals/2026/12/saudi-led-coalition-intercepts-two-houthi-missiles-drones-fired-riyadh"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Houthi military spokesman",
+     "says": "Jeddah port is a legitimate target; Riyadh financial-district towers to be evacuated; retaliation for Saudi strikes on civilians.",
+     "source": "tg_army21ye_4239"
+    },
+    {
+     "who": "Saudi-led coalition",
+     "says": "Says it intercepted Houthi missiles and drones aimed at Riyadh on Dec 12.",
+     "source": "am_1212_riyadh"
+    }
+   ]
+  },
+  {
+   "id": "saada-1211",
+   "date": "2026-12-11",
+   "region": "yemen",
+   "oblast": "Yemen (Sanaa and nine other governorates)",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "airstrike",
+   "status": "ONE_PARTY",
+   "title": "Houthis claim 108 Saudi air raids in 24 hours on Sanaa and nine other governorates",
+   "caption": "The Houthi military spokesman says Saudi jets from Khamis Mushait and Taif made 108 raids in the 24 hours to Dec 11, killing and wounding civilians including women and children, and puts the total since the escalation at 7,343 raids (up from 7,235 a day earlier). AFP, relaying Houthi reports, says strikes on Friday killed more than 50 people. The coalition's account of these strikes was not read. Marker at Saada is an area marker.",
+   "lat": 16.9402,
+   "lon": 43.7639,
+   "coordPrecision": "oblast",
+   "place": "Sa'dah",
+   "sources": [
+    {
+     "id": "tg_army21ye_4241",
+     "title": "Houthi military spokesman Telegram (Arabic), 108 Saudi air raids in 24 hours, Dec 11",
+     "url": "https://t.me/army21ye/4241"
+    },
+    {
+     "id": "am_1212_riyadh",
+     "title": "Al-Monitor (AFP): Saudi-led coalition intercepts two Houthi missiles, drones fired at Riyadh (Dec 12)",
+     "url": "https://www.al-monitor.com/originals/2026/12/saudi-led-coalition-intercepts-two-houthi-missiles-drones-fired-riyadh"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Houthi military spokesman",
+     "says": "108 Saudi air raids in 24 hours; civilians killed and wounded; 7,343 raids in total.",
+     "source": "tg_army21ye_4241"
+    },
+    {
+     "who": "Saudi-led coalition",
+     "says": "No account of these strikes was read.",
+     "source": null
+    }
+   ]
+  },
+  {
+   "id": "beirut-1211",
+   "date": "2026-12-11",
+   "region": "lebanon",
+   "oblast": "Lebanon (Beirut)",
+   "front": "Lebanon & Syria",
+   "type": "unrest",
+   "status": "CONFIRMED",
+   "title": "Pro-Hezbollah protests reach a 12th day: tear gas near the Grand Serail on Friday night, march planned on Hamra Street Saturday",
+   "caption": "Al Jazeera reports protesters threw fireworks at security forces near the Grand Serail on Dec 11 and were met with tear gas, and burning tyres closed the Ring Bridge and Salim Salam road. Protests began after the Dec 1 decision to refer the Dahr al-Baidar explosives-truck case to the Supreme Council of Justice. Prime Minister Nawaf Salam and President Aoun have refused to reverse it, and CTP-ISW judges Hezbollah's campaign unlikely to succeed.",
+   "lat": 33.8933,
+   "lon": 35.5016,
+   "coordPrecision": "city",
+   "place": "Beirut",
+   "sources": [
+    {
+     "id": "aj_1212_beirut",
+     "title": "Al Jazeera: Hezbollah supporters close Beirut roads overnight before planned march (Dec 12)",
+     "url": "https://www.aljazeera.com/news/2026/12/12/hezbollah-supporters-close-beirut-roads-overnight-before-planned-march"
+    },
+    {
+     "id": "ctp_1211",
+     "title": "CTP-ISW Iran Update, December 11, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-11-2026"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "tehran-1211",
+   "date": "2026-12-11",
+   "region": "iran-internal",
+   "oblast": "Iran (Tehran and other universities)",
+   "front": "Iraq & Iran internal",
+   "type": "unrest",
+   "status": "UNVERIFIED",
+   "title": "Students at least seven Iranian universities protest dormitory closures; about 400-500 reported at Tehran University on Dec 11",
+   "caption": "CTP-ISW says students protested on Dec 10 and 11 after the government suspended in-person classes in at least 25 of 31 provinces over energy shortages. A student outlet it cites reports 400-500 students at Tehran University and clashes with Basij and security forces; chants focused on closures, not the government. The science minister offered concessions on Dec 11. These figures come from one student outlet via CTP and were not independently confirmed.",
+   "lat": 35.6944,
+   "lon": 51.4215,
+   "coordPrecision": "city",
+   "place": "Tehran",
+   "sources": [
+    {
+     "id": "ctp_1211",
+     "title": "CTP-ISW Iran Update, December 11, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-11-2026"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "jerusalem-1211",
+   "date": "2026-12-11",
+   "region": "israel",
+   "oblast": "Israel",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "diplomacy",
+   "status": "ONE_PARTY",
+   "title": "Eisenkot government holds first meeting and names Security Cabinet; Netanyahu reportedly urges immediate attack on Iran at handover",
+   "caption": "The Israeli government's Telegram says the 38th Government met on Dec 11 and approved the Security Cabinet, with Avigdor Lieberman as defence minister and Yair Lapid as foreign minister, and that PM Gadi Eisenkot spoke with President Trump after taking office. Middle East Eye reports Netanyahu urged Eisenkot at the handover to attack Iran immediately; the snippet was read, not the underlying report, and no Eisenkot response was read.",
+   "lat": 31.769,
+   "lon": 35.2163,
+   "coordPrecision": "city",
+   "place": "Jerusalem",
+   "sources": [
+    {
+     "id": "tg_state_6422",
+     "title": "State of Israel (government) Telegram, first meeting of the 38th Government and Security Cabinet composition, Dec 11",
+     "url": "https://t.me/StateofIsraelOfficial/6422"
+    },
+    {
+     "id": "tg_state_6420",
+     "title": "State of Israel (government) Telegram, Prime Minister Eisenkot speaks with President Trump, Dec 11",
+     "url": "https://t.me/StateofIsraelOfficial/6420"
+    },
+    {
+     "id": "mee_1212_netanyahu",
+     "title": "Middle East Eye live blog: In handover meeting, Netanyahu urges Eisenkot to attack Iran immediately (Dec 12)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/handover-meeting-netanyahu-urges-eisenkot-attack-iran-immediately"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "ramallah-1211",
+   "date": "2026-12-11",
+   "region": "westbank",
+   "oblast": "West Bank (Binyamin and Etzion areas)",
+   "front": "Gaza & West Bank",
+   "type": "other",
+   "status": "ONE_PARTY",
+   "title": "IDF, police and COGAT say they demolished illegal outpost structures and detained suspects in a task force drive against settler violence",
+   "caption": "A joint IDF, Israel Police and COGAT announcement on Dec 11 says that over the past week forces in the Binyamin and Etzion areas demolished illegal structures and shelters, detained suspects for breaching closed military zone orders and confiscated construction materials. It gives no numbers. It is an Israeli statement; Palestinian or monitor accounts of the same operations were not read. Marker at Ramallah is an area marker.",
+   "lat": 31.8996,
+   "lon": 35.2042,
+   "coordPrecision": "oblast",
+   "place": "Ramallah",
+   "sources": [
+    {
+     "id": "tg_idf_19598",
+     "title": "IDF Telegram, joint IDF, police and COGAT announcement on the task force against extremist violence in Judea and Samaria, Dec 11",
+     "url": "https://t.me/idfofficial/19598"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "riyadh-1212",
+   "date": "2026-12-12",
+   "region": "yemen",
+   "oblast": "Saudi Arabia (Riyadh and west)",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "missile",
+   "status": "ONE_PARTY",
+   "title": "Saudi-led coalition says it intercepted two Houthi ballistic missiles and two drones fired at Riyadh and western Saudi Arabia",
+   "caption": "Coalition spokesman Turki al-Malki wrote on X just after midnight on Dec 12 that air defences destroyed two ballistic missiles launched toward Riyadh, and later that two drones headed for the Riyadh region and the west of the kingdom were downed (AFP via Al-Monitor). This came hours after the Houthis warned of strikes on Riyadh's financial district and Jeddah port. No damage or casualty report was given, and no Houthi claim for these launches was read.",
+   "lat": 24.6877,
+   "lon": 46.7219,
+   "coordPrecision": "city",
+   "place": "Riyadh",
+   "sources": [
+    {
+     "id": "am_1212_riyadh",
+     "title": "Al-Monitor (AFP): Saudi-led coalition intercepts two Houthi missiles, drones fired at Riyadh (Dec 12)",
+     "url": "https://www.al-monitor.com/originals/2026/12/saudi-led-coalition-intercepts-two-houthi-missiles-drones-fired-riyadh"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Saudi-led coalition",
+     "says": "Two ballistic missiles toward Riyadh and two drones intercepted.",
+     "source": "am_1212_riyadh"
+    },
+    {
+     "who": "Houthis",
+     "says": "No claim for these launches was read; they had warned of attacks on Riyadh.",
+     "source": null
+    }
+   ]
   }
  ],
  "lanes": [
@@ -8878,8 +9203,33 @@
    "id": "hormuz-lane",
    "name": "Strait of Hormuz",
    "status": "DISPUTED",
-   "text": "Dec 11: the IRGC Navy says two more tankers hit mines and burned, north of Qeshm and in eastern Hormuz; Iran's Army says it downed a US MQM-170 drone; the IRGC says it seized a third US underwater drone (all Iranian claims, no US response read). UKMTO, as relayed by Tasnim, reports a small boat firing at a tanker 60 nm south-west of Aden. Dec 10: Iran's shipping body says ships docking at ports it calls Palestinian after Jan 1, 2027 will be barred from Hormuz for 24 months. Dec 9: the IRGC says two tankers exploded during a ship-to-ship transfer in eastern Hormuz (no independent report). Dec 7-8: UKMTO says an LNG tanker was hit by an unknown projectile near Oman; Iran says tankers hit mines on Dec 7 and 8 and the strait stays closed until its demands are met. Dec 6: CENTCOM says it disabled the tanker Fogas for trying to breach the blockade; CENTCOM says the F-16 lost Dec 4 was brought down by another US aircraft. Dec 5-6: the IRGC says five tankers on an 'unauthorised route' burned in the eastern strait.",
+   "text": "Dec 11-12: UKMTO (via Middle East Eye) says a tanker was hit by an unknown projectile 15 nm north-east of Khasab, crew safe; the IRGC Navy says a supertanker with about 2 million barrels hit a mine south of the strait overnight (Iranian claim, details not read); the IRGC Ground Forces say they downed three US Red Dragon drones over southern Iran; CENTCOM says it has redirected 170 vessels since July 14 (163 as of Dec 3). Dec 11: the IRGC Navy says two more tankers hit mines and burned, north of Qeshm and in eastern Hormuz; Iran's Army says it downed a US MQM-170 drone; the IRGC says it seized a third US underwater drone (all Iranian claims, no US response read). UKMTO, as relayed by Tasnim, reports a small boat firing at a tanker 60 nm south-west of Aden. Dec 10: Iran's shipping body says ships docking at ports it calls Palestinian after Jan 1, 2027 will be barred from Hormuz for 24 months. Dec 9: the IRGC says two tankers exploded during a ship-to-ship transfer in eastern Hormuz (no independent report). Dec 7-8: UKMTO says an LNG tanker was hit by an unknown projectile near Oman; Iran says tankers hit mines on Dec 7 and 8 and the strait stays closed until its demands are met. Dec 6: CENTCOM says it disabled the tanker Fogas for trying to breach the blockade; CENTCOM says the F-16 lost Dec 4 was brought down by another US aircraft. Dec 5-6: the IRGC says five tankers on an 'unauthorised route' burned in the eastern strait.",
    "sources": [
+    {
+     "id": "tg_tasnim_52724",
+     "title": "Tasnim English Telegram, IRGC Navy: explosion and fire on a supertanker south of the Strait of Hormuz, Dec 12",
+     "url": "https://t.me/Tasnimnews_en/52724"
+    },
+    {
+     "id": "mee_1212_tanker",
+     "title": "Middle East Eye live blog: Tanker struck by unknown projectile near Strait of Hormuz, UKMTO says (Dec 12)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-struck-unknown-projectile-near-strait-hormuz-ukmto-says"
+    },
+    {
+     "id": "tg_tasnim_52682",
+     "title": "Tasnim English Telegram, oil tanker hit near Oman's Khasab port, relaying UKMTO, Dec 12",
+     "url": "https://t.me/Tasnimnews_en/52682"
+    },
+    {
+     "id": "mee_1212_centcom",
+     "title": "Middle East Eye live blog: Centcom claims 170 vessels redirected during Iran naval blockade (Dec 12)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/centcom-claims-170-vessels-redirected-during-iran-naval-blockade"
+    },
+    {
+     "id": "tg_irna_43159",
+     "title": "IRNA English Telegram, IRGC intercepts three US Red Dragon attack drones in southern Iran, Dec 12",
+     "url": "https://t.me/Irna_en/43159"
+    },
     {
      "id": "tg_tasnim_52580",
      "title": "Tasnim English Telegram, IRGC Navy: two oil tankers exploded after hitting naval mines in and near Hormuz, Dec 11",
@@ -9017,6 +9367,21 @@
     }
    ],
    "claims": [
+    {
+     "who": "UKMTO (via Middle East Eye)",
+     "says": "A tanker was struck by an unknown projectile 15 nm north-east of Khasab on Dec 11; crew safe.",
+     "source": "mee_1212_tanker"
+    },
+    {
+     "who": "Iran (IRGC Navy)",
+     "says": "A supertanker with about 2 million barrels hit a mine south of Hormuz overnight Dec 11-12.",
+     "source": "tg_tasnim_52724"
+    },
+    {
+     "who": "US military (CENTCOM, via Middle East Eye)",
+     "says": "170 commercial vessels redirected since the blockade of Iran was reimposed on July 14, as of Dec 11.",
+     "source": "mee_1212_centcom"
+    },
     {
      "who": "Iran (IRGC Navy)",
      "says": "Two tankers hit mines north of Qeshm and in eastern Hormuz on Dec 11; a third US underwater drone seized.",
@@ -9284,46 +9649,51 @@
   {
    "label": "Gaza: killed since Oct 2023",
    "category": "casualties",
-   "asOf": "2026-12-10",
-   "asOfNote": "Dec 10, 2026",
+   "asOf": "2026-12-12",
+   "asOfNote": "Dec 12, 2026",
    "status": "DISPUTED",
    "rows": [
     {
-     "who": "Gaza health ministry (Telegram, Dec 10)",
-     "value": "74,826 killed, 176,485 injured (does not separate fighters)",
-     "source": "tg_mohgaza_7808"
+     "who": "Gaza health ministry (Telegram, Dec 12)",
+     "value": "74,883 killed, 176,526 injured (does not separate fighters); includes 46 deaths added after approval by the ministry's committee since Nov 21",
+     "source": "tg_mohgaza_7810"
     },
     {
      "who": "Israeli military",
      "value": "No comparable total; says many killed were fighters"
     }
    ],
-   "note": "Figure was 74,822 on Dec 9, 74,820 on Dec 8, 74,818 on Dec 7 and 74,812 on Dec 6. Cumulative total as posted by the ministry on Dec 10.",
+   "note": "Figure was 74,826 on Dec 10 and 74,822 on Dec 9. The Dec 12 rise includes 46 retroactive additions. Cumulative total as posted by the ministry on Dec 12.",
    "sources": [
+    "tg_mohgaza_7810",
     "tg_mohgaza_7808",
     "tg_mohgaza_7807",
     "tg_mohgaza_7805",
     "tg_mohgaza_7800",
-    "tg_mohgaza_7797",
-    "tg_mohgaza_7796"
+    "tg_mohgaza_7797"
    ]
   },
   {
    "label": "Gaza: killed since the Oct 10, 2025 ceasefire",
    "category": "casualties",
-   "asOf": "2026-12-10",
-   "asOfNote": "Dec 10, 2026 (Gaza health ministry Telegram; OCHA to Nov 30)",
+   "asOf": "2026-12-12",
+   "asOfNote": "Dec 12, 2026 (Gaza health ministry Telegram; OCHA to Dec 7)",
    "status": "DISPUTED",
    "rows": [
     {
-     "who": "Gaza health ministry (Telegram, Dec 10)",
-     "value": "1,752 killed, 6,344 injured since the ceasefire; 860 bodies recovered; 4 deaths (3 new, 1 recovered) and 13 injured reached hospitals in the last 24 hours",
-     "source": "tg_mohgaza_7808"
+     "who": "Gaza health ministry (Telegram, Dec 12)",
+     "value": "1,763 killed, 6,385 injured since the ceasefire; 860 bodies recovered; 11 new deaths and 41 injuries reached hospitals in the 48 hours to Dec 12",
+     "source": "tg_mohgaza_7810"
     },
     {
      "who": "Gaza health ministry (via UN OCHA, report of Nov 18)",
      "value": "1,650 killed, 5,975 injured to Nov 16; 38 killed and 144 injured Nov 10-16, including 21 deaths added retroactively on Nov 14",
      "source": "ocha_1118"
+    },
+    {
+     "who": "Gaza health ministry (via UN OCHA situation report of Dec 10)",
+     "value": "1,745 killed and 6,307 injured since the ceasefire to Dec 7; 23 deaths and 78 injuries Dec 1-7",
+     "source": "ocha_1210"
     },
     {
      "who": "Gaza health ministry (via UN OCHA situation report of Dec 3)",
@@ -9342,6 +9712,8 @@
    ],
    "note": "UN verification lags; counts cover different periods. The MoH post dates the ceasefire to Oct 11; the map keeps the Oct 10 label. The Israeli military row dates from Nov 11 (Reuters).",
    "sources": [
+    "tg_mohgaza_7810",
+    "ocha_1210",
     "tg_mohgaza_7808",
     "tg_mohgaza_7807",
     "tg_mohgaza_7805",
@@ -9441,10 +9813,15 @@
   {
    "label": "Yemen: since hostilities resumed this year",
    "category": "casualties",
-   "asOf": "2026-12-07",
-   "asOfNote": "UN toll cited by AFP (Dec 7); WHO to Nov 16",
+   "asOf": "2026-12-11",
+   "asOfNote": "UN spokesperson Dec 11 (via MEE); UN toll via AFP Dec 7; WHO to Nov 16",
    "status": "CONFIRMED",
    "rows": [
+    {
+     "who": "UN spokesperson Dujarric (via Middle East Eye, Dec 11)",
+     "value": "More than 3,600 wounded taken to hospitals and more than 400 bodies recovered from front lines since fighting escalated in August; nearly 48,000 households need emergency shelter",
+     "source": "mee_1212_taiz"
+    },
     {
      "who": "UN (latest toll, via AFP / Al-Monitor, Dec 7)",
      "value": "2,460 dead and more than 380,000 displaced since August",
@@ -9477,6 +9854,7 @@
    ],
    "note": "Counts from WHO and the UN cover different periods and are not comparable. Does not separate fighters from civilians.",
    "sources": [
+    "mee_1212_taiz",
     "am_1207_riyadh",
     "aj_1112_yemen",
     "am_1122_bahrain",
@@ -11968,6 +12346,121 @@
    "id": "tg_mohgaza_7809",
    "title": "Gaza Ministry of Health Telegram (Arabic), infant dies of cold at Nasser Medical Complex, Dec 10",
    "url": "https://t.me/MOHMediaGaza/7809"
+  },
+  {
+   "id": "tg_mohgaza_7810",
+   "title": "Gaza Ministry of Health Telegram (Arabic), daily statistical report, Dec 12",
+   "url": "https://t.me/MOHMediaGaza/7810"
+  },
+  {
+   "id": "ocha_1210",
+   "title": "UN OCHA oPt: Humanitarian Situation Report, 10 December 2026",
+   "url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026"
+  },
+  {
+   "id": "mee_1212_taiz",
+   "title": "Middle East Eye live blog: Four killed in Taiz as UN says 3,600 wounded taken to hospitals since fighting surged (Dec 12)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/four-civilians-killed-several-wounded-houthi-attacks-taiz"
+  },
+  {
+   "id": "aj_1212_gaza",
+   "title": "Al Jazeera: Pregnant woman and husband among five killed in Israeli attacks on Gaza (Dec 12)",
+   "url": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza"
+  },
+  {
+   "id": "mee_1212_mawasi",
+   "title": "Middle East Eye live blog: Israeli drone strike on tents sheltering displaced people in Gaza kills two (Dec 12)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/death-toll-israel-strike-tents-sheltering-gaza-displaced-people-rises"
+  },
+  {
+   "id": "tg_idf_19599",
+   "title": "IDF Telegram, IDF says it eliminated an Islamic Jihad commander presented as a basketball player, Dec 12",
+   "url": "https://t.me/idfofficial/19599"
+  },
+  {
+   "id": "aj_1212_musa",
+   "title": "Al Jazeera: Palestinian basketball player Musa killed in Israeli attack on Gaza (Dec 12)",
+   "url": "https://www.aljazeera.com/sports/2026/12/12/palestinian-basketball-player-musa-killed-in-israeli-attack-on-gaza"
+  },
+  {
+   "id": "mee_1212_tanker",
+   "title": "Middle East Eye live blog: Tanker struck by unknown projectile near Strait of Hormuz, UKMTO says (Dec 12)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-struck-unknown-projectile-near-strait-hormuz-ukmto-says"
+  },
+  {
+   "id": "tg_tasnim_52682",
+   "title": "Tasnim English Telegram, oil tanker hit near Oman's Khasab port, relaying UKMTO, Dec 12",
+   "url": "https://t.me/Tasnimnews_en/52682"
+  },
+  {
+   "id": "tg_tasnim_52724",
+   "title": "Tasnim English Telegram, IRGC Navy: explosion and fire on a supertanker south of the Strait of Hormuz, Dec 12",
+   "url": "https://t.me/Tasnimnews_en/52724"
+  },
+  {
+   "id": "tg_irna_43159",
+   "title": "IRNA English Telegram, IRGC intercepts three US Red Dragon attack drones in southern Iran, Dec 12",
+   "url": "https://t.me/Irna_en/43159"
+  },
+  {
+   "id": "am_1212_riyadh",
+   "title": "Al-Monitor (AFP): Saudi-led coalition intercepts two Houthi missiles, drones fired at Riyadh (Dec 12)",
+   "url": "https://www.al-monitor.com/originals/2026/12/saudi-led-coalition-intercepts-two-houthi-missiles-drones-fired-riyadh"
+  },
+  {
+   "id": "tg_army21ye_4239",
+   "title": "Houthi military spokesman Telegram (Arabic), call to evacuate Jeddah port, Dec 11",
+   "url": "https://t.me/army21ye/4239"
+  },
+  {
+   "id": "tg_army21ye_4240",
+   "title": "Houthi military spokesman Telegram (Arabic), warning to evacuate King Abdullah Financial District towers in Riyadh, Dec 11",
+   "url": "https://t.me/army21ye/4240"
+  },
+  {
+   "id": "tg_army21ye_4241",
+   "title": "Houthi military spokesman Telegram (Arabic), 108 Saudi air raids in 24 hours, Dec 11",
+   "url": "https://t.me/army21ye/4241"
+  },
+  {
+   "id": "aj_1212_taiz",
+   "title": "Al Jazeera: Houthis cut Taiz communications: What's happening in Yemen's besieged city? (Dec 12)",
+   "url": "https://www.aljazeera.com/news/2026/12/12/houthis-cut-taiz-communications-whats-happening-in-yemens-besieged-city"
+  },
+  {
+   "id": "aj_1212_beirut",
+   "title": "Al Jazeera: Hezbollah supporters close Beirut roads overnight before planned march (Dec 12)",
+   "url": "https://www.aljazeera.com/news/2026/12/12/hezbollah-supporters-close-beirut-roads-overnight-before-planned-march"
+  },
+  {
+   "id": "ctp_1211",
+   "title": "CTP-ISW Iran Update, December 11, 2026",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-december-11-2026"
+  },
+  {
+   "id": "tg_state_6422",
+   "title": "State of Israel (government) Telegram, first meeting of the 38th Government and Security Cabinet composition, Dec 11",
+   "url": "https://t.me/StateofIsraelOfficial/6422"
+  },
+  {
+   "id": "tg_state_6420",
+   "title": "State of Israel (government) Telegram, Prime Minister Eisenkot speaks with President Trump, Dec 11",
+   "url": "https://t.me/StateofIsraelOfficial/6420"
+  },
+  {
+   "id": "mee_1212_netanyahu",
+   "title": "Middle East Eye live blog: In handover meeting, Netanyahu urges Eisenkot to attack Iran immediately (Dec 12)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/handover-meeting-netanyahu-urges-eisenkot-attack-iran-immediately"
+  },
+  {
+   "id": "tg_idf_19598",
+   "title": "IDF Telegram, joint IDF, police and COGAT announcement on the task force against extremist violence in Judea and Samaria, Dec 11",
+   "url": "https://t.me/idfofficial/19598"
+  },
+  {
+   "id": "mee_1212_centcom",
+   "title": "Middle East Eye live blog: Centcom claims 170 vessels redirected during Iran naval blockade (Dec 12)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/centcom-claims-170-vessels-redirected-during-iran-naval-blockade"
   }
  ]
 }
