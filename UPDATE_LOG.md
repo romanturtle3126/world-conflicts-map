@@ -2,6 +2,18 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-12 06:04 Toronto — Ukraine — OK
+- Added 5 event(s):
+  - `zaporizhzhia-1211` 2026-12-11 [CONFIRMED] Russian strikes on two buses in Zaporizhzhia kill 27, injure 50
+  - `kyiv-1211` 2026-12-11 [CONFIRMED] Car bomb in central Kyiv kills four, including a brigadier general; Ukraine blames Russia
+  - `kyiv-1211-2` 2026-12-11 [UNVERIFIED] Trump says Putin agreed to holiday ceasefires Dec 31-Jan 2 and Jan 6-8
+  - `kyiv-1211-3` 2026-12-11 [ONE_PARTY] Trump and Zelensky announce largest prisoner exchange of the war, 1,702 for 1,702
+  - `novomoskovsk-1212` 2026-12-12 [UNVERIFIED] Azot chemical plant in Novomoskovsk reportedly hit in mass Ukrainian drone attack
+- Stats: 1 updated, 2 added
+- 10 new source link(s)
+- Totals: 275 events, 97 stats, 492 sources; coverage 2026-10-10 to 2026-12-12
+- warning: link https://www.bbc.co.uk/news/articles/cm782y0v445do returned 403 (site may block bots)
+
 ## 2026-12-11 06:41 Toronto — Middle East — OK (no new information)
 - Totals: 273 events, 18 stats, 455 sources; coverage 2026-10-06 to 2026-12-11
 

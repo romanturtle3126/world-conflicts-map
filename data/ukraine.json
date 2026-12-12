@@ -2,11 +2,11 @@
  "schemaVersion": 1,
  "map": "ukraine",
  "meta": {
-  "lastUpdated": "2026-12-11T06:04:38-05:00",
-  "coverage": "2026-10-10 to 2026-12-11",
+  "lastUpdated": "2026-12-12T06:04:32-05:00",
+  "coverage": "2026-10-10 to 2026-12-12",
   "notes": [
-   "Refreshed 2026-12-11 (about 06:00 Toronto) from Ukrainian General Staff, Air Force and Russian MoD Telegram channels, Kyiv Independent, Ukrinform and BBC.",
-   "ISW/Critical Threats assessments for Dec 9 and Dec 10 were not retrievable; X posts could not be located through search (oEmbed needs exact status URLs), so X was not used. Pravda.com.ua articles were blocked and only used as leads.",
+   "Refreshed 2026-12-12 (about 08:00 UTC run) from the headline leads, Ukrainian General Staff and Russian MoD Telegram posts (via t.me previews), and Kyiv Independent and BBC articles opened in full.",
+   "Telegram preview for kpszsu showed only posts from about 10:00 onward, so the Air Force overnight summary was taken from the General Staff post. ISW/Critical Threats assessments and X posts were not read this run. Ukrainska Pravda pages were used only as leads.",
    "Coordinates are city-level or approximate (see coordPrecision); markers flagged 'oblast' are not geolocated.",
    "Casualty figures are as reported by the cited outlet at time of writing and may have been revised."
   ]
@@ -7879,17 +7879,190 @@
     }
    ],
    "read": "full"
+  },
+  {
+   "id": "zaporizhzhia-1211",
+   "date": "2026-12-11",
+   "region": "south",
+   "oblast": "Zaporizhzhia",
+   "front": "Zaporizhzhia",
+   "type": "missile",
+   "status": "CONFIRMED",
+   "title": "Russian strikes on two buses in Zaporizhzhia kill 27, injure 50",
+   "caption": "Ukrainian officials say two Russian attacks on public transport in Zaporizhzhia on Dec 11 killed 27 people, including a child, and injured 50, including five children (State Emergency Service update on Dec 12). A minibus in Oleksandrivskyi District was hit in the morning (six dead, 17 injured per the prime minister); in the evening a municipal bus was struck (20 dead at first count), and repeat strikes reportedly hit near the site during rescue. Zelensky called the bus attack \"absolutely insane\" and Dec 12 was declared a day of mourning in the region. Russia's MoD overnight report of Dec 12 lists a beam bridge in Zaporizhzhia as a target; the Kyiv Independent and BBC cite no Russian statement on the buses.",
+   "lat": 47.8517,
+   "lon": 35.1171,
+   "coordPrecision": "city",
+   "place": "Zaporizhzhia",
+   "sources": [
+    {
+     "id": "ki_zap_1211",
+     "title": "Kyiv Independent: Russian strikes on Zaporizhzhia buses kill at least 27, injure 50 (Dec 11-12)",
+     "url": "https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/"
+    },
+    {
+     "id": "bbc_zap_1211",
+     "title": "BBC: Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine (Dec 11)",
+     "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "kyiv-1211",
+   "date": "2026-12-11",
+   "region": "rear",
+   "oblast": "Kyiv",
+   "front": "Rear (Kyiv)",
+   "type": "other",
+   "status": "CONFIRMED",
+   "title": "Car bomb in central Kyiv kills four, including a brigadier general; Ukraine blames Russia",
+   "caption": "An explosion on Velyka Zhytomyrska Street in Kyiv's Shevchenkivskyi District shortly before noon on Dec 11 killed four people and injured one. A law-enforcement source told the Kyiv Independent the dead include Brig. Gen. Serhii Sirchenko, a deputy commander of Operational Command North, and two other officers; officials have not formally confirmed the names. The SBU calls it a terrorist attack and part of Russia's destabilisation efforts; Zelensky says a prime suspect, a retired officer with ties to Russia, left Ukraine via Poland and was moved out through Belarus. Responsibility is Ukraine's allegation; no Russian comment was found.",
+   "lat": 50.4547,
+   "lon": 30.5238,
+   "coordPrecision": "city",
+   "place": "Kyiv",
+   "sources": [
+    {
+     "id": "ki_kyivbomb_1211",
+     "title": "Kyiv Independent: General, officers killed in Kyiv car bombing attack, source says (Dec 11)",
+     "url": "https://kyivindependent.com/deadly-car-explosion-rocks-central-kyiv-kills-4/"
+    },
+    {
+     "id": "bbc_zap_1211",
+     "title": "BBC: Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine (Dec 11)",
+     "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Ukraine's SBU and President Zelensky",
+     "says": "Terrorist attack that is part of Russia's destabilisation efforts; the prime suspect fled via Poland and Belarus.",
+     "source": "ki_kyivbomb_1211"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "kyiv-1211-2",
+   "date": "2026-12-11",
+   "region": "rear",
+   "oblast": "Kyiv",
+   "front": "Rear (Kyiv)",
+   "type": "ceasefire",
+   "status": "UNVERIFIED",
+   "title": "Trump says Putin agreed to holiday ceasefires Dec 31-Jan 2 and Jan 6-8",
+   "caption": "After calls with Putin and Zelensky on Dec 11, Trump said Russia agreed to ceasefires from Dec 31 to Jan 2 and from Jan 6 to Jan 8, starting a minute after midnight. The Kremlin says Putin proposed them; Zelensky said Ukraine supports the Christmas and New Year truce and is discussing dates. Russia has broken earlier holiday truces, and no terms or monitoring are published, so this is an announced agreement, not yet in force. Marker placed at Kyiv for the announcement only.",
+   "lat": 50.4547,
+   "lon": 30.5238,
+   "coordPrecision": "oblast",
+   "place": "Kyiv",
+   "sources": [
+    {
+     "id": "ki_ceasefire_1211",
+     "title": "Kyiv Independent: Putin agrees to 'Holiday Ceasefire' over New Year, Orthodox Christmas, Trump says (Dec 11)",
+     "url": "https://kyivindependent.com/putin-agreed-to-holiday-ceasefire-over-new-year-and-orthodox-christmas-trump-says-despite-russias-repeated-truce-violations/"
+    },
+    {
+     "id": "bbc_zap_1211",
+     "title": "BBC: Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine (Dec 11)",
+     "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do"
+    }
+   ],
+   "claims": [
+    {
+     "who": "US President Trump",
+     "says": "Putin agreed to ceasefires Dec 31-Jan 2 and Jan 6-8.",
+     "source": "ki_ceasefire_1211"
+    },
+    {
+     "who": "Kremlin (via Meduza, per Kyiv Independent)",
+     "says": "Putin proposed the holiday ceasefires and Trump supported them.",
+     "source": "ki_ceasefire_1211"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "kyiv-1211-3",
+   "date": "2026-12-11",
+   "region": "rear",
+   "oblast": "Kyiv",
+   "front": "Rear (Kyiv)",
+   "type": "ceasefire",
+   "status": "ONE_PARTY",
+   "title": "Trump and Zelensky announce largest prisoner exchange of the war, 1,702 for 1,702",
+   "caption": "Trump said 3,404 prisoners will return home, 1,702 from each side; Zelensky called it \"the largest exchange of this war\" and hopes to carry it out in the near future. Belarus's KGB chief said major exchanges will take place on Belarusian territory next week. The marker is placed at Kyiv for the announcement only; no exchange has been carried out yet.",
+   "lat": 50.4547,
+   "lon": 30.5238,
+   "coordPrecision": "oblast",
+   "place": "Kyiv",
+   "sources": [
+    {
+     "id": "ki_pow_1211",
+     "title": "Kyiv Independent: Trump, Zelensky announce 'largest' prisoner exchange of Russia's war (Dec 11-12)",
+     "url": "https://kyivindependent.com/trump-zelensky-announce-largest-prisoner-exchange-of-russias-war/"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Trump and Zelensky",
+     "says": "Agreement finalised for a 1,702-for-1,702 exchange, 3,404 people in total.",
+     "source": "ki_pow_1211"
+    },
+    {
+     "who": "Belarus (KGB chairman Tertel)",
+     "says": "Major exchanges will take place in Belarus next week.",
+     "source": "ki_pow_1211"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "novomoskovsk-1212",
+   "date": "2026-12-12",
+   "region": "russia",
+   "oblast": "Tula Oblast, Russia",
+   "front": "Russia (rear)",
+   "type": "drone",
+   "status": "UNVERIFIED",
+   "title": "Azot chemical plant in Novomoskovsk reportedly hit in mass Ukrainian drone attack",
+   "caption": "The Kyiv Independent reports, citing monitoring channel Exilenova Plus and eyewitness footage, that the Azot chemical plant in Novomoskovsk (Tula Oblast) was struck overnight on Dec 12. The same report cites monitors and Astra for hits on the Planeta microelectronics plant in Veliky Novgorod and the Bolkhov Semiconductor Devices Plant, and a fire near a thermal plant in Vladimir. No official confirmation of damage at Novomoskovsk was found. Russia's MoD claims 892 Ukrainian drones were shot down overnight.",
+   "lat": 54.011,
+   "lon": 38.2908,
+   "coordPrecision": "city",
+   "place": "Novomoskovsk",
+   "sources": [
+    {
+     "id": "ki_strikes_1212",
+     "title": "Kyiv Independent: Russian chemical, power plants under fire in mass Ukrainian drone attack, locals say (Dec 12)",
+     "url": "https://kyivindependent.com/ukraine-reportedly-strikes-russian-chemical-semiconductor-plants-in-attack-on-several-regions/"
+    },
+    {
+     "id": "mod_pvo_1212",
+     "title": "Russian Defence Ministry (Telegram): 892 Ukrainian drones destroyed overnight (Dec 12)",
+     "url": "https://t.me/mod_russia/69809"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Russia's MoD",
+     "says": "892 Ukrainian fixed-wing drones intercepted overnight over 14 regions, Moscow region, Crimea and the Black Sea.",
+     "source": "mod_pvo_1212"
+    }
+   ],
+   "read": "full"
   }
  ],
  "stats": [
   {
    "label": "Russian military personnel losses (cumulative, since Feb 24, 2022)",
    "category": "casualties",
-   "asOf": "2026-12-11",
+   "asOf": "2026-12-12",
    "status": "ONE_PARTY",
    "ukraine": {
-    "value": "1,680,914 killed and wounded as of Dec 11, including +2,275 over the past day (General Staff)",
-    "source": "gs_1211"
+    "value": "1,682,559 killed and wounded as of Dec 12, including +1,645 over the past day (General Staff)",
+    "source": "ki_gs_1212"
    },
    "russia": {
     "value": "No official cumulative figure published",
@@ -9449,6 +9622,36 @@
    "russia": {
     "value": "MoD claims 482 fixed-wing drones destroyed overnight over Belgorod, Bryansk, Kaluga, Kursk, Leningrad, Novgorod, Pskov, Ryazan, Smolensk, Tver and Tula Oblasts, Moscow region, Krasnodar Krai, Crimea and the Azov and Black Seas",
     "source": "mod_pvo_1211"
+   },
+   "independent": []
+  },
+  {
+   "label": "Russian drones and missiles launched at Ukraine (night of Dec 11-12)",
+   "category": "shootdowns",
+   "asOf": "2026-12-12",
+   "status": "DISPUTED",
+   "ukraine": {
+    "value": "General Staff (prelim., 07:30): 151 strike drones (86 jet-powered Shaheds) plus decoys, no missiles listed; 134 downed/suppressed (78 jet-powered); hits at 9 locations, debris at 11",
+    "source": "gs_air_1212"
+   },
+   "russia": {
+    "value": "No launch count; MoD says drones struck two gas distribution stations in Sumy Oblast, three 110 kV substations in Kharkiv and Kherson Oblasts, a beam bridge in Zaporizhzhia and a ro-ro ship with weapons at Chornomorsk port",
+    "source": "mod_strikes_1212"
+   },
+   "independent": []
+  },
+  {
+   "label": "Ukrainian drones shot down over Russia (night of Dec 11-12)",
+   "category": "shootdowns",
+   "asOf": "2026-12-12",
+   "status": "ONE_PARTY",
+   "ukraine": {
+    "value": "No count published",
+    "source": null
+   },
+   "russia": {
+    "value": "MoD claims 892 fixed-wing drones destroyed overnight over 14 regions incl. Novgorod, Tver, Tula, Oryol and Moscow region, plus Crimea and the Black Sea",
+    "source": "mod_pvo_1212"
    },
    "independent": []
   }
@@ -11863,6 +12066,56 @@
    "id": "ki_znpp_1209",
    "title": "Kyiv Independent: Zaporizhzhia Nuclear Power Plant loses external power again (IAEA, Dec 10)",
    "url": "https://kyivindependent.com/zaporizhzhia-nuclear-power-plant-loses-external-power-again-four-days-after-repairs-completed/"
+  },
+  {
+   "id": "gs_air_1212",
+   "title": "General Staff of Ukraine (Telegram): night of Dec 11-12 air attack, 134 targets downed/suppressed",
+   "url": "https://t.me/GeneralStaffZSU/43152"
+  },
+  {
+   "id": "mod_strikes_1212",
+   "title": "Russian Defence Ministry (Telegram): overnight drone strikes on gas, power, bridge and port targets (Dec 12)",
+   "url": "https://t.me/mod_russia/69808"
+  },
+  {
+   "id": "mod_pvo_1212",
+   "title": "Russian Defence Ministry (Telegram): 892 Ukrainian drones destroyed overnight (Dec 12)",
+   "url": "https://t.me/mod_russia/69809"
+  },
+  {
+   "id": "ki_gs_1212",
+   "title": "Kyiv Independent: General Staff: Russia has lost 1,682,559 troops since Feb. 24, 2022 (Dec 12)",
+   "url": "https://kyivindependent.com/general-staff-russia-has-lost-1-682-559-troops-in-ukraine-since-feb-24-2022/"
+  },
+  {
+   "id": "ki_zap_1211",
+   "title": "Kyiv Independent: Russian strikes on Zaporizhzhia buses kill at least 27, injure 50 (Dec 11-12)",
+   "url": "https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/"
+  },
+  {
+   "id": "bbc_zap_1211",
+   "title": "BBC: Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine (Dec 11)",
+   "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do"
+  },
+  {
+   "id": "ki_kyivbomb_1211",
+   "title": "Kyiv Independent: General, officers killed in Kyiv car bombing attack, source says (Dec 11)",
+   "url": "https://kyivindependent.com/deadly-car-explosion-rocks-central-kyiv-kills-4/"
+  },
+  {
+   "id": "ki_ceasefire_1211",
+   "title": "Kyiv Independent: Putin agrees to 'Holiday Ceasefire' over New Year, Orthodox Christmas, Trump says (Dec 11)",
+   "url": "https://kyivindependent.com/putin-agreed-to-holiday-ceasefire-over-new-year-and-orthodox-christmas-trump-says-despite-russias-repeated-truce-violations/"
+  },
+  {
+   "id": "ki_pow_1211",
+   "title": "Kyiv Independent: Trump, Zelensky announce 'largest' prisoner exchange of Russia's war (Dec 11-12)",
+   "url": "https://kyivindependent.com/trump-zelensky-announce-largest-prisoner-exchange-of-russias-war/"
+  },
+  {
+   "id": "ki_strikes_1212",
+   "title": "Kyiv Independent: Russian chemical, power plants under fire in mass Ukrainian drone attack, locals say (Dec 12)",
+   "url": "https://kyivindependent.com/ukraine-reportedly-strikes-russian-chemical-semiconductor-plants-in-attack-on-several-regions/"
   }
  ]
 }
