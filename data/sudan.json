@@ -2,14 +2,13 @@
  "schemaVersion": 1,
  "map": "sudan",
  "meta": {
-  "lastUpdated": "2026-12-10T07:25:11-05:00",
+  "lastUpdated": "2026-12-12T07:28:16-05:00",
   "coverage": "2026-10-19 to 2026-12-08",
   "notes": [
-   "Refreshed Dec 10, 2026 (about 7:20 AM Toronto) from Sudan War Monitor (Arabic, read in full), Radio Dabanga (read in full through the live browser), UN News and a Dec 9 UN briefing update, and MSF releases via ReliefWeb. Research window Dec 7 10:41 AM EST (24 hours before the Dec 8 lastUpdated) to Dec 10 7:20 AM EST, plus Dec 6 gap items first reported in that window; the Dec 9 run had not updated the data.",
-   "All seven feed sources were ok in the morning pull (DW Africa and Al Jazeera carried no Sudan items). ReliefWeb's November mine-action report could not be opened; no BBC Sudan-war article was found for Dec 7-10, and Al Jazeera items surfaced only as syndicated snippets, so none was cited.",
-   "Considered and not added: reported drone strikes at Damra El Ferdous in Central Darfur (Sudan War Monitor's date wording is internally inconsistent and Dabanga gives no date or toll) and in Foro Baranga locality (no toll); undated Birgid-Rizeigat clashes in Yassin locality (more than 27 killed, Dabanga Dec 9; likely the fighting behind the Nov 29 displacement event); smaller IOM displacements of 315 people in Abu Zabad locality (Dec 6) and 350 in Basunda locality, Gedaref (Dec 7); the detention of Blue Nile University's director (no battlefield content); a Tasees governor's Dec 5 denial that Special Operations Forces entered West Kordofan (party statement only); Kalma camp hunger appeals with no new totals; and a reported SAF claim of attacks on En Nahud found only in secondary snippets.",
-   "No stat refreshed: MSF's Dec 10 Blue Nile release repeats the IOM mid-October to Nov 25 displacement and gives a broader total-uprooted figure whose definition conflicts with UN News wording, so the exact 257,020 stat stands; IOM's 439,791 displaced from Kordofan (Oct 25, 2025 to Nov 30, 2026, reported Dec 9) matches no existing stat label. No correction to Dec 2-4 events was found; UN News on Dec 7 corroborated the Al Dibab and An Nuhud drone strikes without exact tolls.",
-   "Abu Zueima is not in the gazetteer, so that marker sits at Sodari, its locality town, at approx precision."
+   "Refreshed Dec 12, 2026 (about 7:28 AM Toronto) from Sudan War Monitor (Arabic, IOM reports read in full). This completes the Dec 12 run whose research covered the window from 24 hours before the Dec 10 update; the Dec 11 run had not updated the data.",
+   "All seven feed sources were ok in the morning pull (DW Africa and Al Jazeera carried no Sudan items).",
+   "Considered and not added: IOM displacements of 1,025 people in Kulmando locality, North Darfur (Dec 7) and 900 in Mershing and East Jabal localities, South Darfur (Dec 7-8), described in the IOM wording as primarily rain-scarcity and livelihood-driven amid broader security concerns; a Dec 11 Dilling artillery-shelling lead found only in secondary snippets with divergent tolls and no original article opened; the Rubio 90-day humanitarian ceasefire call (proposal only, no agreed ceasefire); the CIR siege and starvation report (historical documentation); and a Nertiti camp appeal with no new dated incident.",
+   "No stat refreshed and no correction to recent events was identified. Maqshasha is not in the gazetteer, so that marker sits at Al Kuraynik, its locality town, at approx precision."
   ]
  },
  "events": [
@@ -890,6 +889,54 @@
     }
    ],
    "read": "full"
+  },
+  {
+   "caption": "The IOM reported that an additional 2,535 people were displaced between Dec 7 and 8 from Qardud Zaida, ad-Dabkar and Jabruna villages in Er Rahad locality, North Kordofan, because of deteriorating security, moving to other locations in Er Rahad and Umm Rawaba localities. The IOM said the flight followed another incident recorded in the locality on Dec 6. No attacker or specific clash was identified.",
+   "coordPrecision": "approx",
+   "date": "2026-12-08",
+   "dateNote": "Dec 7-8, 2026",
+   "front": "Kordofan & Darfur",
+   "id": "er-rahad-1208",
+   "lat": 12.7167,
+   "lon": 30.65,
+   "oblast": "North Kordofan",
+   "place": "Ar Rahad",
+   "read": "full",
+   "region": "kordofan",
+   "sources": [
+    {
+     "id": "swm_1210_rahad",
+     "title": "Sudan War Monitor: 2,535 people displaced from villages in Er Rahad locality, North Kordofan (IOM) (Arabic), Dec 10",
+     "url": "https://sudanwarmonitor.com/p/2535"
+    }
+   ],
+   "status": "CONFIRMED",
+   "title": "2,535 more people flee Er Rahad locality villages, IOM says",
+   "type": "other"
+  },
+  {
+   "caption": "The IOM confirmed that 1,405 people were displaced between Dec 7 and 8 from Maqshasha village in Kereneik locality, West Darfur, following a conflict between Arab and Tama communities. The displaced moved to other locations within Kereneik locality.",
+   "coordPrecision": "approx",
+   "date": "2026-12-08",
+   "dateNote": "Dec 7-8, 2026",
+   "front": "Kordofan & Darfur",
+   "id": "kereneik-1208",
+   "lat": 13.3667,
+   "lon": 22.8833,
+   "oblast": "West Darfur",
+   "place": "Al Kuraynik",
+   "read": "full",
+   "region": "darfur",
+   "sources": [
+    {
+     "id": "swm_1212_kereneik",
+     "title": "Sudan War Monitor: 1,405 displaced from Maqshasha village, Kereneik locality, after tribal conflict (IOM) (Arabic), Dec 12",
+     "url": "https://sudanwarmonitor.com/p/1405"
+    }
+   ],
+   "status": "CONFIRMED",
+   "title": "1,405 people flee Maqshasha after Arab-Tama conflict, IOM says",
+   "type": "other"
   }
  ],
  "lanes": [],
@@ -1205,6 +1252,16 @@
    "id": "swm_1209_abu_zueima",
    "title": "Sudan War Monitor: army and allies said to control Abu Zueima, North Kordofan; RSF media deny it (Arabic), Dec 9",
    "url": "https://sudanwarmonitor.com/p/a50"
+  },
+  {
+   "id": "swm_1210_rahad",
+   "title": "Sudan War Monitor: 2,535 people displaced from villages in Er Rahad locality, North Kordofan (IOM) (Arabic), Dec 10",
+   "url": "https://sudanwarmonitor.com/p/2535"
+  },
+  {
+   "id": "swm_1212_kereneik",
+   "title": "Sudan War Monitor: 1,405 displaced from Maqshasha village, Kereneik locality, after tribal conflict (IOM) (Arabic), Dec 12",
+   "url": "https://sudanwarmonitor.com/p/1405"
   }
  ]
 }
