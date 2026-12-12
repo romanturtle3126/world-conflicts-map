@@ -2,6 +2,33 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-12 06:37 Toronto — Middle East — OK (partial — 4 quarantined)
+- Added 10 event(s):
+  - `khasab-1211-2` 2026-12-11 [UNVERIFIED] UKMTO reportedly says an outbound tanker was struck by an unknown projectile 15 nm north-east of Khasab; crew safe
+  - `khasab-1211-3` 2026-12-11 [ONE_PARTY] IRGC Navy says a supertanker with about two million barrels of crude hit a mine south of the Strait of Hormuz overnight
+  - `bandar-abbas-1211-2` 2026-12-11 [ONE_PARTY] IRGC Ground Forces say they brought down three US "Red Dragon" loitering munitions over southern Iran
+  - `riyadh-1212` 2026-12-12 [ONE_PARTY] Saudi-led coalition says it intercepted two Houthi ballistic missiles and two drones fired at Riyadh and western Saudi Arabia
+  - `jeddah-1211` 2026-12-11 [ONE_PARTY] Houthi spokesman tells shipping to keep away from Jeddah port and warns staff to leave Riyadh financial-district towers
+  - `saada-1211` 2026-12-11 [ONE_PARTY] Houthis claim 108 Saudi air raids in 24 hours on Sanaa and nine other governorates
+  - `beirut-1211` 2026-12-11 [CONFIRMED] Pro-Hezbollah protests reach a 12th day: tear gas near the Grand Serail on Friday night, march planned on Hamra Street Saturday
+  - `tehran-1211` 2026-12-11 [UNVERIFIED] Students at least seven Iranian universities protest dormitory closures; about 400-500 reported at Tehran University on Dec 11
+  - `jerusalem-1211` 2026-12-11 [ONE_PARTY] Eisenkot government holds first meeting and names Security Cabinet; Netanyahu reportedly urges immediate attack on Iran at handover
+  - `ramallah-1211` 2026-12-11 [ONE_PARTY] IDF, police and COGAT say they demolished illegal outpost structures and detained suspects in a task force drive against settler violence
+- Stats: 3 updated, 0 added
+- Lanes: 1 updated
+- Quarantined 4 item(s) — NOT merged:
+  - event "khan-younis-1212": title missing or longer than 140 characters
+  - event "nuseirat-1211": title missing or longer than 140 characters
+  - event "taiz-1211": type "shelling" must be one of missile, drone, airstrike, artillery, energy, deep-strike, frontline, claim, ceasefire, naval, ground, diplomacy, unrest, other
+  - lane "red-sea-lane": missing text
+- 23 new source link(s)
+- Totals: 283 events, 18 stats, 478 sources; coverage 2026-10-06 to 2026-12-12
+- warning: source "aj_1212_gaza" is not used by any event or stat
+- warning: source "mee_1212_mawasi" is not used by any event or stat
+- warning: source "tg_idf_19599" is not used by any event or stat
+- warning: source "aj_1212_musa" is not used by any event or stat
+- warning: source "aj_1212_taiz" is not used by any event or stat
+
 ## 2026-12-12 06:04 Toronto — Ukraine — OK
 - Added 5 event(s):
   - `zaporizhzhia-1211` 2026-12-11 [CONFIRMED] Russian strikes on two buses in Zaporizhzhia kill 27, injure 50
