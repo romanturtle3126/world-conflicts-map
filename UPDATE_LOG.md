@@ -2,6 +2,15 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-13 09:11 Toronto — Sudan — OK
+- Added 4 event(s):
+  - `umm-dukhn-1205` 2026-12-05 [CONFIRMED] 965 people flee Maraya after Misseriya-Masalit conflict, IOM says
+  - `radom-1210` 2026-12-10 [UNVERIFIED] Drone strike on commercial vehicle in Al-Radoum kills 14, TASIS and local sources say
+  - `nertiti-1211` 2026-12-11 [UNVERIFIED] Six killed in Nertiti clashes between SLA-Abdel Wahid force and herders, monitor reports
+  - `rehaid-al-birdi-1211` 2026-12-11 [ONE_PARTY] TASIS says drone strike on Rehaid al-Birdi killed 10 civilians
+- 3 new source link(s)
+- Totals: 36 events, 4 stats, 47 sources; coverage 2026-10-19 to 2026-12-11
+
 ## 2026-12-13 06:37 Toronto — Middle East — OK
 - Added 2 event(s):
   - `riyadh-1212-2` 2026-12-12 [ONE_PARTY] Houthis claim five strikes on Saudi Arabia, including Jeddah port, a pipeline pumping station and Riyadh's financial centre
