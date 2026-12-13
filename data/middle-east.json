@@ -2,11 +2,11 @@
  "schemaVersion": 1,
  "map": "middle-east",
  "meta": {
-  "lastUpdated": "2026-12-12T06:37:54-05:00",
-  "coverage": "2026-10-06 to 2026-12-12",
+  "lastUpdated": "2026-12-13T06:37:12-05:00",
+  "coverage": "2026-10-06 to 2026-12-13",
   "notes": [
-   "Refreshed 2026-12-12 (UTC, scheduled run, about 12:00 UTC) from the headline leads file, Al Jazeera, Al-Monitor (AFP), Middle East Eye, CTP-ISW Iran Update of Dec 11, UN OCHA oPt situation report of Dec 10, and IDF, State of Israel, Gaza MoH, Houthi spokesman, Tasnim and IRNA Telegram posts.",
-   "Not read: UKMTO site (403; the Khasab tanker incident is read via Middle East Eye and Tasnim only), CENTCOM site (403), IDF and CENTCOM on X, ISW site (CTP copy read), Hezbollah and Lebanese MoPH statements, Reuters/AP direct. The IRGC supertanker post was readable only as an opening snippet. Brent, Hormuz traffic and Lebanon stats were not refreshed. No X posts were found through the embed service.",
+   "Refreshed 2026-12-13 (UTC, scheduled run, about 11:45 UTC) from the headline leads file, Al-Monitor (Reuters, AFP), BBC, Middle East Eye, CTP-ISW Iran Update of Dec 12, UN OCHA oPt situation report of Dec 10 (no newer one), and IDF, Gaza MoH, Houthi spokesman and IRNA Telegram posts; UKMTO warning 240-26 (Dec 12) was seen only as an X post title through the embed service (UKMTO site blocked, 403).",
+   "Not read: CENTCOM site (403), IDF and CENTCOM on X, Hezbollah and Lebanese MoPH statements, Saudi coalition account of the Saada strike, ISW site (CTP copy read), France 24 (403). Brent, Hormuz traffic and Lebanon stats were not refreshed.",
    "Marker positions are approximate (see coordPrecision)."
   ]
  },
@@ -9163,6 +9163,46 @@
    "read": "full"
   },
   {
+   "id": "saada-1211-2",
+   "date": "2026-12-11",
+   "region": "yemen",
+   "oblast": "Yemen (Saada)",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "airstrike",
+   "status": "ONE_PARTY",
+   "title": "Houthi media say Saudi strikes killed at least 55 at a detention facility in Saada; Reuters confirms the site and fresh damage",
+   "caption": "Houthi-run Saba said at least 55 people were killed and 27 injured in Saudi air strikes on a security and intelligence detention facility in Saada on Friday, Dec 11; the Houthi health ministry later put the toll at 57 dead (AFP). Reuters verified the location against satellite imagery and saw damage on Dec 12 that was not visible on Dec 10, but could not verify the casualty figures. Saudi Arabia's communication centre said it was looking into the request for comment, and no coalition account was read. A Houthi prisoner-affairs official said the site housed prisoners and was not secret.",
+   "lat": 16.9402,
+   "lon": 43.7639,
+   "coordPrecision": "city",
+   "place": "Sa'dah",
+   "sources": [
+    {
+     "id": "am_1212_saada",
+     "title": "Al-Monitor (Reuters): Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says (Dec 12)",
+     "url": "https://www.al-monitor.com/originals/2026/12/dozens-killed-saudi-strike-detention-facility-yemen-houthi-run-agency-says"
+    },
+    {
+     "id": "am_1212_aden",
+     "title": "Al-Monitor (AFP): Yemeni authorities say four killed in Houthi strike on Aden coastguards after arms seizure (Dec 12)",
+     "url": "https://www.al-monitor.com/originals/2026/12/yemeni-authorities-say-four-killed-houthi-strike-aden-coastguards-after-arms"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Houthi-run Saba / health ministry",
+     "says": "At least 55-57 killed and 27 injured in Saudi strikes on a detention facility in Saada.",
+     "source": "am_1212_saada"
+    },
+    {
+     "who": "Saudi Arabia",
+     "says": "Communication centre said it was looking into Reuters' request; no account of the strike read.",
+     "source": "am_1212_saada"
+    }
+   ]
+  },
+  {
    "id": "riyadh-1212",
    "date": "2026-12-12",
    "region": "yemen",
@@ -9196,6 +9236,254 @@
      "source": null
     }
    ]
+  },
+  {
+   "id": "aden-1212",
+   "date": "2026-12-12",
+   "region": "yemen",
+   "oblast": "Aden (Tawahi)",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "drone",
+   "status": "CONFIRMED",
+   "title": "Houthi drones hit the coast guard headquarters in Aden's Tawahi district; Yemeni officials report four to five dead",
+   "caption": "Yemeni authorities said an attack on the coast guard headquarters in Tawahi, Aden, killed four people, wounded three and left two missing, two days after the coast guard intercepted a vessel suspected of carrying Iranian arms to the Houthis. A statement attributed to the Yemeni armed forces described three drones launched in retaliation for the cut supply lines; the interior minister said three suicide drones killed five (AFP). Residents reported three blasts. CTP-ISW reports at least three dead, seven injured and damage, and judges the strike aimed at degrading the government's counter-smuggling capacity. Casualty figures differ between sources.",
+   "lat": 12.7796,
+   "lon": 45.0385,
+   "coordPrecision": "city",
+   "place": "Aden",
+   "sources": [
+    {
+     "id": "am_1212_aden",
+     "title": "Al-Monitor (AFP): Yemeni authorities say four killed in Houthi strike on Aden coastguards after arms seizure (Dec 12)",
+     "url": "https://www.al-monitor.com/originals/2026/12/yemeni-authorities-say-four-killed-houthi-strike-aden-coastguards-after-arms"
+    },
+    {
+     "id": "ctp_1212",
+     "title": "CTP-ISW Iran Update, December 12, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-12-2026"
+    },
+    {
+     "id": "x_awlaqi_1212",
+     "title": "Yemeni Information Minister Salem Thabet al-Awlaki on X (Arabic): Houthis hit coast guard HQ in Tawahi, Aden, Dec 12",
+     "url": "https://x.com/s_th_alawlaqi/status/2131723832213877225"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "sanaa-1212",
+   "date": "2026-12-12",
+   "region": "yemen",
+   "oblast": "Yemen (Sanaa and ten governorates)",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "airstrike",
+   "status": "ONE_PARTY",
+   "title": "Houthis claim 143 Saudi air raids in 24 hours; Houthi health ministry says 72 killed across Saada, Sanaa, Dhamar and Taiz",
+   "caption": "The Houthi military spokesman says Saudi jets from Khamis Mushait and Taif made 143 raids in the 24 hours to Dec 12, bringing the total since the escalation to 7,486 (up from 7,343). Houthi health ministry spokesman Anees Alasbahi told AFP 72 people including five children were killed and 79 wounded over 24 hours, a figure that includes the Saada detention-facility strike. These are Houthi figures; the coalition's account was not read. Marker at Sanaa is an area marker.",
+   "lat": 15.3545,
+   "lon": 44.2065,
+   "coordPrecision": "oblast",
+   "place": "Sanaa",
+   "sources": [
+    {
+     "id": "tg_army21ye_4243",
+     "title": "Houthi military spokesman Telegram (Arabic): 143 Saudi air raids in 24 hours, Dec 12",
+     "url": "https://t.me/army21ye/4243"
+    },
+    {
+     "id": "am_1212_aden",
+     "title": "Al-Monitor (AFP): Yemeni authorities say four killed in Houthi strike on Aden coastguards after arms seizure (Dec 12)",
+     "url": "https://www.al-monitor.com/originals/2026/12/yemeni-authorities-say-four-killed-houthi-strike-aden-coastguards-after-arms"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "gaza-1212",
+   "date": "2026-12-12",
+   "region": "gaza",
+   "oblast": "Gaza Strip (north and south, offshore)",
+   "front": "Gaza & West Bank",
+   "type": "other",
+   "status": "ONE_PARTY",
+   "title": "IDF says it killed militants who crossed the Yellow Line in north and south Gaza and two who approached its navy at sea",
+   "caption": "In two Telegram posts on Dec 12 the IDF says troops in the northern Gaza Strip struck three militants who crossed the Yellow Line and planted explosive devices (one killed) and shot two more in the south who crossed it, and that Navy troops fired at two men who breached the maritime blockade off southern Gaza. These are Israeli statements; no names, locations or Palestinian accounts of these incidents were read. Marker at Gaza is an area marker.",
+   "lat": 31.5016,
+   "lon": 34.4667,
+   "coordPrecision": "oblast",
+   "place": "Gaza",
+   "sources": [
+    {
+     "id": "tg_idf_19602",
+     "title": "IDF Telegram: troops eliminated militants who crossed the Yellow Line, Dec 12",
+     "url": "https://t.me/idfofficial/19602"
+    },
+    {
+     "id": "tg_idf_19603",
+     "title": "IDF Telegram: Navy fired at two militants who breached the maritime blockade off southern Gaza, Dec 12",
+     "url": "https://t.me/idfofficial/19603"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "bushehr-1212",
+   "date": "2026-12-12",
+   "region": "iran-war",
+   "oblast": "Iran (Bushehr)",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "drone",
+   "status": "ONE_PARTY",
+   "title": "IRGC says its air defence shot down a 59th US MQ-9 drone over Bushehr province",
+   "caption": "In a statement issued Saturday night, Dec 12, and carried by IRNA, the IRGC says its air defence forces shot down a US MQ-9 over southern Bushehr province with a new system, bringing its tally to 59 since the war began in February. Middle East Eye relays the claim. No wreckage, location detail or US response was read.",
+   "lat": 28.9689,
+   "lon": 50.8366,
+   "coordPrecision": "oblast",
+   "place": "Bushehr",
+   "sources": [
+    {
+     "id": "tg_irna_43181",
+     "title": "IRNA English Telegram: IRGC downs 59th US MQ-9 over southern Iran, Dec 13",
+     "url": "https://t.me/Irna_en/43181"
+    },
+    {
+     "id": "mee_1213_mq9",
+     "title": "Middle East Eye live blog: IRGC claims US MQ-9 drone flying over Bushehr shot down",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-claims-us-mq-9-drone-flying-over-bushehr-shot-down"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "tel-aviv-1212",
+   "date": "2026-12-12",
+   "region": "israel",
+   "oblast": "Israel (Tel Aviv)",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "unrest",
+   "status": "CONFIRMED",
+   "title": "Rival rallies in Tel Aviv for and against the Eisenkot government; police report 16 arrests after clashes",
+   "caption": "AFP reports thousands gathered on Dec 12 at rival rallies, with Benjamin Netanyahu calling in a video for supporters to rally on Kaplan Street. An AFP journalist heard \"Death to Arabs\" chants; hundreds blocked a highway, Itamar Ben Gvir joined the crowd and police used a water cannon. Police said 16 were arrested after stone-throwing and assaults and four officers were hurt. Israeli officials, including a deputy prime minister, called the chants a red line (Middle East Eye headline).",
+   "lat": 32.0809,
+   "lon": 34.7806,
+   "coordPrecision": "city",
+   "place": "Tel Aviv",
+   "sources": [
+    {
+     "id": "am_1212_telaviv",
+     "title": "Al-Monitor (AFP): Thousands join Tel Aviv rallies for and against new Israeli government (Dec 12)",
+     "url": "https://www.al-monitor.com/originals/2026/12/thousands-join-tel-aviv-rallies-and-against-new-israeli-government"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "riyadh-1212-2",
+   "date": "2026-12-12",
+   "region": "yemen",
+   "oblast": "Saudi Arabia (Riyadh, Jeddah, East-West pipeline, Ramin Island)",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "missile",
+   "status": "ONE_PARTY",
+   "title": "Houthis claim five strikes on Saudi Arabia, including Jeddah port, a pipeline pumping station and Riyadh's financial centre",
+   "caption": "The Houthi military spokesman said in a statement late on Dec 12 that its forces hit Pumping Station No. 9 on the East-West pipeline, Jeddah port, the Gasco gas plant supplying Riyadh, the Abdullah Financial Centre in Riyadh and a border-guard base on Ramin Island, citing direct hits, fires and casualties among Saudi troops, and said it would widen attacks to oil facilities. AFP relayed the claim. No Saudi damage or casualty report was read; earlier on Dec 12 the coalition said it had intercepted missiles and drones over Riyadh. Marker at Riyadh is an area marker for sites across the kingdom.",
+   "lat": 24.6877,
+   "lon": 46.7219,
+   "coordPrecision": "oblast",
+   "place": "Riyadh",
+   "sources": [
+    {
+     "id": "tg_army21ye_4246",
+     "title": "Houthi military spokesman Telegram (English): five military operations in Saudi Arabia, Dec 12",
+     "url": "https://t.me/army21ye/4246"
+    },
+    {
+     "id": "am_1212_aden",
+     "title": "Al-Monitor (AFP): Yemeni authorities say four killed in Houthi strike on Aden coastguards after arms seizure (Dec 12)",
+     "url": "https://www.al-monitor.com/originals/2026/12/yemeni-authorities-say-four-killed-houthi-strike-aden-coastguards-after-arms"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Houthi military spokesman",
+     "says": "Five operations hit the pipeline pumping station, Jeddah port, Gasco plant, Riyadh financial centre and Ramin Island base, with fires and Saudi casualties.",
+     "source": "tg_army21ye_4246"
+    },
+    {
+     "who": "Saudi-led coalition",
+     "says": "Earlier on Dec 12 it intercepted ballistic missiles and drones fired at Riyadh and western Saudi Arabia; no reply to these claims was read.",
+     "source": "am_1212_aden"
+    }
+   ]
+  },
+  {
+   "id": "khan-younis-1212",
+   "date": "2026-12-12",
+   "region": "gaza",
+   "oblast": "Gaza Strip (Khan Younis, al-Mawasi)",
+   "front": "Gaza & West Bank",
+   "type": "airstrike",
+   "status": "DISPUTED",
+   "title": "Israeli strikes across Gaza kill at least 11; a mother dies and her baby is delivered; IDF says it hit Hamas militants",
+   "caption": "BBC reports doctors at Nasser hospital delivered a baby from Rawya Abu Musa, 37, after an Israeli strike on a makeshift home in al-Mawasi, Khan Younis, killed her and her husband Tawfiq, who is believed to have been the target; civil defence said strikes killed 11 on Friday and four on Saturday. The Israeli military told AFP it targeted military operatives, and an IDF post says Israeli forces and the Shin Bet killed eight Hamas military-wing members in 24 hours (no link to this strike was stated). The IDF also said it killed an Islamic Jihad deputy sector commander whom media described as a national-team basketball player; that claim was not independently checked.",
+   "lat": 31.3402,
+   "lon": 34.3063,
+   "coordPrecision": "approx",
+   "place": "Khan Younis",
+   "sources": [
+    {
+     "id": "bbc_1212_gaza",
+     "title": "BBC: Gaza doctors save baby delivered from mother killed in Israeli air strike (Dec 12)",
+     "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo"
+    },
+    {
+     "id": "tg_idf_19601",
+     "title": "IDF Telegram: IDF and ISA say eight Hamas military-wing members eliminated in 24 hours, Dec 12",
+     "url": "https://t.me/idfofficial/19601"
+    },
+    {
+     "id": "tg_idf_19599",
+     "title": "IDF Telegram: strike on Islamic Jihad deputy sector commander said to be presented as a basketball player, Dec 12",
+     "url": "https://t.me/idfofficial/19599"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Gaza doctors and civil defence",
+     "says": "Strikes killed 11 on Friday and four on Saturday; a pregnant mother and her husband were killed in al-Mawasi.",
+     "source": "bbc_1212_gaza"
+    },
+    {
+     "who": "Israeli military",
+     "says": "It targeted military operatives; eight Hamas military-wing members eliminated in 24 hours.",
+     "source": "tg_idf_19601"
+    }
+   ]
+  },
+  {
+   "id": "kiryat-shmona-1213",
+   "date": "2026-12-13",
+   "region": "lebanon",
+   "oblast": "Galilee and southern Lebanon",
+   "front": "Lebanon & Syria",
+   "type": "other",
+   "status": "ONE_PARTY",
+   "title": "IDF Division 91 to begin a multi-day exercise in the Galilee and southern Lebanon, with explosions and aircraft expected",
+   "caption": "Israeli media citing an IDF statement report that Division 91 starts a large-scale exercise on Sunday, Dec 13, lasting several days in the Western and Eastern Galilee and southern Lebanon, rehearsing attack and infiltration scenarios from air, sea and land and, for the first time, defence against drones and missiles. The IDF says it was planned in advance for 2026 and residents will hear explosions. Read via a Middle East Eye summary of Ynet; no Lebanese or Hezbollah reaction was read.",
+   "lat": 33.212,
+   "lon": 35.5704,
+   "coordPrecision": "oblast",
+   "place": "Kiryat Shmona",
+   "sources": [
+    {
+     "id": "mee_1213_galilee",
+     "title": "Middle East Eye live blog: Israeli military to begin large-scale exercise in Galilee, southern Lebanon",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-begin-large-scale-exercise-galilee-southern-lebanon"
+    }
+   ],
+   "read": "snippet"
   }
  ],
  "lanes": [
@@ -9469,8 +9757,18 @@
    "id": "red-sea-lane",
    "name": "Red Sea / Bab el-Mandeb",
    "status": "ONE_PARTY",
-   "text": "Dec 6-7: the Houthis claim a direct hit on Riyadh's Faisaliah Tower (Saudi civil defence says limited damage, no injuries) and say Saudi jets made 128 strikes in 24 hours; Yemeni government forces claim 767 attacks and 101 Houthi fighters killed (all claims). Dec 5-6: the Houthi military spokesman claims strikes on Riyadh's financial centre and Farasan island, and says Saudi jets made 91 strikes in 24 hours; the Saudi-led coalition says it intercepted two Houthi missiles and a drone on Dec 4-5 and two more drones on Dec 6 (all claims, no damage report read). the Saudi-led coalition says it intercepted two Houthi ballistic missiles and a drone fired at Riyadh, and the Houthi military spokesman says Saudi jets made 52 strikes in 24 hours on Saada, Taiz, Lahij, al-Jawf, Hajjah, Marib, Hodeidah and al-Bayda (claims only). Lloyd's List (via Middle East Eye) says Bab al-Mandab traffic hit 1,380 vessels in November, the highest since December 2023, as container lines returned, despite Houthi threats to vessels calling at Saudi Red Sea ports. Nov 24-29: contested Saudi and Houthi claims of strikes on ports and refineries; UKMTO reports no Red Sea ship attacks since Aug 24 (via Middle East Eye).",
+   "text": "Dec 12: the Houthis claim five strikes on Saudi targets including Jeddah port and an East-West pipeline pumping station and warn of attacks on oil facilities; the coalition says it intercepted Houthi missiles and drones over Riyadh. Houthi drones hit the Yemeni coast guard headquarters in Aden after it intercepted an arms shipment. ",
    "sources": [
+    {
+     "id": "tg_army21ye_4246",
+     "title": "Houthi military spokesman Telegram (English): five military operations in Saudi Arabia, Dec 12",
+     "url": "https://t.me/army21ye/4246"
+    },
+    {
+     "id": "am_1212_aden",
+     "title": "Al-Monitor (AFP): Yemeni authorities say four killed in Houthi strike on Aden coastguards after arms seizure (Dec 12)",
+     "url": "https://www.al-monitor.com/originals/2026/12/yemeni-authorities-say-four-killed-houthi-strike-aden-coastguards-after-arms"
+    },
     {
      "id": "tg_army21ye_4215",
      "title": "Houthi military spokesman Telegram, claim of strike on the financial centre in Riyadh, Dec 5",
@@ -9554,14 +9852,14 @@
    ],
    "claims": [
     {
-     "who": "Saudi-led coalition",
-     "says": "Intercepted and destroyed two Houthi ballistic missiles and a drone fired towards Riyadh, Dec 4-5.",
-     "source": "mee_1205_riyadh"
+     "who": "Houthi military spokesman",
+     "says": "Five operations on Saudi sites incl. Jeddah port and the East-West pipeline; wider attacks on oil facilities to follow.",
+     "source": "tg_army21ye_4246"
     },
     {
-     "who": "Houthi military spokesman",
-     "says": "Saudi jets and missiles made 52 strikes on civilian sites in 24 hours.",
-     "source": "tg_army21ye_4211"
+     "who": "Saudi-led coalition",
+     "says": "Intercepted missiles and drones fired at Riyadh and western Saudi Arabia on Dec 12.",
+     "source": "am_1212_riyadh"
     },
     {
      "who": "Saudi-led coalition (via Middle East Eye, Nov 28)",
@@ -9649,22 +9947,23 @@
   {
    "label": "Gaza: killed since Oct 2023",
    "category": "casualties",
-   "asOf": "2026-12-12",
-   "asOfNote": "Dec 12, 2026",
+   "asOf": "2026-12-13",
+   "asOfNote": "Dec 13, 2026",
    "status": "DISPUTED",
    "rows": [
     {
-     "who": "Gaza health ministry (Telegram, Dec 12)",
-     "value": "74,883 killed, 176,526 injured (does not separate fighters); includes 46 deaths added after approval by the ministry's committee since Nov 21",
-     "source": "tg_mohgaza_7810"
+     "who": "Gaza health ministry (Telegram, Dec 13)",
+     "value": "74,893 killed, 176,555 injured (does not separate fighters)",
+     "source": "tg_mohgaza_7812"
     },
     {
      "who": "Israeli military",
      "value": "No comparable total; says many killed were fighters"
     }
    ],
-   "note": "Figure was 74,826 on Dec 10 and 74,822 on Dec 9. The Dec 12 rise includes 46 retroactive additions. Cumulative total as posted by the ministry on Dec 12.",
+   "note": "Figure was 74,883 on Dec 12 (including 46 retroactive additions) and 74,826 on Dec 10. Cumulative total as posted by the ministry on Dec 13.",
    "sources": [
+    "tg_mohgaza_7812",
     "tg_mohgaza_7810",
     "tg_mohgaza_7808",
     "tg_mohgaza_7807",
@@ -9676,14 +9975,14 @@
   {
    "label": "Gaza: killed since the Oct 10, 2025 ceasefire",
    "category": "casualties",
-   "asOf": "2026-12-12",
-   "asOfNote": "Dec 12, 2026 (Gaza health ministry Telegram; OCHA to Dec 7)",
+   "asOf": "2026-12-13",
+   "asOfNote": "Dec 13, 2026 (Gaza health ministry Telegram; OCHA to Dec 7)",
    "status": "DISPUTED",
    "rows": [
     {
-     "who": "Gaza health ministry (Telegram, Dec 12)",
-     "value": "1,763 killed, 6,385 injured since the ceasefire; 860 bodies recovered; 11 new deaths and 41 injuries reached hospitals in the 48 hours to Dec 12",
-     "source": "tg_mohgaza_7810"
+     "who": "Gaza health ministry (Telegram, Dec 13)",
+     "value": "1,773 killed, 6,412 injured since the ceasefire; 860 bodies recovered; 10 deaths (7 new, 3 from earlier injuries) and 29 injuries reached hospitals in the 24 hours to Dec 13",
+     "source": "tg_mohgaza_7812"
     },
     {
      "who": "Gaza health ministry (via UN OCHA, report of Nov 18)",
@@ -9712,6 +10011,7 @@
    ],
    "note": "UN verification lags; counts cover different periods. The MoH post dates the ceasefire to Oct 11; the map keeps the Oct 10 label. The Israeli military row dates from Nov 11 (Reuters).",
    "sources": [
+    "tg_mohgaza_7812",
     "tg_mohgaza_7810",
     "ocha_1210",
     "tg_mohgaza_7808",
@@ -9813,10 +10113,20 @@
   {
    "label": "Yemen: since hostilities resumed this year",
    "category": "casualties",
-   "asOf": "2026-12-11",
-   "asOfNote": "UN spokesperson Dec 11 (via MEE); UN toll via AFP Dec 7; WHO to Nov 16",
-   "status": "CONFIRMED",
+   "asOf": "2026-12-12",
+   "asOfNote": "Houthi health ministry via AFP Dec 12; UN spokesperson Dec 11; UN toll Dec 7; WHO to Nov 16",
+   "status": "DISPUTED",
    "rows": [
+    {
+     "who": "Houthi health ministry (via AFP / Al-Monitor, Dec 12)",
+     "value": "72 killed including five children and 79 wounded in 24 hours in Saada, Sanaa, Dhamar, Taiz and other governorates, including 57 dead in the Saada detention-facility strike; not independently verified",
+     "source": "am_1212_aden"
+    },
+    {
+     "who": "Yemeni government (via AFP, Dec 12)",
+     "value": "Houthi drone attack on the Aden coast guard headquarters killed four (authority) to five (interior minister); CTP-ISW says at least three",
+     "source": "am_1212_aden"
+    },
     {
      "who": "UN spokesperson Dujarric (via Middle East Eye, Dec 11)",
      "value": "More than 3,600 wounded taken to hospitals and more than 400 bodies recovered from front lines since fighting escalated in August; nearly 48,000 households need emergency shelter",
@@ -9852,8 +10162,9 @@
      "value": "12 killed in Saudi strikes Oct 29; 14 killed Oct 28"
     }
    ],
-   "note": "Counts from WHO and the UN cover different periods and are not comparable. Does not separate fighters from civilians.",
+   "note": "Counts from WHO and the UN cover different periods and are not comparable. Does not separate fighters from civilians. Houthi and government figures cover single days and are party claims.",
    "sources": [
+    "am_1212_aden",
     "mee_1212_taiz",
     "am_1207_riyadh",
     "aj_1112_yemen",
@@ -12461,6 +12772,81 @@
    "id": "mee_1212_centcom",
    "title": "Middle East Eye live blog: Centcom claims 170 vessels redirected during Iran naval blockade (Dec 12)",
    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/centcom-claims-170-vessels-redirected-during-iran-naval-blockade"
+  },
+  {
+   "id": "tg_mohgaza_7812",
+   "title": "Gaza Ministry of Health Telegram (English), daily statistical report, Dec 13",
+   "url": "https://t.me/MOHMediaGaza/7812"
+  },
+  {
+   "id": "am_1212_aden",
+   "title": "Al-Monitor (AFP): Yemeni authorities say four killed in Houthi strike on Aden coastguards after arms seizure (Dec 12)",
+   "url": "https://www.al-monitor.com/originals/2026/12/yemeni-authorities-say-four-killed-houthi-strike-aden-coastguards-after-arms"
+  },
+  {
+   "id": "tg_army21ye_4246",
+   "title": "Houthi military spokesman Telegram (English): five military operations in Saudi Arabia, Dec 12",
+   "url": "https://t.me/army21ye/4246"
+  },
+  {
+   "id": "am_1212_saada",
+   "title": "Al-Monitor (Reuters): Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says (Dec 12)",
+   "url": "https://www.al-monitor.com/originals/2026/12/dozens-killed-saudi-strike-detention-facility-yemen-houthi-run-agency-says"
+  },
+  {
+   "id": "ctp_1212",
+   "title": "CTP-ISW Iran Update, December 12, 2026",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-december-12-2026"
+  },
+  {
+   "id": "x_awlaqi_1212",
+   "title": "Yemeni Information Minister Salem Thabet al-Awlaki on X (Arabic): Houthis hit coast guard HQ in Tawahi, Aden, Dec 12",
+   "url": "https://x.com/s_th_alawlaqi/status/2131723832213877225"
+  },
+  {
+   "id": "tg_army21ye_4243",
+   "title": "Houthi military spokesman Telegram (Arabic): 143 Saudi air raids in 24 hours, Dec 12",
+   "url": "https://t.me/army21ye/4243"
+  },
+  {
+   "id": "bbc_1212_gaza",
+   "title": "BBC: Gaza doctors save baby delivered from mother killed in Israeli air strike (Dec 12)",
+   "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo"
+  },
+  {
+   "id": "tg_idf_19601",
+   "title": "IDF Telegram: IDF and ISA say eight Hamas military-wing members eliminated in 24 hours, Dec 12",
+   "url": "https://t.me/idfofficial/19601"
+  },
+  {
+   "id": "tg_idf_19602",
+   "title": "IDF Telegram: troops eliminated militants who crossed the Yellow Line, Dec 12",
+   "url": "https://t.me/idfofficial/19602"
+  },
+  {
+   "id": "tg_idf_19603",
+   "title": "IDF Telegram: Navy fired at two militants who breached the maritime blockade off southern Gaza, Dec 12",
+   "url": "https://t.me/idfofficial/19603"
+  },
+  {
+   "id": "tg_irna_43181",
+   "title": "IRNA English Telegram: IRGC downs 59th US MQ-9 over southern Iran, Dec 13",
+   "url": "https://t.me/Irna_en/43181"
+  },
+  {
+   "id": "mee_1213_mq9",
+   "title": "Middle East Eye live blog: IRGC claims US MQ-9 drone flying over Bushehr shot down",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-claims-us-mq-9-drone-flying-over-bushehr-shot-down"
+  },
+  {
+   "id": "am_1212_telaviv",
+   "title": "Al-Monitor (AFP): Thousands join Tel Aviv rallies for and against new Israeli government (Dec 12)",
+   "url": "https://www.al-monitor.com/originals/2026/12/thousands-join-tel-aviv-rallies-and-against-new-israeli-government"
+  },
+  {
+   "id": "mee_1213_galilee",
+   "title": "Middle East Eye live blog: Israeli military to begin large-scale exercise in Galilee, southern Lebanon",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-begin-large-scale-exercise-galilee-southern-lebanon"
   }
  ]
 }
