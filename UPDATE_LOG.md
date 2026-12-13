@@ -2,6 +2,32 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-13 06:37 Toronto — Middle East — OK
+- Added 2 event(s):
+  - `riyadh-1212-2` 2026-12-12 [ONE_PARTY] Houthis claim five strikes on Saudi Arabia, including Jeddah port, a pipeline pumping station and Riyadh's financial centre
+  - `khan-younis-1212` 2026-12-12 [DISPUTED] Israeli strikes across Gaza kill at least 11; a mother dies and her baby is delivered; IDF says it hit Hamas militants
+- Totals: 292 events, 18 stats, 493 sources; coverage 2026-10-06 to 2026-12-13
+
+## 2026-12-13 06:36 Toronto — Middle East — OK (partial — 2 quarantined)
+- Added 7 event(s):
+  - `saada-1211-2` 2026-12-11 [ONE_PARTY] Houthi media say Saudi strikes killed at least 55 at a detention facility in Saada; Reuters confirms the site and fresh damage
+  - `aden-1212` 2026-12-12 [CONFIRMED] Houthi drones hit the coast guard headquarters in Aden's Tawahi district; Yemeni officials report four to five dead
+  - `sanaa-1212` 2026-12-12 [ONE_PARTY] Houthis claim 143 Saudi air raids in 24 hours; Houthi health ministry says 72 killed across Saada, Sanaa, Dhamar and Taiz
+  - `gaza-1212` 2026-12-12 [ONE_PARTY] IDF says it killed militants who crossed the Yellow Line in north and south Gaza and two who approached its navy at sea
+  - `bushehr-1212` 2026-12-12 [ONE_PARTY] IRGC says its air defence shot down a 59th US MQ-9 drone over Bushehr province
+  - `tel-aviv-1212` 2026-12-12 [CONFIRMED] Rival rallies in Tel Aviv for and against the Eisenkot government; police report 16 arrests after clashes
+  - `kiryat-shmona-1213` 2026-12-13 [ONE_PARTY] IDF Division 91 to begin a multi-day exercise in the Galilee and southern Lebanon, with explosions and aircraft expected
+- Stats: 3 updated, 0 added
+- Lanes: 1 updated
+- Quarantined 2 item(s) — NOT merged:
+  - event "riyadh-1212-2": title missing or longer than 140 characters; event "riyadh-1212-2" claim #2: source "am_aden" is not in the sources list
+  - event "khan-younis-1212": title missing or longer than 140 characters
+- 15 new source link(s)
+- Totals: 290 events, 18 stats, 493 sources; coverage 2026-10-06 to 2026-12-13
+- warning: link https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo returned 403 (site may block bots)
+- warning: source "bbc_1212_gaza" is not used by any event or stat
+- warning: source "tg_idf_19601" is not used by any event or stat
+
 ## 2026-12-13 06:04 Toronto — Ukraine — OK
 - Added 4 event(s):
   - `poltava-1213` 2026-12-13 [ONE_PARTY] Overnight Russian drone attack damages homes in Poltava; one person hospitalized
