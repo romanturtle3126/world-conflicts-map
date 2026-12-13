@@ -2,13 +2,13 @@
  "schemaVersion": 1,
  "map": "sudan",
  "meta": {
-  "lastUpdated": "2026-12-12T07:28:16-05:00",
-  "coverage": "2026-10-19 to 2026-12-08",
+  "lastUpdated": "2026-12-13T09:11:49-05:00",
+  "coverage": "2026-10-19 to 2026-12-11",
   "notes": [
-   "Refreshed Dec 12, 2026 (about 7:28 AM Toronto) from Sudan War Monitor (Arabic, IOM reports read in full). This completes the Dec 12 run whose research covered the window from 24 hours before the Dec 10 update; the Dec 11 run had not updated the data.",
-   "All seven feed sources were ok in the morning pull (DW Africa and Al Jazeera carried no Sudan items).",
-   "Considered and not added: IOM displacements of 1,025 people in Kulmando locality, North Darfur (Dec 7) and 900 in Mershing and East Jabal localities, South Darfur (Dec 7-8), described in the IOM wording as primarily rain-scarcity and livelihood-driven amid broader security concerns; a Dec 11 Dilling artillery-shelling lead found only in secondary snippets with divergent tolls and no original article opened; the Rubio 90-day humanitarian ceasefire call (proposal only, no agreed ceasefire); the CIR siege and starvation report (historical documentation); and a Nertiti camp appeal with no new dated incident.",
-   "No stat refreshed and no correction to recent events was identified. Maqshasha is not in the gazetteer, so that marker sits at Al Kuraynik, its locality town, at approx precision."
+   "Refreshed Dec 13, 2026 (about 7:25 AM Toronto) from Sudan War Monitor (Arabic, read in full), The Sudan Times (read in full), and Radio Dabanga English (UN sanctions article read through the live browser; site search checked for Dilling and South Darfur). Research window from 24 hours before the Dec 12 update until now.",
+   "All seven feed sources were ok in the morning pull (DW Africa carried no Sudan items). UN News, BBC and Al Jazeera leads were checked; no additional major development was added from them.",
+   "Considered and not added: the Dec 11 Dilling artillery-shelling reports (tolls diverge between secondary accounts and no original Radio Dabanga English, Sudan Tribune or Darfur24 article was opened); the UN Security Council's two-month technical extension of the Sudan sanctions regime to Feb 12, 2027 with no change in scope (no change to the fighting); a Dec 11 robbery killing of a money changer in Kutum; the already-considered livelihood-driven South Darfur displacement of Dec 7-8; and Al Jazeera Darfur photos and a gold-miners health warning with no new dated incident.",
+   "No stat refreshed and no correction to recent events was identified. Maraya and Rehaid al-Birdi are not in the gazetteer, so those markers sit at Umm Dukhn and Tullus respectively at approx precision."
   ]
  },
  "events": [
@@ -748,6 +748,30 @@
    "type": "other"
   },
   {
+   "caption": "IOM Displacement Tracking Matrix field teams estimated that an additional 965 people were displaced between Dec 2 and 5 from Maraya village in Um Dukhun locality, Central Darfur, against the background of a conflict between Misseriya nomadic herders and Masalit farming communities. The displaced moved to other locations within Um Dukhun locality, according to the IOM report issued Dec 10.",
+   "coordPrecision": "approx",
+   "date": "2026-12-05",
+   "dateNote": "Dec 2-5, 2026",
+   "front": "Kordofan & Darfur",
+   "id": "umm-dukhn-1205",
+   "lat": 13.4833,
+   "lon": 22.9833,
+   "oblast": "Central Darfur",
+   "place": "Umm Dukhn",
+   "read": "full",
+   "region": "darfur",
+   "sources": [
+    {
+     "id": "swm_1213_maraya",
+     "title": "Sudan War Monitor: 965 people displaced from Maraya village after Misseriya-Masalit conflict (IOM) (Arabic), Dec 13",
+     "url": "https://sudanwarmonitor.com/p/965"
+    }
+   ],
+   "status": "CONFIRMED",
+   "title": "965 people flee Maraya after Misseriya-Masalit conflict, IOM says",
+   "type": "other"
+  },
+  {
    "id": "er-rahad-1206",
    "date": "2026-12-06",
    "region": "kordofan",
@@ -937,6 +961,90 @@
    "status": "CONFIRMED",
    "title": "1,405 people flee Maqshasha after Arab-Tama conflict, IOM says",
    "type": "other"
+  },
+  {
+   "caption": "TASIS accused the SAF of a drone attack in Al-Radoum locality, South Darfur, on Dec 10 that killed at least 14 civilians and injured six others. The Sudan Times said local sources corroborated the Al-Radoum figures, reporting 14 people killed in a strike on a commercial vehicle and the injured taken for treatment, but that the combined toll and responsibility for the South Darfur attacks had not been independently verified and no specific SAF response was immediately available.",
+   "claims": [
+    {
+     "says": "An SAF drone attack in Al-Radoum on Dec 10 killed at least 14 civilians and injured six others.",
+     "source": "sudantimes_1212_darfur",
+     "who": "TASIS / Transitional Peace Government"
+    }
+   ],
+   "coordPrecision": "approx",
+   "date": "2026-12-10",
+   "front": "Kordofan & Darfur",
+   "id": "radom-1210",
+   "lat": 9.8238,
+   "lon": 24.8454,
+   "oblast": "South Darfur",
+   "place": "Radom",
+   "read": "full",
+   "region": "darfur",
+   "sources": [
+    {
+     "id": "sudantimes_1212_darfur",
+     "title": "The Sudan Times: suspected SAF drone strike kills 14 in South Darfur, Dec 12",
+     "url": "https://thesudantimes.com/sudan/suspected-saf-drone-strike-kills-14-civilians-in-south-darfur/"
+    }
+   ],
+   "status": "UNVERIFIED",
+   "title": "Drone strike on commercial vehicle in Al-Radoum kills 14, TASIS and local sources say",
+   "type": "drone"
+  },
+  {
+   "caption": "Sudan War Monitor, citing its sources, reported that a dispute on the evening of Dec 10 in the Ardiba area of Nertiti, Central Darfur, between a Sudan Liberation Army force led by Abdel Wahid Mohamed Ahmed al-Nur and nomadic herders killed one herder, after which the force set up a checkpoint. On the morning of Dec 11 an armed group of the dead man's relatives attacked the checkpoint, killing four SLA members and another herder, for six dead in total and a number of injuries. The monitor said the SLA had issued no statement on the incident in its area of control.",
+   "coordPrecision": "approx",
+   "date": "2026-12-11",
+   "dateNote": "Dec 10-11, 2026",
+   "front": "Kordofan & Darfur",
+   "id": "nertiti-1211",
+   "lat": 12.9651,
+   "lon": 24.0432,
+   "oblast": "Central Darfur",
+   "place": "Nertiti",
+   "read": "full",
+   "region": "darfur",
+   "sources": [
+    {
+     "id": "swm_1212_nertiti",
+     "title": "Sudan War Monitor: gunmen kill a citizen in Kutum and six die in an armed attack in Nertiti (Arabic), Dec 12",
+     "url": "https://sudanwarmonitor.com/p/319"
+    }
+   ],
+   "status": "UNVERIFIED",
+   "title": "Six killed in Nertiti clashes between SLA-Abdel Wahid force and herders, monitor reports",
+   "type": "ground"
+  },
+  {
+   "caption": "The TASIS-led Transitional Peace Government's information minister and spokesman, Khaled Ahmed Danaa, said 10 civilians were killed and six others seriously wounded when a drone struck Rehaid al-Birdi, South Darfur, on Dec 11, accusing the SAF. The Sudan Times said no specific SAF response was immediately available and the combined toll and responsibility for the South Darfur attacks had not been independently verified.",
+   "claims": [
+    {
+     "says": "An SAF drone struck Rehaid al-Birdi on Dec 11, killing 10 civilians and seriously wounding six others.",
+     "source": "sudantimes_1212_darfur",
+     "who": "TASIS / Transitional Peace Government"
+    }
+   ],
+   "coordPrecision": "approx",
+   "date": "2026-12-11",
+   "front": "Kordofan & Darfur",
+   "id": "rehaid-al-birdi-1211",
+   "lat": 11.0904,
+   "lon": 24.5302,
+   "oblast": "South Darfur",
+   "place": "Tullus",
+   "read": "full",
+   "region": "darfur",
+   "sources": [
+    {
+     "id": "sudantimes_1212_darfur",
+     "title": "The Sudan Times: suspected SAF drone strike kills 14 in South Darfur, Dec 12",
+     "url": "https://thesudantimes.com/sudan/suspected-saf-drone-strike-kills-14-civilians-in-south-darfur/"
+    }
+   ],
+   "status": "ONE_PARTY",
+   "title": "TASIS says drone strike on Rehaid al-Birdi killed 10 civilians",
+   "type": "drone"
   }
  ],
  "lanes": [],
@@ -1262,6 +1370,21 @@
    "id": "swm_1212_kereneik",
    "title": "Sudan War Monitor: 1,405 displaced from Maqshasha village, Kereneik locality, after tribal conflict (IOM) (Arabic), Dec 12",
    "url": "https://sudanwarmonitor.com/p/1405"
+  },
+  {
+   "id": "swm_1213_maraya",
+   "title": "Sudan War Monitor: 965 people displaced from Maraya village after Misseriya-Masalit conflict (IOM) (Arabic), Dec 13",
+   "url": "https://sudanwarmonitor.com/p/965"
+  },
+  {
+   "id": "sudantimes_1212_darfur",
+   "title": "The Sudan Times: suspected SAF drone strike kills 14 in South Darfur, Dec 12",
+   "url": "https://thesudantimes.com/sudan/suspected-saf-drone-strike-kills-14-civilians-in-south-darfur/"
+  },
+  {
+   "id": "swm_1212_nertiti",
+   "title": "Sudan War Monitor: gunmen kill a citizen in Kutum and six die in an armed attack in Nertiti (Arabic), Dec 12",
+   "url": "https://sudanwarmonitor.com/p/319"
   }
  ]
 }
