@@ -2,6 +2,16 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-13 06:04 Toronto — Ukraine — OK
+- Added 4 event(s):
+  - `poltava-1213` 2026-12-13 [ONE_PARTY] Overnight Russian drone attack damages homes in Poltava; one person hospitalized
+  - `dnipro-1212` 2026-12-12 [ONE_PARTY] Drone attacks on Dnipro and region kill one, injure four; Dnipro Arena stadium damaged
+  - `velikiy-novgorod-1212` 2026-12-12 [ONE_PARTY] Ukraine says it hit OKB-Planeta plant in Veliky Novgorod that makes Iskander and Kinzhal components
+  - `rostov-1213` 2026-12-13 [UNVERIFIED] Ukrainian partisans claim sabotage of supply locomotive in Rostov Oblast
+- Stats: 0 updated, 2 added
+- 8 new source link(s)
+- Totals: 279 events, 99 stats, 500 sources; coverage 2026-10-10 to 2026-12-13
+
 ## 2026-12-12 07:28 Toronto — Sudan — OK
 - Added 2 event(s):
   - `er-rahad-1208` 2026-12-08 [CONFIRMED] 2,535 more people flee Er Rahad locality villages, IOM says
