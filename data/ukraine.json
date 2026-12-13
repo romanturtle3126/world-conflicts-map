@@ -2,11 +2,11 @@
  "schemaVersion": 1,
  "map": "ukraine",
  "meta": {
-  "lastUpdated": "2026-12-12T06:04:32-05:00",
-  "coverage": "2026-10-10 to 2026-12-12",
+  "lastUpdated": "2026-12-13T06:04:40-05:00",
+  "coverage": "2026-10-10 to 2026-12-13",
   "notes": [
-   "Refreshed 2026-12-12 (about 08:00 UTC run) from the headline leads, Ukrainian General Staff and Russian MoD Telegram posts (via t.me previews), and Kyiv Independent and BBC articles opened in full.",
-   "Telegram preview for kpszsu showed only posts from about 10:00 onward, so the Air Force overnight summary was taken from the General Staff post. ISW/Critical Threats assessments and X posts were not read this run. Ukrainska Pravda pages were used only as leads.",
+   "Refreshed 2026-12-13 (about 11:00 UTC run) from the headline leads, Telegram previews of kpszsu, GeneralStaffZSU and mod_russia, ISW's Dec 12 assessment and Ukrinform and Kyiv Independent articles opened in full.",
+   "Telegram preview for kpszsu showed only posts from about 09:00 UTC onward, so the Air Force overnight tally was taken from Ukrinform citing the Air Force. X searches returned no usable posts; X was not read. ISW's Dec 13 assessment is not yet published. The General Staff cumulative loss figure is in an image, so that stat was not refreshed.",
    "Coordinates are city-level or approximate (see coordPrecision); markers flagged 'oblast' are not geolocated.",
    "Casualty figures are as reported by the cited outlet at time of writing and may have been revised."
   ]
@@ -8052,6 +8052,146 @@
     }
    ],
    "read": "full"
+  },
+  {
+   "id": "dnipro-1212",
+   "date": "2026-12-12",
+   "region": "south",
+   "oblast": "Dnipropetrovsk",
+   "front": "South (Dnipropetrovsk)",
+   "type": "drone",
+   "status": "ONE_PARTY",
+   "title": "Drone attacks on Dnipro and region kill one, injure four; Dnipro Arena stadium damaged",
+   "caption": "Dnipropetrovsk regional military administration head Oleksandr Hanzha says Russian drones, FPV drones and artillery hit Dnipro and three districts on Dec 12, killing an 80-year-old man in Nikopol district and injuring four people. Ukraine's Ministry of Youth and Sport says a drone damaged the roof and structure of the Dnipro Arena stadium and started a fire; no one was hurt. No independent confirmation was found.",
+   "lat": 48.4666,
+   "lon": 35.0407,
+   "coordPrecision": "city",
+   "place": "Dnipro",
+   "sources": [
+    {
+     "id": "ukrinform_dnipro_1212",
+     "title": "Ukrinform: Russian attacks on Dnipropetrovsk region leave one person killed, four injured (Dec 12)",
+     "url": "https://www.ukrinform.net/rubric-ato/4194634-russian-attacks-on-dnipropetrovsk-region-leave-one-person-killed-four-injured.html"
+    },
+    {
+     "id": "ukrinform_dniproarena_1212",
+     "title": "Ukrinform: Russian forces attack Dnipro Arena football stadium (Dec 12)",
+     "url": "https://www.ukrinform.net/rubric-sports/4194595-russian-forces-attack-dnipro-arena-football-stadium.html"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Ukraine's Dnipropetrovsk regional administration",
+     "says": "One killed and four injured in drone and artillery attacks on Dnipro and three districts.",
+     "source": "ukrinform_dnipro_1212"
+    },
+    {
+     "who": "Ukraine's Ministry of Youth and Sport",
+     "says": "A drone damaged the Dnipro Arena stadium roof; fire brought under control, no injuries.",
+     "source": "ukrinform_dniproarena_1212"
+    }
+   ]
+  },
+  {
+   "id": "velikiy-novgorod-1212",
+   "date": "2026-12-12",
+   "region": "russia",
+   "oblast": "Novgorod Oblast, Russia",
+   "front": "Russia (deep strikes)",
+   "type": "deep-strike",
+   "status": "ONE_PARTY",
+   "title": "Ukraine says it hit OKB-Planeta plant in Veliky Novgorod that makes Iskander and Kinzhal components",
+   "caption": "Ukraine's General Staff says it struck the OKB-Planeta plant, which it says makes electronic modules for Iskander-M and Kinzhal missiles, causing explosions and a fire. ISW cites geolocated footage showing a fire at the plant and says Novgorod's governor acknowledged a Ukrainian drone attack, but the extent of damage and the plant's output are not independently confirmed. Russia's MoD claimed 892 Ukrainian drones downed overnight.",
+   "lat": 58.5213,
+   "lon": 31.271,
+   "coordPrecision": "city",
+   "place": "Velikiy Novgorod",
+   "sources": [
+    {
+     "id": "ki_strikes_1212",
+     "title": "Kyiv Independent: Russian chemical, power plants under fire in mass Ukrainian drone attack, locals say (Dec 12)",
+     "url": "https://kyivindependent.com/ukraine-reportedly-strikes-russian-chemical-semiconductor-plants-in-attack-on-several-regions/"
+    },
+    {
+     "id": "isw_1212",
+     "title": "ISW: Russian Offensive Campaign Assessment, December 12, 2026",
+     "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-12-2026"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Ukraine's General Staff",
+     "says": "Hit the OKB-Planeta plant producing components for Iskander-M and Kinzhal missiles; explosions and fire.",
+     "source": "ki_strikes_1212"
+    },
+    {
+     "who": "ISW",
+     "says": "Geolocated footage published Dec 11 shows a fire at the plant; the governor acknowledged a Ukrainian attack.",
+     "source": "isw_1212"
+    }
+   ]
+  },
+  {
+   "id": "poltava-1213",
+   "date": "2026-12-13",
+   "region": "rear",
+   "oblast": "Poltava",
+   "front": "Rear (Poltava)",
+   "type": "drone",
+   "status": "ONE_PARTY",
+   "title": "Overnight Russian drone attack damages homes in Poltava; one person hospitalized",
+   "caption": "Poltava city council secretary Kateryna Yamshchykova says explosions damaged residential buildings in three parts of the city: a private house was destroyed, at least three apartment buildings and seven private houses lost windows or roofs, and two people were rescued. One person was hospitalized. The regional military administration head said a drone hit a private house and started a fire. Russia's MoD did not name Poltava among its claimed targets.",
+   "lat": 49.5893,
+   "lon": 34.5537,
+   "coordPrecision": "city",
+   "place": "Poltava",
+   "sources": [
+    {
+     "id": "ukrinform_poltava_1213",
+     "title": "Ukrinform: Russian attack damages residential buildings in Poltava, one person injured (Dec 13)",
+     "url": "https://www.ukrinform.net/rubric-ato/4194664-russian-attack-damages-residential-buildings-in-poltava-one-person-injured.html"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Poltava city council",
+     "says": "Shelling destroyed one private house and damaged apartment buildings and homes in three parts of the city; one person hospitalized.",
+     "source": "ukrinform_poltava_1213"
+    }
+   ]
+  },
+  {
+   "id": "rostov-1213",
+   "date": "2026-12-13",
+   "region": "russia",
+   "oblast": "Rostov Oblast, Russia",
+   "front": "Russia (rear)",
+   "type": "claim",
+   "status": "UNVERIFIED",
+   "title": "Ukrainian partisans claim sabotage of supply locomotive in Rostov Oblast",
+   "caption": "The pro-Ukrainian group Atesh says it set fire to a freight locomotive in Rostov Oblast meant for hauling military supplies toward occupied Zaporizhzhia Oblast, rendering it inoperable. The Kyiv Independent could not verify the claim or damage, and Atesh did not say when it happened. Marker is at Rostov-on-Don; the exact site is not known.",
+   "lat": 47.22,
+   "lon": 39.7077,
+   "coordPrecision": "oblast",
+   "place": "Rostov-on-Don",
+   "sources": [
+    {
+     "id": "ki_atesh_1213",
+     "title": "Kyiv Independent: Ukrainian partisans claim sabotage of Russian military supply locomotive in Rostov (Dec 13)",
+     "url": "https://kyivindependent.com/ukrainian-partisans-claim-sabotage-of-russian-military-supply-locomotive-in-rostov/"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Atesh partisan group",
+     "says": "Set fire to a military-supply locomotive in Rostov Oblast, disabling it.",
+     "source": "ki_atesh_1213"
+    }
+   ]
   }
  ],
  "stats": [
@@ -9652,6 +9792,36 @@
    "russia": {
     "value": "MoD claims 892 fixed-wing drones destroyed overnight over 14 regions incl. Novgorod, Tver, Tula, Oryol and Moscow region, plus Crimea and the Black Sea",
     "source": "mod_pvo_1212"
+   },
+   "independent": []
+  },
+  {
+   "label": "Russian drones and missiles launched at Ukraine (night of Dec 12-13)",
+   "category": "shootdowns",
+   "asOf": "2026-12-13",
+   "status": "DISPUTED",
+   "ukraine": {
+    "value": "Air Force (prelim., 07:30): 105 Shahed-type drones (98 jet-powered) plus Gerbera and Parodiya decoys, no missiles listed; 80 downed or suppressed, about 5 still airborne; hits at 18 locations, debris at 9",
+    "source": "ukrinform_air_1213"
+   },
+   "russia": {
+    "value": "No launch count; MoD says drones hit 330 kV and 150 kV substations in Zhytomyr and Chernihiv Oblasts, the ZOTIK plant in Ravnopillia (Chernihiv Oblast) and three cargo ships at Odesa and in the Black Sea",
+    "source": "mod_strikes_1213"
+   },
+   "independent": []
+  },
+  {
+   "label": "Ukrainian drones shot down over Russia (night of Dec 12-13)",
+   "category": "shootdowns",
+   "asOf": "2026-12-13",
+   "status": "ONE_PARTY",
+   "ukraine": {
+    "value": "No count published",
+    "source": null
+   },
+   "russia": {
+    "value": "MoD claims 14 fixed-wing drones destroyed overnight over Bryansk and Kursk Oblasts, Crimea and the Black Sea",
+    "source": "mod_pvo_1213"
    },
    "independent": []
   }
@@ -12116,6 +12286,46 @@
    "id": "ki_strikes_1212",
    "title": "Kyiv Independent: Russian chemical, power plants under fire in mass Ukrainian drone attack, locals say (Dec 12)",
    "url": "https://kyivindependent.com/ukraine-reportedly-strikes-russian-chemical-semiconductor-plants-in-attack-on-several-regions/"
+  },
+  {
+   "id": "ukrinform_air_1213",
+   "title": "Ukrinform (citing Air Force): 105 drones launched overnight Dec 12-13, 80 downed or suppressed",
+   "url": "https://www.ukrinform.net/rubric-ato/4194676-air-defenses-down-80-drones-as-russia-attacks-ukraine-overnight.html"
+  },
+  {
+   "id": "mod_strikes_1213",
+   "title": "Russian Defence Ministry (Telegram): overnight drone strikes on substations, a plant and cargo ships (Dec 13)",
+   "url": "https://t.me/mod_russia/69842"
+  },
+  {
+   "id": "mod_pvo_1213",
+   "title": "Russian Defence Ministry (Telegram): 14 Ukrainian drones destroyed overnight (Dec 13)",
+   "url": "https://t.me/mod_russia/69841"
+  },
+  {
+   "id": "ukrinform_poltava_1213",
+   "title": "Ukrinform: Russian attack damages residential buildings in Poltava, one person injured (Dec 13)",
+   "url": "https://www.ukrinform.net/rubric-ato/4194664-russian-attack-damages-residential-buildings-in-poltava-one-person-injured.html"
+  },
+  {
+   "id": "ukrinform_dnipro_1212",
+   "title": "Ukrinform: Russian attacks on Dnipropetrovsk region leave one person killed, four injured (Dec 12)",
+   "url": "https://www.ukrinform.net/rubric-ato/4194634-russian-attacks-on-dnipropetrovsk-region-leave-one-person-killed-four-injured.html"
+  },
+  {
+   "id": "ukrinform_dniproarena_1212",
+   "title": "Ukrinform: Russian forces attack Dnipro Arena football stadium (Dec 12)",
+   "url": "https://www.ukrinform.net/rubric-sports/4194595-russian-forces-attack-dnipro-arena-football-stadium.html"
+  },
+  {
+   "id": "isw_1212",
+   "title": "ISW: Russian Offensive Campaign Assessment, December 12, 2026",
+   "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-12-2026"
+  },
+  {
+   "id": "ki_atesh_1213",
+   "title": "Kyiv Independent: Ukrainian partisans claim sabotage of Russian military supply locomotive in Rostov (Dec 13)",
+   "url": "https://kyivindependent.com/ukrainian-partisans-claim-sabotage-of-russian-military-supply-locomotive-in-rostov/"
   }
  ]
 }
