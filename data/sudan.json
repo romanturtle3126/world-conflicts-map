@@ -2,13 +2,13 @@
  "schemaVersion": 1,
  "map": "sudan",
  "meta": {
-  "lastUpdated": "2026-12-13T09:11:49-05:00",
-  "coverage": "2026-10-19 to 2026-12-11",
+  "lastUpdated": "2026-12-14T11:39:48-05:00",
+  "coverage": "2026-10-19 to 2026-12-14",
   "notes": [
-   "Refreshed Dec 13, 2026 (about 7:25 AM Toronto) from Sudan War Monitor (Arabic, read in full), The Sudan Times (read in full), and Radio Dabanga English (UN sanctions article read through the live browser; site search checked for Dilling and South Darfur). Research window from 24 hours before the Dec 12 update until now.",
-   "All seven feed sources were ok in the morning pull (DW Africa carried no Sudan items). UN News, BBC and Al Jazeera leads were checked; no additional major development was added from them.",
-   "Considered and not added: the Dec 11 Dilling artillery-shelling reports (tolls diverge between secondary accounts and no original Radio Dabanga English, Sudan Tribune or Darfur24 article was opened); the UN Security Council's two-month technical extension of the Sudan sanctions regime to Feb 12, 2027 with no change in scope (no change to the fighting); a Dec 11 robbery killing of a money changer in Kutum; the already-considered livelihood-driven South Darfur displacement of Dec 7-8; and Al Jazeera Darfur photos and a gold-miners health warning with no new dated incident.",
-   "No stat refreshed and no correction to recent events was identified. Maraya and Rehaid al-Birdi are not in the gazetteer, so those markers sit at Umm Dukhn and Tullus respectively at approx precision."
+   "Refreshed Dec 14, 2026 (about 7:20 AM Toronto) from Sudan War Monitor (Arabic, read in full), The Sudan Times (read in full), a SUNA-carried SAF statement (read in full), and UNICEF (read in full). Research window from 24 hours before the Dec 13 update until now, plus the Dec 11 Songo strike reported on Dec 13.",
+   "All seven feed sources were ok in the morning pull (DW Africa and Al Jazeera carried no Sudan items). UN News, BBC and Al Jazeera were checked directly by search; no additional major development was added from an original article by them.",
+   "Considered and not added: IOM's 1,350 people displaced from Quli locality villages on Dec 7 because scarce rainfall hurt livelihoods; UN envoy and Sudanese Islamic Movement meetings with no ceasefire or change to the fighting; the Dec 11 Dilling shelling, whose tolls still diverge in secondary accounts with no original Radio Dabanga or Sudan Tribune article opened; secondary reports of drones over Damazin, Sinja and Atbara and of army airstrikes on Bakuri and Dindiro, without an original preferred source opened; and WHO's November health spotlight, with no new dated incident.",
+   "Corrected the Dec 10 Al-Radoum and Dec 11 Rehaid al-Birdi events from Sudan War Monitor's Dec 14 field-source account; Rehaid al-Birdi is now UNVERIFIED because the field-source and TASIS tolls differ. Refreshed the Blue Nile displaced-people stat from UNICEF."
   ]
  },
  "events": [
@@ -963,7 +963,7 @@
    "type": "other"
   },
   {
-   "caption": "TASIS accused the SAF of a drone attack in Al-Radoum locality, South Darfur, on Dec 10 that killed at least 14 civilians and injured six others. The Sudan Times said local sources corroborated the Al-Radoum figures, reporting 14 people killed in a strike on a commercial vehicle and the injured taken for treatment, but that the combined toll and responsibility for the South Darfur attacks had not been independently verified and no specific SAF response was immediately available.",
+   "caption": "TASIS accused the SAF of a drone attack in Al-Radoum locality, South Darfur, on Dec 10 that killed at least 14 civilians and injured six others. The Sudan Times said local sources corroborated the figures, reporting 14 people killed in a strike on a commercial vehicle. Sudan War Monitor, reporting on Dec 14, gave the same toll of 14 killed and six injured on the Thursday evening and said, citing its sources, that an SAF drone targeted a civilian transport vehicle in Al-Radoum locality as it travelled from the Kafia Kingi border area towards Buram. Responsibility has not been independently verified.",
    "claims": [
     {
      "says": "An SAF drone attack in Al-Radoum on Dec 10 killed at least 14 civilians and injured six others.",
@@ -986,6 +986,11 @@
      "id": "sudantimes_1212_darfur",
      "title": "The Sudan Times: suspected SAF drone strike kills 14 in South Darfur, Dec 12",
      "url": "https://thesudantimes.com/sudan/suspected-saf-drone-strike-kills-14-civilians-in-south-darfur/"
+    },
+    {
+     "id": "swm_1214_darfur",
+     "title": "Sudan War Monitor: Sudanese army aviation bombs Rehaid al-Birdi and Al-Radoum (Arabic), Dec 14",
+     "url": "https://sudanwarmonitor.com/p/4f1"
     }
    ],
    "status": "UNVERIFIED",
@@ -1017,12 +1022,17 @@
    "type": "ground"
   },
   {
-   "caption": "The TASIS-led Transitional Peace Government's information minister and spokesman, Khaled Ahmed Danaa, said 10 civilians were killed and six others seriously wounded when a drone struck Rehaid al-Birdi, South Darfur, on Dec 11, accusing the SAF. The Sudan Times said no specific SAF response was immediately available and the combined toll and responsibility for the South Darfur attacks had not been independently verified.",
+   "caption": "Sudan War Monitor, citing field sources in Rehaid al-Birdi, reported that SAF drones bombed the town on the evening of Friday Dec 11 with three missiles targeting a house, killing four people, three of them civilians, and injuring five others, who were taken to hospital. TASIS said in a statement that 10 citizens were killed and six others injured, most of them women, children and elderly people, accusing the SAF. The Sudan Times had earlier said no specific SAF response was immediately available. The tolls differ and neither is independently verified.",
    "claims": [
     {
-     "says": "An SAF drone struck Rehaid al-Birdi on Dec 11, killing 10 civilians and seriously wounding six others.",
-     "source": "sudantimes_1212_darfur",
-     "who": "TASIS / Transitional Peace Government"
+     "who": "Sudan War Monitor field sources in Rehaid al-Birdi",
+     "says": "Three missiles targeting a house on Dec 11 killed four people, three of them civilians, and injured five others.",
+     "source": "swm_1214_darfur"
+    },
+    {
+     "who": "TASIS / Transitional Peace Government",
+     "says": "An SAF drone attack on Rehaid al-Birdi on Dec 11 killed 10 citizens and injured six others, most of them women, children and elderly people.",
+     "source": "swm_1214_darfur"
     }
    ],
    "coordPrecision": "approx",
@@ -1040,11 +1050,69 @@
      "id": "sudantimes_1212_darfur",
      "title": "The Sudan Times: suspected SAF drone strike kills 14 in South Darfur, Dec 12",
      "url": "https://thesudantimes.com/sudan/suspected-saf-drone-strike-kills-14-civilians-in-south-darfur/"
+    },
+    {
+     "id": "swm_1214_darfur",
+     "title": "Sudan War Monitor: Sudanese army aviation bombs Rehaid al-Birdi and Al-Radoum (Arabic), Dec 14",
+     "url": "https://sudanwarmonitor.com/p/4f1"
     }
    ],
-   "status": "ONE_PARTY",
-   "title": "TASIS says drone strike on Rehaid al-Birdi killed 10 civilians",
+   "status": "UNVERIFIED",
+   "title": "Drone strike on Rehaid al-Birdi; field sources put dead at four, TASIS at 10",
    "type": "drone"
+  },
+  {
+   "id": "songo-1211",
+   "date": "2026-12-11",
+   "region": "darfur",
+   "oblast": "South Darfur",
+   "front": "Kordofan & Darfur",
+   "type": "drone",
+   "status": "UNVERIFIED",
+   "title": "Drone strike on Aghbash gold mine in Songo kills three miners, miners say",
+   "caption": "The Sudan Times reported on Dec 13 that three gold miners were killed and several others wounded in a suspected SAF drone strike on the Aghbash mining complex in Songo, South Darfur, on Friday Dec 11. Miners who spoke to local Sudanese media said the attack struck the mining area, including facilities belonging to the RSF-linked Al-Junaid mining company, and that a vehicle carrying miners was hit. Workers said the complex had come under aerial attack twice during the past week. Separate strikes reportedly targeted RSF vehicles in the wider Songo area, with no confirmed casualty figures. The Sudan Times could locate no SAF or RSF statement on Friday's mining casualties, and responsibility could not be independently established.",
+   "lat": 9.8051,
+   "lon": 24.3543,
+   "coordPrecision": "approx",
+   "place": "Songo",
+   "sources": [
+    {
+     "id": "sudantimes_1213_songo",
+     "title": "The Sudan Times: suspected SAF drone strike kills three miners in South Darfur, Dec 13",
+     "url": "https://thesudantimes.com/sudan/suspected-saf-drone-strike-kills-three-miners-in-south-darfur/"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "khartoum-1214",
+   "date": "2026-12-14",
+   "region": "khartoum",
+   "oblast": "Khartoum",
+   "front": "Khartoum & central Sudan",
+   "type": "drone",
+   "status": "ONE_PARTY",
+   "title": "SAF says air defences intercepted suicide drones targeting Khartoum",
+   "caption": "The SAF General Command said air defence systems intercepted a number of suicide drones targeting Khartoum early on Monday Dec 14, causing damage and injuries among civilians, and said the RSF had launched the drones from inside Ethiopian territory. The brief statement, as carried by SUNA, gave no count of drones or casualties. The attribution and launch origin are the SAF's claim.",
+   "lat": 15.5518,
+   "lon": 32.5324,
+   "coordPrecision": "city",
+   "place": "Khartoum",
+   "sources": [
+    {
+     "id": "suna_1214_khartoum",
+     "title": "SUNA via Fana News: SAF air defences repel suicide drone attack targeting Khartoum early Monday, Dec 14",
+     "url": "https://www.fananews.com/language/en/saf-air-defences-repel-suicide-drone-attack-targeting-khartoum-early-monday/"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "SAF General Command",
+     "says": "Air defences intercepted a number of suicide drones targeting Khartoum early on Dec 14, causing damage and civilian injuries; the RSF launched them from inside Ethiopian territory.",
+     "source": "suna_1214_khartoum"
+    }
+   ]
   }
  ],
  "lanes": [],
@@ -1101,11 +1169,11 @@
    ]
   },
   {
-   "asOf": "2026-12-02",
-   "asOfNote": "Dec 2, 2026",
+   "asOf": "2026-12-14",
+   "asOfNote": "Dec 14, 2026",
    "category": "humanitarian",
    "label": "Blue Nile: displaced people",
-   "note": "Displacement spread from four localities in October to ten by late November as RSF and SPLM-N forces advanced in Blue Nile. Save the Children highlighted the pace of the crisis on Dec 1, noting 53% of those displaced are now sheltering in Damazin and Roseires localities. OCHA's Dec 2 flash update added that 10,000 people have crossed into South Sudan in the past two months.",
+   "note": "Displacement spread from four localities in October to ten by late November as RSF and SPLM-N forces advanced in Blue Nile. Save the Children highlighted the pace of the crisis on Dec 1, noting 53% of those displaced are now sheltering in Damazin and Roseires localities. OCHA's Dec 2 flash update added that 10,000 people have crossed into South Sudan in the past two months. UNICEF's Dec 14 update added that since mid-October at least 10 children were reportedly killed in Blue Nile, drone strikes destroyed at least four health facilities, and at least eight health facilities in Baw locality suspended operations because of insecurity. The Emergency Room's 261,000 figure covers a different period, since May.",
    "rows": [
     {
      "source": "swm_1129_bluenile",
@@ -1126,12 +1194,18 @@
      "who": "UN OCHA flash update (Dec 2), citing IOM and UNHCR",
      "value": "More than 257,000 displaced in Blue Nile as of Nov 25; more than 137,997 of them were displaced between mid-October and Nov 20 alone, and 10,000 people have crossed into South Sudan over the past two months",
      "source": "ocha_1202"
+    },
+    {
+     "who": "UNICEF operational update (Dec 14)",
+     "value": "More than 137,000 people displaced between Oct 15 and Nov 25, bringing this year's Blue Nile total to more than 257,000, an estimated half of them children; Blue Nile Emergency Room reporting suggests more than 261,000 people displaced since May",
+     "source": "unicef_1214_bluenile"
     }
    ],
    "sources": [
     "swm_1129_bluenile",
     "stc_1201",
-    "ocha_1202"
+    "ocha_1202",
+    "unicef_1214_bluenile"
    ],
    "status": "CONFIRMED"
   },
@@ -1385,6 +1459,26 @@
    "id": "swm_1212_nertiti",
    "title": "Sudan War Monitor: gunmen kill a citizen in Kutum and six die in an armed attack in Nertiti (Arabic), Dec 12",
    "url": "https://sudanwarmonitor.com/p/319"
+  },
+  {
+   "id": "swm_1214_darfur",
+   "title": "Sudan War Monitor: Sudanese army aviation bombs Rehaid al-Birdi and Al-Radoum (Arabic), Dec 14",
+   "url": "https://sudanwarmonitor.com/p/4f1"
+  },
+  {
+   "id": "sudantimes_1213_songo",
+   "title": "The Sudan Times: suspected SAF drone strike kills three miners in South Darfur, Dec 13",
+   "url": "https://thesudantimes.com/sudan/suspected-saf-drone-strike-kills-three-miners-in-south-darfur/"
+  },
+  {
+   "id": "suna_1214_khartoum",
+   "title": "SUNA via Fana News: SAF air defences repel suicide drone attack targeting Khartoum early Monday, Dec 14",
+   "url": "https://www.fananews.com/language/en/saf-air-defences-repel-suicide-drone-attack-targeting-khartoum-early-monday/"
+  },
+  {
+   "id": "unicef_1214_bluenile",
+   "title": "UNICEF: operational update on escalating conflict in Blue Nile State and its impact on children, Dec 14",
+   "url": "https://www.unicef.org/sudan/press-releases/operational-update-escalating-conflict-blue-nile-state-and-its-impact-children"
   }
  ]
 }

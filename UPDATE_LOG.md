@@ -2,6 +2,17 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-14 11:39 Toronto — Sudan — OK
+- Added 2 event(s):
+  - `songo-1211` 2026-12-11 [UNVERIFIED] Drone strike on Aghbash gold mine in Songo kills three miners, miners say
+  - `khartoum-1214` 2026-12-14 [ONE_PARTY] SAF says air defences intercepted suicide drones targeting Khartoum
+- Updated 2 event(s):
+  - `radom-1210` changed caption, sources
+  - `rehaid-al-birdi-1211` changed caption, claims, sources, status, title (status ONE_PARTY → UNVERIFIED)
+- Stats: 1 updated, 0 added
+- 4 new source link(s)
+- Totals: 38 events, 4 stats, 51 sources; coverage 2026-10-19 to 2026-12-14
+
 ## 2026-12-14 06:38 Toronto — Middle East — OK (partial — 7 quarantined)
 - Added 10 event(s):
   - `al-jahra-1214` 2026-12-14 [DISPUTED] IRGC says it struck a US drone control centre at Kuwait’s Ali Al Salem air base; Kuwait says its air defences countered hostile drones
