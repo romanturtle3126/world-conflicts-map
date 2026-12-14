@@ -2,6 +2,44 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-14 06:38 Toronto — Middle East — OK (partial — 7 quarantined)
+- Added 10 event(s):
+  - `al-jahra-1214` 2026-12-14 [DISPUTED] IRGC says it struck a US drone control centre at Kuwait’s Ali Al Salem air base; Kuwait says its air defences countered hostile drones
+  - `khasab-1213` 2026-12-13 [DISPUTED] IRGC Navy says five tankers hit mines and burned in Hormuz on Dec 13; CENTCOM calls the claim false
+  - `khasab-1214` 2026-12-14 [ONE_PARTY] Iranian Navy says four more tankers caught fire after hitting mines east of Hormuz on Dec 14
+  - `khan-younis-1212-2` 2026-12-12 [ONE_PARTY] IDF and Shin Bet say a Dec 12 Khan Younis strike killed Hamas anti-tank cell chief Tawfiq Abu Mousa; two commanders killed Dec 11
+  - `tyre-1213` 2026-12-13 [ONE_PARTY] Lebanon’s NNA says an Israeli drone dropped explosive devices over Wadi Zibqin in the Tyre district
+  - `marib-1213` 2026-12-13 [ONE_PARTY] Marib media office says four Houthi ballistic missiles hit Marib city; government forces claim 271 Houthis killed or wounded
+  - `jerusalem-1214` 2026-12-14 [CONFIRMED] Eisenkot cabinet unanimously approves a state commission of inquiry into the Oct 7, 2023 attack
+  - `beirut-1214` 2026-12-14 [CONFIRMED] Hezbollah supporters block roads at Lebanon’s central bank and near the interior ministry as protests expand
+  - `beit-lid-1213` 2026-12-13 [ONE_PARTY] IDF says forces evacuated an illegal outpost near Beit Lid, met about 150 rioters and detained nine suspects
+  - `jerusalem-1213-2` 2026-12-13 [ONE_PARTY] UN aid chief Fletcher says there may be an opening for more food, medicine and tents into Gaza under Israel’s new government
+- Quarantined 7 item(s) — NOT merged:
+  - event "khasab-1214-2": title missing or longer than 140 characters
+  - event "qeshm-1213": title missing or longer than 140 characters
+  - event "khan-younis-1213": title missing or longer than 140 characters
+  - event "taiz-1213": title missing or longer than 140 characters
+  - event "sanaa-1213": title missing or longer than 140 characters
+  - event "jerusalem-1213": title missing or longer than 140 characters
+  - lane "hormuz-lane": missing text
+- 35 new source link(s)
+- Totals: 302 events, 18 stats, 528 sources; coverage 2026-10-06 to 2026-12-14
+- warning: link https://www.bbc.co.uk/news/articles/cm930evq1nv1o returned 403 (site may block bots)
+- warning: link https://www.bbc.co.uk/news/articles/cqn7046m1k77o returned 403 (site may block bots)
+- warning: source "il_1214_ukmto" is not used by any event or stat
+- warning: source "mee_1213_qeshm" is not used by any event or stat
+- warning: source "tg_irna_43204" is not used by any event or stat
+- warning: source "tg_irna_43205" is not used by any event or stat
+- warning: source "tg_irna_43209" is not used by any event or stat
+- warning: source "mee_1213_jabalia" is not used by any event or stat
+- warning: source "mee_1213_khanyounis" is not used by any event or stat
+- warning: source "mee_1213_eight" is not used by any event or stat
+- warning: source "mee_1213_taizkids" is not used by any event or stat
+- warning: source "mee_1213_taizhosp" is not used by any event or stat
+- warning: source "ctp_1213" is not used by any event or stat
+- warning: source "tg_houthi_4251" is not used by any event or stat
+- warning: source "tg_houthi_4252" is not used by any event or stat
+
 ## 2026-12-14 06:04 Toronto — Ukraine — OK
 - Added 8 event(s):
   - `taganrog-1214` 2026-12-14 [UNVERIFIED] Fires reported in Taganrog during overnight Ukrainian drone attack
