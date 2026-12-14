@@ -2,11 +2,11 @@
  "schemaVersion": 1,
  "map": "ukraine",
  "meta": {
-  "lastUpdated": "2026-12-13T06:04:40-05:00",
-  "coverage": "2026-10-10 to 2026-12-13",
+  "lastUpdated": "2026-12-14T06:04:32-05:00",
+  "coverage": "2026-10-10 to 2026-12-14",
   "notes": [
-   "Refreshed 2026-12-13 (about 11:00 UTC run) from the headline leads, Telegram previews of kpszsu, GeneralStaffZSU and mod_russia, ISW's Dec 12 assessment and Ukrinform and Kyiv Independent articles opened in full.",
-   "Telegram preview for kpszsu showed only posts from about 09:00 UTC onward, so the Air Force overnight tally was taken from Ukrinform citing the Air Force. X searches returned no usable posts; X was not read. ISW's Dec 13 assessment is not yet published. The General Staff cumulative loss figure is in an image, so that stat was not refreshed.",
+   "Refreshed 2026-12-14 (about 11:00 UTC run) from the headline leads, Telegram previews of kpszsu, GeneralStaffZSU and mod_russia, ISW's Dec 13 assessment (via criticalthreats.org) and Kyiv Independent and Ukrinform articles opened in full.",
+   "Telegram preview for kpszsu showed only posts from about 10:00 UTC onward (alert traffic, no overnight tally), so Ukraine's overnight figures come from the General Staff post. X was not read: the embed service returned no usable posts. ISW's Dec 14 assessment is not yet published.",
    "Coordinates are city-level or approximate (see coordPrecision); markers flagged 'oblast' are not geolocated.",
    "Casualty figures are as reported by the cited outlet at time of writing and may have been revised."
   ]
@@ -8134,6 +8134,29 @@
    ]
   },
   {
+   "id": "kostyantynivka-1212",
+   "date": "2026-12-12",
+   "region": "donbas",
+   "oblast": "Donetsk",
+   "front": "Pokrovsk / Dobropillia",
+   "type": "frontline",
+   "status": "UNVERIFIED",
+   "title": "ISW: Ukrainian forces advance in northeastern Kostyantynivka",
+   "caption": "ISW assesses, citing geolocated footage published Dec 12, that Ukrainian forces recently advanced in northeastern Kostyantynivka. It says Russian forces are concentrating assaults on the town and on settlements to its southwest and west. This is an analyst's assessment of footage; no official confirmation was cited.",
+   "lat": 48.5273,
+   "lon": 37.7059,
+   "coordPrecision": "city",
+   "place": "Kostyantynivka",
+   "sources": [
+    {
+     "id": "isw_1213",
+     "title": "ISW: Russian Offensive Campaign Assessment, December 13, 2026",
+     "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-13-2026"
+    }
+   ],
+   "read": "full"
+  },
+  {
    "id": "poltava-1213",
    "date": "2026-12-13",
    "region": "rear",
@@ -8192,17 +8215,242 @@
      "source": "ki_atesh_1213"
     }
    ]
+  },
+  {
+   "id": "voronezh-1213",
+   "date": "2026-12-13",
+   "region": "russia",
+   "oblast": "Voronezh Oblast, Russia",
+   "front": "Russia (rear)",
+   "type": "drone",
+   "status": "UNVERIFIED",
+   "title": "Fire at Voronezhsintezkauchuk chemical plant after Ukrainian drone strike, media report",
+   "caption": "The Russian outlet Astra, analysing eyewitness footage, says the Voronezhsintezkauchuk synthetic rubber plant was damaged in drone strikes on the evening of Dec 13. Voronezh Governor Alexander Gusev confirmed a fire in a workshop of an unnamed industrial enterprise and said no casualties were reported so far. The Kyiv Independent could not verify the reports.",
+   "lat": 51.6683,
+   "lon": 39.192,
+   "coordPrecision": "city",
+   "place": "Voronezh",
+   "sources": [
+    {
+     "id": "ki_voronezh_1213",
+     "title": "Kyiv Independent: Fire erupts at Russian chemical plant in Voronezh Oblast after drone strike, media reports (Dec 13)",
+     "url": "https://kyivindependent.com/fire-erupts-at-russian-chemical-plant-in-voronezh-oblast-after-drone-strike-media-reports/"
+    },
+    {
+     "id": "ukrinform_voronezh_1214",
+     "title": "Ukrinform: Chemical plant catches fire in Russia's Voronezh after drone attack - media (Dec 14)",
+     "url": "https://www.ukrinform.net/rubric-ato/4194893-chemical-plant-catches-fire-in-russias-voronezh-after-drone-attack-media.html"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Voronezh Governor Gusev",
+     "says": "A fire broke out in one workshop of an industrial enterprise after the drone attack; no casualties reported so far.",
+     "source": "ki_voronezh_1213"
+    }
+   ]
+  },
+  {
+   "id": "uman-1213",
+   "date": "2026-12-13",
+   "region": "rear",
+   "oblast": "Cherkasy",
+   "front": "Rear (Cherkasy)",
+   "type": "drone",
+   "status": "ONE_PARTY",
+   "title": "Jet-powered drone hits residential area of Uman, two elderly people injured",
+   "caption": "Cherkasy regional head Ihor Taburets says a jet-powered Russian drone crashed in a residential area of Uman late on Dec 13. A house was destroyed, about ten neighbouring homes and a power line were damaged, and two elderly people were hospitalised. He says air defence downed two other drones.",
+   "lat": 48.7501,
+   "lon": 30.2194,
+   "coordPrecision": "city",
+   "place": "Uman",
+   "sources": [
+    {
+     "id": "ukrinform_uman_1214",
+     "title": "Ukrinform: Russian attack damages over ten houses, power line in Uman, two people injured (Dec 14)",
+     "url": "https://www.ukrinform.net/rubric-ato/4194905-russian-attack-damages-over-ten-houses-power-line-in-uman-two-people-injured.html"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Cherkasy regional head Taburets",
+     "says": "A jet-powered UAV hit a residential area of Uman; one house destroyed, about ten homes and a power line damaged, two elderly people injured.",
+     "source": "ukrinform_uman_1214"
+    }
+   ]
+  },
+  {
+   "id": "zaporizhzhia-1213",
+   "date": "2026-12-13",
+   "region": "south",
+   "oblast": "Zaporizhzhia",
+   "front": "Zaporizhzhia",
+   "type": "drone",
+   "status": "ONE_PARTY",
+   "title": "Ukraine says Russian drones destroyed Maritime Museum at Khortytsia reserve",
+   "caption": "Ukraine's Ministry of Culture says repeated Russian drone hits started a large fire at the Maritime Museum of the Khortytsia National Reserve in Zaporizhzhia and prevented firefighters from reaching it at first. Part of the collection, including large boats, could not be evacuated; damage assessment is ongoing. Marker is at Zaporizhzhia city; the exact site is not geolocated.",
+   "lat": 47.8517,
+   "lon": 35.1171,
+   "coordPrecision": "approx",
+   "place": "Zaporizhzhya",
+   "sources": [
+    {
+     "id": "ukrinform_khortytsia_1214",
+     "title": "Ukrinform: Russia destroys Maritime Museum at Khortytsia National Reserve (Dec 14)",
+     "url": "https://www.ukrinform.net/rubric-society/4194822-russia-destroys-maritime-museum-at-khortytsia-national-reserve.html"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Ukraine's Ministry of Culture",
+     "says": "Repeated drone hits destroyed the museum; some boats and other objects could not be evacuated.",
+     "source": "ukrinform_khortytsia_1214"
+    }
+   ]
+  },
+  {
+   "id": "taganrog-1214",
+   "date": "2026-12-14",
+   "region": "russia",
+   "oblast": "Rostov Oblast, Russia",
+   "front": "Russia (rear)",
+   "type": "drone",
+   "status": "UNVERIFIED",
+   "title": "Fires reported in Taganrog during overnight Ukrainian drone attack",
+   "caption": "Telegram monitoring channels report a Ukrainian drone attack on Taganrog overnight, with fires near the Taganrog-Yuzhny airfield and the Beriev aviation complex, according to an OSINT analysis by the Russian outlet ASTRA. Rostov Governor Yury Slyusar says falling drone debris started fires at a grain storage hangar, warehouses and a commercial equipment plant. The Kyiv Independent could not verify the reports or the extent of damage.",
+   "lat": 47.2363,
+   "lon": 38.9053,
+   "coordPrecision": "city",
+   "place": "Taganrog",
+   "sources": [
+    {
+     "id": "ki_taganrog_1214",
+     "title": "Kyiv Independent: Large fire reported in Russia's Taganrog amid Ukrainian drone attack (Dec 14)",
+     "url": "https://kyivindependent.com/large-fire-reported-in-russias-taganrog-amid-ukrainian-drone-attack/"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Rostov Governor Slyusar",
+     "says": "Falling drone debris caused several fires, including at a grain storage hangar, warehouses and a commercial equipment manufacturing plant.",
+     "source": "ki_taganrog_1214"
+    }
+   ]
+  },
+  {
+   "id": "sumy-1214",
+   "date": "2026-12-14",
+   "region": "north",
+   "oblast": "Sumy",
+   "front": "North (Sumy/Kharkiv)",
+   "type": "drone",
+   "status": "ONE_PARTY",
+   "title": "Russian drone hits shopping centre car park in Sumy, two injured",
+   "caption": "Sumy regional head Oleh Hryhorov says a Russian drone struck the car park of a shopping centre in the Kovpakivskyi district. A 70-year-old woman is in critical condition, a man was lightly injured and at least three cars were damaged.",
+   "lat": 50.9174,
+   "lon": 34.7991,
+   "coordPrecision": "city",
+   "place": "Sumy",
+   "sources": [
+    {
+     "id": "ukrinform_sumy_1214",
+     "title": "Ukrinform: Russian drone strikes shopping centre car park in Sumy, injuring two people (Dec 14)",
+     "url": "https://www.ukrinform.net/rubric-ato/4194868-russian-drone-strikes-shopping-centre-car-park-in-sumy-injuring-two-people.html"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Sumy regional head Hryhorov",
+     "says": "A drone hit a shopping centre car park; a 70-year-old woman is critically injured and a man lightly injured.",
+     "source": "ukrinform_sumy_1214"
+    }
+   ]
+  },
+  {
+   "id": "zaporizhzhia-1214",
+   "date": "2026-12-14",
+   "region": "south",
+   "oblast": "Zaporizhzhia",
+   "front": "Zaporizhzhia",
+   "type": "missile",
+   "status": "ONE_PARTY",
+   "title": "Russian strike on medical facility grounds in Zaporizhzhia injures five",
+   "caption": "Acting regional head Mykhailo Semikin says Russian forces struck the grounds of a medical facility in the Shevchenkivskyi district of Zaporizhzhia, injuring five people and damaging windows and the facade. The weapon type was not stated. Ukrinform separately reported four people hurt in an attack on the Voznesenivskyi district.",
+   "lat": 47.8517,
+   "lon": 35.1171,
+   "coordPrecision": "city",
+   "place": "Zaporizhzhya",
+   "sources": [
+    {
+     "id": "ukrinform_zp_med_1214",
+     "title": "Ukrinform: Russian strike on medical facility in Zaporizhzhia injures five (Dec 14)",
+     "url": "https://www.ukrinform.net/rubric-ato/4194844-russian-strike-on-medical-facility-in-zaporizhzhia-injures-five.html"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Acting Zaporizhzhia regional head Semikin",
+     "says": "A strike hit the grounds of a medical facility in the Shevchenkivskyi district; five injured, windows and facade damaged.",
+     "source": "ukrinform_zp_med_1214"
+    }
+   ]
+  },
+  {
+   "id": "dnipro-1214",
+   "date": "2026-12-14",
+   "region": "south",
+   "oblast": "Dnipropetrovsk",
+   "front": "South (Dnipropetrovsk)",
+   "type": "drone",
+   "status": "ONE_PARTY",
+   "title": "Strike on logistics company office near Dnipro; Russia claims a \"Nova Poshta\" centre",
+   "caption": "Ukrainian officials say an enemy attack hit the office of a logistics company in a Dnipro suburb and started a fire; casualty details were still being checked. Russia's MoD says drones struck a Nova Poshta logistics centre near Yubileine in Dnipropetrovsk Oblast that it says stored dual-use cargo for Ukraine's army. The two accounts have not been independently matched to the same site.",
+   "lat": 48.4666,
+   "lon": 35.0407,
+   "coordPrecision": "approx",
+   "place": "Dnipro",
+   "sources": [
+    {
+     "id": "ukrinform_dniprologi_1214",
+     "title": "Ukrinform: Russian forces strike logistics company office near Dnipro, sparking fire (Dec 14)",
+     "url": "https://www.ukrinform.net/rubric-ato/4194876-russian-forces-strike-logistics-company-office-near-dnipro-sparking-fire.html"
+    },
+    {
+     "id": "mod_strikes_1214",
+     "title": "Russian Defence Ministry (Telegram): overnight drone strikes on logistics centre and ships (Dec 14)",
+     "url": "https://t.me/mod_russia/69874"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Dnipropetrovsk regional administration",
+     "says": "The office of a logistics company in a Dnipro suburb was attacked and caught fire; casualties being verified.",
+     "source": "ukrinform_dniprologi_1214"
+    },
+    {
+     "who": "Russia's MoD",
+     "says": "Drones hit a Nova Poshta logistics centre near Yubileine used to store dual-use cargo delivered by Western countries.",
+     "source": "mod_strikes_1214"
+    }
+   ]
   }
  ],
  "stats": [
   {
    "label": "Russian military personnel losses (cumulative, since Feb 24, 2022)",
    "category": "casualties",
-   "asOf": "2026-12-12",
+   "asOf": "2026-12-14",
    "status": "ONE_PARTY",
    "ukraine": {
-    "value": "1,682,559 killed and wounded as of Dec 12, including +1,645 over the past day (General Staff)",
-    "source": "ki_gs_1212"
+    "value": "About 1,686,822 killed and wounded as of Dec 14, including +2,711 over the past day (General Staff)",
+    "source": "gs_loss_1214"
    },
    "russia": {
     "value": "No official cumulative figure published",
@@ -9822,6 +10070,36 @@
    "russia": {
     "value": "MoD claims 14 fixed-wing drones destroyed overnight over Bryansk and Kursk Oblasts, Crimea and the Black Sea",
     "source": "mod_pvo_1213"
+   },
+   "independent": []
+  },
+  {
+   "label": "Russian drones and missiles launched at Ukraine (night of Dec 13-14)",
+   "category": "shootdowns",
+   "asOf": "2026-12-14",
+   "status": "DISPUTED",
+   "ukraine": {
+    "value": "Air Force/General Staff (prelim., 08:30): 123 Shahed-type drones (99 jet-powered) plus Gerbera and Parodiya decoys, no missiles listed; 93 downed or suppressed; hits at 21 locations, debris at 7; attack ongoing",
+    "source": "gs_air_1214"
+   },
+   "russia": {
+    "value": "No launch count; MoD says drones hit a Nova Poshta logistics centre near Yubileine (Dnipropetrovsk Oblast) and four cargo ships and a tug southwest of Odesa",
+    "source": "mod_strikes_1214"
+   },
+   "independent": []
+  },
+  {
+   "label": "Ukrainian drones shot down over Russia (night of Dec 13-14)",
+   "category": "shootdowns",
+   "asOf": "2026-12-14",
+   "status": "ONE_PARTY",
+   "ukraine": {
+    "value": "No count published",
+    "source": null
+   },
+   "russia": {
+    "value": "MoD claims 248 fixed-wing drones destroyed overnight over 12 oblasts, Krasnodar Krai, the Moscow region, Crimea and the Black Sea",
+    "source": "mod_pvo_1214"
    },
    "independent": []
   }
@@ -12326,6 +12604,71 @@
    "id": "ki_atesh_1213",
    "title": "Kyiv Independent: Ukrainian partisans claim sabotage of Russian military supply locomotive in Rostov (Dec 13)",
    "url": "https://kyivindependent.com/ukrainian-partisans-claim-sabotage-of-russian-military-supply-locomotive-in-rostov/"
+  },
+  {
+   "id": "gs_air_1214",
+   "title": "General Staff of Ukraine (Telegram): overnight drone attack, 93 downed or suppressed (Dec 14)",
+   "url": "https://t.me/GeneralStaffZSU/43175"
+  },
+  {
+   "id": "gs_loss_1214",
+   "title": "General Staff of Ukraine (Telegram): Russian losses as of Dec 14",
+   "url": "https://t.me/GeneralStaffZSU/43172"
+  },
+  {
+   "id": "mod_pvo_1214",
+   "title": "Russian Defence Ministry (Telegram): 248 Ukrainian drones destroyed overnight (Dec 14)",
+   "url": "https://t.me/mod_russia/69875"
+  },
+  {
+   "id": "mod_strikes_1214",
+   "title": "Russian Defence Ministry (Telegram): overnight drone strikes on logistics centre and ships (Dec 14)",
+   "url": "https://t.me/mod_russia/69874"
+  },
+  {
+   "id": "ki_taganrog_1214",
+   "title": "Kyiv Independent: Large fire reported in Russia's Taganrog amid Ukrainian drone attack (Dec 14)",
+   "url": "https://kyivindependent.com/large-fire-reported-in-russias-taganrog-amid-ukrainian-drone-attack/"
+  },
+  {
+   "id": "ki_voronezh_1213",
+   "title": "Kyiv Independent: Fire erupts at Russian chemical plant in Voronezh Oblast after drone strike, media reports (Dec 13)",
+   "url": "https://kyivindependent.com/fire-erupts-at-russian-chemical-plant-in-voronezh-oblast-after-drone-strike-media-reports/"
+  },
+  {
+   "id": "ukrinform_voronezh_1214",
+   "title": "Ukrinform: Chemical plant catches fire in Russia's Voronezh after drone attack - media (Dec 14)",
+   "url": "https://www.ukrinform.net/rubric-ato/4194893-chemical-plant-catches-fire-in-russias-voronezh-after-drone-attack-media.html"
+  },
+  {
+   "id": "ukrinform_uman_1214",
+   "title": "Ukrinform: Russian attack damages over ten houses, power line in Uman, two people injured (Dec 14)",
+   "url": "https://www.ukrinform.net/rubric-ato/4194905-russian-attack-damages-over-ten-houses-power-line-in-uman-two-people-injured.html"
+  },
+  {
+   "id": "ukrinform_sumy_1214",
+   "title": "Ukrinform: Russian drone strikes shopping centre car park in Sumy, injuring two people (Dec 14)",
+   "url": "https://www.ukrinform.net/rubric-ato/4194868-russian-drone-strikes-shopping-centre-car-park-in-sumy-injuring-two-people.html"
+  },
+  {
+   "id": "ukrinform_zp_med_1214",
+   "title": "Ukrinform: Russian strike on medical facility in Zaporizhzhia injures five (Dec 14)",
+   "url": "https://www.ukrinform.net/rubric-ato/4194844-russian-strike-on-medical-facility-in-zaporizhzhia-injures-five.html"
+  },
+  {
+   "id": "ukrinform_khortytsia_1214",
+   "title": "Ukrinform: Russia destroys Maritime Museum at Khortytsia National Reserve (Dec 14)",
+   "url": "https://www.ukrinform.net/rubric-society/4194822-russia-destroys-maritime-museum-at-khortytsia-national-reserve.html"
+  },
+  {
+   "id": "ukrinform_dniprologi_1214",
+   "title": "Ukrinform: Russian forces strike logistics company office near Dnipro, sparking fire (Dec 14)",
+   "url": "https://www.ukrinform.net/rubric-ato/4194876-russian-forces-strike-logistics-company-office-near-dnipro-sparking-fire.html"
+  },
+  {
+   "id": "isw_1213",
+   "title": "ISW: Russian Offensive Campaign Assessment, December 13, 2026",
+   "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-13-2026"
   }
  ]
 }

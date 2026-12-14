@@ -2,6 +2,20 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-14 06:04 Toronto — Ukraine — OK
+- Added 8 event(s):
+  - `taganrog-1214` 2026-12-14 [UNVERIFIED] Fires reported in Taganrog during overnight Ukrainian drone attack
+  - `voronezh-1213` 2026-12-13 [UNVERIFIED] Fire at Voronezhsintezkauchuk chemical plant after Ukrainian drone strike, media report
+  - `uman-1213` 2026-12-13 [ONE_PARTY] Jet-powered drone hits residential area of Uman, two elderly people injured
+  - `sumy-1214` 2026-12-14 [ONE_PARTY] Russian drone hits shopping centre car park in Sumy, two injured
+  - `zaporizhzhia-1214` 2026-12-14 [ONE_PARTY] Russian strike on medical facility grounds in Zaporizhzhia injures five
+  - `zaporizhzhia-1213` 2026-12-13 [ONE_PARTY] Ukraine says Russian drones destroyed Maritime Museum at Khortytsia reserve
+  - `dnipro-1214` 2026-12-14 [ONE_PARTY] Strike on logistics company office near Dnipro; Russia claims a "Nova Poshta" centre
+  - `kostyantynivka-1212` 2026-12-12 [UNVERIFIED] ISW: Ukrainian forces advance in northeastern Kostyantynivka
+- Stats: 1 updated, 2 added
+- 13 new source link(s)
+- Totals: 287 events, 101 stats, 513 sources; coverage 2026-10-10 to 2026-12-14
+
 ## 2026-12-13 09:11 Toronto — Sudan — OK
 - Added 4 event(s):
   - `umm-dukhn-1205` 2026-12-05 [CONFIRMED] 965 people flee Maraya after Misseriya-Masalit conflict, IOM says
