@@ -1,12 +1,12 @@
 {
  "meta": {
-  "lastUpdated": "2026-12-14T11:05:11+00:00",
+  "lastUpdated": "2026-12-14T11:38:45+00:00",
   "note": "Auto-pulled headlines. Unverified until reviewed.",
   "feeds": [
    {
     "source": "Al Jazeera",
     "ok": true,
-    "count": 9
+    "count": 10
    },
    {
     "source": "BBC News Middle East",
@@ -25,8 +25,8 @@
    },
    {
     "source": "France 24 Middle East",
-    "ok": false,
-    "error": "HTTP 403"
+    "ok": true,
+    "count": 25
    },
    {
     "source": "Al-Monitor",
@@ -71,16 +71,61 @@
    {
     "source": "Tasnim English (Telegram)",
     "ok": true,
-    "count": 4
+    "count": 5
    },
    {
     "source": "IRNA English (Telegram)",
     "ok": true,
-    "count": 10
+    "count": 5
    }
   ]
  },
  "items": [
+  {
+   "headline": "Israel foreign minister rules out Palestinian state as settlement expansion continues",
+   "source": "Middle East Eye",
+   "link": "https://www.middleeasteye.net/news/israeli-foreign-minister-palestinian-state-not-feasible-coming-years",
+   "date": "2026-12-14T11:27:49.000Z"
+  },
+  {
+   "headline": "Burnham could take real action against Gaza genocide. He chooses not to",
+   "source": "Middle East Eye",
+   "link": "https://www.middleeasteye.net/opinion/burnham-could-take-real-action-against-gaza-genocide-he-chooses-not",
+   "date": "2026-12-14T11:25:23.000Z"
+  },
+  {
+   "headline": "National Copper Industry Day commemoration in Iran December 13 is marked as National Copper Industry Day in Iran, to honor the dedication and determination of the people striving to advance one of the country’s most strategic industries. https://en.irna.ir/photo/86349580/ 📲…",
+   "source": "IRNA English (Telegram)",
+   "official": "Iran (state agency IRNA)",
+   "link": "https://t.me/Irna_en/43243",
+   "date": "2026-12-14T11:25:16.000Z"
+  },
+  {
+   "headline": "Kuwait condemns Iranian attack targeting US base",
+   "source": "Middle East Eye",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/kuwait-condemns-iranian-attack-targeting-us-base",
+   "date": "2026-12-14T11:23:45.000Z"
+  },
+  {
+   "headline": "تمكنت قواتنا المسلحة بفضل الله من إسقاط طائرة استطلاع مسلح نوع \"بيرقدار أكنجي\" تركية الصنع تابعة للعدو السعودي&nbsp;وذلك أثناء قيامها بأعمال عدائية في أجواء محافظة الجوف وذلك بسلاح مناسب وتعد هذه هي الطائرة الرابعة من هذا النوع التى تتمكن قواتنا من إسقاطها منذ بدء التصعيد.…",
+   "source": "Houthi military spokesman (Telegram)",
+   "official": "Houthis (Yemeni Armed Forces)",
+   "link": "https://t.me/army21ye/4252",
+   "date": "2026-12-14T11:22:09.000Z"
+  },
+  {
+   "headline": "The 3+1 meeting initiated by Iran in Niger 🔹The first quadrilateral meeting of foreign ministers from Iran and three member states of the Sahel Confederation (Niger, Burkina Faso, and Mali) took place this afternoon, local time, under the chairmanship of Niger’s Foreign…",
+   "source": "Tasnim English (Telegram)",
+   "official": "Iran (IRGC-affiliated Tasnim)",
+   "link": "https://t.me/Tasnimnews_en/53154",
+   "date": "2026-12-14T11:16:44.000Z"
+  },
+  {
+   "headline": "Israeli cabinet approves state inquiry into October 7 attack failures",
+   "source": "Al Jazeera",
+   "link": "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures?traffic_source=rss",
+   "date": "2026-12-14T11:05:12.000Z"
+  },
   {
    "headline": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
    "source": "BBC News Middle East",
@@ -251,6 +296,12 @@
    "date": "2026-12-14T07:18:47.000Z"
   },
   {
+   "headline": "Israel’s new government approves inquiry into Oct. 7 attacks security failures",
+   "source": "France 24 Middle East",
+   "link": "https://www.france24.com/en/middle-east/20261214-israel-eisenkot-probe-inquirysecurity-failures-october-7-attacks-hamas-hostages",
+   "date": "2026-12-14T07:04:34.000Z"
+  },
+  {
    "headline": "📄 Iran ready to expand trade, economic ties with Libya: FM Araghchi 📌 Tehran, IRNA — Iran is ready to strengthen economic and trade relations with Libya, Foreign Minister Abbas Araghchi says, highlighting the potential for mutually beneficial cooperation between the two…",
    "source": "IRNA English (Telegram)",
    "official": "Iran (state agency IRNA)",
@@ -304,6 +355,12 @@
    "official": "Iran (IRGC-affiliated Tasnim)",
    "link": "https://t.me/Tasnimnews_en/53074",
    "date": "2026-12-14T06:19:09.000Z"
+  },
+  {
+   "headline": "Live: Israel’s new PM vows to have Hamas ‘destroyed or disarmed’ within 18 months",
+   "source": "France 24 Middle East",
+   "link": "https://www.france24.com/en/middle-east/20261214-live-iran-has-targeted-us-drone-communication-centre-in-kuwait-guards-say",
+   "date": "2026-12-14T06:10:48.000Z"
   },
   {
    "headline": "📡 IRGC spokesman mocks CENTCOM over Hormuz Strait mine claims 📌 Tehran, IRNA – The spokesman for the Islamic Revolution Guards Corps (IRGC) has mocked the US Central Command (CENTCOM) over its denial that vessels had struck naval mines in the Strait of Hormuz. Brigadier…",
@@ -490,6 +547,12 @@
    "date": "2026-12-13T21:28:53.000Z"
   },
   {
+   "headline": "Israel's Eisenkot expected to meet Trump in Florida later this month",
+   "source": "France 24 Middle East",
+   "link": "https://www.france24.com/en/middle-east/20261213-israel-s-eisenkot-expected-to-meet-trump-in-florida-later-this-month",
+   "date": "2026-12-13T21:07:59.000Z"
+  },
+  {
    "headline": "Destruction of a U.S. MQ-9 drone in the sky east of the Strait of Hormuz by the Army’s air defense forces 🔹 Army Public Relations: In continuation of constant surveillance and monitoring of aerial activities in the region, a U.S. MQ-9 drone was struck and destroyed by…",
    "source": "Tasnim English (Telegram)",
    "official": "Iran (IRGC-affiliated Tasnim)",
@@ -620,23 +683,11 @@
    "date": "2026-12-13T18:17:44.000Z"
   },
   {
-   "headline": "Saudi air strikes target Yemen’s Houthis in Taiz",
-   "source": "Middle East Eye",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-air-strikes-target-yemens-houthis-taiz",
-   "date": "2026-12-13T18:11:26.000Z"
-  },
-  {
    "headline": "📄 Iran FM leaves Libya for Niger after talks with Libyan officials 📌 Tripoli, IRNA - Foreign Minister Abbas Araghchi has left Tripoli for Niamey after holding talks with senior Libyan officials during the first leg of his African tour. Araghchi departed Libya on Sunday…",
    "source": "IRNA English (Telegram)",
    "official": "Iran (state agency IRNA)",
    "link": "https://t.me/Irna_en/43203",
    "date": "2026-12-13T17:59:24.000Z"
-  },
-  {
-   "headline": "IRGC says it captured ‘intact’ US drone south of Qeshm Island",
-   "source": "Middle East Eye",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-it-captured-intact-us-drone-south-qeshm-island",
-   "date": "2026-12-13T17:54:05.000Z"
   },
   {
    "headline": "📄 Two more oil tankers on fire after striking mines in Strait of Hormuz: IRGC 📌 Tehran, IRNA - The Islamic Revolution Guards Corps (IRGC) Navy says two more oil tankers have suffered explosions and fires after hitting naval mines in the Strait of Hormuz, bringing the number…",
@@ -651,12 +702,6 @@
    "official": "Houthis (Yemeni Armed Forces)",
    "link": "https://t.me/army21ye/4251",
    "date": "2026-12-13T17:38:39.000Z"
-  },
-  {
-   "headline": "Israel's new foreign minister rules out Palestinian statehood ‘in the coming years’",
-   "source": "Middle East Eye",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/lapid-rules-out-palestinian-statehood-coming-years",
-   "date": "2026-12-13T17:38:30.000Z"
   },
   {
    "headline": "IDF: Operational Cooperation at Sea: The Israeli Navy in a Multinational Naval Exercise Last week, a joint naval exercise took place between the Israeli and Hellenic Navies. The exercise was commanded by the Commander of the Haifa Naval Base and the Deputy Chief of the…",
@@ -741,6 +786,12 @@
    "date": "2026-12-13T14:46:30.000Z"
   },
   {
+   "headline": "Israel to probe October 7 failures",
+   "source": "France 24 Middle East",
+   "link": "https://www.france24.com/en/israel-to-probe-october-7-failures",
+   "date": "2026-12-13T13:46:15.000Z"
+  },
+  {
    "headline": "🎙 Iran’s foreign minister meets with Libyan prime minister in Tripoli 📌 Tehran, IRNA – Foreign Minister Abbas Araghchi has met with Libyan Prime Minister Abdul Hamid Dbeibah in Tripoli. During Sunday’s meeting, the two sides exchanged views on bilateral relations and recent…",
    "source": "IRNA English (Telegram)",
    "official": "Iran (state agency IRNA)",
@@ -766,6 +817,18 @@
    "official": "Iran (state agency IRNA)",
    "link": "https://t.me/Irna_en/43196",
    "date": "2026-12-13T13:12:59.000Z"
+  },
+  {
+   "headline": "New Israel FM vows to restore diplomatic relations and address Palestinian suffering",
+   "source": "France 24 Middle East",
+   "link": "https://www.france24.com/en/middle-east/20261213-new-israel-fm-vows-to-address-palestinian-suffering-and-restore-diplomatic-relations",
+   "date": "2026-12-13T12:47:26.000Z"
+  },
+  {
+   "headline": "2024 pagers explosives victims turn to theatre",
+   "source": "France 24 Middle East",
+   "link": "https://www.france24.com/en/2024-pagers-explosives-victims-turn-to-theatre",
+   "date": "2026-12-13T12:32:32.000Z"
   },
   {
    "headline": "📡 Iran ready to deepen ties with Libya in all fields: Araghchi 📌 Tripoli, IRNA –Foreign Minister Abbas Araghchi, who arrived in Tripoli on the first leg of his Africa tour, has expressed Iran’s readiness to expand relations with Libya, emphasizing that the nations have…",
@@ -814,6 +877,12 @@
    "official": "Iran (IRGC-affiliated Tasnim)",
    "link": "https://t.me/Tasnimnews_en/52931",
    "date": "2026-12-13T11:16:02.000Z"
+  },
+  {
+   "headline": "The week in pictures: Hezbollah supporters protest, new Israeli PM, blast rips Serbian factory",
+   "source": "France 24 Middle East",
+   "link": "https://www.france24.com/en/middle-east/20261213-the-week-in-pictures-hezbollah-supporters-protest-new-israeli-pm-blast-rips-serbian-factory",
+   "date": "2026-12-13T11:15:34.000Z"
   },
   {
    "headline": "Iraqchi meets with Libya’s acting foreign minister in Tripoli 🔹 Iranian Foreign Minister Seyed Abbas Iraqchi held a meeting and discussions with Libya’s acting Foreign Minister Al-Tahir Al-Baour. @TasnimNews",
@@ -956,6 +1025,12 @@
    "date": "2026-12-13T07:31:21.000Z"
   },
   {
+   "headline": "Israelis hold rival rallies for and against Eisenkot, Netanyahu supporters clash with police",
+   "source": "France 24 Middle East",
+   "link": "https://www.france24.com/en/israelis-hold-rival-rallies-for-and-against-eisenkot",
+   "date": "2026-12-13T06:43:19.000Z"
+  },
+  {
    "headline": "Haddad-Adel: The martyr leader merged Iranianism and Islamism on the Night of Ashura President of the Academy of Persian Language and Literature: 🔹The pinnacle of the union between Iranianism and Islamism became evident on the Night of Ashura; after the events of 18 and 19…",
    "source": "Tasnim English (Telegram)",
    "official": "Iran (IRGC-affiliated Tasnim)",
@@ -1072,6 +1147,12 @@
    "date": "2026-12-12T22:06:44.000Z"
   },
   {
+   "headline": "Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen",
+   "source": "France 24 Middle East",
+   "link": "https://www.france24.com/en/middle-east/20261212-new-houthi-strikes-in-saudi-arabia-following-attack-in-yemen",
+   "date": "2026-12-12T21:59:37.000Z"
+  },
+  {
    "headline": "'Era of globalism is over,' Vance tells CEOs as he warns of rising worker discontent",
    "source": "Al-Monitor",
    "link": "https://www.al-monitor.com/originals/2026/12/era-globalism-over-vance-tells-ceos-he-warns-rising-worker-discontent",
@@ -1091,11 +1172,23 @@
    "date": "2026-12-12T21:30:23.000Z"
   },
   {
+   "headline": "Iran's Mojtaba Khamenei declines title of top religious authority",
+   "source": "France 24 Middle East",
+   "link": "https://www.france24.com/en/middle-east/20261212-iran-s-mojtaba-khamenei-declines-title-of-top-religious-authority",
+   "date": "2026-12-12T21:24:15.000Z"
+  },
+  {
    "headline": "Ben-Gvir called for massive protests against the new government 🔹 Itamar Ben-Gvir, former Israeli Interior Minister and head of the Jewish Power Party, called for large-scale protests on Tel Aviv’s Kaplan Street against the Eisenkot government, describing…",
    "source": "Tasnim English (Telegram)",
    "official": "Iran (IRGC-affiliated Tasnim)",
    "link": "https://t.me/Tasnimnews_en/52801",
    "date": "2026-12-12T21:03:41.000Z"
+  },
+  {
+   "headline": "Israelis hold rival rallies for and against Eisenkot, Netanyahu supporters clash with police",
+   "source": "France 24 Middle East",
+   "link": "https://www.france24.com/en/middle-east/20261212-israelis-hold-rival-rallies-for-and-against-eisenkot-police-clashes-erupt",
+   "date": "2026-12-12T21:03:26.000Z"
   },
   {
    "headline": "IDF: Earlier today (Saturday), Israeli Navy troops identified in the southern Gaza Strip two terrorists who violated the maritime blockade and approached them in a way that posed an immediate threat. Following the identification, the troops fired at them to remove the threat.…",
@@ -1201,31 +1294,10 @@
    "date": "2026-12-12T17:46:30.000Z"
   },
   {
-   "headline": "IDF: Over the weekend: The IDF eliminated terrorists who planted explosive devices and crossed the Yellow Line Over the weekend, IDF troops operating in the northern Gaza Strip identified three terrorists who crossed the Yellow Line and planted explosive devices. The IDF…",
-   "source": "IDF (Telegram)",
-   "official": "Israel (IDF)",
-   "link": "https://t.me/idfofficial/19602",
-   "date": "2026-12-12T17:15:37.000Z"
-  },
-  {
-   "headline": "شن الطيران الحربي السعودي خلال الـ24 ساعة الماضية 143 غارة جوية استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات تعز ولحج وصعدة وحجة والبيضاء وذمار وعمران والحديدة والجوف وذلك من خلال طائرات \"F-15\" و \"تايفون\" أقلعت من قاعدتي خميس مشيط والطائف وخلفت عشرات الشهداء والجرحى…",
-   "source": "Houthi military spokesman (Telegram)",
-   "official": "Houthis (Yemeni Armed Forces)",
-   "link": "https://t.me/army21ye/4243",
-   "date": "2026-12-12T17:13:40.000Z"
-  },
-  {
    "headline": "No final Saudi nuclear power deal until Riyadh recognizes Israel, US says",
    "source": "Al-Monitor",
    "link": "https://www.al-monitor.com/originals/2026/12/no-final-saudi-nuclear-power-deal-until-riyadh-recognizes-israel-us-says",
    "date": "2026-12-12T16:46:30.000Z"
-  },
-  {
-   "headline": "🔊 Leader says would not accept Marja’iyyah responsibility 📌 Tehran, IRNA — Ayatollah Sayyid Mojtaba Hosseini Khamenei, the Leader of the Islamic Revolution, has issued a message in response to a request from a group of scholars, learned figures, and citizens regarding the…",
-   "source": "IRNA English (Telegram)",
-   "official": "Iran (state agency IRNA)",
-   "link": "https://t.me/Irna_en/43178",
-   "date": "2026-12-12T16:12:28.000Z"
   },
   {
    "headline": "Iran's Khamenei rejects calls to act as top Shi'ite Muslim authority",
@@ -1240,10 +1312,22 @@
    "date": "2026-12-12T15:30:23.000Z"
   },
   {
+   "headline": "Houthis say 55 killed in prison strike",
+   "source": "France 24 Middle East",
+   "link": "https://www.france24.com/en/houthis-say-55-killed-in-prison-strike",
+   "date": "2026-12-12T15:01:57.000Z"
+  },
+  {
    "headline": "Gazan infant delivered by C-section after Israeli strike kills mother, medics say",
    "source": "Al-Monitor",
    "link": "https://www.al-monitor.com/originals/2026/12/gazan-infant-delivered-c-section-after-israeli-strike-kills-mother-medics-say",
    "date": "2026-12-12T14:46:30.000Z"
+  },
+  {
+   "headline": "Gaza doctors save baby from womb of mother killed in Israeli airstrike",
+   "source": "France 24 Middle East",
+   "link": "https://www.france24.com/en/middle-east/20261212-gaza-doctors-say-saved-baby-from-womb-of-mother-killed-in-israeli-strike",
+   "date": "2026-12-12T14:45:27.000Z"
   },
   {
    "headline": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
@@ -1258,10 +1342,46 @@
    "date": "2026-12-12T12:00:00.000Z"
   },
   {
+   "headline": "Gadi Eisenkot moves to rein in settlers",
+   "source": "France 24 Middle East",
+   "link": "https://www.france24.com/en/gadi-eisenkot-moves-to-rein-in-settlers",
+   "date": "2026-12-12T09:18:46.000Z"
+  },
+  {
+   "headline": "Israel's Eisenkot vows to boost military, meets Netanyahu on first day in office",
+   "source": "France 24 Middle East",
+   "link": "https://www.france24.com/en/middle-east/20261211-israel-s-new-pm-eisenkot-vows-to-boost-military-meets-netanyahu-on-first-day-in-office",
+   "date": "2026-12-11T18:02:58.000Z"
+  },
+  {
+   "headline": "Iraq closes Kurdistan border crossings with Iran",
+   "source": "France 24 Middle East",
+   "link": "https://www.france24.com/en/middle-east/20261211-iraq-closes-kurdistan-border-crossings-iran",
+   "date": "2026-12-11T17:25:59.000Z"
+  },
+  {
+   "headline": "What could Israel’s new Eisenkot government mean for Palestinian territories?",
+   "source": "France 24 Middle East",
+   "link": "https://www.france24.com/en/middle-east/20261211-what-could-eisenkot-new-government-mean-for-palestinian-territories",
+   "date": "2026-12-11T14:39:54.000Z"
+  },
+  {
+   "headline": "Iran declares another public holiday as authorities fight energy shortages",
+   "source": "France 24 Middle East",
+   "link": "https://www.france24.com/en/middle-east/20261211-iran-declares-new-public-holiday-to-save-energy-as-war-exacerbates-shortages",
+   "date": "2026-12-11T14:27:28.000Z"
+  },
+  {
    "headline": "Lyse Doucet: Ousted and in opposition, Netanyahu is already plotting his comeback",
    "source": "BBC News Middle East",
    "link": "https://www.bbc.co.uk/news/articles/cxr5gjy349nmo?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-11T13:18:53.000Z"
+  },
+  {
+   "headline": "Israel: Tel Aviv erupts in joy as Gadi Eisenkot becomes new PM",
+   "source": "France 24 Middle East",
+   "link": "https://www.france24.com/en/video/20261211-israel-tel-aviv-erupts-in-joy-as-gadi-eisenkot-becomes-new-pm",
+   "date": "2026-12-11T12:40:15.000Z"
   },
   {
    "headline": "Security Council LIVE: Syria’s fragile progress",
@@ -1276,6 +1396,12 @@
    "date": "2026-12-11T11:40:39.000Z"
   },
   {
+   "headline": "Bye Bye Bibi: Gadi Eisenkot becomes Israel's new prime minister",
+   "source": "France 24 Middle East",
+   "link": "https://www.france24.com/en/tv-shows/press-review/20261211-bye-bye-bibi-gadi-eisenkot-becomes-israel-s-new-prime-minister",
+   "date": "2026-12-11T09:58:54.000Z"
+  },
+  {
    "headline": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
    "source": "BBC News Middle East",
    "link": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
@@ -1288,6 +1414,30 @@
    "date": "2026-12-10T22:12:55.000Z"
   },
   {
+   "headline": "Israel parliament approves Eisenkot as prime minister, ousting Netanyahu",
+   "source": "France 24 Middle East",
+   "link": "https://www.france24.com/en/israel-parliament-approves-eisenkot-as-prime-minister-ousting-netanyahu",
+   "date": "2026-12-10T20:54:44.000Z"
+  },
+  {
+   "headline": "Benjamin Netanyahu, Israel's longest serving prime minister, ousted by newcomer Eisenkot",
+   "source": "France 24 Middle East",
+   "link": "https://www.france24.com/en/middle-east/20261210-benjamin-netanyahu-israel-s-longest-serving-prime-minister-ousted-by-newcomer",
+   "date": "2026-12-10T20:43:27.000Z"
+  },
+  {
+   "headline": "Elon Musk's Starlink found in Iranian military hands, FRANCE 24 reveals",
+   "source": "France 24 Middle East",
+   "link": "https://www.france24.com/en/tv-shows/truth-or-fake/20261210-iran-war-elon-musk-s-starlink-found-in-iranian-military-hands-france-24-reveals",
+   "date": "2026-12-10T20:40:32.000Z"
+  },
+  {
+   "headline": "New era for Israel? Eisenkot's bid to break with the Netanyahu years",
+   "source": "France 24 Middle East",
+   "link": "https://www.france24.com/en/tv-shows/the-debate/20261210-new-era-for-israel-eisenkot-s-bid-to-break-with-the-netanyahu-years",
+   "date": "2026-12-10T19:50:36.000Z"
+  },
+  {
    "headline": "Why is flooding in Gaza so bad?",
    "source": "BBC News Middle East",
    "link": "https://www.bbc.co.uk/news/videos/cmx20j7kg3d5o?at_medium=RSS&at_campaign=rss",
@@ -1298,6 +1448,12 @@
    "source": "BBC News Middle East",
    "link": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-10T16:09:02.000Z"
+  },
+  {
+   "headline": "Israel: 'Secular, religious, Jews, Arabs, ultra-Orthodox, left & right-wingers all sitting together'",
+   "source": "France 24 Middle East",
+   "link": "https://www.france24.com/en/secular-religious-jews-arabs-ultra-orthodox-left-and-right-wingers-all-sitting-together",
+   "date": "2026-12-10T16:04:21.000Z"
   },
   {
    "headline": "Iranian man denies spying on UK Foreign Office staff",
