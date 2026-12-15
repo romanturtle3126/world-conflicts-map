@@ -2,6 +2,17 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-15 07:24 Toronto — Sudan — OK
+- Added 3 event(s):
+  - `an-nuhud-1210` 2026-12-10 [UNVERIFIED] Drone strikes in El-Nahud kill at least eight civilians, rights group says
+  - `nyala-1214` 2026-12-14 [ONE_PARTY] Army source says bombing of RSF headquarters in Nyala killed at least 150 fighters
+  - `al-qadarif-1214` 2026-12-14 [DISPUTED] Sudan accuses Ethiopia of backing RSF buildup near Gedaref, files complaints
+- Updated 1 event(s):
+  - `khartoum-1214` changed status, title, caption, sources, claims (status ONE_PARTY → CONFIRMED)
+- 5 new source link(s)
+- Totals: 41 events, 4 stats, 56 sources; coverage 2026-10-19 to 2026-12-14
+- warning: link https://addisstandard.com/eight-countries-warn-sudans-blue-nile-fighting-eastern-border-buildup-near-ethiopia-risk-regional-instability/ returned 403 (site may block bots)
+
 ## 2026-12-15 06:36 Toronto — Middle East — OK
 - Added 3 event(s):
   - `baalbek-1214` 2026-12-14 [ONE_PARTY] IDF says it struck underground Hezbollah weapons sites in the Bekaa, the first strike there since September
