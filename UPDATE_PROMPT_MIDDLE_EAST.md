@@ -59,7 +59,7 @@ What to add: strikes with casualties, missile/drone attacks (with the attacker's
 
 Also correct any event from the last 7 days whose facts changed (reuse its `id`), and refresh:
 - **stats** with new figures (Gaza MoH totals, Lebanon MoPH totals, IOM displacement, Brent settle price, Hormuz traffic). Keep the `label` exactly the same so it replaces the old one. For the Brent stat, append the new settle to `series` (keep the last ~8 points), update `headline`, `sub`, `asOf` and `sources`. Every stat needs `status` and a current `asOf`; keep the multi-party `rows` form (one row per party, never summed).
-- **lanes** (`hormuz-lane`, `red-sea-lane`, `suez-canal-lane`): send the lane with the same `id` and updated `status`, `text`, `sources`, `claims`. Do not change `points` or `color`.
+- **lanes** (`hormuz-lane`, `red-sea-lane`, `suez-canal-lane`): send the lane with the same `id` and updated `name`, `status`, `text`, `sources`, `claims` — `name` must match the existing lane name exactly (`Strait of Hormuz`, `Red Sea / Bab el-Mandeb`, `Suez Canal`; missing name quarantined lanes on Nov 25/27). `text` is required and must be a non-empty one-or-two-sentence summary of the lane's current state — a lane sent without `text` is quarantined (this happened Dec 10, 11 and 12). Do not change `points` or `color`. If you have nothing new for a lane, omit it entirely rather than sending it without text.
 
 ## 2. Labels: be conservative
 
@@ -96,6 +96,8 @@ Create `data/incoming/middle-east.json`:
 
 - Event ids: `place-MMDD` (e.g. `khan-younis-1109`), add `-2` if taken. Source ids: `<outlet>_<MMDD>` (e.g. `aj_1109`, `ukmto_1109`, `x_centcom_1109`).
 - Each new event needs: id, date, region, oblast, front, type, status, title, caption, lat, lon, coordPrecision, place, sources, `read` (`full` or `snippet`); `claims` where parties differ.
+- `title` must be 140 characters or fewer — count it before writing the file; put overflow detail in `caption`. Titles over 140 are quarantined and the event is lost for that day.
+- `type` must be exactly one of: missile, drone, airstrike, artillery, energy, deep-strike, frontline, claim, ceasefire, naval, ground, diplomacy, unrest, other. (Shelling = `artillery`; there is no `shelling` type.)
 - `region` → `front`: `gaza`, `westbank` → "Gaza & West Bank"; `lebanon`, `syria` → "Lebanon & Syria"; `israel`, `iran-war`, `gulf` (Saudi, UAE, Qatar, Bahrain, Oman, Hormuz), `yemen` (incl. Red Sea / Bab el-Mandeb) → "Iran war / Gulf / Yemen"; `iraq`, `iran-internal` → "Iraq & Iran internal".
 - `date` is the day it happened (local time). If you found nothing new, write `"events": []` with an honest note.
 
