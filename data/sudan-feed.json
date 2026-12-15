@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastUpdated": "2026-12-14T16:39:41+00:00",
+  "lastUpdated": "2026-12-15T07:52:08+00:00",
   "note": "Auto-pulled headlines. Unverified until reviewed.",
   "feeds": [
    {
@@ -15,8 +15,8 @@
    },
    {
     "source": "ReliefWeb Sudan",
-    "ok": true,
-    "count": 20
+    "ok": false,
+    "error": "HTTP 406"
    },
    {
     "source": "BBC News Africa",
@@ -36,22 +36,28 @@
    {
     "source": "Al Jazeera",
     "ok": true,
-    "count": 2
+    "count": 1
    }
   ]
  },
  "items": [
   {
-   "headline": "School meals in Sudan become scarce, sparking fears about children’s health",
-   "source": "Al Jazeera",
-   "link": "https://www.aljazeera.com/features/2026/12/14/school-meals-in-sudan-become-scarce-sparking-fears-about-childrens-health?traffic_source=rss",
-   "date": "2026-12-14T15:15:27.000Z"
+   "headline": "وزارة الخارجية السودانية الحكومة الاثيوبية تقدم الاسناد العسكري واللوجستي لقوات الدعم السريع",
+   "source": "Sudan War Monitor",
+   "link": "https://sudanwarmonitor.com/p/e4a",
+   "date": "2026-12-15T07:05:29.000Z"
   },
   {
-   "headline": "Drone attack on Sudan’s capital Khartoum kills one",
+   "headline": "Going days without food: Inside South Sudan’s hunger crisis",
    "source": "Al Jazeera",
-   "link": "https://www.aljazeera.com/news/2026/12/14/drone-attack-on-sudans-capital-khartoum-kills-one?traffic_source=rss",
-   "date": "2026-12-14T14:02:18.000Z"
+   "link": "https://www.aljazeera.com/news/2026/12/15/going-days-without-food-inside-south-sudans-hunger-crisis?traffic_source=rss",
+   "date": "2026-12-15T02:29:24.000Z"
+  },
+  {
+   "headline": "هجمات بطائرات مسيرة تابعة للدعم السريع على مواقع مدنية بولاية الخرطوم",
+   "source": "Sudan War Monitor",
+   "link": "https://sudanwarmonitor.com/p/4c8",
+   "date": "2026-12-14T19:45:52.000Z"
   },
   {
    "headline": "Eastern Sudan tribal leaders urge calm as tensions rise",
@@ -102,18 +108,6 @@
    "date": "2026-12-14T04:59:54.000Z"
   },
   {
-   "headline": "WHO Sudan: Sudan Health Spotlight - November 2026",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/who-sudan-sudan-health-spotlight-november-2026",
-   "date": "2026-12-14T00:06:29.000Z"
-  },
-  {
-   "headline": "Strengthening disease surveillance in Sudan through digital tools and frontline epidemiology training",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/strengthening-disease-surveillance-sudan-through-digital-tools-and-frontline-epidemiology-training",
-   "date": "2026-12-13T23:44:00.000Z"
-  },
-  {
    "headline": "UN Security Council extends Sudan sanctions regime for two months",
    "source": "Radio Dabanga",
    "link": "https://www.dabangasudan.org/en/all-news/article/un-security-council-extends-sudan-sanctions-regime-for-two-months",
@@ -144,22 +138,10 @@
    "date": "2026-12-12T05:54:03.000Z"
   },
   {
-   "headline": "Sudan: Remarks by Special Representative for Central Africa to the Security Council [as delivered] (11 December 2026) [EN/FR]",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/remarks-special-representative-central-africa-security-council-delivered-11-december-2026-enfr",
-   "date": "2026-12-11T20:03:08.000Z"
-  },
-  {
    "headline": "نزوح المئات من قري محلية شرق الجبل بجنوب دارفور",
    "source": "Sudan War Monitor",
    "link": "https://sudanwarmonitor.com/p/1de",
    "date": "2026-12-11T15:17:32.000Z"
-  },
-  {
-   "headline": "Sudan Emergency: Population movements from Sudan (7 December 2026)",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/sudan-emergency-population-movements-sudan-7-december-2026",
-   "date": "2026-12-11T12:03:10.000Z"
   },
   {
    "headline": "Dabanga marks 18 years of giving Sudan’s marginalised a voice",
@@ -172,30 +154,6 @@
    "source": "Sudan War Monitor",
    "link": "https://sudanwarmonitor.com/p/29d",
    "date": "2026-12-11T08:08:55.000Z"
-  },
-  {
-   "headline": "The Impact of Sudan’s Armed Conflict on Micro-, Small-, and Medium-Sized Enterprises: Disruption and Resilience During Turbulent Times (November 2026)",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/impact-sudans-armed-conflict-micro-small-and-medium-sized-enterprises-disruption-and-resilience-during-turbulent-times-november-2026",
-   "date": "2026-12-11T03:23:04.000Z"
-  },
-  {
-   "headline": "Fuel, Fertilizer, and Food Prices in Sudan amid the Iran War: Implications for Food Value Chains (Sudan Strategy Support Program Policy Note 14, December 2026)",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/fuel-fertilizer-and-food-prices-sudan-amid-iran-war-implications-food-value-chains-sudan-strategy-support-program-policy-note-14-december-2026",
-   "date": "2026-12-11T03:16:47.000Z"
-  },
-  {
-   "headline": "Rights of Children Born as a Result of Rape in Sudan: An Analytical Study Reviewing the Legal Framework",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/rights-children-born-result-rape-sudan-analytical-study-reviewing-legal-framework",
-   "date": "2026-12-11T02:18:01.000Z"
-  },
-  {
-   "headline": "Sudan | Complex Emergency - Emergency Appeal No. MDRSD033 - 32-Month Operational Update",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/sudan-complex-emergency-emergency-appeal-no-mdrsd033-32-month-operational-update",
-   "date": "2026-12-11T00:37:11.000Z"
   },
   {
    "headline": "نزوح 440 الف شخص من اقليم كردفان منذ اواخر اكتوبر من العام الماضي",
@@ -238,12 +196,6 @@
    "source": "Radio Dabanga",
    "link": "https://www.dabangasudan.org/en/all-news/article/south-darfur-camp-residents-warn-of-worsening-hunger",
    "date": "2026-12-10T11:06:36.000Z"
-  },
-  {
-   "headline": "Sudan: Humanitarian needs soar as fighting escalates in Blue Nile State",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/humanitarian-needs-soar-fighting-escalates-blue-nile-state",
-   "date": "2026-12-10T06:55:52.000Z"
   },
   {
    "headline": "نزوح 1,185 من قريتي قردود نياما واللبانة في محلية العباسية",
@@ -300,88 +252,10 @@
    "date": "2026-12-09T11:40:33.000Z"
   },
   {
-   "headline": "Sudan: Eastern Africa: Regional Cash and Voucher Assistance Overview (July - September 2026)",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/eastern-africa-regional-cash-and-voucher-assistance-overview-july-september-2026",
-   "date": "2026-12-09T11:21:18.000Z"
-  },
-  {
-   "headline": "Humanitarian Mine Action in Sudan (November 2026)",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/humanitarian-mine-action-sudan-november-2026",
-   "date": "2026-12-09T09:29:49.000Z"
-  },
-  {
    "headline": "الجيش وحلفائه يبسطون السيطرة على منطقة أبوزعيمة بولاية شمال كردفان",
    "source": "Sudan War Monitor",
    "link": "https://sudanwarmonitor.com/p/a50",
    "date": "2026-12-09T09:20:32.000Z"
-  },
-  {
-   "headline": "مصرع مواطنين في حوادث عنف بدارفور",
-   "source": "Sudan War Monitor",
-   "link": "https://sudanwarmonitor.com/p/efb",
-   "date": "2026-12-09T07:53:45.000Z"
-  },
-  {
-   "headline": "Four child-focused organisations strengthen collaboration for children in Sudan",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/four-child-focused-organisations-strengthen-collaboration-children-sudan",
-   "date": "2026-12-09T05:27:48.000Z"
-  },
-  {
-   "headline": "حاكم ولاية غرب كردفان ينفى دخول قوات العمل الخاص إلى الولاية",
-   "source": "Sudan War Monitor",
-   "link": "https://sudanwarmonitor.com/p/b0b",
-   "date": "2026-12-08T18:55:31.000Z"
-  },
-  {
-   "headline": "Sudan: Area-Based Coordination (ABC) Dashboard: Darfur",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/area-based-coordination-abc-dashboard-darfur",
-   "date": "2026-12-08T15:06:38.000Z"
-  },
-  {
-   "headline": "Sudan | Joint Market Monitoring Initiative (JMMI) 01 - 10 October 2026",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/sudan-joint-market-monitoring-initiative-jmmi-01-10-october-2026",
-   "date": "2026-12-08T09:33:44.000Z"
-  },
-  {
-   "headline": "Drought and aid cuts worsen malnutrition in Darfur, Sudan",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/drought-and-aid-cuts-worsen-malnutrition-darfur-sudan",
-   "date": "2026-12-08T05:01:00.000Z"
-  },
-  {
-   "headline": "UNHCR Sudan Flash Update - Blue Nile State #2",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/unhcr-sudan-flash-update-blue-nile-state-2",
-   "date": "2026-12-07T11:03:10.000Z"
-  },
-  {
-   "headline": "DTM Sudan — Natural Hazards Displacement Overview (2026)",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/dtm-sudan-natural-hazards-displacement-overview-2026",
-   "date": "2026-12-07T10:33:19.000Z"
-  },
-  {
-   "headline": "Sudan Key Facts and Figures (November 2026)",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/sudan-key-facts-and-figures-november-2026",
-   "date": "2026-12-06T12:10:25.000Z"
-  },
-  {
-   "headline": "Sudan: First Protection Monitoring Snapshot (September - October 2026)",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/first-protection-monitoring-snapshot-september-october-2026",
-   "date": "2026-12-06T09:41:35.000Z"
-  },
-  {
-   "headline": "Sudan Situation Map Weekly Regional Update - 30 November 2026",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/sudan-situation-map-weekly-regional-update-30-november-2026",
-   "date": "2026-12-05T09:03:12.000Z"
   },
   {
    "headline": "UN condemns drone strike on humanitarian guesthouse in Sudan",
