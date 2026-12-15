@@ -2,6 +2,36 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-15 06:36 Toronto — Middle East — OK
+- Added 3 event(s):
+  - `baalbek-1214` 2026-12-14 [ONE_PARTY] IDF says it struck underground Hezbollah weapons sites in the Bekaa, the first strike there since September
+  - `khan-younis-1214` 2026-12-14 [ONE_PARTY] IDF and Shin Bet say strikes in Khan Younis killed Hamas naval chief Salam Hallaq and two operatives in a weapons workshop
+  - `sanaa-1214` 2026-12-14 [ONE_PARTY] Houthis claim 174 Saudi air raids in 24 hours and a fourth shot-down Akinci drone over al-Jawf
+- Lanes: 1 updated
+- Totals: 309 events, 18 stats, 539 sources; coverage 2026-10-06 to 2026-12-15
+
+## 2026-12-15 06:36 Toronto — FAILED (data not changed)
+- incoming file data/incoming/middle-east.json missing or not valid JSON: ENOENT: no such file or directory, open '/home/user/world-conflicts-map/data/incoming/middle-east.json'
+
+## 2026-12-15 06:36 Toronto — Middle East — OK (partial — 4 quarantined)
+- Added 4 event(s):
+  - `khasab-1215` 2026-12-15 [ONE_PARTY] IRGC says two more tankers hit mines north of Khasab overnight Dec 14-15; CENTCOM reply not read
+  - `hormuz-1215` 2026-12-14 [ONE_PARTY] Nakilat says Qatari LNG carrier Al Kharsaah was struck by an unidentified object in Hormuz on Dec 14; no injuries
+  - `khasab-1214-2` 2026-12-14 [CONFIRMED] UAE-flagged vessel MSV Emirates 5 attacked near Khasab, Oman; two of 11 Indian seafarers missing
+  - `jeddah-1214` 2026-12-14 [ONE_PARTY] Houthi military says Jeddah port is now a “legitimate target” and tells workers and ships to leave
+- Stats: 2 updated, 0 added
+- Quarantined 4 item(s) — NOT merged:
+  - event "baalbek-1214": type "strike" must be one of missile, drone, airstrike, artillery, energy, deep-strike, frontline, claim, ceasefire, naval, ground, diplomacy, unrest, other
+  - event "khan-younis-1214": type "strike" must be one of missile, drone, airstrike, artillery, energy, deep-strike, frontline, claim, ceasefire, naval, ground, diplomacy, unrest, other
+  - event "sanaa-1214": type "strike" must be one of missile, drone, airstrike, artillery, energy, deep-strike, frontline, claim, ceasefire, naval, ground, diplomacy, unrest, other
+  - lane "hormuz-lane": missing text
+- 11 new source link(s)
+- Totals: 306 events, 18 stats, 539 sources; coverage 2026-10-06 to 2026-12-15
+- warning: source "tg_idf_19614" is not used by any event or stat
+- warning: source "mee_1214_bekaa" is not used by any event or stat
+- warning: source "tg_idf_19612" is not used by any event or stat
+- warning: source "tg_houthi_4255" is not used by any event or stat
+
 ## 2026-12-15 06:06 Toronto — Ukraine — OK
 - Added 6 event(s):
   - `kyiv-1214-ceasefire` 2026-12-14 [ONE_PARTY] Russia's MoD announces three holiday ceasefires: Dec 23-25, Dec 30-Jan 1 and Jan 5-7
