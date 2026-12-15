@@ -2,11 +2,11 @@
  "schemaVersion": 1,
  "map": "ukraine",
  "meta": {
-  "lastUpdated": "2026-12-14T06:04:32-05:00",
-  "coverage": "2026-10-10 to 2026-12-14",
+  "lastUpdated": "2026-12-15T06:06:19-05:00",
+  "coverage": "2026-10-10 to 2026-12-15",
   "notes": [
-   "Refreshed 2026-12-14 (about 11:00 UTC run) from the headline leads, Telegram previews of kpszsu, GeneralStaffZSU and mod_russia, ISW's Dec 13 assessment (via criticalthreats.org) and Kyiv Independent and Ukrinform articles opened in full.",
-   "Telegram preview for kpszsu showed only posts from about 10:00 UTC onward (alert traffic, no overnight tally), so Ukraine's overnight figures come from the General Staff post. X was not read: the embed service returned no usable posts. ISW's Dec 14 assessment is not yet published.",
+   "Refreshed 2026-12-15 (about 11:00 UTC run) from the headline leads, Telegram previews of kpszsu, GeneralStaffZSU and mod_russia, ISW's Dec 14 assessment (via criticalthreats.org) and Kyiv Independent and Ukrinform articles opened in full.",
+   "Telegram preview for kpszsu showed only alert traffic from about 10:15 UTC onward (no overnight tally), so Ukraine's overnight figures come from the General Staff post. X was not searched this run and no X posts were read. ISW's Dec 15 assessment is not yet published. The Pravda article on the Sumy Oblast strike was blocked, so that event is not included.",
    "Coordinates are city-level or approximate (see coordPrecision); markers flagged 'oblast' are not geolocated.",
    "Casualty figures are as reported by the cited outlet at time of writing and may have been revised."
   ]
@@ -8440,17 +8440,232 @@
      "source": "mod_strikes_1214"
     }
    ]
+  },
+  {
+   "id": "kyiv-1214-ceasefire",
+   "date": "2026-12-14",
+   "region": "rear",
+   "oblast": "Kyiv",
+   "front": "Rear (Kyiv)",
+   "type": "ceasefire",
+   "status": "ONE_PARTY",
+   "title": "Russia's MoD announces three holiday ceasefires: Dec 23-25, Dec 30-Jan 1 and Jan 5-7",
+   "caption": "Russia's Defence Ministry says that on Putin's order its forces will halt artillery fire and all missile, aircraft and drone strikes across Ukraine from 23:01 Kyiv time on Dec 23 to 23:01 on Dec 25, from Dec 30 to Jan 1 and from Jan 5 to Jan 7, warning of an 'adequate response' to any Ukrainian violation. The Kyiv Independent notes Moscow has violated earlier truces, and ISW says the Kremlin agreed to three holiday ceasefires totaling nine days, in line with Zelensky's Dec 11 proposal. This is Russia's announcement; whether it holds is untested.",
+   "lat": 50.4547,
+   "lon": 30.5238,
+   "coordPrecision": "oblast",
+   "place": "Kyiv",
+   "sources": [
+    {
+     "id": "mod_ceasefire_1214",
+     "title": "Russian Defence Ministry (Telegram): ceasefire during New Year and Christmas holidays (Dec 14)",
+     "url": "https://t.me/mod_russia/69881"
+    },
+    {
+     "id": "ki_ceasefire_1214",
+     "title": "Kyiv Independent: Ukraine war latest: Russia confirms ceasefire for Christmas, New Year holidays (Dec 14)",
+     "url": "https://kyivindependent.com/ukraine-war-latest-russia-confirms-ceasefire-for-christmas-new-year-holidays/"
+    },
+    {
+     "id": "isw_1214",
+     "title": "ISW: Russian Offensive Campaign Assessment, December 14, 2026",
+     "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-14-2026"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Russia's MoD",
+     "says": "Russian forces will fully halt artillery fire and missile, air and drone strikes across Ukraine during the three holiday windows; any Ukrainian violation will meet an adequate response.",
+     "source": "mod_ceasefire_1214"
+    },
+    {
+     "who": "ISW",
+     "says": "The Kremlin agreed to three holiday ceasefires totaling nine days, in line with Zelensky's Dec 11 proposal.",
+     "source": "isw_1214"
+    }
+   ]
+  },
+  {
+   "id": "zaporizhzhia-1214-2",
+   "date": "2026-12-14",
+   "region": "south",
+   "oblast": "Zaporizhzhia",
+   "front": "Zaporizhzhia",
+   "type": "airstrike",
+   "status": "ONE_PARTY",
+   "title": "Glide bombs hit homes in Zaporizhzhia, nine injured including a 13-year-old girl",
+   "caption": "Zaporizhzhia Oblast head Mykhailo Semikin says Russian glide bombs struck a residential building and homes in the Shevchenkivskyi and Kosmichny districts on the evening of Dec 14, injuring nine people: four men, four women and a 13-year-old girl. The Kyiv Independent cites officials' photos showing a partly destroyed building and badly damaged houses; the condition of the injured was not immediately clear.",
+   "lat": 47.8517,
+   "lon": 35.1171,
+   "coordPrecision": "city",
+   "place": "Zaporizhzhya",
+   "sources": [
+    {
+     "id": "ki_zp_kab_1214",
+     "title": "Kyiv Independent: 9 injured, including child, in glide bomb attacks on Zaporizhzhia (Dec 15)",
+     "url": "https://kyivindependent.com/9-injured-including-child-in-glide-bomb-attack-on-zaporizhzhia/"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Zaporizhzhia Oblast head Semikin",
+     "says": "Nine people were injured in glide-bomb strikes on residential buildings and homes in two districts of the city.",
+     "source": "ki_zp_kab_1214"
+    }
+   ]
+  },
+  {
+   "id": "tambov-1214",
+   "date": "2026-12-14",
+   "region": "russia",
+   "oblast": "Tambov",
+   "front": "Russia (deep strikes)",
+   "type": "deep-strike",
+   "status": "ONE_PARTY",
+   "title": "Ukraine says it hit Nikolskoye oil pumping station in Tambov Oblast and a P-18 radar in Crimea",
+   "caption": "Ukraine's General Staff says it struck the Nikolskoye linear production and dispatch station near Novonikolskoye in Tambov Oblast on Dec 14, starting a fire, and confirmed a hit on a P-18 radar near Mysove in occupied Crimea. ISW also cites Ukrainian OSINT reports of the Tambov strike overnight on Dec 13-14. Russian authorities were not seen commenting; marker is placed at Tambov, the oblast's main city, not the site.",
+   "lat": 52.7363,
+   "lon": 41.441,
+   "coordPrecision": "oblast",
+   "place": "Tambov",
+   "sources": [
+    {
+     "id": "gs_deep_1215",
+     "title": "General Staff of Ukraine (Telegram): Nikolskoye oil station and P-18 radar in Crimea hit (Dec 15)",
+     "url": "https://t.me/GeneralStaffZSU/43186"
+    },
+    {
+     "id": "isw_1214",
+     "title": "ISW: Russian Offensive Campaign Assessment, December 14, 2026",
+     "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-14-2026"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Ukraine's General Staff",
+     "says": "The Nikolskoye station in Tambov Oblast was hit and a fire recorded; a P-18 radar near Mysove in Crimea and a drone control point near Toretsk were also hit.",
+     "source": "gs_deep_1215"
+    },
+    {
+     "who": "ISW",
+     "says": "Ukrainian OSINT sources reported the Nikolskoye station strike overnight on Dec 13-14, roughly 340 km from the border.",
+     "source": "isw_1214"
+    }
+   ]
+  },
+  {
+   "id": "odesa-1215",
+   "date": "2026-12-15",
+   "region": "south",
+   "oblast": "Odesa",
+   "front": "South (Odesa)",
+   "type": "drone",
+   "status": "ONE_PARTY",
+   "title": "Russian attacks hit infrastructure in Odesa overnight; no casualties reported",
+   "caption": "Serhii Lysak, head of the Odesa City Military Administration, says Russian forces attacked infrastructure in the city several times during the evening and night of Dec 15, with no casualties and no damage to residential buildings. Russia's MoD separately claims it hit a dry-cargo ship carrying military cargo in the Black Sea northeast of Odesa; that claim has not been independently confirmed.",
+   "lat": 46.4857,
+   "lon": 30.7438,
+   "coordPrecision": "city",
+   "place": "Odesa",
+   "sources": [
+    {
+     "id": "ukrinform_odesa_1215",
+     "title": "Ukrinform: Russians strike infrastructure in Odesa overnight (Dec 15)",
+     "url": "https://www.ukrinform.net/rubric-ato/4195267-russians-strike-infrastructure-in-odesa-overnight.html"
+    },
+    {
+     "id": "mod_strikes_1215",
+     "title": "Russian Defence Ministry (Telegram): overnight drone strikes on energy sites and a vessel (Dec 15)",
+     "url": "https://t.me/mod_russia/69894"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Odesa City Military Administration (Lysak)",
+     "says": "Infrastructure was attacked several times overnight; no casualties and no residential damage.",
+     "source": "ukrinform_odesa_1215"
+    },
+    {
+     "who": "Russia's MoD",
+     "says": "A dry-cargo ship with military cargo was hit in the Black Sea northeast of Odesa.",
+     "source": "mod_strikes_1215"
+    }
+   ]
+  },
+  {
+   "id": "novhorod-siverskyi-1215",
+   "date": "2026-12-15",
+   "region": "north",
+   "oblast": "Chernihiv",
+   "front": "Chernihiv",
+   "type": "drone",
+   "status": "ONE_PARTY",
+   "title": "Russian strike sets warehouse on fire at industrial site in Novhorod-Siverskyi district",
+   "caption": "Ukraine's State Emergency Service says a Russian strike overnight on Dec 15 caused a fire in a warehouse building at an industrial facility in the Novhorod-Siverskyi district of Chernihiv Oblast. The fire was put out and no casualties were reported. The weapon was not stated.",
+   "lat": 52.0068,
+   "lon": 33.2634,
+   "coordPrecision": "approx",
+   "place": "Novhorod-Siverskyi",
+   "sources": [
+    {
+     "id": "ukrinform_chernihiv_1215",
+     "title": "Ukrinform: Russian forces attack industrial facility in Chernihiv region overnight (Dec 15)",
+     "url": "https://www.ukrinform.net/rubric-ato/4195302-russian-forces-attack-industrial-facility-in-chernihiv-region-overnight.html"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Ukraine's State Emergency Service",
+     "says": "A warehouse at an industrial facility in the Novhorod-Siverskyi district caught fire after an overnight strike; no casualties.",
+     "source": "ukrinform_chernihiv_1215"
+    }
+   ]
+  },
+  {
+   "id": "ladyzhyn-1215",
+   "date": "2026-12-15",
+   "region": "rear",
+   "oblast": "Vinnytsia",
+   "front": "Rear (Vinnytsia)",
+   "type": "energy",
+   "status": "ONE_PARTY",
+   "title": "Russia's MoD claims drone hits on substations at Ladyzhyn and Krolevets, Zaporizhzhia rail and bridge",
+   "caption": "Russia's Defence Ministry claims overnight drone strikes on a 330 kV substation in Ladyzhyn (Vinnytsia Oblast) and a 110 kV substation in Krolevets (Sumy Oblast), which it says power Ukrainian military enterprises, plus a locomotive and the cable-stayed Dnipro bridge in Zaporizhzhia. No Ukrainian confirmation or damage report for the substations was found in this run.",
+   "lat": 48.6844,
+   "lon": 29.2364,
+   "coordPrecision": "city",
+   "place": "Ladyzhyn",
+   "sources": [
+    {
+     "id": "mod_strikes_1215",
+     "title": "Russian Defence Ministry (Telegram): overnight drone strikes on energy sites and a vessel (Dec 15)",
+     "url": "https://t.me/mod_russia/69894"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Russia's MoD",
+     "says": "Drones hit 330 kV and 110 kV substations at Ladyzhyn and Krolevets, a locomotive and the cable-stayed bridge at Zaporizhzhia.",
+     "source": "mod_strikes_1215"
+    }
+   ]
   }
  ],
  "stats": [
   {
    "label": "Russian military personnel losses (cumulative, since Feb 24, 2022)",
    "category": "casualties",
-   "asOf": "2026-12-14",
+   "asOf": "2026-12-15",
    "status": "ONE_PARTY",
    "ukraine": {
-    "value": "About 1,686,822 killed and wounded as of Dec 14, including +2,711 over the past day (General Staff)",
-    "source": "gs_loss_1214"
+    "value": "About 1,688,177 killed and wounded as of Dec 15, including +1,355 over the past day (General Staff)",
+    "source": "gs_loss_1215"
    },
    "russia": {
     "value": "No official cumulative figure published",
@@ -8484,11 +8699,11 @@
   {
    "label": "Russian equipment losses (cumulative)",
    "category": "equipment",
-   "asOf": "2026-11-29",
+   "asOf": "2026-12-15",
    "status": "ONE_PARTY",
    "ukraine": {
-    "value": "12,521 tanks; 26,047 AFVs; 52,943 artillery; 2,313 MLRS; 1,783 air defence; 456 aircraft; 356 helicopters; 625,223 operational-tactical UAVs (General Staff, Nov 29)",
-    "source": "uinf_losses_1129"
+    "value": "12,556 tanks; 26,278 AFVs; 53,626 artillery; 2,348 MLRS; 1,810 air defence; 457 aircraft; 356 helicopters; 644,291 operational-tactical UAVs (General Staff, Dec 15)",
+    "source": "gs_loss_1215"
    },
    "russia": {
     "value": "No official figure published",
@@ -10100,6 +10315,36 @@
    "russia": {
     "value": "MoD claims 248 fixed-wing drones destroyed overnight over 12 oblasts, Krasnodar Krai, the Moscow region, Crimea and the Black Sea",
     "source": "mod_pvo_1214"
+   },
+   "independent": []
+  },
+  {
+   "label": "Russian drones and missiles launched at Ukraine (night of Dec 14-15)",
+   "category": "shootdowns",
+   "asOf": "2026-12-15",
+   "status": "DISPUTED",
+   "ukraine": {
+    "value": "Air Force/General Staff (prelim., 07:30): 131 Shahed-type drones (102 jet-powered), Gerbera and Parodiya decoys, no missiles listed; 113 downed or suppressed (85 jet-powered); hits at 12 locations; attack ongoing",
+    "source": "gs_air_1215"
+   },
+   "russia": {
+    "value": "No launch count; MoD says drones hit substations at Ladyzhyn and Krolevets, a locomotive and a bridge in Zaporizhzhia, and a cargo ship northeast of Odesa",
+    "source": "mod_strikes_1215"
+   },
+   "independent": []
+  },
+  {
+   "label": "Ukrainian drones shot down over Russia (night of Dec 14-15)",
+   "category": "shootdowns",
+   "asOf": "2026-12-15",
+   "status": "ONE_PARTY",
+   "ukraine": {
+    "value": "No count published",
+    "source": null
+   },
+   "russia": {
+    "value": "MoD claims 27 fixed-wing drones destroyed overnight over Bryansk Oblast, Crimea and the Black Sea",
+    "source": "mod_pvo_1215"
    },
    "independent": []
   }
@@ -12669,6 +12914,61 @@
    "id": "isw_1213",
    "title": "ISW: Russian Offensive Campaign Assessment, December 13, 2026",
    "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-13-2026"
+  },
+  {
+   "id": "gs_loss_1215",
+   "title": "General Staff of Ukraine (Telegram): Russian losses as of Dec 15",
+   "url": "https://t.me/GeneralStaffZSU/43181"
+  },
+  {
+   "id": "gs_air_1215",
+   "title": "General Staff of Ukraine (Telegram): overnight drone attack, 113 downed or suppressed (Dec 15)",
+   "url": "https://t.me/GeneralStaffZSU/43183"
+  },
+  {
+   "id": "mod_pvo_1215",
+   "title": "Russian Defence Ministry (Telegram): 27 Ukrainian drones destroyed overnight (Dec 15)",
+   "url": "https://t.me/mod_russia/69895"
+  },
+  {
+   "id": "mod_ceasefire_1214",
+   "title": "Russian Defence Ministry (Telegram): ceasefire during New Year and Christmas holidays (Dec 14)",
+   "url": "https://t.me/mod_russia/69881"
+  },
+  {
+   "id": "ki_ceasefire_1214",
+   "title": "Kyiv Independent: Ukraine war latest: Russia confirms ceasefire for Christmas, New Year holidays (Dec 14)",
+   "url": "https://kyivindependent.com/ukraine-war-latest-russia-confirms-ceasefire-for-christmas-new-year-holidays/"
+  },
+  {
+   "id": "isw_1214",
+   "title": "ISW: Russian Offensive Campaign Assessment, December 14, 2026",
+   "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-14-2026"
+  },
+  {
+   "id": "ki_zp_kab_1214",
+   "title": "Kyiv Independent: 9 injured, including child, in glide bomb attacks on Zaporizhzhia (Dec 15)",
+   "url": "https://kyivindependent.com/9-injured-including-child-in-glide-bomb-attack-on-zaporizhzhia/"
+  },
+  {
+   "id": "ukrinform_odesa_1215",
+   "title": "Ukrinform: Russians strike infrastructure in Odesa overnight (Dec 15)",
+   "url": "https://www.ukrinform.net/rubric-ato/4195267-russians-strike-infrastructure-in-odesa-overnight.html"
+  },
+  {
+   "id": "mod_strikes_1215",
+   "title": "Russian Defence Ministry (Telegram): overnight drone strikes on energy sites and a vessel (Dec 15)",
+   "url": "https://t.me/mod_russia/69894"
+  },
+  {
+   "id": "ukrinform_chernihiv_1215",
+   "title": "Ukrinform: Russian forces attack industrial facility in Chernihiv region overnight (Dec 15)",
+   "url": "https://www.ukrinform.net/rubric-ato/4195302-russian-forces-attack-industrial-facility-in-chernihiv-region-overnight.html"
+  },
+  {
+   "id": "gs_deep_1215",
+   "title": "General Staff of Ukraine (Telegram): Nikolskoye oil station and P-18 radar in Crimea hit (Dec 15)",
+   "url": "https://t.me/GeneralStaffZSU/43186"
   }
  ]
 }

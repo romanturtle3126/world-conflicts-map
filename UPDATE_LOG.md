@@ -2,6 +2,18 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-15 06:06 Toronto — Ukraine — OK
+- Added 6 event(s):
+  - `kyiv-1214-ceasefire` 2026-12-14 [ONE_PARTY] Russia's MoD announces three holiday ceasefires: Dec 23-25, Dec 30-Jan 1 and Jan 5-7
+  - `zaporizhzhia-1214-2` 2026-12-14 [ONE_PARTY] Glide bombs hit homes in Zaporizhzhia, nine injured including a 13-year-old girl
+  - `odesa-1215` 2026-12-15 [ONE_PARTY] Russian attacks hit infrastructure in Odesa overnight; no casualties reported
+  - `novhorod-siverskyi-1215` 2026-12-15 [ONE_PARTY] Russian strike sets warehouse on fire at industrial site in Novhorod-Siverskyi district
+  - `ladyzhyn-1215` 2026-12-15 [ONE_PARTY] Russia's MoD claims drone hits on substations at Ladyzhyn and Krolevets, Zaporizhzhia rail and bridge
+  - `tambov-1214` 2026-12-14 [ONE_PARTY] Ukraine says it hit Nikolskoye oil pumping station in Tambov Oblast and a P-18 radar in Crimea
+- Stats: 2 updated, 2 added
+- 11 new source link(s)
+- Totals: 293 events, 103 stats, 524 sources; coverage 2026-10-10 to 2026-12-15
+
 ## 2026-12-14 11:39 Toronto — Sudan — OK
 - Added 2 event(s):
   - `songo-1211` 2026-12-11 [UNVERIFIED] Drone strike on Aghbash gold mine in Songo kills three miners, miners say
