@@ -2,6 +2,18 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-16 07:24 Toronto — Sudan — OK
+- Added 3 event(s):
+  - `doka-1211` 2026-12-11 [CONFIRMED] 260 people flee Doka and Al Hamra in East Gallabat, IOM says
+  - `geisan-1213` 2026-12-13 [UNVERIFIED] Landmine in Geisan kills 16 people, 15 of them women, local accounts say
+  - `ghubaysh-1214` 2026-12-14 [UNVERIFIED] Drone strike on vehicle near El Ghubeish kills nine or 10 civilians, monitors report
+- Updated 1 event(s):
+  - `nyala-1214` changed caption, claims, coordPrecision, sources, status, title, type (status ONE_PARTY → UNVERIFIED)
+- Stats: 1 updated, 0 added
+- 5 new source link(s)
+- Totals: 44 events, 4 stats, 61 sources; coverage 2026-10-19 to 2026-12-14
+- warning: link https://www.ohchr.org/en/press-releases/2026/12/sudan-women-and-children-hardest-hit-imminent-risk-famine-warn-un-experts?sub-site=HRC returned 403 (site may block bots)
+
 ## 2026-12-16 06:36 Toronto — Middle East — OK
 - Lanes: 2 updated
 - Totals: 319 events, 18 stats, 556 sources; coverage 2026-10-06 to 2026-12-16
