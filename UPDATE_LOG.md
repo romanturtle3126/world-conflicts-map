@@ -2,6 +2,19 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-16 06:04 Toronto — Ukraine — OK
+- Added 6 event(s):
+  - `kyiv-1215` 2026-12-15 [DISPUTED] Ballistic missiles hit Kyiv during prisoner swap: seven killed, 20 injured
+  - `pow-swap-1215` 2026-12-15 [CONFIRMED] First stage of largest prisoner swap of the war: 500 for 500 exchanged
+  - `kropyvnytskyi-1216` 2026-12-16 [ONE_PARTY] Overnight Russian strike on Kropyvnytskyi kills two, hits industrial facility
+  - `dnipro-1216` 2026-12-16 [DISPUTED] Russian missile and drone attacks on Dnipropetrovsk region kill two; Russia claims Pivdenmash plant hit
+  - `zaporizhzhia-1215` 2026-12-15 [ONE_PARTY] Massive Russian attack on Zaporizhzhia kills one, injures 14
+  - `perm-1216` 2026-12-16 [UNVERIFIED] Missile attack on Perm injures five; gunpowder plant reportedly on fire
+- Stats: 2 updated, 2 added
+- 13 new source link(s)
+- Totals: 299 events, 105 stats, 537 sources; coverage 2026-10-10 to 2026-12-16
+- warning: link https://www.bbc.co.uk/news/articles/cm4gn138dl9wo returned 403 (site may block bots)
+
 ## 2026-12-15 07:24 Toronto — Sudan — OK
 - Added 3 event(s):
   - `an-nuhud-1210` 2026-12-10 [UNVERIFIED] Drone strikes in El-Nahud kill at least eight civilians, rights group says
