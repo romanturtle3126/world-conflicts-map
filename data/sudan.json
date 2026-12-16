@@ -2,13 +2,13 @@
  "schemaVersion": 1,
  "map": "sudan",
  "meta": {
-  "lastUpdated": "2026-12-15T07:24:12-05:00",
+  "lastUpdated": "2026-12-16T07:24:16-05:00",
   "coverage": "2026-10-19 to 2026-12-14",
   "notes": [
-   "Refreshed Dec 15, 2026 (about 7:20 AM Toronto) from Al Jazeera (read in full in the live browser), Sudan War Monitor (Arabic, read in full), Radio Dabanga (read in full in the live browser), UN News, ReliefWeb/IRC, The Sudan Times and Addis Standard (all read in full). Research window from 24 hours before the Dec 14 update until now, plus the Dec 10 El-Nahud strikes reported on Dec 14.",
-   "All seven feed sources were ok in the morning pull (DW Africa carried no Sudan items). UN News, BBC and Al Jazeera were checked directly by search; no additional major development was added from BBC. UN News' Dec 14 Blue Nile story carried the same UNICEF figures already in the Blue Nile stat, so no stat was refreshed.",
-   "Considered and not added: Radio Dabanga's eastern Sudan tribal-leaders article, which reported tensions and appeals for calm but no fighting or casualties; the IRC 2027 Emergency Watchlist and October ReliefWeb dashboards, with no new dated incident or matching stat to refresh; UN envoy prisoner-exchange talks with no agreement; and a Dec 15 Ghubaish drone report resting on a party-aligned outlet with no preferred source opened.",
-   "Corrected the Dec 14 Khartoum drone event with the Emergency Lawyers and medical-group accounts of one woman killed; injured counts still differ between accounts."
+   "Refreshed Dec 16, 2026 (about 7:20 AM Toronto) from Radio Dabanga (read in full in the live browser), Sudan War Monitor (Arabic, read in full), the Associated Press report read in full via Netscape/CompuServe, UN OHCHR and ReliefWeb/UNISFA (read in full). Research window from 24 hours before the Dec 15 update until now, plus dated Dec 11 and Dec 13 incidents reported on Dec 15.",
+   "All seven feed sources were ok in the morning pull (DW Africa and Al Jazeera carried no Sudan items in the feed). UN News, BBC and Al Jazeera were checked directly by search; no additional major development was added from BBC or UN News.",
+   "Considered and not added: an undated IOM figure of another 650 people fleeing the El Galabat area the previous week (Radio Dabanga gave no exact date or destination); IOM DTM border-return figures (1,247,721 returns from neighbouring countries, Jan 2024 to Oct 2026) with no matching stat to refresh; UNHCR and other November dashboards; the Abyei pre-migration peace conference, with no change to the fighting; an October detention in Ed Damazin reported on Dec 16; a Dec 7 rainfall-related displacement in Guli, White Nile, from before the window; and an RSF commander's reported defection found only in aggregators, with no primary or major-outlet article opened.",
+   "Corrected the Nyala camp strike with the AP account from officials on both sides; accounts still differ on timing and the toll is not independently verified. The En Nuhoud strikes in Radio Dabanga's Dec 15 roundup are the Dec 10 event already on the map."
   ]
  },
  "events": [
@@ -1115,6 +1115,52 @@
    "read": "full"
   },
   {
+   "caption": "The International Organization for Migration reported that 260 people were displaced on Dec 11 from the Doka and Al Hamra areas of East Gallabat locality, Gedaref state, because of increased insecurity. Sudan War Monitor, reporting the IOM figures on Dec 15, said those displaced went to locations in Gedaref city locality, the state capital, and to other locations in New Halfa locality in Kassala state. The marker sits at Doka.",
+   "coordPrecision": "approx",
+   "date": "2026-12-11",
+   "front": "East & Port Sudan",
+   "id": "doka-1211",
+   "lat": 13.5167,
+   "lon": 35.7667,
+   "oblast": "Gedaref",
+   "place": "Doka",
+   "read": "full",
+   "region": "east",
+   "sources": [
+    {
+     "id": "swm_1215_doka",
+     "title": "Sudan War Monitor: 260 people displaced from Doka and Al Hamra in East Gallabat locality (IOM) (Arabic), Dec 15",
+     "url": "https://sudanwarmonitor.com/p/260-779"
+    }
+   ],
+   "status": "CONFIRMED",
+   "title": "260 people flee Doka and Al Hamra in East Gallabat, IOM says",
+   "type": "other"
+  },
+  {
+   "caption": "Radio Dabanga reported, citing local accounts, that a landmine on Madim Street in Geisan, Blue Nile, killed 16 people, including 15 women, on Sunday Dec 13 and injured four others, who were taken to Ed Damazin Hospital. They were travelling in a three-wheeled vehicle to agricultural land. Ali Hajo, secretary-general of the Civil Society Initiative, told Dabanga most of the victims were displaced people who had taken refuge in City 9 after tribal clashes in 2022, and called for demining and an investigation. The article did not identify who laid the mine and carried no official or armed-party response.",
+   "coordPrecision": "approx",
+   "date": "2026-12-13",
+   "front": "Blue Nile & the south",
+   "id": "geisan-1213",
+   "lat": 11.0667,
+   "lon": 34.6667,
+   "oblast": "Blue Nile",
+   "place": "Qaysan",
+   "read": "full",
+   "region": "blue-nile",
+   "sources": [
+    {
+     "id": "dabanga_1215_civilians",
+     "title": "Radio Dabanga: At least 33 civilians killed in drone attacks and landmine explosions across West Kordofan and Blue Nile, Dec 15",
+     "url": "https://www.dabangasudan.org/en/all-news/article/at-least-33-civilians-killed-in-drone-attacks-and-landmine-explosions-across-west-kordofan-and-blue-nile"
+    }
+   ],
+   "status": "UNVERIFIED",
+   "title": "Landmine in Geisan kills 16 people, 15 of them women, local accounts say",
+   "type": "other"
+  },
+  {
    "caption": "Drones struck sites in Khartoum state early on Monday Dec 14. The SAF General Command said air defences intercepted a number of suicide drones targeting Khartoum, causing damage and civilian injuries, and said the RSF had launched them from inside Ethiopian territory. The Emergency Lawyers group, in a statement reported by Sudan War Monitor, said RSF drones hit several sites including the Arkawit neighbourhood, the East Nile area and a Sudanese Football Association building, damaging buildings and civilian property and injuring dozens; Amna Abdullah Sayed Ahmed was injured in Arkawit and later died in hospital. Al Jazeera, citing a medical group, also reported one woman killed and several other civilians injured. Injured counts differ between accounts, and the launch origin is the SAF's claim.",
    "claims": [
     {
@@ -1160,15 +1206,20 @@
    "type": "drone"
   },
   {
-   "caption": "A senior Sudanese army source told Al Jazeera that the army bombed the RSF headquarters in Nyala late on Monday Dec 14, at a site where RSF personnel were training ahead of a planned deployment to Kordofan and the Blue Nile region, killing at least 150 RSF fighters. The article gave no wounded or civilian casualty figure, no weapon or facility details, and no independent confirmation; there was no immediate RSF comment.",
+   "caption": "A senior Sudanese army source told Al Jazeera the army bombed the RSF headquarters in Nyala late on Monday Dec 14, at a site where RSF personnel were training ahead of a planned deployment to Kordofan and Blue Nile, killing at least 150 fighters. The Associated Press, describing the attack as taking place over the weekend, reported on Dec 15 that military drone strikes on an RSF training camp outside Nyala killed at least 160 fighters and wounded about 200 people, according to officials including a Sudanese military commander and a government official allied with the RSF, both speaking anonymously. The military official said the strike hit while fighters were gathering in the camp courtyard for a roll call; the RSF-allied official said the wounded were taken to a hospital in Nyala and that those killed included some civilians close to the camp. Sudan War Monitor said an army-aligned group claimed the Moraya Jangi camp southwest of Nyala was targeted and that neither the army nor the RSF had issued a statement. Timing accounts differ and the toll is not independently verified.",
    "claims": [
     {
      "says": "The army bombed the RSF headquarters in Nyala late on Dec 14, killing at least 150 RSF fighters who were training for deployment to Kordofan and Blue Nile.",
      "source": "aljazeera_1215_nyala",
      "who": "Senior Sudanese army source (to Al Jazeera)"
+    },
+    {
+     "says": "Military drone strikes on an RSF training camp outside Nyala killed at least 160 fighters and wounded about 200 people; some civilians close to the camp were among those killed.",
+     "source": "ap_1215_nyala",
+     "who": "Sudanese military commander and RSF-allied government official (to AP)"
     }
    ],
-   "coordPrecision": "city",
+   "coordPrecision": "approx",
    "date": "2026-12-14",
    "front": "Kordofan & Darfur",
    "id": "nyala-1214",
@@ -1183,11 +1234,21 @@
      "id": "aljazeera_1215_nyala",
      "title": "Al Jazeera: Sudan's army bombs RSF military headquarters in Nyala, Dec 15",
      "url": "https://www.aljazeera.com/news/2026/12/15/sudans-army-bombs-rsf-military-headquarters-in-nyala?traffic_source=rss"
+    },
+    {
+     "id": "ap_1215_nyala",
+     "title": "Associated Press via Netscape News: Sudanese army drone strikes kill at least 160 fighters at Darfur camp, officials say, Dec 15",
+     "url": "https://member.compuserve.com/news/world/story/0001/20261215/c1a1013a6eb0f48e6e70d7c9fe85d3e2"
+    },
+    {
+     "id": "swm_1215_ghubaish",
+     "title": "Sudan War Monitor: drone aviation kills 10 and injures two women in the Ghubaish area (Arabic), Dec 15",
+     "url": "https://sudanwarmonitor.com/p/10-cc4"
     }
    ],
-   "status": "ONE_PARTY",
-   "title": "Army source says bombing of RSF headquarters in Nyala killed at least 150 fighters",
-   "type": "airstrike"
+   "status": "UNVERIFIED",
+   "title": "Officials say army drone strikes on RSF camp outside Nyala killed at least 160",
+   "type": "drone"
   },
   {
    "caption": "Sudan's foreign ministry said on Dec 14 that RSF military movements and buildups on Sudan's eastern border, particularly in areas adjoining Gedaref state, threatened regional security, and accused the Ethiopian government of providing the RSF military and logistical support, facilitating its movements and opening Ethiopian territory for hostile operations in Blue Nile and continued suicide-drone launches on Sudanese cities. It said Sudan was filing complaints with the African Union Peace and Security Council and the UN Security Council and reserved its rights to take lawful protective measures. Addis Standard reported that Ethiopia has rejected Sudanese allegations of facilitating RSF concentrations and cross-border operations, and that eight countries expressed deep concern over the Blue Nile fighting and eastern-border buildups. The buildup itself is not independently confirmed in these accounts.",
@@ -1228,37 +1289,83 @@
    "status": "DISPUTED",
    "title": "Sudan accuses Ethiopia of backing RSF buildup near Gedaref, files complaints",
    "type": "diplomacy"
+  },
+  {
+   "caption": "The Kordofan Observatory said an army drone struck a vehicle carrying passengers and goods from El Ghubeish locality toward Bilaila in West Kordofan on the evening of Monday Dec 14, near Umm Hajlija, about 50 kilometres east of El Ghubeish, killing nine civilians and injuring an unspecified number of others; residents reportedly had difficulty evacuating the wounded for fear of further drone attacks. Sudan War Monitor, citing local sources, listed 10 people killed in a Sudanese army drone strike on a commercial vehicle in El Ghubeish locality, with two women seriously injured; the names it gave include the eight victims named in the Observatory account. No SAF response was reported, and responsibility and the exact toll are not independently verified. The marker sits at Ghubaysh.",
+   "claims": [
+    {
+     "says": "An army drone strike near Umm Hajlija on Dec 14 killed nine civilians and injured an unspecified number of others.",
+     "source": "dabanga_1215_civilians",
+     "who": "Kordofan Observatory"
+    },
+    {
+     "says": "A Sudanese army drone strike on a commercial vehicle in El Ghubeish locality killed 10 people and seriously injured two women.",
+     "source": "swm_1215_ghubaish",
+     "who": "Local sources cited by Sudan War Monitor"
+    }
+   ],
+   "coordPrecision": "approx",
+   "date": "2026-12-14",
+   "front": "Kordofan & Darfur",
+   "id": "ghubaysh-1214",
+   "lat": 12.15,
+   "lon": 27.35,
+   "oblast": "West Kordofan",
+   "place": "Ghubaysh",
+   "read": "full",
+   "region": "kordofan",
+   "sources": [
+    {
+     "id": "dabanga_1215_civilians",
+     "title": "Radio Dabanga: At least 33 civilians killed in drone attacks and landmine explosions across West Kordofan and Blue Nile, Dec 15",
+     "url": "https://www.dabangasudan.org/en/all-news/article/at-least-33-civilians-killed-in-drone-attacks-and-landmine-explosions-across-west-kordofan-and-blue-nile"
+    },
+    {
+     "id": "swm_1215_ghubaish",
+     "title": "Sudan War Monitor: drone aviation kills 10 and injures two women in the Ghubaish area (Arabic), Dec 15",
+     "url": "https://sudanwarmonitor.com/p/10-cc4"
+    }
+   ],
+   "status": "UNVERIFIED",
+   "title": "Drone strike on vehicle near El Ghubeish kills nine or 10 civilians, monitors report",
+   "type": "drone"
   }
  ],
  "lanes": [],
  "stats": [
   {
-   "label": "Sudan: people in need of aid",
+   "asOf": "2026-12-15",
+   "asOfNote": "Dec 15, 2026",
    "category": "humanitarian",
-   "asOf": "2026-11-26",
-   "asOfNote": "Nov 26, 2026",
-   "status": "CONFIRMED",
+   "label": "Sudan: people in need of aid",
+   "note": "UN experts warned on Dec 15 that the risk of famine is rising faster than humanitarian assistance can reach people, with Greater Darfur and Greater Kordofan driving rising acute food insecurity; households headed by women are reportedly three times more likely to face extreme hunger than those headed by men. OCHA figures as reported by Sudan War Monitor on Nov 30. The appeal was also described by UN News on Nov 5 as less than half funded.",
    "rows": [
     {
-     "who": "UN OCHA (statement, Nov 26)",
+     "source": "ohchr_1215_famine",
+     "value": "Some 33.7 million people, around two-thirds of the population, need humanitarian assistance; predictions suggest famine risks will persist through January 2027",
+     "who": "UN experts (OHCHR statement, Dec 15)"
+    },
+    {
+     "source": "swm_1130_ocha",
      "value": "33.7 million people need humanitarian assistance in 2026, an unprecedented level",
-     "source": "swm_1130_ocha"
+     "who": "UN OCHA (statement, Nov 26)"
     },
     {
-     "who": "Humanitarian partners (appeal)",
+     "source": "swm_1130_ocha",
      "value": "$2.9 billion sought to assist 20.4 million people",
-     "source": "swm_1130_ocha"
+     "who": "Humanitarian partners (appeal)"
     },
     {
-     "who": "Aid organisations (reach)",
+     "source": "swm_1130_ocha",
      "value": "14.7 million people reached by October 2026, but only about 2.4 million received multi-sector assistance",
-     "source": "swm_1130_ocha"
+     "who": "Aid organisations (reach)"
     }
    ],
-   "note": "OCHA figures as reported by Sudan War Monitor on Nov 30. The appeal was also described by UN News on Nov 5 as less than half funded.",
    "sources": [
+    "ohchr_1215_famine",
     "swm_1130_ocha"
-   ]
+   ],
+   "status": "CONFIRMED"
   },
   {
    "label": "Sudan: acute food insecurity",
@@ -1619,6 +1726,31 @@
    "id": "addis_1215_border",
    "title": "Addis Standard: Eight countries warn Sudan's Blue Nile fighting, eastern border buildup near Ethiopia risk regional instability, Dec 15",
    "url": "https://addisstandard.com/eight-countries-warn-sudans-blue-nile-fighting-eastern-border-buildup-near-ethiopia-risk-regional-instability/"
+  },
+  {
+   "id": "swm_1215_doka",
+   "title": "Sudan War Monitor: 260 people displaced from Doka and Al Hamra in East Gallabat locality (IOM) (Arabic), Dec 15",
+   "url": "https://sudanwarmonitor.com/p/260-779"
+  },
+  {
+   "id": "dabanga_1215_civilians",
+   "title": "Radio Dabanga: At least 33 civilians killed in drone attacks and landmine explosions across West Kordofan and Blue Nile, Dec 15",
+   "url": "https://www.dabangasudan.org/en/all-news/article/at-least-33-civilians-killed-in-drone-attacks-and-landmine-explosions-across-west-kordofan-and-blue-nile"
+  },
+  {
+   "id": "swm_1215_ghubaish",
+   "title": "Sudan War Monitor: drone aviation kills 10 and injures two women in the Ghubaish area (Arabic), Dec 15",
+   "url": "https://sudanwarmonitor.com/p/10-cc4"
+  },
+  {
+   "id": "ap_1215_nyala",
+   "title": "Associated Press via Netscape News: Sudanese army drone strikes kill at least 160 fighters at Darfur camp, officials say, Dec 15",
+   "url": "https://member.compuserve.com/news/world/story/0001/20261215/c1a1013a6eb0f48e6e70d7c9fe85d3e2"
+  },
+  {
+   "id": "ohchr_1215_famine",
+   "title": "UN OHCHR: Sudan — women and children hardest hit by imminent risk of famine, warn UN experts, Dec 15",
+   "url": "https://www.ohchr.org/en/press-releases/2026/12/sudan-women-and-children-hardest-hit-imminent-risk-famine-warn-un-experts?sub-site=HRC"
   }
  ]
 }
