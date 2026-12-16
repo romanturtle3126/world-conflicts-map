@@ -2,11 +2,11 @@
  "schemaVersion": 1,
  "map": "ukraine",
  "meta": {
-  "lastUpdated": "2026-12-15T06:06:19-05:00",
-  "coverage": "2026-10-10 to 2026-12-15",
+  "lastUpdated": "2026-12-16T06:04:36-05:00",
+  "coverage": "2026-10-10 to 2026-12-16",
   "notes": [
-   "Refreshed 2026-12-15 (about 11:00 UTC run) from the headline leads, Telegram previews of kpszsu, GeneralStaffZSU and mod_russia, ISW's Dec 14 assessment (via criticalthreats.org) and Kyiv Independent and Ukrinform articles opened in full.",
-   "Telegram preview for kpszsu showed only alert traffic from about 10:15 UTC onward (no overnight tally), so Ukraine's overnight figures come from the General Staff post. X was not searched this run and no X posts were read. ISW's Dec 15 assessment is not yet published. The Pravda article on the Sumy Oblast strike was blocked, so that event is not included.",
+   "Refreshed 2026-12-16 (about 11:00 UTC run) from the headline leads, Telegram previews of kpszsu, GeneralStaffZSU and mod_russia, ISW's Dec 15 assessment (via criticalthreats.org), Zelensky's X post read through the embed service, and Kyiv Independent, Ukrinform and BBC articles opened in full.",
+   "Telegram preview for kpszsu showed only alert traffic (no overnight tally), so Ukraine's overnight figures come from the Air Force report as relayed by Ukrinform. Two X searches found no other usable posts for the night. Ukrainska Pravda pages were blocked by Cloudflare, so they were not used. The Perm attack is only reported by monitoring channels via Kyiv Independent.",
    "Coordinates are city-level or approximate (see coordPrecision); markers flagged 'oblast' are not geolocated.",
    "Casualty figures are as reported by the cited outlet at time of writing and may have been revised."
   ]
@@ -8655,17 +8655,218 @@
      "source": "mod_strikes_1215"
     }
    ]
+  },
+  {
+   "id": "kyiv-1215",
+   "date": "2026-12-15",
+   "region": "rear",
+   "oblast": "Kyiv",
+   "front": "Rear (Kyiv)",
+   "type": "missile",
+   "status": "DISPUTED",
+   "title": "Ballistic missiles hit Kyiv during prisoner swap: seven killed, 20 injured",
+   "caption": "Russian ballistic missiles struck Kyiv late on Dec 15 (explosions from about 21:20 local time), killing seven people and injuring 20, including four children, according to Mayor Klitschko and the Kyiv City Military Administration. Rescuers found five dead in the Obolonskyi district, where cars and a bus stop burned; critical infrastructure was damaged and heating disruptions were warned of in two districts. Russia's MoD says it hit Kyiv's TETs-2 power plant, which it claims supplies military industry. The attack came while the first stage of the prisoner exchange was under way.",
+   "lat": 50.4547,
+   "lon": 30.5238,
+   "coordPrecision": "city",
+   "place": "Kyiv",
+   "sources": [
+    {
+     "id": "ki_kyiv_1215",
+     "title": "Kyiv Independent: Russian ballistic missile attack kills 7, injures another 20, including 4 children in Kyiv as prisoner exchange underway (Dec 15-16)",
+     "url": "https://kyivindependent.com/russian-ballistic-missiles-slam-kyiv-in-massive-attack-as-prisoner-exchange-underway/"
+    },
+    {
+     "id": "ukrinform_kyiv_1216",
+     "title": "Ukrinform: Seven killed, 20 injured in Russian missile attack on Kyiv on Dec 15",
+     "url": "https://www.ukrinform.net/rubric-ato/4195702-seven-killed-at-least-10-injured-in-russian-missile-attack-on-kyiv-on-dec-15.html"
+    },
+    {
+     "id": "x_zelensky_1215",
+     "title": "Zelensky on X (Dec 15): Russians launch ballistic missiles as Witkoff and Kushner head to the border",
+     "url": "https://x.com/ZelenskyyUa/status/2132941811324993910"
+    },
+    {
+     "id": "mod_strikes_1216",
+     "title": "Russian Defence Ministry (Telegram): massive strike on military-industrial and energy targets (Dec 16)",
+     "url": "https://t.me/mod_russia/69934"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Kyiv Mayor Klitschko / Kyiv City Military Administration",
+     "says": "Seven people were killed and 20 injured, including four children; critical infrastructure was damaged.",
+     "source": "ki_kyiv_1215"
+    },
+    {
+     "who": "Russia's MoD",
+     "says": "Its forces struck Kyiv's TETs-2 power plant, which it says supplies electricity to military industry and military facilities.",
+     "source": "mod_strikes_1216"
+    }
+   ]
+  },
+  {
+   "id": "pow-swap-1215",
+   "date": "2026-12-15",
+   "region": "rear",
+   "oblast": "Kyiv",
+   "front": "Rear (Kyiv)",
+   "type": "ceasefire",
+   "status": "CONFIRMED",
+   "title": "First stage of largest prisoner swap of the war: 500 for 500 exchanged",
+   "caption": "Russia and Ukraine exchanged 500 prisoners each on Dec 15 at the Belarus border, the first stage of a multi-stage swap that BBC says is expected to total more than 3,000 people; Ukraine calls it its 78th exchange. Zelensky said seriously ill and badly wounded people were among those freed. More stages are due on Dec 16, with US envoys Witkoff and Kushner expected to attend. The marker is placed at Kyiv for the announcement only; the handover was at the Belarus border.",
+   "lat": 50.4547,
+   "lon": 30.5238,
+   "coordPrecision": "oblast",
+   "place": "Kyiv",
+   "sources": [
+    {
+     "id": "bbc_pow_1215",
+     "title": "BBC: Russia and Ukraine begin largest prisoner exchange of the war (Dec 15)",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo"
+    },
+    {
+     "id": "gs_pow_1215",
+     "title": "General Staff of Ukraine (Telegram): first stage of the large-scale exchange, 500 defenders return home (Dec 15)",
+     "url": "https://t.me/GeneralStaffZSU/43187"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "zaporizhzhia-1215",
+   "date": "2026-12-15",
+   "region": "south",
+   "oblast": "Zaporizhzhia",
+   "front": "Zaporizhzhia",
+   "type": "drone",
+   "status": "ONE_PARTY",
+   "title": "Massive Russian attack on Zaporizhzhia kills one, injures 14",
+   "caption": "Acting Zaporizhzhia regional head Mykhailo Semikin says one person was killed and 14 were injured, including a 14-year-old, in a massive Russian attack on the city on Dec 15. A further three people were reported injured in a morning attack on Dec 16.",
+   "lat": 47.8517,
+   "lon": 35.1171,
+   "coordPrecision": "city",
+   "place": "Zaporizhzhya",
+   "sources": [
+    {
+     "id": "ukrinform_zap_1215",
+     "title": "Ukrinform: Russian attack on Zaporizhzhia kills one, injures 14 (Dec 15)",
+     "url": "https://www.ukrinform.net/rubric-ato/4195652-russian-attack-on-zaporizhzhia-kills-one-injures-14.html"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Acting Zaporizhzhia regional head Semikin",
+     "says": "One person killed and 14 injured, including a 14-year-old.",
+     "source": "ukrinform_zap_1215"
+    }
+   ]
+  },
+  {
+   "id": "kropyvnytskyi-1216",
+   "date": "2026-12-16",
+   "region": "rear",
+   "oblast": "Kirovohrad",
+   "front": "Rear (Kirovohrad)",
+   "type": "drone",
+   "status": "ONE_PARTY",
+   "title": "Overnight Russian strike on Kropyvnytskyi kills two, hits industrial facility",
+   "caption": "Kirovohrad regional head Andrii Raikovych says two people were killed in an overnight Russian attack on Kropyvnytskyi. The State Emergency Service says a strike set a residential building on fire, where rescuers found two bodies, and an industrial facility was also damaged.",
+   "lat": 48.5083,
+   "lon": 32.2662,
+   "coordPrecision": "city",
+   "place": "Kropyvnytskyi",
+   "sources": [
+    {
+     "id": "ukrinform_kropyv_1216",
+     "title": "Ukrinform: Russian strike hits residential building in Kropyvnytskyi overnight, killing two (Dec 16)",
+     "url": "https://www.ukrinform.net/rubric-ato/4195715-russian-strike-hits-residential-building-in-kropyvnytskyi-overnight-killing-two.html"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Kirovohrad regional head Raikovych / State Emergency Service",
+     "says": "Two people were killed in the overnight attack; a residential building caught fire and an industrial facility was damaged.",
+     "source": "ukrinform_kropyv_1216"
+    }
+   ]
+  },
+  {
+   "id": "dnipro-1216",
+   "date": "2026-12-16",
+   "region": "south",
+   "oblast": "Dnipropetrovsk",
+   "front": "Dnipropetrovsk",
+   "type": "missile",
+   "status": "DISPUTED",
+   "title": "Russian missile and drone attacks on Dnipropetrovsk region kill two; Russia claims Pivdenmash plant hit",
+   "caption": "Dnipropetrovsk regional head Oleksandr Hanzha says two people were killed in Russian missile and drone attacks: a 37-year-old woman in Dnipro and one person in the Kamianske district, where railway infrastructure was damaged. Ukraine reports damage to an educational institution, a dormitory and a tram in Dnipro, and to a school and kindergarten in the Nikopol district. Russia's MoD claims it hit the Pivdenmash missile and drone assembly plant in Dnipro and a drone workshop in Pavlohrad; Ukraine has not confirmed those targets.",
+   "lat": 48.4666,
+   "lon": 35.0407,
+   "coordPrecision": "city",
+   "place": "Dnipro",
+   "sources": [
+    {
+     "id": "ukrinform_dnipro_1216",
+     "title": "Ukrinform: Two people killed in Russian attacks on Dnipropetrovsk region (Dec 16)",
+     "url": "https://www.ukrinform.net/rubric-ato/4195714-two-people-killed-in-russian-attacks-on-dnipropetrovsk-region.html"
+    },
+    {
+     "id": "mod_strikes_1216",
+     "title": "Russian Defence Ministry (Telegram): massive strike on military-industrial and energy targets (Dec 16)",
+     "url": "https://t.me/mod_russia/69934"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Dnipropetrovsk regional head Hanzha",
+     "says": "Two people were killed (one in Dnipro, one in Kamianske district); homes, a tram, schools and railway infrastructure were damaged.",
+     "source": "ukrinform_dnipro_1216"
+    },
+    {
+     "who": "Russia's MoD",
+     "says": "It hit the Pivdenmash assembly plant in Dnipro and a drone and Sapsan missile workshop in Pavlohrad.",
+     "source": "mod_strikes_1216"
+    }
+   ]
+  },
+  {
+   "id": "perm-1216",
+   "date": "2026-12-16",
+   "region": "russia",
+   "oblast": "Perm Krai, Russia",
+   "front": "Russia deep strikes",
+   "type": "deep-strike",
+   "status": "UNVERIFIED",
+   "title": "Missile attack on Perm injures five; gunpowder plant reportedly on fire",
+   "caption": "Regional authorities say five people were injured in a missile attack on the Russian city of Perm overnight on Dec 16. Monitoring channels Exilenova+ and Supernova+ reported an attack on the Perm Gunpowder Plant and a fire there. The Kyiv Independent could not verify the reports, and Ukraine has not claimed responsibility.",
+   "lat": 58.0105,
+   "lon": 56.2502,
+   "coordPrecision": "city",
+   "place": "Perm",
+   "sources": [
+    {
+     "id": "ki_perm_1216",
+     "title": "Kyiv Independent: 5 injured in attack on Russia's Perm, gunpowder factory reportedly on fire (Dec 16)",
+     "url": "https://kyivindependent.com/5-injured-in-attack-on-russias-perm-gunpowder-factory-reportedly-on-fire/"
+    }
+   ],
+   "read": "full"
   }
  ],
  "stats": [
   {
    "label": "Russian military personnel losses (cumulative, since Feb 24, 2022)",
    "category": "casualties",
-   "asOf": "2026-12-15",
+   "asOf": "2026-12-16",
    "status": "ONE_PARTY",
    "ukraine": {
-    "value": "About 1,688,177 killed and wounded as of Dec 15, including +1,355 over the past day (General Staff)",
-    "source": "gs_loss_1215"
+    "value": "About 1,689,747 killed and wounded as of Dec 16, including +1,570 over the past day (General Staff)",
+    "source": "gs_loss_1216"
    },
    "russia": {
     "value": "No official cumulative figure published",
@@ -8699,11 +8900,11 @@
   {
    "label": "Russian equipment losses (cumulative)",
    "category": "equipment",
-   "asOf": "2026-12-15",
+   "asOf": "2026-12-16",
    "status": "ONE_PARTY",
    "ukraine": {
-    "value": "12,556 tanks; 26,278 AFVs; 53,626 artillery; 2,348 MLRS; 1,810 air defence; 457 aircraft; 356 helicopters; 644,291 operational-tactical UAVs (General Staff, Dec 15)",
-    "source": "gs_loss_1215"
+    "value": "12,556 tanks; 26,304 AFVs; 53,632 artillery; 2,349 MLRS; 1,811 air defence; 457 aircraft; 356 helicopters; 644,854 operational-tactical UAVs (General Staff, Dec 16)",
+    "source": "gs_loss_1216"
    },
    "russia": {
     "value": "No official figure published",
@@ -10345,6 +10546,36 @@
    "russia": {
     "value": "MoD claims 27 fixed-wing drones destroyed overnight over Bryansk Oblast, Crimea and the Black Sea",
     "source": "mod_pvo_1215"
+   },
+   "independent": []
+  },
+  {
+   "label": "Russian drones and missiles launched at Ukraine (night of Dec 15-16)",
+   "category": "shootdowns",
+   "asOf": "2026-12-16",
+   "status": "DISPUTED",
+   "ukraine": {
+    "value": "Air Force (prelim., 08:00): Iskander-M/S-400 ballistic missiles (number not given in the report) and 140 attack drones (75 jet-powered Shahed-type, plus Gerbera and Parodiya decoys); 116 drones downed or suppressed; hits at 20 locations",
+    "source": "air_force_1216"
+   },
+   "russia": {
+    "value": "No launch count; MoD says a massive strike hit Kyiv's TETs-2, the Pivdenmash plant in Dnipro, targets in Dnipropetrovsk and Sumy oblasts, and a cargo ship south of Odesa",
+    "source": "mod_strikes_1216"
+   },
+   "independent": []
+  },
+  {
+   "label": "Ukrainian drones shot down over Russia (night of Dec 15-16)",
+   "category": "shootdowns",
+   "asOf": "2026-12-16",
+   "status": "ONE_PARTY",
+   "ukraine": {
+    "value": "No count published",
+    "source": null
+   },
+   "russia": {
+    "value": "MoD claims 224 fixed-wing drones destroyed overnight over Bryansk, Belgorod, Voronezh, Kursk, Kaluga, Lipetsk, Oryol, Smolensk and Tula oblasts and Crimea",
+    "source": "mod_pvo_1216"
    },
    "independent": []
   }
@@ -12969,6 +13200,71 @@
    "id": "gs_deep_1215",
    "title": "General Staff of Ukraine (Telegram): Nikolskoye oil station and P-18 radar in Crimea hit (Dec 15)",
    "url": "https://t.me/GeneralStaffZSU/43186"
+  },
+  {
+   "id": "air_force_1216",
+   "title": "Ukrinform (citing Air Force): Air defense forces neutralize 116 drones used by Russia to attack Ukraine overnight (Dec 16)",
+   "url": "https://www.ukrinform.net/rubric-ato/4195721-air-defense-forces-neutralize-116-drones-used-by-russia-to-attack-ukraine-overnight.html"
+  },
+  {
+   "id": "mod_strikes_1216",
+   "title": "Russian Defence Ministry (Telegram): massive strike on military-industrial and energy targets (Dec 16)",
+   "url": "https://t.me/mod_russia/69934"
+  },
+  {
+   "id": "mod_pvo_1216",
+   "title": "Russian Defence Ministry (Telegram): 224 Ukrainian drones destroyed overnight (Dec 16)",
+   "url": "https://t.me/mod_russia/69932"
+  },
+  {
+   "id": "gs_loss_1216",
+   "title": "General Staff of Ukraine (Telegram): enemy combat losses as of Dec 16",
+   "url": "https://t.me/GeneralStaffZSU/43198"
+  },
+  {
+   "id": "ki_kyiv_1215",
+   "title": "Kyiv Independent: Russian ballistic missile attack kills 7, injures another 20, including 4 children in Kyiv as prisoner exchange underway (Dec 15-16)",
+   "url": "https://kyivindependent.com/russian-ballistic-missiles-slam-kyiv-in-massive-attack-as-prisoner-exchange-underway/"
+  },
+  {
+   "id": "ukrinform_kyiv_1216",
+   "title": "Ukrinform: Seven killed, 20 injured in Russian missile attack on Kyiv on Dec 15",
+   "url": "https://www.ukrinform.net/rubric-ato/4195702-seven-killed-at-least-10-injured-in-russian-missile-attack-on-kyiv-on-dec-15.html"
+  },
+  {
+   "id": "x_zelensky_1215",
+   "title": "Zelensky on X (Dec 15): Russians launch ballistic missiles as Witkoff and Kushner head to the border",
+   "url": "https://x.com/ZelenskyyUa/status/2132941811324993910"
+  },
+  {
+   "id": "bbc_pow_1215",
+   "title": "BBC: Russia and Ukraine begin largest prisoner exchange of the war (Dec 15)",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo"
+  },
+  {
+   "id": "gs_pow_1215",
+   "title": "General Staff of Ukraine (Telegram): first stage of the large-scale exchange, 500 defenders return home (Dec 15)",
+   "url": "https://t.me/GeneralStaffZSU/43187"
+  },
+  {
+   "id": "ukrinform_kropyv_1216",
+   "title": "Ukrinform: Russian strike hits residential building in Kropyvnytskyi overnight, killing two (Dec 16)",
+   "url": "https://www.ukrinform.net/rubric-ato/4195715-russian-strike-hits-residential-building-in-kropyvnytskyi-overnight-killing-two.html"
+  },
+  {
+   "id": "ukrinform_dnipro_1216",
+   "title": "Ukrinform: Two people killed in Russian attacks on Dnipropetrovsk region (Dec 16)",
+   "url": "https://www.ukrinform.net/rubric-ato/4195714-two-people-killed-in-russian-attacks-on-dnipropetrovsk-region.html"
+  },
+  {
+   "id": "ukrinform_zap_1215",
+   "title": "Ukrinform: Russian attack on Zaporizhzhia kills one, injures 14 (Dec 15)",
+   "url": "https://www.ukrinform.net/rubric-ato/4195652-russian-attack-on-zaporizhzhia-kills-one-injures-14.html"
+  },
+  {
+   "id": "ki_perm_1216",
+   "title": "Kyiv Independent: 5 injured in attack on Russia's Perm, gunpowder factory reportedly on fire (Dec 16)",
+   "url": "https://kyivindependent.com/5-injured-in-attack-on-russias-perm-gunpowder-factory-reportedly-on-fire/"
   }
  ]
 }
