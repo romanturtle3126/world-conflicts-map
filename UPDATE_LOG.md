@@ -2,6 +2,30 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-16 06:36 Toronto — Middle East — OK
+- Lanes: 2 updated
+- Totals: 319 events, 18 stats, 556 sources; coverage 2026-10-06 to 2026-12-16
+
+## 2026-12-16 06:36 Toronto — Middle East — OK (partial — 2 quarantined)
+- Added 10 event(s):
+  - `riyadh-1215` 2026-12-15 [ONE_PARTY] Houthis claim six operations on Saudi targets incl. Riyadh refinery, Faisaliah Tower and Jeddah port; Saudi Arabia has not confirmed
+  - `khasab-1215-2` 2026-12-15 [ONE_PARTY] IRGC Navy says it seized a third US unmanned surface vessel in Hormuz; no US account read
+  - `khasab-1216` 2026-12-16 [ONE_PARTY] Iranian Navy says an oil tanker caught fire after hitting a sea mine east of Hormuz; vessel not named
+  - `sanaa-1215` 2026-12-15 [ONE_PARTY] Houthis claim 134 Saudi air raids in 24 hours and a clinic strike in Mocha that Saba says killed two
+  - `qishn-1215` 2026-12-15 [CONFIRMED] UKMTO: bulk carrier boarded by four unauthorised people about 98 nm south of Nishtun, Yemen; ship damaged
+  - `beirut-1216` 2026-12-16 [CONFIRMED] Hezbollah supporters' protests and clashes with security forces in Beirut test government's disarmament pledge
+  - `baghdad-1215` 2026-12-15 [ONE_PARTY] Iraqi PM orders three Kataib Hezbollah brigades disbanded, his military spokesperson says; group's response not read
+  - `beirut-1216-2` 2026-12-16 [CONFIRMED] France circulates final UNIFIL withdrawal draft; Security Council vote possible Thursday
+  - `dayr-al-balah-1215` 2026-12-15 [ONE_PARTY] Gaza media office says 33 killed in 100 hours since Eisenkot took office; Wafa reports drone strike near al-Maghazi
+  - `hebron-1215` 2026-12-15 [ONE_PARTY] Wafa says settlers cut down olive trees at al-Amajd, southwest of Hebron, to site a new outpost
+- Stats: 2 updated, 0 added
+- Quarantined 2 item(s) — NOT merged:
+  - lane "hormuz-lane": source "undefined" is not in the sources list; lane "hormuz-lane": source "undefined" is not in the sources list
+  - lane "red-sea-lane": source "undefined" is not in the sources list; lane "red-sea-lane": source "undefined" is not in the sources list
+- 17 new source link(s)
+- Totals: 319 events, 18 stats, 556 sources; coverage 2026-10-06 to 2026-12-16
+- warning: link https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo returned 403 (site may block bots)
+
 ## 2026-12-16 06:04 Toronto — Ukraine — OK
 - Added 6 event(s):
   - `kyiv-1215` 2026-12-15 [DISPUTED] Ballistic missiles hit Kyiv during prisoner swap: seven killed, 20 injured
