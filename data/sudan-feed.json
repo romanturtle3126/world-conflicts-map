@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastUpdated": "2026-12-16T13:31:49+00:00",
+  "lastUpdated": "2026-12-16T19:59:48+00:00",
   "note": "Auto-pulled headlines. Unverified until reviewed.",
   "feeds": [
    {
@@ -15,8 +15,8 @@
    },
    {
     "source": "ReliefWeb Sudan",
-    "ok": true,
-    "count": 20
+    "ok": false,
+    "error": "HTTP 406"
    },
    {
     "source": "BBC News Africa",
@@ -42,48 +42,6 @@
  },
  "items": [
   {
-   "headline": "CORE Sudan: Influx from South Sudan - 30 November 2026",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/core-sudan-influx-south-sudan-30-november-2026",
-   "date": "2026-12-16T10:03:52.000Z"
-  },
-  {
-   "headline": "CORE Sudan: Sudanese Returns from Abroad - 30 November 2026",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/core-sudan-sudanese-returns-abroad-30-november-2026",
-   "date": "2026-12-16T10:03:42.000Z"
-  },
-  {
-   "headline": "UNHCR Sudan - Ethiopian Refugees in Sudan Dashboard as of 30 November 2026",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/unhcr-sudan-ethiopian-refugees-sudan-dashboard-30-november-2026",
-   "date": "2026-12-16T10:03:21.000Z"
-  },
-  {
-   "headline": "Sudan: Eritrean Refugees Overview in Sudan (as of 30 November 2026)",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/sudan-eritrean-refugees-overview-sudan-30-november-2026",
-   "date": "2026-12-16T10:03:10.000Z"
-  },
-  {
-   "headline": "UNHCR Sudan - South Sudanese Refugees in Sudan Dashboard, as of 30 November 2026",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/unhcr-sudan-south-sudanese-refugees-sudan-dashboard-30-november-2026",
-   "date": "2026-12-16T09:04:12.000Z"
-  },
-  {
-   "headline": "Sudan: Population Dashboard - Overview of Refugees and IDPs in Sudan Dashboard (as of 30 November 2026)",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/sudan-population-dashboard-overview-refugees-and-idps-sudan-dashboard-30-november-2026",
-   "date": "2026-12-16T09:04:00.000Z"
-  },
-  {
-   "headline": "UNHCR Sudan - Overview of Refugees and Asylum-seekers in Sudan Dashboard, as of 30 November 2026",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/unhcr-sudan-overview-refugees-and-asylum-seekers-sudan-dashboard-30-november-2026",
-   "date": "2026-12-16T09:03:48.000Z"
-  },
-  {
    "headline": "مصفوفة تتبع النزوح تسجل نسبة العائدين من مصر الي السودان تقدر ب 79% وتشاد اقل من 20%",
    "source": "Sudan War Monitor",
    "link": "https://sudanwarmonitor.com/p/79-20",
@@ -94,18 +52,6 @@
    "source": "Sudan War Monitor",
    "link": "https://sudanwarmonitor.com/p/aa3",
    "date": "2026-12-16T07:52:55.000Z"
-  },
-  {
-   "headline": "Sudan: Ngok Dinka and Misseriya communities reaffirm commitment to peaceful coexistence ahead of the 2026–2027 cattle migration season",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/ngok-dinka-and-misseriya-communities-reaffirm-commitment-peaceful-coexistence-ahead-2026-2027-cattle-migration-season",
-   "date": "2026-12-16T05:43:50.000Z"
-  },
-  {
-   "headline": "Sudan, Africa | Complex Emergency - Revised Emergency Appeal (MDRSD033), Revision #3",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/sudan-africa-complex-emergency-revised-emergency-appeal-mdrsd033-revision-3",
-   "date": "2026-12-16T00:36:51.000Z"
   },
   {
    "headline": "الطيران المسير يوقع 10 قتلى واصابة امرأتين في منطقة غبيش",
@@ -144,28 +90,10 @@
    "date": "2026-12-15T07:05:29.000Z"
   },
   {
-   "headline": "Sudan: Regional Dashboard RBESA: Refugees, asylum-seekers, returnees and IDPs - 31 October 2026",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/regional-dashboard-rbesa-refugees-asylum-seekers-returnees-and-idps-31-october-2026",
-   "date": "2026-12-15T06:03:14.000Z"
-  },
-  {
-   "headline": "Sudan: IRC 2027 Emergency Watchlist: Forever wars, fewer limits",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/irc-2027-emergency-watchlist-forever-wars-fewer-limits",
-   "date": "2026-12-15T05:33:29.000Z"
-  },
-  {
    "headline": "هجمات بطائرات مسيرة تابعة للدعم السريع على مواقع مدنية بولاية الخرطوم",
    "source": "Sudan War Monitor",
    "link": "https://sudanwarmonitor.com/p/4c8",
    "date": "2026-12-14T19:45:52.000Z"
-  },
-  {
-   "headline": "Sudan: Regional Bureau for Eastern and Southern Africa: IGAD Region | Population of concern to UNHCR (as of 31-Oct-26)",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/regional-bureau-eastern-and-southern-africa-igad-region-population-concern-unhcr-31-oct-26",
-   "date": "2026-12-14T15:03:11.000Z"
   },
   {
    "headline": "Eastern Sudan tribal leaders urge calm as tensions rise",
@@ -204,12 +132,6 @@
    "date": "2026-12-14T11:34:09.000Z"
   },
   {
-   "headline": "Sudan: Darfur Area-Based Coordination (ABC) Monthly Overview – November 2026",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/darfur-area-based-coordination-abc-monthly-overview-november-2026",
-   "date": "2026-12-14T11:23:48.000Z"
-  },
-  {
    "headline": "نزوح 1,350 فردا من قري محلية قلي باقليم النيل الابيض",
    "source": "Sudan War Monitor",
    "link": "https://sudanwarmonitor.com/p/1350",
@@ -220,18 +142,6 @@
    "source": "Sudan War Monitor",
    "link": "https://sudanwarmonitor.com/p/4f1",
    "date": "2026-12-14T04:59:54.000Z"
-  },
-  {
-   "headline": "WHO Sudan: Sudan Health Spotlight - November 2026",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/who-sudan-sudan-health-spotlight-november-2026",
-   "date": "2026-12-14T00:06:29.000Z"
-  },
-  {
-   "headline": "Strengthening disease surveillance in Sudan through digital tools and frontline epidemiology training",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/strengthening-disease-surveillance-sudan-through-digital-tools-and-frontline-epidemiology-training",
-   "date": "2026-12-13T23:44:00.000Z"
   },
   {
    "headline": "UN Security Council extends Sudan sanctions regime for two months",
@@ -264,22 +174,10 @@
    "date": "2026-12-12T05:54:03.000Z"
   },
   {
-   "headline": "Sudan: Remarks by Special Representative for Central Africa to the Security Council [as delivered] (11 December 2026) [EN/FR]",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/remarks-special-representative-central-africa-security-council-delivered-11-december-2026-enfr",
-   "date": "2026-12-11T20:03:08.000Z"
-  },
-  {
    "headline": "نزوح المئات من قري محلية شرق الجبل بجنوب دارفور",
    "source": "Sudan War Monitor",
    "link": "https://sudanwarmonitor.com/p/1de",
    "date": "2026-12-11T15:17:32.000Z"
-  },
-  {
-   "headline": "Sudan Emergency: Population movements from Sudan (7 December 2026)",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/sudan-emergency-population-movements-sudan-7-december-2026",
-   "date": "2026-12-11T12:03:10.000Z"
   },
   {
    "headline": "Dabanga marks 18 years of giving Sudan’s marginalised a voice",
@@ -292,24 +190,6 @@
    "source": "Sudan War Monitor",
    "link": "https://sudanwarmonitor.com/p/29d",
    "date": "2026-12-11T08:08:55.000Z"
-  },
-  {
-   "headline": "The Impact of Sudan’s Armed Conflict on Micro-, Small-, and Medium-Sized Enterprises: Disruption and Resilience During Turbulent Times (November 2026)",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/impact-sudans-armed-conflict-micro-small-and-medium-sized-enterprises-disruption-and-resilience-during-turbulent-times-november-2026",
-   "date": "2026-12-11T03:23:04.000Z"
-  },
-  {
-   "headline": "Fuel, Fertilizer, and Food Prices in Sudan amid the Iran War: Implications for Food Value Chains (Sudan Strategy Support Program Policy Note 14, December 2026)",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/fuel-fertilizer-and-food-prices-sudan-amid-iran-war-implications-food-value-chains-sudan-strategy-support-program-policy-note-14-december-2026",
-   "date": "2026-12-11T03:16:47.000Z"
-  },
-  {
-   "headline": "Rights of Children Born as a Result of Rape in Sudan: An Analytical Study Reviewing the Legal Framework",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/rights-children-born-result-rape-sudan-analytical-study-reviewing-legal-framework",
-   "date": "2026-12-11T02:18:01.000Z"
   },
   {
    "headline": "نزوح 440 الف شخص من اقليم كردفان منذ اواخر اكتوبر من العام الماضي",
