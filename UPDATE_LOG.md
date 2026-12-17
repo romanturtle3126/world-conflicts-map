@@ -2,6 +2,24 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-17 06:05 Toronto — Ukraine — OK
+- Added 8 event(s):
+  - `kharkiv-1216` 2026-12-16 [ONE_PARTY] Daytime Russian strikes on Kharkiv kill four and injure 25 in the city
+  - `pow-swap-1216` 2026-12-16 [CONFIRMED] Second stage of largest prisoner swap: 502 for 502, over 1,000 returned in two days
+  - `ryazan-1217` 2026-12-17 [ONE_PARTY] Ukraine says it hit Ryazan refinery, damaging two primary distillation units
+  - `vinnytsia-1217` 2026-12-17 [ONE_PARTY] Massive overnight Russian attack on energy infrastructure in Vinnytsia region
+  - `khmelnytskyi-1216` 2026-12-16 [ONE_PARTY] Drone hits energy facility in Khmelnytskyi region, emergency power cuts
+  - `lubny-1216` 2026-12-16 [ONE_PARTY] Russian drone strikes car in Lubny district, two killed
+  - `odesa-1216` 2026-12-16 [ONE_PARTY] Russian attacks on Odesa region start fires, two injured
+  - `zaporizhzhia-1216` 2026-12-16 [ONE_PARTY] Russian attack on Zaporizhzhia districts injures 23 including two children
+- Updated 2 event(s):
+  - `kropyvnytskyi-1216` changed title, caption, sources, claims
+  - `perm-1216` changed status, title, caption, sources, claims (status UNVERIFIED → ONE_PARTY)
+- Stats: 2 updated, 2 added
+- 21 new source link(s)
+- Totals: 307 events, 107 stats, 558 sources; coverage 2026-10-10 to 2026-12-17
+- warning: source "isw_1216" is not used by any event or stat
+
 ## 2026-12-16 07:24 Toronto — Sudan — OK
 - Added 3 event(s):
   - `doka-1211` 2026-12-11 [CONFIRMED] 260 people flee Doka and Al Hamra in East Gallabat, IOM says
