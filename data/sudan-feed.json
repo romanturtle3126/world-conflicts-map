@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastUpdated": "2026-12-16T23:10:37+00:00",
+  "lastUpdated": "2026-12-17T11:05:46+00:00",
   "note": "Auto-pulled headlines. Unverified until reviewed.",
   "feeds": [
    {
@@ -21,7 +21,7 @@
    {
     "source": "BBC News Africa",
     "ok": true,
-    "count": 3
+    "count": 4
    },
    {
     "source": "DW Africa",
@@ -36,16 +36,58 @@
    {
     "source": "Al Jazeera",
     "ok": true,
-    "count": 1
+    "count": 0
    }
   ]
  },
  "items": [
   {
-   "headline": "US to end temporary legal status for Sudan despite humanitarian disaster",
-   "source": "Al Jazeera",
-   "link": "https://www.aljazeera.com/news/2026/12/16/us-to-end-temporary-legal-status-for-sudan-despite-humanitarian-disaster?traffic_source=rss",
-   "date": "2026-12-16T22:38:57.000Z"
+   "headline": "Sudan | Conflict and population displacement (November 2026) - DG ECHO Daily Map | 02/12/2026",
+   "source": "ReliefWeb Sudan",
+   "link": "https://reliefweb.int/map/sudan/sudan-conflict-and-population-displacement-november-2026-dg-echo-daily-map-02122026",
+   "date": "2026-12-17T10:17:42.000Z"
+  },
+  {
+   "headline": "Humanitarian Action for Children 2027 - Sudan",
+   "source": "ReliefWeb Sudan",
+   "link": "https://reliefweb.int/report/sudan/humanitarian-action-children-2027-sudan",
+   "date": "2026-12-17T06:39:05.000Z"
+  },
+  {
+   "headline": "موجات نزوح من المناطق الحدودية بولاية القضارف وانباء عن استهداف الفرقة الثانية مشاة",
+   "source": "Sudan War Monitor",
+   "link": "https://sudanwarmonitor.com/p/46e",
+   "date": "2026-12-17T05:52:25.000Z"
+  },
+  {
+   "headline": "سقوط قتلى واصابات في اشتباكات قبلية بين الهوسا ومكونات محلية في مدينة الروصيرص",
+   "source": "Sudan War Monitor",
+   "link": "https://sudanwarmonitor.com/p/d23",
+   "date": "2026-12-17T05:48:52.000Z"
+  },
+  {
+   "headline": "Statement: USCRI Opposes Termination of Temporary Protected Status for Sudan",
+   "source": "ReliefWeb Sudan",
+   "link": "https://reliefweb.int/report/sudan/statement-uscri-opposes-termination-temporary-protected-status-sudan",
+   "date": "2026-12-17T02:26:28.000Z"
+  },
+  {
+   "headline": "US plans to end deportation protections for Sudanese nationals",
+   "source": "BBC News Africa",
+   "link": "https://www.bbc.co.uk/news/articles/cwe899ypnm4qo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-17T02:00:21.000Z"
+  },
+  {
+   "headline": "Sudan: Digitalization of nature-based solutions for fragile, and conflict-affected settings - From static interventions to adaptive, anticipatory and learning systems (December 2026)",
+   "source": "ReliefWeb Sudan",
+   "link": "https://reliefweb.int/report/sudan/sudan-digitalization-nature-based-solutions-fragile-and-conflict-affected-settings-static-interventions-adaptive-anticipatory-and-learning-systems-december-2026",
+   "date": "2026-12-17T00:41:42.000Z"
+  },
+  {
+   "headline": "US ends protection from deportation for Sudanese nationals as world's largest humanitarian crisis deepens",
+   "source": "ReliefWeb Sudan",
+   "link": "https://reliefweb.int/report/sudan/us-ends-protection-deportation-sudanese-nationals-worlds-largest-humanitarian-crisis-deepens",
+   "date": "2026-12-16T23:33:07.000Z"
   },
   {
    "headline": "نزوح 50 شخصا من قرية علام التابعة لمحلية باسندة",
@@ -64,6 +106,12 @@
    "source": "ReliefWeb Sudan",
    "link": "https://reliefweb.int/report/sudan/sudan-humanitarian-fund-shf-us-award-second-tranche",
    "date": "2026-12-16T13:45:35.000Z"
+  },
+  {
+   "headline": "Attacks on Health Care in Sudan, 16-30 November 2026",
+   "source": "ReliefWeb Sudan",
+   "link": "https://reliefweb.int/report/sudan/attacks-health-care-sudan-16-30-november-2026",
+   "date": "2026-12-16T13:43:46.000Z"
   },
   {
    "headline": "CORE Sudan: Influx from South Sudan - 30 November 2026",
@@ -246,18 +294,6 @@
    "date": "2026-12-14T04:59:54.000Z"
   },
   {
-   "headline": "WHO Sudan: Sudan Health Spotlight - November 2026",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/who-sudan-sudan-health-spotlight-november-2026",
-   "date": "2026-12-14T00:06:29.000Z"
-  },
-  {
-   "headline": "Strengthening disease surveillance in Sudan through digital tools and frontline epidemiology training",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/strengthening-disease-surveillance-sudan-through-digital-tools-and-frontline-epidemiology-training",
-   "date": "2026-12-13T23:44:00.000Z"
-  },
-  {
    "headline": "UN Security Council extends Sudan sanctions regime for two months",
    "source": "Radio Dabanga",
    "link": "https://www.dabangasudan.org/en/all-news/article/un-security-council-extends-sudan-sanctions-regime-for-two-months",
@@ -288,22 +324,10 @@
    "date": "2026-12-12T05:54:03.000Z"
   },
   {
-   "headline": "Sudan: Remarks by Special Representative for Central Africa to the Security Council [as delivered] (11 December 2026) [EN/FR]",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/remarks-special-representative-central-africa-security-council-delivered-11-december-2026-enfr",
-   "date": "2026-12-11T20:03:08.000Z"
-  },
-  {
    "headline": "نزوح المئات من قري محلية شرق الجبل بجنوب دارفور",
    "source": "Sudan War Monitor",
    "link": "https://sudanwarmonitor.com/p/1de",
    "date": "2026-12-11T15:17:32.000Z"
-  },
-  {
-   "headline": "Sudan Emergency: Population movements from Sudan (7 December 2026)",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/sudan-emergency-population-movements-sudan-7-december-2026",
-   "date": "2026-12-11T12:03:10.000Z"
   },
   {
    "headline": "Dabanga marks 18 years of giving Sudan’s marginalised a voice",
@@ -316,18 +340,6 @@
    "source": "Sudan War Monitor",
    "link": "https://sudanwarmonitor.com/p/29d",
    "date": "2026-12-11T08:08:55.000Z"
-  },
-  {
-   "headline": "The Impact of Sudan’s Armed Conflict on Micro-, Small-, and Medium-Sized Enterprises: Disruption and Resilience During Turbulent Times (November 2026)",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/impact-sudans-armed-conflict-micro-small-and-medium-sized-enterprises-disruption-and-resilience-during-turbulent-times-november-2026",
-   "date": "2026-12-11T03:23:04.000Z"
-  },
-  {
-   "headline": "Fuel, Fertilizer, and Food Prices in Sudan amid the Iran War: Implications for Food Value Chains (Sudan Strategy Support Program Policy Note 14, December 2026)",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/fuel-fertilizer-and-food-prices-sudan-amid-iran-war-implications-food-value-chains-sudan-strategy-support-program-policy-note-14-december-2026",
-   "date": "2026-12-11T03:16:47.000Z"
   },
   {
    "headline": "نزوح 440 الف شخص من اقليم كردفان منذ اواخر اكتوبر من العام الماضي",
@@ -358,18 +370,6 @@
    "source": "UN News Africa",
    "link": "https://news.un.org/feed/view/en/story/2026/12/1168980",
    "date": "2026-12-10T12:00:00.000Z"
-  },
-  {
-   "headline": "نزوح 1,185 من قريتي قردود نياما واللبانة في محلية العباسية",
-   "source": "Sudan War Monitor",
-   "link": "https://sudanwarmonitor.com/p/1185",
-   "date": "2026-12-10T03:42:56.000Z"
-  },
-  {
-   "headline": "رصد نزوح 400 الف من اقليم كردفان منذ اكتوبر 2025 حتي نوفمبر 2026",
-   "source": "Sudan War Monitor",
-   "link": "https://sudanwarmonitor.com/p/400-2025-2026",
-   "date": "2026-12-10T03:40:24.000Z"
   },
   {
    "headline": "From two players and a custom ball, South Sudan's blind footballers target LA 2028",
