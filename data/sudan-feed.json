@@ -1,12 +1,12 @@
 {
  "meta": {
-  "lastUpdated": "2026-12-17T15:05:48+00:00",
+  "lastUpdated": "2026-12-17T20:41:58+00:00",
   "note": "Auto-pulled headlines. Unverified until reviewed.",
   "feeds": [
    {
     "source": "Radio Dabanga",
-    "ok": true,
-    "count": 12
+    "ok": false,
+    "error": "This operation was aborted"
    },
    {
     "source": "Sudan War Monitor",
@@ -41,18 +41,6 @@
   ]
  },
  "items": [
-  {
-   "headline": "‘SAF drone strikes kill 16 civilians in West Kordofan’",
-   "source": "Radio Dabanga",
-   "link": "https://www.dabangasudan.org/en/all-news/article/saf-drone-strikes-kill-16-civilians-in-west-kordofan",
-   "date": "2026-12-17T13:11:06.000Z"
-  },
-  {
-   "headline": "Kigali meeting agrees on humanitarian truce before Sudan political dialogue",
-   "source": "Radio Dabanga",
-   "link": "https://www.dabangasudan.org/en/all-news/article/kigali-meeting-agrees-on-humanitarian-truce-before-sudan-political-dialogue",
-   "date": "2026-12-17T13:06:56.000Z"
-  },
   {
    "headline": "Sudan: Essential Commodities Prices, Availability, and Market Actors’ Perceptions, November 2026",
    "source": "ReliefWeb Sudan",
@@ -112,12 +100,6 @@
    "source": "Sudan War Monitor",
    "link": "https://sudanwarmonitor.com/p/50-077",
    "date": "2026-12-16T21:16:38.000Z"
-  },
-  {
-   "headline": "Drone attacks on El Gedaref target SAF HQ and kills intelligence officer",
-   "source": "Radio Dabanga",
-   "link": "https://www.dabangasudan.org/en/all-news/article/drone-attacks-on-el-gedaref-target-saf-hq-and-kills-intelligence-officer",
-   "date": "2026-12-16T20:31:03.000Z"
   },
   {
    "headline": "Sudan Humanitarian Fund (SHF) US Award Second Tranche",
@@ -204,28 +186,10 @@
    "date": "2026-12-15T21:22:11.000Z"
   },
   {
-   "headline": "At least 33 civilians killed in drone attacks and landmine explosions across West Kordofan and Blue Nile",
-   "source": "Radio Dabanga",
-   "link": "https://www.dabangasudan.org/en/all-news/article/at-least-33-civilians-killed-in-drone-attacks-and-landmine-explosions-across-west-kordofan-and-blue-nile",
-   "date": "2026-12-15T15:44:54.000Z"
-  },
-  {
    "headline": "نزوح 260 شخصا من منطقة منطقتي دوكة والحمراء بمحلية القلابات الشرقية",
    "source": "Sudan War Monitor",
    "link": "https://sudanwarmonitor.com/p/260-779",
    "date": "2026-12-15T15:03:49.000Z"
-  },
-  {
-   "headline": "Eight countries warn against military escalation on Sudan’s eastern borders",
-   "source": "Radio Dabanga",
-   "link": "https://www.dabangasudan.org/en/all-news/article/eight-countries-warn-against-military-escalation-on-sudans-eastern-borders",
-   "date": "2026-12-15T15:00:25.000Z"
-  },
-  {
-   "headline": "Arman: Humanitarian aid must come before politics as Kigali meetings overlook Sudan’s crisis",
-   "source": "Radio Dabanga",
-   "link": "https://www.dabangasudan.org/en/all-news/article/arman-humanitarian-aid-must-come-before-politics-as-kigali-meetings-overlook-sudans-crisis",
-   "date": "2026-12-15T12:40:49.000Z"
   },
   {
    "headline": "وزارة الخارجية السودانية الحكومة الاثيوبية تقدم الاسناد العسكري واللوجستي لقوات الدعم السريع",
@@ -258,34 +222,10 @@
    "date": "2026-12-14T15:03:11.000Z"
   },
   {
-   "headline": "Eastern Sudan tribal leaders urge calm as tensions rise",
-   "source": "Radio Dabanga",
-   "link": "https://www.dabangasudan.org/en/all-news/article/eastern-sudan-tribal-leaders-urge-calm-as-tensions-rise",
-   "date": "2026-12-14T12:11:08.000Z"
-  },
-  {
-   "headline": "Sumoud and Sennar resistance committees reject UN envoy’s meeting with Ali Karti",
-   "source": "Radio Dabanga",
-   "link": "https://www.dabangasudan.org/en/all-news/article/sumoud-and-sennar-resistance-committees-reject-un-envoys-meeting-with-ali-karti",
-   "date": "2026-12-14T12:03:17.000Z"
-  },
-  {
    "headline": "Escalating violence in Sudan’s Blue Nile displaces thousands",
    "source": "UN News Africa",
    "link": "https://news.un.org/feed/view/en/story/2026/12/1168997",
    "date": "2026-12-14T12:00:00.000Z"
-  },
-  {
-   "headline": "Dabanga puts Sudan’s collapsing health system and doctors’ concerns in focus",
-   "source": "Radio Dabanga",
-   "link": "https://www.dabangasudan.org/en/all-news/article/dabanga-puts-sudans-collapsing-health-system-and-doctors-concerns-in-focus",
-   "date": "2026-12-14T11:48:37.000Z"
-  },
-  {
-   "headline": "Sudanese Teachers Committee and El Gezira farmers ‘praise Dabanga’s role’ as radio marks 18 years",
-   "source": "Radio Dabanga",
-   "link": "https://www.dabangasudan.org/en/all-news/article/sudanese-teachers-committee-and-el-gezira-farmers-praise-dabangas-role-as-radio-marks-18-years",
-   "date": "2026-12-14T11:42:21.000Z"
   },
   {
    "headline": "الامين العام للحركة الاسلامية السودانية يلتقي المبعوث الشخصي للامين العام للامم المتحدة ويؤكد له دعمهم للقوات المسلحة السودانية والحفاظ علي وحدة السودان",
@@ -304,18 +244,6 @@
    "source": "Sudan War Monitor",
    "link": "https://sudanwarmonitor.com/p/4f1",
    "date": "2026-12-14T04:59:54.000Z"
-  },
-  {
-   "headline": "UN Security Council extends Sudan sanctions regime for two months",
-   "source": "Radio Dabanga",
-   "link": "https://www.dabangasudan.org/en/all-news/article/un-security-council-extends-sudan-sanctions-regime-for-two-months",
-   "date": "2026-12-13T11:22:47.000Z"
-  },
-  {
-   "headline": "Sudanese doctors warn of lung tumours among traditional gold miners",
-   "source": "Radio Dabanga",
-   "link": "https://www.dabangasudan.org/en/all-news/article/sudanese-doctors-warn-of-lung-tumours-among-traditional-gold-miners",
-   "date": "2026-12-13T09:37:38.000Z"
   },
   {
    "headline": "نزوح 965 شخصا من قرية مراية علي خلفية نزاع بين المسيرية والمساليت",
