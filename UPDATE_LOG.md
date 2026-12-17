@@ -2,6 +2,24 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-17 06:36 Toronto — Middle East — OK
+- Added 10 event(s):
+  - `quneitra-1216` 2026-12-16 [CONFIRMED] Israeli artillery shell hits UN peacekeeper position in the Golan area, killing four Nepalese UNDOF troops
+  - `basra-1216` 2026-12-16 [CONFIRMED] Drones hit two tankers near Iraq's Basra port, a third is targeted farther offshore; nobody has claimed it
+  - `jizan-1216` 2026-12-16 [ONE_PARTY] Saudi state agency says an attack on a Jazan power plant cut power to a limited number of subscribers; no casualties
+  - `taiz-1217` 2026-12-17 [ONE_PARTY] Al Jazeera reports fighting on several fronts around Taiz; government claims 254 Houthi fighters 'neutralised'
+  - `sanaa-1216` 2026-12-16 [ONE_PARTY] Houthi military spokesman claims 97 Saudi air raids and missile strikes in 24 hours on seven governorates
+  - `khasab-1217` 2026-12-17 [ONE_PARTY] IRGC Navy says four tankers exploded in Hormuz on Dec 16 and two more on Dec 17 after hitting mines; US escort claim unconfirmed
+  - `qeshm-1217` 2026-12-17 [ONE_PARTY] Iranian Army says it intercepted a US MQM-170 drone south of Qeshm; no US account read
+  - `nuseirat-1216` 2026-12-16 [ONE_PARTY] IDF says a Nuseirat strike killed a Hamas military-wing member, son of a Political Bureau member
+  - `jerusalem-1216` 2026-12-16 [CONFIRMED] Israel's Higher Planning Council advances plans for 3,104 West Bank settlement housing units, Peace Now says
+  - `jerusalem-1217` 2026-12-17 [CONFIRMED] Eisenkot's office says he will meet Trump at Mar-a-Lago on Dec 22
+- Stats: 2 updated, 0 added
+- Lanes: 1 updated
+- 17 new source link(s)
+- Totals: 329 events, 18 stats, 573 sources; coverage 2026-10-06 to 2026-12-17
+- warning: link https://www.bbc.co.uk/news/articles/c6j9mkke711no returned 403 (site may block bots)
+
 ## 2026-12-17 06:05 Toronto — Ukraine — OK
 - Added 8 event(s):
   - `kharkiv-1216` 2026-12-16 [ONE_PARTY] Daytime Russian strikes on Kharkiv kill four and injure 25 in the city
