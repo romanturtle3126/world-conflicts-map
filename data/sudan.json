@@ -2,13 +2,13 @@
  "schemaVersion": 1,
  "map": "sudan",
  "meta": {
-  "lastUpdated": "2026-12-16T07:24:16-05:00",
-  "coverage": "2026-10-19 to 2026-12-14",
+  "lastUpdated": "2026-12-17T07:25:17-05:00",
+  "coverage": "2026-10-19 to 2026-12-16",
   "notes": [
-   "Refreshed Dec 16, 2026 (about 7:20 AM Toronto) from Radio Dabanga (read in full in the live browser), Sudan War Monitor (Arabic, read in full), the Associated Press report read in full via Netscape/CompuServe, UN OHCHR and ReliefWeb/UNISFA (read in full). Research window from 24 hours before the Dec 15 update until now, plus dated Dec 11 and Dec 13 incidents reported on Dec 15.",
-   "All seven feed sources were ok in the morning pull (DW Africa and Al Jazeera carried no Sudan items in the feed). UN News, BBC and Al Jazeera were checked directly by search; no additional major development was added from BBC or UN News.",
-   "Considered and not added: an undated IOM figure of another 650 people fleeing the El Galabat area the previous week (Radio Dabanga gave no exact date or destination); IOM DTM border-return figures (1,247,721 returns from neighbouring countries, Jan 2024 to Oct 2026) with no matching stat to refresh; UNHCR and other November dashboards; the Abyei pre-migration peace conference, with no change to the fighting; an October detention in Ed Damazin reported on Dec 16; a Dec 7 rainfall-related displacement in Guli, White Nile, from before the window; and an RSF commander's reported defection found only in aggregators, with no primary or major-outlet article opened.",
-   "Corrected the Nyala camp strike with the AP account from officials on both sides; accounts still differ on timing and the toll is not independently verified. The En Nuhoud strikes in Radio Dabanga's Dec 15 roundup are the Dec 10 event already on the map."
+   "Refreshed Dec 17, 2026 (about 7:20 AM Toronto) from Radio Dabanga (read in full in the live browser), Sudan War Monitor (Arabic, read in full), Reuters read in full via WTBX, Addis Standard, The Sudan Times, ReliefWeb/UNICEF and the BBC (live browser). Research window from 24 hours before the Dec 16 update until now.",
+   "All seven feed sources were ok in the morning pull (DW Africa and Al Jazeera carried no Sudan items in the feed). UN News, BBC and Al Jazeera were checked directly by search; no additional major battlefield development was added from them.",
+   "Considered and not added: the Dec 16 Kigali Quintet consultations, where participating civilian and political groups endorsed a humanitarian truce but TASIS was absent and no binding ceasefire between the warring parties resulted; the US plan to end deportation protections for Sudanese nationals (BBC), with no battlefield development; UNICEF's 2027 Sudan appeal ($1.15 billion to reach 13.4 million people, including 9 million children) and November ReliefWeb dashboards and price reports, with no matching stat to refresh; a reported drone strike on a civilian vehicle near Um Khairain in West Kordofan and a WHO medicines delivery to Al-Fula, both found only in aggregators with no primary or major-outlet article opened; and the October Ed Damazin detention reported again Dec 16, already noted in the previous update.",
+   "Updated the Dec 14 Gedaref border-buildup event with Reuters' Dec 16 reporting (three residents on the Ethiopian side said RSF fighters were present) and the G7/EU/Sweden restraint statement; it remains DISPUTED."
   ]
  },
  "events": [
@@ -1251,7 +1251,7 @@
    "type": "drone"
   },
   {
-   "caption": "Sudan's foreign ministry said on Dec 14 that RSF military movements and buildups on Sudan's eastern border, particularly in areas adjoining Gedaref state, threatened regional security, and accused the Ethiopian government of providing the RSF military and logistical support, facilitating its movements and opening Ethiopian territory for hostile operations in Blue Nile and continued suicide-drone launches on Sudanese cities. It said Sudan was filing complaints with the African Union Peace and Security Council and the UN Security Council and reserved its rights to take lawful protective measures. Addis Standard reported that Ethiopia has rejected Sudanese allegations of facilitating RSF concentrations and cross-border operations, and that eight countries expressed deep concern over the Blue Nile fighting and eastern-border buildups. The buildup itself is not independently confirmed in these accounts.",
+   "caption": "Sudan's foreign ministry said on Dec 14 that RSF military movements and buildups on Sudan's eastern border, particularly in areas adjoining Gedaref state, threatened regional security, and accused the Ethiopian government of providing the RSF military and logistical support, facilitating its movements and opening Ethiopian territory for hostile operations in Blue Nile and continued suicide-drone launches on Sudanese cities. It said Sudan was filing complaints with the African Union Peace and Security Council and the UN Security Council and reserved its rights to take lawful protective measures. Addis Standard reported that Ethiopia has rejected Sudanese allegations of facilitating RSF concentrations and cross-border operations, and that eight countries expressed deep concern over the Blue Nile fighting and eastern-border buildups. On Dec 16 Reuters reported that three local residents on the Ethiopian side of the border said RSF fighters were present there, and the G7 nations, joined by the EU and Sweden, expressed deep concern at reports of a build-up of fighters, military equipment and weaponry along the border and urged maximum restraint, without saying which reports they were responding to; Ethiopian and RSF spokespeople did not immediately respond to Reuters. The scale of any buildup is not independently confirmed in these accounts.",
    "claims": [
     {
      "says": "The RSF is building up on the eastern border, particularly near Gedaref state, with Ethiopian military and logistical support; Sudan is complaining to the African Union Peace and Security Council and the UN Security Council.",
@@ -1262,6 +1262,11 @@
      "says": "Has rejected Sudanese allegations of facilitating RSF military concentrations, training, logistical support and cross-border operations.",
      "source": "addis_1215_border",
      "who": "Ethiopian government (as reported by Addis Standard)"
+    },
+    {
+     "who": "G7 nations, EU and Sweden (Dec 16 statement, via Reuters)",
+     "says": "Deeply concerned at reports of a build-up of fighters, military equipment and weaponry along the Ethiopia-Sudan border; all parties should exercise maximum restraint and pursue dialogue.",
+     "source": "reuters_1216_gedaref"
     }
    ],
    "coordPrecision": "oblast",
@@ -1284,6 +1289,11 @@
      "id": "addis_1215_border",
      "title": "Addis Standard: Eight countries warn Sudan's Blue Nile fighting, eastern border buildup near Ethiopia risk regional instability, Dec 15",
      "url": "https://addisstandard.com/eight-countries-warn-sudans-blue-nile-fighting-eastern-border-buildup-near-ethiopia-risk-regional-instability/"
+    },
+    {
+     "id": "reuters_1216_gedaref",
+     "title": "Reuters via WTBX: G7 nations concerned by reported military build-up along Sudan-Ethiopia border, Dec 16",
+     "url": "https://wtbx.com/2026/12/16/g7-countries-concerned-by-reported-military-build-up-along-sudan-ethiopia-border/"
     }
    ],
    "status": "DISPUTED",
@@ -1329,6 +1339,157 @@
    "status": "UNVERIFIED",
    "title": "Drone strike on vehicle near El Ghubeish kills nine or 10 civilians, monitors report",
    "type": "drone"
+  },
+  {
+   "id": "basunda-1214",
+   "date": "2026-12-14",
+   "region": "east",
+   "oblast": "Gedaref",
+   "front": "East & Port Sudan",
+   "type": "other",
+   "status": "CONFIRMED",
+   "title": "50 more people flee Alam village in Basunda locality, IOM says",
+   "caption": "The IOM's Displacement Tracking Matrix confirmed that an additional 50 people were displaced on Monday Dec 14 from Alam village in Basunda locality, Gedaref state, because of increased insecurity, moving to locations inside Gedaref city, the state capital. Sudan War Monitor, reporting the IOM statement of Dec 15, said the flight followed an earlier incident recorded on Dec 7. The Emergency Lawyers group said separately on Dec 16 that displacement waves had begun on Dec 2 from border areas of Basunda, East Gallabat and Al Gureisha localities after RSF vehicles crossed a border crossing into East Gallabat locality amid military buildups; that account of the cause is the group's. The marker sits at Basunda.",
+   "lat": 12.9667,
+   "lon": 35.8333,
+   "coordPrecision": "approx",
+   "place": "Basunda",
+   "sources": [
+    {
+     "id": "swm_1216_basunda",
+     "title": "Sudan War Monitor: 50 people displaced from Alam village, Basunda locality (IOM) (Arabic), Dec 16",
+     "url": "https://sudanwarmonitor.com/p/50-077"
+    },
+    {
+     "id": "swm_1217_gedaref",
+     "title": "Sudan War Monitor: displacement waves from Gedaref border areas and reported targeting of the 2nd Infantry Division (Emergency Lawyers) (Arabic), Dec 17",
+     "url": "https://sudanwarmonitor.com/p/46e"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "taya-1215",
+   "date": "2026-12-15",
+   "region": "east",
+   "oblast": "Gedaref",
+   "front": "East & Port Sudan",
+   "type": "drone",
+   "status": "UNVERIFIED",
+   "title": "Drones target army brigade and hill positions in Basanda near Ethiopian border",
+   "caption": "Sources told Radio Dabanga that two suicide drones targeted the SAF's 6th Infantry Brigade in Basanda locality, Gedaref state, on Tuesday Dec 15, with residents reporting powerful explosions and fleeing their homes in panic; the sources said the army repelled the attack without casualties. That evening, the sources said, five missiles fired by a strategic drone struck Jabal El Amin in the Tayeh area of the locality, near the Ethiopian border, with no casualty or damage figure given. Addis Standard likewise reported a drone strike that day on the 6th Brigade headquarters in Taya and defensive positions in Basundah locality. Neither account explicitly named the attacker, and the incidents are not independently verified. The marker sits at Taya.",
+   "lat": 12.9351,
+   "lon": 35.9829,
+   "coordPrecision": "approx",
+   "place": "Tāya",
+   "sources": [
+    {
+     "id": "dabanga_1216_gedaref",
+     "title": "Radio Dabanga: Drone attacks on El Gedaref target SAF HQ and kill intelligence officer, Dec 16",
+     "url": "https://www.dabangasudan.org/en/all-news/article/drone-attacks-on-el-gedaref-target-saf-hq-and-kills-intelligence-officer"
+    },
+    {
+     "id": "addis_1217_gedaref",
+     "title": "Addis Standard: Sudanese army repels drone attack it says originated in Ethiopia, targeting Gedaref military and civilian sites, Dec 17",
+     "url": "https://addisstandard.com/brief/n-62181/"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "al-qadarif-1216",
+   "date": "2026-12-16",
+   "region": "east",
+   "oblast": "Gedaref",
+   "front": "East & Port Sudan",
+   "type": "drone",
+   "status": "DISPUTED",
+   "title": "Drones attack SAF Second Division HQ in Gedaref; casualties disputed",
+   "caption": "Drones attacked Gedaref city at midday on Wednesday Dec 16, targeting the SAF Second Division headquarters; witnesses told Reuters the army fired anti-aircraft weapons. Eyewitnesses told Radio Dabanga more than ten drones were involved and several were intercepted, and residents said military-intelligence officer Hamza Moatassim was killed by shrapnel at the division gate and others were injured. Gedaref governor Lt Gen Mohamed Ahmed Hassan said air defences had responded with no casualties and no material damage. Military sources cited by Addis Standard said six drones were intercepted, two falling inside the headquarters and four near the compound and main market, with no casualties reported, and alleged the drones were launched from the Gondar and Shahidi areas of Ethiopia's Amhara region. The Emergency Lawyers group said RSF drones targeted the headquarters with no civilian casualties. No RSF or Ethiopian response to the attack was reported in these accounts, and responsibility and the launch origin are not independently verified.",
+   "lat": 14.0349,
+   "lon": 35.3834,
+   "coordPrecision": "city",
+   "place": "Al Qadarif",
+   "sources": [
+    {
+     "id": "dabanga_1216_gedaref",
+     "title": "Radio Dabanga: Drone attacks on El Gedaref target SAF HQ and kill intelligence officer, Dec 16",
+     "url": "https://www.dabangasudan.org/en/all-news/article/drone-attacks-on-el-gedaref-target-saf-hq-and-kills-intelligence-officer"
+    },
+    {
+     "id": "reuters_1216_gedaref",
+     "title": "Reuters via WTBX: G7 nations concerned by reported military build-up along Sudan-Ethiopia border, Dec 16",
+     "url": "https://wtbx.com/2026/12/16/g7-countries-concerned-by-reported-military-build-up-along-sudan-ethiopia-border/"
+    },
+    {
+     "id": "addis_1217_gedaref",
+     "title": "Addis Standard: Sudanese army repels drone attack it says originated in Ethiopia, targeting Gedaref military and civilian sites, Dec 17",
+     "url": "https://addisstandard.com/brief/n-62181/"
+    },
+    {
+     "id": "swm_1217_gedaref",
+     "title": "Sudan War Monitor: displacement waves from Gedaref border areas and reported targeting of the 2nd Infantry Division (Emergency Lawyers) (Arabic), Dec 17",
+     "url": "https://sudanwarmonitor.com/p/46e"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Residents and eyewitnesses (to Radio Dabanga)",
+     "says": "More than ten drones attacked at midday on Dec 16; military-intelligence officer Hamza Moatassim was killed by shrapnel at the Second Division gate and others were injured.",
+     "source": "dabanga_1216_gedaref"
+    },
+    {
+     "who": "Gedaref governor Lt Gen Mohamed Ahmed Hassan",
+     "says": "Air defences responded to the attack on the Second Division; there were no casualties and no material damage.",
+     "source": "dabanga_1216_gedaref"
+    },
+    {
+     "who": "Sudanese military sources (via Addis Standard / Sudan Tribune)",
+     "says": "Six drones were intercepted, two inside the headquarters and four near the compound and main market, with no casualties reported; the drones were tracked from alleged launch locations in Gondar and Shahidi in Ethiopia's Amhara region.",
+     "source": "addis_1217_gedaref"
+    },
+    {
+     "who": "Emergency Lawyers group",
+     "says": "RSF drones targeted the Second Infantry Division headquarters in Gedaref on Dec 16, with no civilian casualties.",
+     "source": "swm_1217_gedaref"
+    },
+    {
+     "who": "Amgad Fareid, senior adviser to Sudan's military-led government (via Reuters)",
+     "says": "Drone attacks on Gedaref and Blue Nile on Dec 16 were launched from Ethiopian territory; Reuters noted he cited no evidence.",
+     "source": "reuters_1216_gedaref"
+    }
+   ]
+  },
+  {
+   "id": "er-roseires-1216",
+   "date": "2026-12-16",
+   "region": "blue-nile",
+   "oblast": "Blue Nile",
+   "front": "Blue Nile & the south",
+   "type": "unrest",
+   "status": "UNVERIFIED",
+   "title": "Dead and injured in Hausa-local clashes north of Roseires, local sources say",
+   "caption": "Sudan War Monitor reported, citing local sources, that tribal clashes between the Hausa and some local components took place on Wednesday Dec 16 in two areas north of Roseires city in Blue Nile. The Blue Nile Civil Society Initiative said the clashes left dead and injured on both sides, without giving figures, amid fears the confrontations would widen, and appealed to the security and military agencies and native-administration leaders to intervene urgently, separate the fighters and step up mediation. No toll or official response was given in the report, which rests on local sources and the initiative.",
+   "lat": 11.8659,
+   "lon": 34.3869,
+   "coordPrecision": "approx",
+   "place": "Er Roseires",
+   "sources": [
+    {
+     "id": "swm_1217_roseires",
+     "title": "Sudan War Monitor: dead and injured in tribal clashes between the Hausa and local components in Roseires (Arabic), Dec 17",
+     "url": "https://sudanwarmonitor.com/p/d23"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Blue Nile Civil Society Initiative",
+     "says": "The Dec 16 clashes north of Roseires left dead and injured on both sides; security agencies and native-administration leaders should intervene urgently to contain the crisis.",
+     "source": "swm_1217_roseires"
+    }
+   ]
   }
  ],
  "lanes": [],
@@ -1751,6 +1912,36 @@
    "id": "ohchr_1215_famine",
    "title": "UN OHCHR: Sudan — women and children hardest hit by imminent risk of famine, warn UN experts, Dec 15",
    "url": "https://www.ohchr.org/en/press-releases/2026/12/sudan-women-and-children-hardest-hit-imminent-risk-famine-warn-un-experts?sub-site=HRC"
+  },
+  {
+   "id": "dabanga_1216_gedaref",
+   "title": "Radio Dabanga: Drone attacks on El Gedaref target SAF HQ and kill intelligence officer, Dec 16",
+   "url": "https://www.dabangasudan.org/en/all-news/article/drone-attacks-on-el-gedaref-target-saf-hq-and-kills-intelligence-officer"
+  },
+  {
+   "id": "swm_1217_gedaref",
+   "title": "Sudan War Monitor: displacement waves from Gedaref border areas and reported targeting of the 2nd Infantry Division (Emergency Lawyers) (Arabic), Dec 17",
+   "url": "https://sudanwarmonitor.com/p/46e"
+  },
+  {
+   "id": "swm_1217_roseires",
+   "title": "Sudan War Monitor: dead and injured in tribal clashes between the Hausa and local components in Roseires (Arabic), Dec 17",
+   "url": "https://sudanwarmonitor.com/p/d23"
+  },
+  {
+   "id": "swm_1216_basunda",
+   "title": "Sudan War Monitor: 50 people displaced from Alam village, Basunda locality (IOM) (Arabic), Dec 16",
+   "url": "https://sudanwarmonitor.com/p/50-077"
+  },
+  {
+   "id": "addis_1217_gedaref",
+   "title": "Addis Standard: Sudanese army repels drone attack it says originated in Ethiopia, targeting Gedaref military and civilian sites, Dec 17",
+   "url": "https://addisstandard.com/brief/n-62181/"
+  },
+  {
+   "id": "reuters_1216_gedaref",
+   "title": "Reuters via WTBX: G7 nations concerned by reported military build-up along Sudan-Ethiopia border, Dec 16",
+   "url": "https://wtbx.com/2026/12/16/g7-countries-concerned-by-reported-military-build-up-along-sudan-ethiopia-border/"
   }
  ]
 }

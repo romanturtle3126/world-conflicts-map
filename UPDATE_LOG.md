@@ -2,6 +2,18 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-17 07:25 Toronto — Sudan — OK
+- Added 4 event(s):
+  - `basunda-1214` 2026-12-14 [CONFIRMED] 50 more people flee Alam village in Basunda locality, IOM says
+  - `taya-1215` 2026-12-15 [UNVERIFIED] Drones target army brigade and hill positions in Basanda near Ethiopian border
+  - `al-qadarif-1216` 2026-12-16 [DISPUTED] Drones attack SAF Second Division HQ in Gedaref; casualties disputed
+  - `er-roseires-1216` 2026-12-16 [UNVERIFIED] Dead and injured in Hausa-local clashes north of Roseires, local sources say
+- Updated 1 event(s):
+  - `al-qadarif-1214` changed caption, claims, sources
+- 6 new source link(s)
+- Totals: 48 events, 4 stats, 67 sources; coverage 2026-10-19 to 2026-12-16
+- warning: link https://addisstandard.com/brief/n-62181/ returned 403 (site may block bots)
+
 ## 2026-12-17 06:36 Toronto — Middle East — OK
 - Added 10 event(s):
   - `quneitra-1216` 2026-12-16 [CONFIRMED] Israeli artillery shell hits UN peacekeeper position in the Golan area, killing four Nepalese UNDOF troops
