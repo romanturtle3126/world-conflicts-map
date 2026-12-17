@@ -2,11 +2,11 @@
  "schemaVersion": 1,
  "map": "ukraine",
  "meta": {
-  "lastUpdated": "2026-12-16T06:04:36-05:00",
-  "coverage": "2026-10-10 to 2026-12-16",
+  "lastUpdated": "2026-12-17T06:05:01-05:00",
+  "coverage": "2026-10-10 to 2026-12-17",
   "notes": [
-   "Refreshed 2026-12-16 (about 11:00 UTC run) from the headline leads, Telegram previews of kpszsu, GeneralStaffZSU and mod_russia, ISW's Dec 15 assessment (via criticalthreats.org), Zelensky's X post read through the embed service, and Kyiv Independent, Ukrinform and BBC articles opened in full.",
-   "Telegram preview for kpszsu showed only alert traffic (no overnight tally), so Ukraine's overnight figures come from the Air Force report as relayed by Ukrinform. Two X searches found no other usable posts for the night. Ukrainska Pravda pages were blocked by Cloudflare, so they were not used. The Perm attack is only reported by monitoring channels via Kyiv Independent.",
+   "Refreshed 2026-12-17 (about 11:00 UTC run) from the headline leads, Telegram previews of kpszsu, GeneralStaffZSU and mod_russia, ISW's Dec 16 assessment (via criticalthreats.org), and Kyiv Independent and Ukrinform articles opened in full.",
+   "Two X searches (kpszsu overnight drones; Ryazan refinery) returned no usable x.com posts, so no X post was read. The kpszsu Telegram preview showed only alert traffic, so Ukraine's overnight tally comes from the Air Force report as relayed by Ukrinform. Ukrainska Pravda pages were not used. An overnight Kryvyi Rih missile strike appeared only as a headline and was not added.",
    "Coordinates are city-level or approximate (see coordPrecision); markers flagged 'oblast' are not geolocated.",
    "Casualty figures are as reported by the cited outlet at time of writing and may have been revised."
   ]
@@ -8772,8 +8772,8 @@
    "front": "Rear (Kirovohrad)",
    "type": "drone",
    "status": "ONE_PARTY",
-   "title": "Overnight Russian strike on Kropyvnytskyi kills two, hits industrial facility",
-   "caption": "Kirovohrad regional head Andrii Raikovych says two people were killed in an overnight Russian attack on Kropyvnytskyi. The State Emergency Service says a strike set a residential building on fire, where rescuers found two bodies, and an industrial facility was also damaged.",
+   "title": "Overnight Russian strike on Kropyvnytskyi kills three including a child, hits industrial facility",
+   "caption": "Kirovohrad regional head Andrii Raikovych says three people were killed in an overnight Russian attack on Kropyvnytskyi on Dec 16: rescuers first found two bodies in a burning residential building, and a child was later confirmed dead, with an entire family killed. The State Emergency Service says an industrial facility was also damaged. Updated from the earlier report of two dead.",
    "lat": 48.5083,
    "lon": 32.2662,
    "coordPrecision": "city",
@@ -8783,14 +8783,19 @@
      "id": "ukrinform_kropyv_1216",
      "title": "Ukrinform: Russian strike hits residential building in Kropyvnytskyi overnight, killing two (Dec 16)",
      "url": "https://www.ukrinform.net/rubric-ato/4195715-russian-strike-hits-residential-building-in-kropyvnytskyi-overnight-killing-two.html"
+    },
+    {
+     "id": "ukrinform_kropyv_toll_1216",
+     "title": "Ukrinform: Death toll from Russian attack on Kropyvnytskyi rises to three, including child killed with family (Dec 16)",
+     "url": "https://www.ukrinform.net/rubric-ato/4195823-death-toll-from-russian-attack-on-kropyvnytskyi-rises-to-three-including-child-killed-with-family.html"
     }
    ],
    "read": "full",
    "claims": [
     {
-     "who": "Kirovohrad regional head Raikovych / State Emergency Service",
-     "says": "Two people were killed in the overnight attack; a residential building caught fire and an industrial facility was damaged.",
-     "source": "ukrinform_kropyv_1216"
+     "who": "Kirovohrad regional head Raikovych",
+     "says": "Three people were killed, including a child; an entire family died in the attack.",
+     "source": "ukrinform_kropyv_toll_1216"
     }
    ]
   },
@@ -8841,9 +8846,9 @@
    "oblast": "Perm Krai, Russia",
    "front": "Russia deep strikes",
    "type": "deep-strike",
-   "status": "UNVERIFIED",
-   "title": "Missile attack on Perm injures five; gunpowder plant reportedly on fire",
-   "caption": "Regional authorities say five people were injured in a missile attack on the Russian city of Perm overnight on Dec 16. Monitoring channels Exilenova+ and Supernova+ reported an attack on the Perm Gunpowder Plant and a fire there. The Kyiv Independent could not verify the reports, and Ukraine has not claimed responsibility.",
+   "status": "ONE_PARTY",
+   "title": "Ukraine's General Staff says it struck the Perm Gunpowder Plant; five injured, regional authorities say",
+   "caption": "Regional authorities say five people were injured in a missile attack on Perm overnight on Dec 16, and monitoring channels reported a fire at the Perm Gunpowder Plant. Ukraine's General Staff now says its forces hit the plant, about 1,500 km from the border, recording hits, smoke and fire. It says the plant supplies propellant for Iskander-M, Zircon and Kinzhal missiles. The Kyiv Independent could not verify the damage independently; Russia has not commented on the plant in the sources read.",
    "lat": 58.0105,
    "lon": 56.2502,
    "coordPrecision": "city",
@@ -8853,6 +8858,271 @@
      "id": "ki_perm_1216",
      "title": "Kyiv Independent: 5 injured in attack on Russia's Perm, gunpowder factory reportedly on fire (Dec 16)",
      "url": "https://kyivindependent.com/5-injured-in-attack-on-russias-perm-gunpowder-factory-reportedly-on-fire/"
+    },
+    {
+     "id": "gs_perm_1216",
+     "title": "General Staff of Ukraine (Telegram): Perm Gunpowder Plant struck overnight (Dec 16)",
+     "url": "https://t.me/GeneralStaffZSU/43201"
+    },
+    {
+     "id": "ukrinform_perm_1216",
+     "title": "Ukrinform: AFU General Staff confirms strikes on Russian gunpowder plant in Perm (Dec 16)",
+     "url": "https://www.ukrinform.net/rubric-ato/4195910-afu-general-staff-confirms-strikes-on-russian-gunpowder-plant-in-perm.html"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Ukraine's General Staff",
+     "says": "Struck the Perm Gunpowder Plant; hits recorded, smoke and fire on site.",
+     "source": "gs_perm_1216"
+    },
+    {
+     "who": "Perm regional authorities (via Kyiv Independent)",
+     "says": "Five people were injured in a missile attack on the city.",
+     "source": "ki_perm_1216"
+    }
+   ]
+  },
+  {
+   "id": "kharkiv-1216",
+   "date": "2026-12-16",
+   "region": "north",
+   "oblast": "Kharkiv",
+   "front": "Kharkiv",
+   "type": "missile",
+   "status": "ONE_PARTY",
+   "title": "Daytime Russian strikes on Kharkiv kill four and injure 25 in the city",
+   "caption": "Kharkiv Oblast head Oleh Syniehubov says Russian missile and drone strikes hit several districts from about 9:00 on Dec 16. Missiles hit an industrial area in the Kyivskyi district, trapping people under rubble; a 4-month-old boy was among those hurt in the Saltivka district. Over the day, Syniehubov reports four people killed and 25 injured in the city (36 injured across the region), including an 85-year-old woman who died of burns. Casualty counts were still rising as of the latest reports.",
+   "lat": 49.9818,
+   "lon": 36.2548,
+   "coordPrecision": "city",
+   "place": "Kharkiv",
+   "sources": [
+    {
+     "id": "ki_kharkiv_1216",
+     "title": "Kyiv Independent: Russia launches daytime missile, drone attacks on Kharkiv, killing at least 4, injuring over 20 (Dec 16)",
+     "url": "https://kyivindependent.com/russia-launches-daytime-missile-drone-attacks-on-kharkiv-killing-at-least-2-injuring-over-20/"
+    },
+    {
+     "id": "ukrinform_kharkiv_1216",
+     "title": "Ukrinform: Death toll from Russian strikes on Kharkiv rises to three, 25 injured (Dec 16)",
+     "url": "https://www.ukrinform.net/rubric-ato/4195991-death-toll-from-russian-strikes-on-kharkiv-rises-to-three-25-injured.html"
+    },
+    {
+     "id": "ukrinform_kharkoblast_1217",
+     "title": "Ukrinform: Four killed, 36 injured in Russian attacks on Kharkiv region over past day (Dec 17)",
+     "url": "https://www.ukrinform.net/rubric-ato/4196161-four-killed-36-injured-in-russian-attacks-on-kharkiv-region-over-past-day.html"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Kharkiv Oblast head Syniehubov",
+     "says": "Four killed and 25 injured in Kharkiv, 36 injured across the region; missiles struck an industrial area and residential buildings.",
+     "source": "ukrinform_kharkoblast_1217"
+    }
+   ]
+  },
+  {
+   "id": "pow-swap-1216",
+   "date": "2026-12-16",
+   "region": "rear",
+   "oblast": "Kyiv",
+   "front": "Rear (Kyiv)",
+   "type": "ceasefire",
+   "status": "CONFIRMED",
+   "title": "Second stage of largest prisoner swap: 502 for 502, over 1,000 returned in two days",
+   "caption": "Ukraine brought home 502 POWs on Dec 16 and Russia's Defence Ministry confirmed 502 Russian servicemen returned, bringing the two-day total to 1,002 each way, the largest exchange of the war. US envoys Witkoff and Kushner were at the Belarus-Ukraine border. Ukrainian official David Arakhamia says the parties agreed in principle on another exchange of about 700 people by the end of 2026. The marker is at Kyiv for the announcement only; the handover was at the Belarus border.",
+   "lat": 50.4547,
+   "lon": 30.5238,
+   "coordPrecision": "oblast",
+   "place": "Kyiv",
+   "sources": [
+    {
+     "id": "ki_pow2_1216",
+     "title": "Kyiv Independent: Ukraine brings home 502 POWs on 2nd day of largest prisoner exchange of Russia's war (Dec 16)",
+     "url": "https://kyivindependent.com/ukraine-brings-home-502-pows-on-2nd-day-of-largest-prisoner-exchange-of-russias-war/"
+    },
+    {
+     "id": "gs_pow_1216",
+     "title": "General Staff of Ukraine (Telegram): second stage of the 78th exchange, 502 defenders return (Dec 16)",
+     "url": "https://t.me/GeneralStaffZSU/43203"
+    },
+    {
+     "id": "mod_pow_1216",
+     "title": "Russian Defence Ministry (Telegram): 502 Russian servicemen returned, 502 Ukrainian POWs handed over (Dec 16)",
+     "url": "https://t.me/mod_russia/69942"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "khmelnytskyi-1216",
+   "date": "2026-12-16",
+   "region": "rear",
+   "oblast": "Khmelnytskyi",
+   "front": "Rear (west)",
+   "type": "energy",
+   "status": "ONE_PARTY",
+   "title": "Drone hits energy facility in Khmelnytskyi region, emergency power cuts",
+   "caption": "Khmelnytskyi regional head Serhii Tiurin says a Russian drone struck an energy infrastructure facility in the Kamianets-Podilskyi district on Dec 16, causing emergency power outages in several settlements. No deaths or injuries were reported. Marker is at Kamianets-Podilskyi; the exact site is not given.",
+   "lat": 48.6788,
+   "lon": 26.5852,
+   "coordPrecision": "approx",
+   "place": "Kamyanets-Podilskyi",
+   "sources": [
+    {
+     "id": "ukrinform_khmelnytskyi_1216",
+     "title": "Ukrinform: Russian drone strikes energy facility in Khmelnytskyi region, emergency power cuts introduced (Dec 16)",
+     "url": "https://www.ukrinform.net/rubric-economy/4196042-russian-drone-strikes-energy-facility-in-khmelnytskyi-region-emergency-power-cuts-introduced.html"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "lubny-1216",
+   "date": "2026-12-16",
+   "region": "rear",
+   "oblast": "Poltava",
+   "front": "Rear (Poltava)",
+   "type": "drone",
+   "status": "ONE_PARTY",
+   "title": "Russian drone strikes car in Lubny district, two killed",
+   "caption": "Poltava regional head Vitaliy Diakivnych says a Russian drone struck a car in the Lubny district on Dec 16, killing two people. Further details were still being confirmed. Marker is at Lubny; the exact location is not given.",
+   "lat": 50.0141,
+   "lon": 32.9998,
+   "coordPrecision": "approx",
+   "place": "Lubny",
+   "sources": [
+    {
+     "id": "ukrinform_poltava_1216",
+     "title": "Ukrinform: Russian drone strike on car in Poltava region kills two people (Dec 16)",
+     "url": "https://www.ukrinform.net/rubric-ato/4196085-russian-drone-strike-on-car-in-poltava-region-kills-two-people.html"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "odesa-1216",
+   "date": "2026-12-16",
+   "region": "south",
+   "oblast": "Odesa",
+   "front": "South (Odesa)",
+   "type": "drone",
+   "status": "ONE_PARTY",
+   "title": "Russian attacks on Odesa region start fires, two injured",
+   "caption": "Ukraine's State Emergency Service says residential areas of the Odesa region came under attack on Dec 16: in the Odesa district a gas pipe and a roof were damaged and two people injured, a residential building in central Odesa was damaged in a strike, and a house and summer kitchen were hit in Bilhorod-Dnistrovskyi. Fires were extinguished.",
+   "lat": 46.4857,
+   "lon": 30.7438,
+   "coordPrecision": "city",
+   "place": "Odesa",
+   "sources": [
+    {
+     "id": "ukrinform_odesa_1216",
+     "title": "Ukrinform: Russian attacks on Odesa region spark fires, leave two people injured (Dec 16)",
+     "url": "https://www.ukrinform.net/rubric-ato/4196029-russian-attacks-on-odesa-region-spark-fires-leave-two-people-injured.html"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "zaporizhzhia-1216",
+   "date": "2026-12-16",
+   "region": "south",
+   "oblast": "Zaporizhzhia",
+   "front": "Zaporizhzhia",
+   "type": "drone",
+   "status": "ONE_PARTY",
+   "title": "Russian attack on Zaporizhzhia districts injures 23 including two children",
+   "caption": "Acting Zaporizhzhia regional head Mykhailo Semikin says a Russian attack on the Kosmichny district damaged a five-storey residential building and left a woman trapped under rubble, and another strike hit the Dniprovskyi and Shevchenkivskyi districts. The injury toll rose to 23, including two children, 10 women and 11 men. Russia's MoD separately claims drone strikes on the Arochny and Vantovy bridges in Zaporizhzhia, which Ukraine did not confirm.",
+   "lat": 47.8517,
+   "lon": 35.1171,
+   "coordPrecision": "city",
+   "place": "Zaporizhzhya",
+   "sources": [
+    {
+     "id": "ukrinform_zap_1216",
+     "title": "Ukrinform: Russian attack on two Zaporizhzhia districts injures two, woman trapped under rubble (Dec 16)",
+     "url": "https://www.ukrinform.net/rubric-ato/4196102-russian-attack-on-two-zaporizhzhia-districts-injures-two-woman-trapped-under-rubble.html"
+    },
+    {
+     "id": "ukrinform_zap23_1217",
+     "title": "Ukrinform: Injury toll in Russian attack on Zaporizhzhia rises to 23, including children (Dec 17)",
+     "url": "https://www.ukrinform.net/rubric-ato/4196133-injury-toll-in-russian-attack-on-zaporizhzhia-rises-to-23-including-children.html"
+    },
+    {
+     "id": "mod_pvo_1217",
+     "title": "Russian Defence Ministry (Telegram): 408 Ukrainian drones destroyed overnight (Dec 17)",
+     "url": "https://t.me/mod_russia/69965"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "ryazan-1217",
+   "date": "2026-12-17",
+   "region": "russia",
+   "oblast": "Ryazan Oblast, Russia",
+   "front": "Russia (deep strikes)",
+   "type": "deep-strike",
+   "status": "ONE_PARTY",
+   "title": "Ukraine says it hit Ryazan refinery, damaging two primary distillation units",
+   "caption": "Ukraine's General Staff says its forces struck the Ryazan oil refinery overnight on Dec 17, damaging and igniting units AVT-1 and AVT-4. Ukrinform, citing the Russian outlet ASTRA, reports an OSINT analysis of video placing an explosion near the Lesok railway traction substation in Ryazan. Russia's MoD claims 408 Ukrainian drones were shot down overnight over 18 regions including Ryazan; it did not comment on damage at the refinery in the post read.",
+   "lat": 54.627,
+   "lon": 39.7042,
+   "coordPrecision": "city",
+   "place": "Ryazan'",
+   "sources": [
+    {
+     "id": "gs_ryazan_1217",
+     "title": "General Staff of Ukraine (Telegram): Ryazan refinery hit, two primary distillation units damaged (Dec 17)",
+     "url": "https://t.me/GeneralStaffZSU/43220"
+    },
+    {
+     "id": "ukrinform_ryazan_1217",
+     "title": "Ukrinform: Russia's Ryazan attacked by drones, railway traction substation reportedly hit (Dec 17)",
+     "url": "https://www.ukrinform.net/rubric-ato/4196150-russias-ryazan-attacked-by-drones-railway-traction-substation-reportedly-hit.html"
+    },
+    {
+     "id": "mod_pvo_1217",
+     "title": "Russian Defence Ministry (Telegram): 408 Ukrainian drones destroyed overnight (Dec 17)",
+     "url": "https://t.me/mod_russia/69965"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Ukraine's General Staff",
+     "says": "Hit the Ryazan refinery; AVT-1 and AVT-4 primary distillation units damaged and on fire.",
+     "source": "gs_ryazan_1217"
+    },
+    {
+     "who": "Russia's MoD",
+     "says": "Destroyed 408 Ukrainian fixed-wing drones overnight, including over Ryazan Oblast.",
+     "source": "mod_pvo_1217"
+    }
+   ]
+  },
+  {
+   "id": "vinnytsia-1217",
+   "date": "2026-12-17",
+   "region": "rear",
+   "oblast": "Vinnytsia",
+   "front": "Rear (Vinnytsia)",
+   "type": "energy",
+   "status": "ONE_PARTY",
+   "title": "Massive overnight Russian attack on energy infrastructure in Vinnytsia region",
+   "caption": "Vinnytsia regional head Natalia Zabolotna says Russia launched a massive overnight attack on energy infrastructure facilities in the region. No casualties were reported and crews are working to restore electricity supplies. The exact sites were not named.",
+   "lat": 49.2322,
+   "lon": 28.4687,
+   "coordPrecision": "approx",
+   "place": "Vinnytsya",
+   "sources": [
+    {
+     "id": "ukrinform_vinnytsia_1217",
+     "title": "Ukrinform: Russian forces attack energy infrastructure in Vinnytsia region overnight (Dec 17)",
+     "url": "https://www.ukrinform.net/rubric-ato/4196185-russian-forces-attack-energy-infrastructure-in-vinnytsia-region-overnight.html"
     }
    ],
    "read": "full"
@@ -8862,11 +9132,11 @@
   {
    "label": "Russian military personnel losses (cumulative, since Feb 24, 2022)",
    "category": "casualties",
-   "asOf": "2026-12-16",
+   "asOf": "2026-12-17",
    "status": "ONE_PARTY",
    "ukraine": {
-    "value": "About 1,689,747 killed and wounded as of Dec 16, including +1,570 over the past day (General Staff)",
-    "source": "gs_loss_1216"
+    "value": "About 1,691,513 killed and wounded as of Dec 17, including +1,766 over the past day (General Staff)",
+    "source": "gs_loss_1217"
    },
    "russia": {
     "value": "No official cumulative figure published",
@@ -8900,11 +9170,11 @@
   {
    "label": "Russian equipment losses (cumulative)",
    "category": "equipment",
-   "asOf": "2026-12-16",
+   "asOf": "2026-12-17",
    "status": "ONE_PARTY",
    "ukraine": {
-    "value": "12,556 tanks; 26,304 AFVs; 53,632 artillery; 2,349 MLRS; 1,811 air defence; 457 aircraft; 356 helicopters; 644,854 operational-tactical UAVs (General Staff, Dec 16)",
-    "source": "gs_loss_1216"
+    "value": "12,557 tanks; 26,323 AFVs; 53,683 artillery; 2,350 MLRS; 1,814 air defence; 457 aircraft; 356 helicopters; 646,451 operational-tactical UAVs (General Staff, Dec 17)",
+    "source": "gs_loss_1217"
    },
    "russia": {
     "value": "No official figure published",
@@ -10576,6 +10846,36 @@
    "russia": {
     "value": "MoD claims 224 fixed-wing drones destroyed overnight over Bryansk, Belgorod, Voronezh, Kursk, Kaluga, Lipetsk, Oryol, Smolensk and Tula oblasts and Crimea",
     "source": "mod_pvo_1216"
+   },
+   "independent": []
+  },
+  {
+   "label": "Russian drones and missiles launched at Ukraine (night of Dec 16-17)",
+   "category": "shootdowns",
+   "asOf": "2026-12-17",
+   "status": "ONE_PARTY",
+   "ukraine": {
+    "value": "Air Force (prelim., 08:30): 152 attack drones from 18:00 on Dec 16 (90 jet-powered Shahed-type, plus Gerbera and Parodiya decoys); 105 downed or suppressed; hits at 19 locations, debris at 8",
+    "source": "air_force_1217"
+   },
+   "russia": {
+    "value": "MoD says it struck the Arochny and Vantovy bridges in Zaporizhzhia and a cargo ship southwest of Odesa; no launch count",
+    "source": "mod_pvo_1217"
+   },
+   "independent": []
+  },
+  {
+   "label": "Ukrainian drones shot down over Russia (night of Dec 16-17)",
+   "category": "shootdowns",
+   "asOf": "2026-12-17",
+   "status": "ONE_PARTY",
+   "ukraine": {
+    "value": "No count published",
+    "source": null
+   },
+   "russia": {
+    "value": "MoD claims 408 fixed-wing drones destroyed overnight over Arkhangelsk, Belgorod, Bryansk, Voronezh, Kaluga, Kursk, Lipetsk, Rostov, Ryazan, Tambov and Tula oblasts, Krasnodar and Stavropol krais, Crimea and the Azov and Black seas",
+    "source": "mod_pvo_1217"
    },
    "independent": []
   }
@@ -13265,6 +13565,111 @@
    "id": "ki_perm_1216",
    "title": "Kyiv Independent: 5 injured in attack on Russia's Perm, gunpowder factory reportedly on fire (Dec 16)",
    "url": "https://kyivindependent.com/5-injured-in-attack-on-russias-perm-gunpowder-factory-reportedly-on-fire/"
+  },
+  {
+   "id": "air_force_1217",
+   "title": "Ukrinform (citing Air Force): air defenses neutralize 105 of 152 drones overnight (Dec 17)",
+   "url": "https://www.ukrinform.net/rubric-ato/4196152-air-defenses-neutralize-105-drones-used-by-russia-to-attack-ukraine-overnight.html"
+  },
+  {
+   "id": "mod_pvo_1217",
+   "title": "Russian Defence Ministry (Telegram): 408 Ukrainian drones destroyed overnight (Dec 17)",
+   "url": "https://t.me/mod_russia/69965"
+  },
+  {
+   "id": "gs_loss_1217",
+   "title": "General Staff of Ukraine (Telegram): enemy combat losses as of Dec 17",
+   "url": "https://t.me/GeneralStaffZSU/43218"
+  },
+  {
+   "id": "isw_1216",
+   "title": "ISW: Russian Offensive Campaign Assessment, December 16, 2026",
+   "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-16-2026"
+  },
+  {
+   "id": "ki_kharkiv_1216",
+   "title": "Kyiv Independent: Russia launches daytime missile, drone attacks on Kharkiv, killing at least 4, injuring over 20 (Dec 16)",
+   "url": "https://kyivindependent.com/russia-launches-daytime-missile-drone-attacks-on-kharkiv-killing-at-least-2-injuring-over-20/"
+  },
+  {
+   "id": "ukrinform_kharkiv_1216",
+   "title": "Ukrinform: Death toll from Russian strikes on Kharkiv rises to three, 25 injured (Dec 16)",
+   "url": "https://www.ukrinform.net/rubric-ato/4195991-death-toll-from-russian-strikes-on-kharkiv-rises-to-three-25-injured.html"
+  },
+  {
+   "id": "ukrinform_kharkoblast_1217",
+   "title": "Ukrinform: Four killed, 36 injured in Russian attacks on Kharkiv region over past day (Dec 17)",
+   "url": "https://www.ukrinform.net/rubric-ato/4196161-four-killed-36-injured-in-russian-attacks-on-kharkiv-region-over-past-day.html"
+  },
+  {
+   "id": "ki_pow2_1216",
+   "title": "Kyiv Independent: Ukraine brings home 502 POWs on 2nd day of largest prisoner exchange of Russia's war (Dec 16)",
+   "url": "https://kyivindependent.com/ukraine-brings-home-502-pows-on-2nd-day-of-largest-prisoner-exchange-of-russias-war/"
+  },
+  {
+   "id": "gs_pow_1216",
+   "title": "General Staff of Ukraine (Telegram): second stage of the 78th exchange, 502 defenders return (Dec 16)",
+   "url": "https://t.me/GeneralStaffZSU/43203"
+  },
+  {
+   "id": "mod_pow_1216",
+   "title": "Russian Defence Ministry (Telegram): 502 Russian servicemen returned, 502 Ukrainian POWs handed over (Dec 16)",
+   "url": "https://t.me/mod_russia/69942"
+  },
+  {
+   "id": "gs_ryazan_1217",
+   "title": "General Staff of Ukraine (Telegram): Ryazan refinery hit, two primary distillation units damaged (Dec 17)",
+   "url": "https://t.me/GeneralStaffZSU/43220"
+  },
+  {
+   "id": "ukrinform_ryazan_1217",
+   "title": "Ukrinform: Russia's Ryazan attacked by drones, railway traction substation reportedly hit (Dec 17)",
+   "url": "https://www.ukrinform.net/rubric-ato/4196150-russias-ryazan-attacked-by-drones-railway-traction-substation-reportedly-hit.html"
+  },
+  {
+   "id": "ukrinform_vinnytsia_1217",
+   "title": "Ukrinform: Russian forces attack energy infrastructure in Vinnytsia region overnight (Dec 17)",
+   "url": "https://www.ukrinform.net/rubric-ato/4196185-russian-forces-attack-energy-infrastructure-in-vinnytsia-region-overnight.html"
+  },
+  {
+   "id": "ukrinform_khmelnytskyi_1216",
+   "title": "Ukrinform: Russian drone strikes energy facility in Khmelnytskyi region, emergency power cuts introduced (Dec 16)",
+   "url": "https://www.ukrinform.net/rubric-economy/4196042-russian-drone-strikes-energy-facility-in-khmelnytskyi-region-emergency-power-cuts-introduced.html"
+  },
+  {
+   "id": "ukrinform_poltava_1216",
+   "title": "Ukrinform: Russian drone strike on car in Poltava region kills two people (Dec 16)",
+   "url": "https://www.ukrinform.net/rubric-ato/4196085-russian-drone-strike-on-car-in-poltava-region-kills-two-people.html"
+  },
+  {
+   "id": "ukrinform_odesa_1216",
+   "title": "Ukrinform: Russian attacks on Odesa region spark fires, leave two people injured (Dec 16)",
+   "url": "https://www.ukrinform.net/rubric-ato/4196029-russian-attacks-on-odesa-region-spark-fires-leave-two-people-injured.html"
+  },
+  {
+   "id": "ukrinform_zap_1216",
+   "title": "Ukrinform: Russian attack on two Zaporizhzhia districts injures two, woman trapped under rubble (Dec 16)",
+   "url": "https://www.ukrinform.net/rubric-ato/4196102-russian-attack-on-two-zaporizhzhia-districts-injures-two-woman-trapped-under-rubble.html"
+  },
+  {
+   "id": "ukrinform_zap23_1217",
+   "title": "Ukrinform: Injury toll in Russian attack on Zaporizhzhia rises to 23, including children (Dec 17)",
+   "url": "https://www.ukrinform.net/rubric-ato/4196133-injury-toll-in-russian-attack-on-zaporizhzhia-rises-to-23-including-children.html"
+  },
+  {
+   "id": "ukrinform_kropyv_toll_1216",
+   "title": "Ukrinform: Death toll from Russian attack on Kropyvnytskyi rises to three, including child killed with family (Dec 16)",
+   "url": "https://www.ukrinform.net/rubric-ato/4195823-death-toll-from-russian-attack-on-kropyvnytskyi-rises-to-three-including-child-killed-with-family.html"
+  },
+  {
+   "id": "gs_perm_1216",
+   "title": "General Staff of Ukraine (Telegram): Perm Gunpowder Plant struck overnight (Dec 16)",
+   "url": "https://t.me/GeneralStaffZSU/43201"
+  },
+  {
+   "id": "ukrinform_perm_1216",
+   "title": "Ukrinform: AFU General Staff confirms strikes on Russian gunpowder plant in Perm (Dec 16)",
+   "url": "https://www.ukrinform.net/rubric-ato/4195910-afu-general-staff-confirms-strikes-on-russian-gunpowder-plant-in-perm.html"
   }
  ]
 }
