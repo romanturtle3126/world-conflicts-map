@@ -94,7 +94,7 @@ Create `data/incoming/middle-east.json`:
 ```json
 {
   "map": "middle-east",
-  "notes": ["Refreshed <date> (<time> Toronto) from <sources read>.", "<anything missing>", "Marker positions are approximate (see coordPrecision)."],
+  "notes": ["Refreshed <date> (<time> Eastern Time) from <sources read>.", "<anything missing>", "Marker positions are approximate (see coordPrecision)."],
   "events": [ /* new and corrected events */ ],
   "stats": [ /* changed stats, full objects, same labels */ ],
   "lanes": [ /* changed lanes */ ],
