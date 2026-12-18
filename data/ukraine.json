@@ -2,11 +2,11 @@
  "schemaVersion": 1,
  "map": "ukraine",
  "meta": {
-  "lastUpdated": "2026-12-17T06:05:01-05:00",
-  "coverage": "2026-10-10 to 2026-12-17",
+  "lastUpdated": "2026-12-18T06:04:14-05:00",
+  "coverage": "2026-10-10 to 2026-12-18",
   "notes": [
-   "Refreshed 2026-12-17 (about 11:00 UTC run) from the headline leads, Telegram previews of kpszsu, GeneralStaffZSU and mod_russia, ISW's Dec 16 assessment (via criticalthreats.org), and Kyiv Independent and Ukrinform articles opened in full.",
-   "Two X searches (kpszsu overnight drones; Ryazan refinery) returned no usable x.com posts, so no X post was read. The kpszsu Telegram preview showed only alert traffic, so Ukraine's overnight tally comes from the Air Force report as relayed by Ukrinform. Ukrainska Pravda pages were not used. An overnight Kryvyi Rih missile strike appeared only as a headline and was not added.",
+   "Refreshed 2026-12-18 (about 11:00 UTC run) from the headline leads, Telegram previews of kpszsu, GeneralStaffZSU and mod_russia, ISW's Dec 17 assessment (via criticalthreats.org), and BBC, Kyiv Independent and Ukrinform articles opened in full.",
+   "No X posts were read this run (no x.com searches were made). The kpszsu Telegram preview showed only live alert traffic, so Ukraine's overnight tally comes from the Air Force report as relayed by Ukrinform. ISW's Dec 18 assessment was not yet published. Ukrainska Pravda pages were blocked and not used; the Lipetsk air-base explosion and the Sloviansk and Kryvyi Rih strikes appeared only as headlines and were not added.",
    "Coordinates are city-level or approximate (see coordPrecision); markers flagged 'oblast' are not geolocated.",
    "Casualty figures are as reported by the cited outlet at time of writing and may have been revised."
   ]
@@ -9126,17 +9126,158 @@
     }
    ],
    "read": "full"
+  },
+  {
+   "id": "zaporizhzhia-1217",
+   "date": "2026-12-17",
+   "region": "south",
+   "oblast": "Zaporizhzhia",
+   "front": "Zaporizhzhia",
+   "type": "drone",
+   "status": "ONE_PARTY",
+   "title": "Double-tap drone strike injures five rescue workers in Zaporizhzhia",
+   "caption": "Ukraine's State Emergency Service says Russian forces hit emergency responders with a second drone strike as they worked at the scene of an earlier attack in Zaporizhzhia on Dec 17, injuring five, all hospitalised. The service says the responders were deliberately targeted. Regional authorities report 20 people injured in Zaporizhzhia Oblast over the past day, including two children.",
+   "lat": 47.8517,
+   "lon": 35.1171,
+   "coordPrecision": "city",
+   "place": "Zaporizhzhya",
+   "sources": [
+    {
+     "id": "ki_zap_doubletap_1217",
+     "title": "Kyiv Independent: Russian double-tap strike injures 5 rescue workers in Zaporizhzhia (Dec 17)",
+     "url": "https://kyivindependent.com/russian-double-tap-strike-injures-5-rescue-workers-in-zaporizhzhia/"
+    },
+    {
+     "id": "ki_overnight_1218",
+     "title": "Kyiv Independent: Russian attacks kill 5, injure at least 46 across Ukraine over past day (Dec 18)",
+     "url": "https://kyivindependent.com/russian-attacks-kill-5-injure-at-least-46-across-ukraine-over-past-day-as-zaporizhzhia-oblast-reports-20-wounded-including-children/"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "kerch-1218",
+   "date": "2026-12-18",
+   "region": "crimea-sea",
+   "oblast": "Crimea (occupied)",
+   "front": "Crimea",
+   "type": "deep-strike",
+   "status": "ONE_PARTY",
+   "title": "Missiles and drones again hit Crimean Bridge area; rail traffic suspended for hours",
+   "caption": "Russian-installed Crimean head Sergei Aksyonov said train services over the Crimean (Kerch) Bridge were suspended after overnight strikes; Russia's transport ministry later said they had resumed, and the Kyiv Independent reported at least five hours between the two announcements. The Telegram channel Crimean Wind, cited by Ukrinform, claimed five or six hits on the railway arch by 03:38 with the arch still standing. Ukraine had not commented at the time of writing, no injuries were reported and the extent of damage is unclear. The road section was destroyed in strikes in November.",
+   "lat": 45.3568,
+   "lon": 36.4754,
+   "coordPrecision": "approx",
+   "place": "Kerch",
+   "sources": [
+    {
+     "id": "bbc_kerch_1218",
+     "title": "BBC: Ukraine strikes Russian bridge to Crimea, Moscow-installed official says (Dec 18)",
+     "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro"
+    },
+    {
+     "id": "ukrinform_kerch_1218",
+     "title": "Ukrinform: Explosions reported in Crimea as missiles and drones again target Kerch Bridge (Dec 18)",
+     "url": "https://www.ukrinform.net/rubric-ato/4196547-explosions-reported-in-crimea-as-missiles-and-drones-again-target-kerch-bridge.html"
+    },
+    {
+     "id": "ki_overnight_1218",
+     "title": "Kyiv Independent: Russian attacks kill 5, injure at least 46 across Ukraine over past day (Dec 18)",
+     "url": "https://kyivindependent.com/russian-attacks-kill-5-injure-at-least-46-across-ukraine-over-past-day-as-zaporizhzhia-oblast-reports-20-wounded-including-children/"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Russian-installed Crimean head Aksyonov",
+     "says": "Train services were suspended after overnight strikes on the bridge; Russia's transport ministry later said they had resumed.",
+     "source": "bbc_kerch_1218"
+    },
+    {
+     "who": "Crimean Wind (Telegram channel)",
+     "says": "Five or six hits on the railway arch by 03:38; the arch is still standing.",
+     "source": "ukrinform_kerch_1218"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "dnipro-1218",
+   "date": "2026-12-18",
+   "region": "south",
+   "oblast": "Dnipropetrovsk",
+   "front": "Dnipropetrovsk",
+   "type": "drone",
+   "status": "ONE_PARTY",
+   "title": "Overnight Russian attack on Dnipro injures at least three, damages church and administrative building",
+   "caption": "Dnipropetrovsk governor Oleksandr Hanzha says an overnight Russian attack on Dnipro injured at least three people (a man and a woman were hospitalised), set cars on fire in a parking lot and damaged a church, an administrative building and windows in several residential buildings. The Kyiv Independent adds that two more people were injured elsewhere in the region overnight.",
+   "lat": 48.4666,
+   "lon": 35.0407,
+   "coordPrecision": "city",
+   "place": "Dnipro",
+   "sources": [
+    {
+     "id": "ukrinform_dnipro_1218",
+     "title": "Ukrinform: Russia attacks Dnipro, at least three injured, administrative building, church damaged (Dec 18)",
+     "url": "https://www.ukrinform.net/rubric-ato/4196546-russia-attacks-dnipro-at-least-three-injured-administrative-building-church-daamaged.html"
+    },
+    {
+     "id": "ki_overnight_1218",
+     "title": "Kyiv Independent: Russian attacks kill 5, injure at least 46 across Ukraine over past day (Dec 18)",
+     "url": "https://kyivindependent.com/russian-attacks-kill-5-injure-at-least-46-across-ukraine-over-past-day-as-zaporizhzhia-oblast-reports-20-wounded-including-children/"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "mykolaiv-1218",
+   "date": "2026-12-18",
+   "region": "south",
+   "oblast": "Mykolaiv",
+   "front": "South",
+   "type": "energy",
+   "status": "DISPUTED",
+   "title": "Russian drone attack on Mykolaiv leaves homes without heating; Russia claims thermal power plant hit",
+   "caption": "Mykolaiv Regional Military Administration says an overnight Russian attack left residential buildings in one district without heating and damaged windows and doors in five apartment buildings, an administrative building and three trucks; no casualties were reported. Russia's MoD claims drone strikes hit the Bohoiavlenska combined heat and power plant in Mykolaiv, which it says supports defence industry. Ukraine did not say that a power plant was targeted.",
+   "lat": 46.9763,
+   "lon": 31.993,
+   "coordPrecision": "city",
+   "place": "Mykolayiv",
+   "sources": [
+    {
+     "id": "ukrinform_mykolaiv_1218",
+     "title": "Ukrinform: Russian invaders attack Mykolaiv with drones, leaving residential buildings without heating (Dec 18)",
+     "url": "https://www.ukrinform.net/rubric-ato/4196608-russian-invaders-attack-mykolaiv-with-drones-leaving-residential-buildings-without-heating.html"
+    },
+    {
+     "id": "mod_strikes_1218",
+     "title": "Russian Defence Ministry (Telegram): overnight strikes on Ukrainian infrastructure (Dec 18)",
+     "url": "https://t.me/mod_russia/70047"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Mykolaiv Regional Military Administration",
+     "says": "Some homes in one district lost heating; damage to apartment buildings, an administrative building and three trucks; no casualties.",
+     "source": "ukrinform_mykolaiv_1218"
+    },
+    {
+     "who": "Russia's MoD",
+     "says": "Struck the Bohoiavlenska combined heat and power plant in Mykolaiv, which it says supports defence industry in the region.",
+     "source": "mod_strikes_1218"
+    }
+   ],
+   "read": "full"
   }
  ],
  "stats": [
   {
    "label": "Russian military personnel losses (cumulative, since Feb 24, 2022)",
    "category": "casualties",
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-18",
    "status": "ONE_PARTY",
    "ukraine": {
-    "value": "About 1,691,513 killed and wounded as of Dec 17, including +1,766 over the past day (General Staff)",
-    "source": "gs_loss_1217"
+    "value": "About 1,693,039 killed and wounded as of Dec 18, including +1,526 over the past day (General Staff)",
+    "source": "gs_loss_1218"
    },
    "russia": {
     "value": "No official cumulative figure published",
@@ -9170,11 +9311,11 @@
   {
    "label": "Russian equipment losses (cumulative)",
    "category": "equipment",
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-18",
    "status": "ONE_PARTY",
    "ukraine": {
-    "value": "12,557 tanks; 26,323 AFVs; 53,683 artillery; 2,350 MLRS; 1,814 air defence; 457 aircraft; 356 helicopters; 646,451 operational-tactical UAVs (General Staff, Dec 17)",
-    "source": "gs_loss_1217"
+    "value": "12,564 tanks; 26,342 AFVs; 53,733 artillery; 2,354 MLRS; 1,817 air defence; 457 aircraft; 356 helicopters; 647,872 operational-tactical UAVs (General Staff, Dec 18)",
+    "source": "gs_loss_1218"
    },
    "russia": {
     "value": "No official figure published",
@@ -10876,6 +11017,36 @@
    "russia": {
     "value": "MoD claims 408 fixed-wing drones destroyed overnight over Arkhangelsk, Belgorod, Bryansk, Voronezh, Kaluga, Kursk, Lipetsk, Rostov, Ryazan, Tambov and Tula oblasts, Krasnodar and Stavropol krais, Crimea and the Azov and Black seas",
     "source": "mod_pvo_1217"
+   },
+   "independent": []
+  },
+  {
+   "label": "Russian drones and missiles launched at Ukraine (night of Dec 17-18)",
+   "category": "shootdowns",
+   "asOf": "2026-12-18",
+   "status": "ONE_PARTY",
+   "ukraine": {
+    "value": "Air Force (prelim., 07:30): 192 attack drones from 18:00 on Dec 17 (131 jet-powered Shahed-type, plus Gerbera and Parodiya decoys); 153 downed or suppressed; hits at 19 locations, debris at 9; up to 15 still in the air",
+    "source": "air_force_1218"
+   },
+   "russia": {
+    "value": "MoD says it struck a 330 kV substation in Lutsk, the Bohoiavlenska CHP plant in Mykolaiv, locomotives in Zaporizhzhia and Pavlohrad and a cargo ship southeast of Odesa; no launch count",
+    "source": "mod_strikes_1218"
+   },
+   "independent": []
+  },
+  {
+   "label": "Ukrainian drones shot down over Russia (night of Dec 17-18)",
+   "category": "shootdowns",
+   "asOf": "2026-12-18",
+   "status": "ONE_PARTY",
+   "ukraine": {
+    "value": "No count published",
+    "source": null
+   },
+   "russia": {
+    "value": "MoD claims 341 fixed-wing drones destroyed overnight over Belgorod, Bryansk, Kursk, Lipetsk and Rostov oblasts, Krasnodar krai, Crimea and the Black and Azov seas",
+    "source": "mod_pvo_1218"
    },
    "independent": []
   }
@@ -13670,6 +13841,56 @@
    "id": "ukrinform_perm_1216",
    "title": "Ukrinform: AFU General Staff confirms strikes on Russian gunpowder plant in Perm (Dec 16)",
    "url": "https://www.ukrinform.net/rubric-ato/4195910-afu-general-staff-confirms-strikes-on-russian-gunpowder-plant-in-perm.html"
+  },
+  {
+   "id": "air_force_1218",
+   "title": "Ukrinform: Air defenses down 153 of 192 Russian drones launched against Ukraine overnight (Dec 18)",
+   "url": "https://www.ukrinform.net/rubric-ato/4196563-air-defenses-down-153-of-192-russian-drones-launched-against-ukraine-overnight.html"
+  },
+  {
+   "id": "mod_strikes_1218",
+   "title": "Russian Defence Ministry (Telegram): overnight strikes on Ukrainian infrastructure (Dec 18)",
+   "url": "https://t.me/mod_russia/70047"
+  },
+  {
+   "id": "mod_pvo_1218",
+   "title": "Russian Defence Ministry (Telegram): 341 Ukrainian drones destroyed overnight (Dec 18)",
+   "url": "https://t.me/mod_russia/70045"
+  },
+  {
+   "id": "gs_loss_1218",
+   "title": "General Staff of Ukraine (Telegram): Russian combat losses as of Dec 18",
+   "url": "https://t.me/GeneralStaffZSU/43224"
+  },
+  {
+   "id": "bbc_kerch_1218",
+   "title": "BBC: Ukraine strikes Russian bridge to Crimea, Moscow-installed official says (Dec 18)",
+   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro"
+  },
+  {
+   "id": "ukrinform_kerch_1218",
+   "title": "Ukrinform: Explosions reported in Crimea as missiles and drones again target Kerch Bridge (Dec 18)",
+   "url": "https://www.ukrinform.net/rubric-ato/4196547-explosions-reported-in-crimea-as-missiles-and-drones-again-target-kerch-bridge.html"
+  },
+  {
+   "id": "ki_overnight_1218",
+   "title": "Kyiv Independent: Russian attacks kill 5, injure at least 46 across Ukraine over past day (Dec 18)",
+   "url": "https://kyivindependent.com/russian-attacks-kill-5-injure-at-least-46-across-ukraine-over-past-day-as-zaporizhzhia-oblast-reports-20-wounded-including-children/"
+  },
+  {
+   "id": "ukrinform_dnipro_1218",
+   "title": "Ukrinform: Russia attacks Dnipro, at least three injured, administrative building, church damaged (Dec 18)",
+   "url": "https://www.ukrinform.net/rubric-ato/4196546-russia-attacks-dnipro-at-least-three-injured-administrative-building-church-daamaged.html"
+  },
+  {
+   "id": "ki_zap_doubletap_1217",
+   "title": "Kyiv Independent: Russian double-tap strike injures 5 rescue workers in Zaporizhzhia (Dec 17)",
+   "url": "https://kyivindependent.com/russian-double-tap-strike-injures-5-rescue-workers-in-zaporizhzhia/"
+  },
+  {
+   "id": "ukrinform_mykolaiv_1218",
+   "title": "Ukrinform: Russian invaders attack Mykolaiv with drones, leaving residential buildings without heating (Dec 18)",
+   "url": "https://www.ukrinform.net/rubric-ato/4196608-russian-invaders-attack-mykolaiv-with-drones-leaving-residential-buildings-without-heating.html"
   }
  ]
 }
