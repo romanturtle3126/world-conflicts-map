@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastUpdated": "2026-12-18T10:43:28+00:00",
+  "lastUpdated": "2026-12-18T11:05:06+00:00",
   "note": "Auto-pulled headlines. Unverified until reviewed.",
   "feeds": [
    {
@@ -36,7 +36,7 @@
    {
     "source": "Al Jazeera",
     "ok": true,
-    "count": 0
+    "count": 1
    },
    {
     "source": "UK Ministry of Defence (GOV.UK)",
@@ -57,6 +57,25 @@
  },
  "items": [
   {
+   "headline": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+   "source": "BBC News Europe",
+   "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T10:55:10.000Z"
+  },
+  {
+   "headline": "Operation Whale: Ukrainian paratroopers explain how they liberated Krasnohirске in Zaporizhzhia region",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-ato/4196664-operation-whale-ukrainian-paratroopers-explain-how-they-liberated-krasnohirske-in-zaporizhzhia-region.html",
+   "date": "2026-12-18T10:48:00.000Z"
+  },
+  {
+   "headline": "18 грудня – День військової контррозвідки Служби безпеки України Збройні Сили України щиро вітають побратимів і посестер – військових контррозвідників – із професійним святом та ювілеєм! Сьогодні Департаменту військової контррозвідки СБУ виповнюється 35 років. У незалежній…",
+   "source": "General Staff of Ukraine (Telegram)",
+   "official": "Ukraine",
+   "link": "https://t.me/GeneralStaffZSU/43228",
+   "date": "2026-12-18T10:43:48.000Z"
+  },
+  {
    "headline": "Ukraine reportedly strikes Kerch Bridge linking Crimea with Russia",
    "source": "DW News",
    "link": "https://www.dw.com/en/ukraine-reportedly-strikes-kerch-bridge-linking-crimea-with-russia/a-80261172?maca=en-rss-en-all-1573-rdf",
@@ -67,6 +86,12 @@
    "source": "Kyiv Independent",
    "link": "https://kyivindependent.com/russian-attacks-kill-5-injure-at-least-46-across-ukraine-over-past-day-as-zaporizhzhia-oblast-reports-20-wounded-including-children/",
    "date": "2026-12-18T10:38:54.000Z"
+  },
+  {
+   "headline": "Ukraine strikes key bridge that connects Russia with Crimea",
+   "source": "Al Jazeera",
+   "link": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss",
+   "date": "2026-12-18T10:34:43.000Z"
   },
   {
    "headline": "▫️ Инженеры и саперы встают в гвардейский строй ▫️ «Гвардейскими» стали 36-й инженерно-саперный полк и 88-й саперный полк. 📑 Соответствующие Указы подписал Президент Российской Федерации Владимир Путин. 🔹 MAКС – территория СВОих",
@@ -87,6 +112,12 @@
    "official": "Russia",
    "link": "https://t.me/mod_russia/70053",
    "date": "2026-12-18T10:25:21.000Z"
+  },
+  {
+   "headline": "Putin orders military bases along Russia's borders with NATO countries to be readied",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/18/8068335/",
+   "date": "2026-12-18T10:15:00.000Z"
   },
   {
    "headline": "President’s Office denies communication problems with U.S. State Department",
@@ -124,12 +155,6 @@
    "source": "Ukrainska Pravda",
    "link": "https://www.pravda.com.ua/eng/news/2026/12/18/8068325/",
    "date": "2026-12-18T09:32:00.000Z"
-  },
-  {
-   "headline": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-   "source": "BBC News Europe",
-   "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-18T09:30:56.000Z"
   },
   {
    "headline": "Russia’s mismanagement puts Zaporizhzhia NPP at risk, while Enerhodar faces isolation – DIU",
@@ -402,7 +427,7 @@
    "date": "2026-12-18T02:03:01.000Z"
   },
   {
-   "headline": "Railway traffic suspended on Crimean Bridge as Ukraine targets key crossing again",
+   "headline": "Ukraine targets Crimean Bridge, halting railway traffic for several hours",
    "source": "Kyiv Independent",
    "link": "https://kyivindependent.com/explosions-heard-near-crimean-bridge-as-ukraine-reportedly-targets-key-crossing-again/",
    "date": "2026-12-18T02:01:12.000Z"
@@ -468,12 +493,6 @@
    "date": "2026-12-17T22:30:00.000Z"
   },
   {
-   "headline": "Ukrainian, European diplomats brief U.S. Congressional Ukraine Caucus on continued support for Kyiv",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-polytics/4196137-ukrainian-european-diplomats-brief-us-congressional-ukraine-caucus-on-continued-support-for-kyiv.html",
-   "date": "2026-12-17T21:38:00.000Z"
-  },
-  {
    "headline": "'Russia wants to keep the war going' — Peace talks should not be put off until April, Zelensky says",
    "source": "Kyiv Independent",
    "link": "https://kyivindependent.com/russia-wants-to-keep-the-war-going-peace-talks-should-not-be-put-off-until-april-zelensky-says/",
@@ -490,12 +509,6 @@
    "source": "Ukrainska Pravda",
    "link": "https://www.pravda.com.ua/eng/news/2026/12/17/8068285/",
    "date": "2026-12-17T21:11:00.000Z"
-  },
-  {
-   "headline": "Around 50-70 Russian soldiers were in Dobropillia before clearing operation – Ukraine's 425th Assault Regiment",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/17/8068284/",
-   "date": "2026-12-17T20:32:00.000Z"
   },
   {
    "headline": "Ukraine war latest: Ukraine disrupts production of 250 Russian Iskander missiles, all planned Yars missiles, General Staff says",
@@ -1320,13 +1333,6 @@
    "official": "Russia",
    "link": "https://t.me/mod_russia/69916",
    "date": "2026-12-15T13:45:20.000Z"
-  },
-  {
-   "headline": "✈️ Ударное пополнение: ВКС приняли партию истребителей-бомбардировщиков Су-34 ✅ Объединенная авиастроительная корпорация в рамках гособоронзаказа поставила в войска новую партию фронтовых бомбардировщиков. Все самолеты доработаны на основе реального боевого опыта для более…",
-   "source": "Russian Defence Ministry (Telegram)",
-   "official": "Russia",
-   "link": "https://t.me/mod_russia/69915",
-   "date": "2026-12-15T12:48:47.000Z"
   },
   {
    "headline": "Occupied Ukraine: Russia used schools to erode children’s identity, UN inquiry finds",
