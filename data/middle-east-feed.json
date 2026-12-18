@@ -1,12 +1,12 @@
 {
  "meta": {
-  "lastUpdated": "2026-12-18T09:39:54+00:00",
+  "lastUpdated": "2026-12-18T10:43:34+00:00",
   "note": "Auto-pulled headlines. Unverified until reviewed.",
   "feeds": [
    {
     "source": "Al Jazeera",
     "ok": true,
-    "count": 5
+    "count": 4
    },
    {
     "source": "BBC News Middle East",
@@ -25,8 +25,8 @@
    },
    {
     "source": "France 24 Middle East",
-    "ok": true,
-    "count": 25
+    "ok": false,
+    "error": "HTTP 403"
    },
    {
     "source": "Al-Monitor",
@@ -82,6 +82,40 @@
  },
  "items": [
   {
+   "headline": "🖥 Leader’s condolences conveyed to family of late former health minister Marandi 📌 Tehran, IRNA – Gholamali Haddad-Adel, representing Leader of the Islamic Revolution Ayatollah Sayyid Mojtaba Hosseini Khamenei, has offered condolences to the family of the late former health…",
+   "source": "IRNA English (Telegram)",
+   "official": "Iran (state agency IRNA)",
+   "link": "https://t.me/Irna_en/43338",
+   "date": "2026-12-18T10:32:16.000Z"
+  },
+  {
+   "headline": "Israel vows to protect media after attacks in right-wing protests",
+   "source": "Al-Monitor",
+   "link": "https://www.al-monitor.com/originals/2026/12/israel-vows-protect-media-after-attacks-right-wing-protests",
+   "date": "2026-12-18T10:30:24.000Z"
+  },
+  {
+   "headline": "#Clip | #Interview 💠 Are they at odds with Islam or Iran? Seyyed Hossein Shahrestani 📌 Western civilization opposes all aspects of Iranian and Islamic civilization; it won’t even spare our ancient history. #Graph23 #WarOfCivilizations 🆔 @Graph_Tasnim",
+   "source": "Tasnim English (Telegram)",
+   "official": "Iran (IRGC-affiliated Tasnim)",
+   "link": "https://t.me/Tasnimnews_en/53894",
+   "date": "2026-12-18T10:25:39.000Z"
+  },
+  {
+   "headline": "🌍 Iran determined to end neither-war-nor-peace state with dignity: Pezeshkian 📌 Shiraz, IRNA – President Masoud Pezeshkian says Iran will continue pursuing diplomacy with strength, stressing that the country is determined to emerge from the state of neither war nor peace…",
+   "source": "IRNA English (Telegram)",
+   "official": "Iran (state agency IRNA)",
+   "link": "https://t.me/Irna_en/43337",
+   "date": "2026-12-18T10:13:15.000Z"
+  },
+  {
+   "headline": "Iraqi forces enter Jarf al-Sakhr 🔹On Friday morning, units from the Iraqi Army, for the first time in 12 years, entered the center of this district in northern Babil Province following the withdrawal of Kataib Hezbollah forces. Security forces have now fully…",
+   "source": "Tasnim English (Telegram)",
+   "official": "Iran (IRGC-affiliated Tasnim)",
+   "link": "https://t.me/Tasnimnews_en/53891",
+   "date": "2026-12-18T09:57:17.000Z"
+  },
+  {
    "headline": "Joint IDF, ISA and Israel Police announcement: An extensive operation against the Hamas and Islamic Jihad terrorist organizations was conducted in Judea and Samaria over the past week The IDF, together with the ISA and the Israel Border Police, are conducting an extensive…",
    "source": "IDF (Telegram)",
    "official": "Israel (IDF)",
@@ -89,7 +123,7 @@
    "date": "2026-12-18T09:33:16.000Z"
   },
   {
-   "headline": "Israel arrests 11 as right-wing pro-Netanyahu protests turn violent",
+   "headline": "Right-wing pro-Netanyahu protests turn violent; Israel arrests 11",
    "source": "Al Jazeera",
    "link": "https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent?traffic_source=rss",
    "date": "2026-12-18T09:12:12.000Z"
@@ -193,12 +227,6 @@
    "official": "Iran (state agency IRNA)",
    "link": "https://t.me/Irna_en/43333",
    "date": "2026-12-18T06:02:55.000Z"
-  },
-  {
-   "headline": "Israelis block roads in violent anti-government protests",
-   "source": "Al Jazeera",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israelis-block-roads-in-violent-anti-government-protests?traffic_source=rss",
-   "date": "2026-12-18T03:53:14.000Z"
   },
   {
    "headline": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
@@ -611,12 +639,6 @@
    "date": "2026-12-17T13:23:41.000Z"
   },
   {
-   "headline": "Netanyahu calls for end to anti-Arab violence while urging mass protests",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/middle-east/20261217-netanyahu-calls-for-end-to-anti-arab-violence-while-urging-mass-protests",
-   "date": "2026-12-17T13:21:33.000Z"
-  },
-  {
    "headline": "🎙 Two tankers explode in Strait of Hormuz during ship-to-ship transfer: IRGC 📌 Tehran, IRNA — The Islamic Revolution Guards Corps (IRGC) Navy has announced that two more offending oil tankers exploded east of the Strait of Hormuz while conducting ship-to-ship (STS) crude…",
    "source": "IRNA English (Telegram)",
    "official": "Iran (state agency IRNA)",
@@ -908,12 +930,6 @@
    "date": "2026-12-16T16:55:34.000Z"
   },
   {
-   "headline": "Israeli military 'inadvertently' hit UN post in Syria, killing four peacekeepers",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/middle-east/20261216-israeli-says-military-inadvertently-hit-un-post-in-syria-killing-two-peacekeepers",
-   "date": "2026-12-16T16:24:39.000Z"
-  },
-  {
    "headline": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
    "source": "BBC News Middle East",
    "link": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
@@ -1066,12 +1082,6 @@
    "date": "2026-12-16T11:07:33.000Z"
   },
   {
-   "headline": "Israel's Eisenkot vows crackdown on 'racist' violence after anti-Arab riots",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/middle-east/20261216-israel-s-eisenkot-vows-crackdown-on-racist-violence-after-anti-arab-riots",
-   "date": "2026-12-16T11:05:29.000Z"
-  },
-  {
    "headline": "📡 Iran: Sanctioning flights carrying medicine constitutes war crime, crime against humanity 📌 Tehran, IRNA – Deputy Foreign Minister for Legal and International Affairs Kazem Gharibabadi has said that US sanctions on flights carrying medicine constitute war crimes and…",
    "source": "IRNA English (Telegram)",
    "official": "Iran (state agency IRNA)",
@@ -1218,50 +1228,16 @@
    "date": "2026-12-16T06:13:18.000Z"
   },
   {
-   "headline": "48% of traffic accident victims die during transportation or at medical centers 🔹Head of Iran’s Traffic Police: According to forensic data, around 48% of traffic accident victims are people who lose their lives while being transported to or upon arrival at medical centers.…",
-   "source": "Tasnim English (Telegram)",
-   "official": "Iran (IRGC-affiliated Tasnim)",
-   "link": "https://t.me/Tasnimnews_en/53491",
-   "date": "2026-12-16T06:11:45.000Z"
-  },
-  {
    "headline": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
    "source": "BBC News Middle East",
    "link": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-16T06:09:13.000Z"
   },
   {
-   "headline": "Out of every 4 poor Israelis, 3 are trapped in “extreme poverty”. ▪️Latet Report in Israel – 3 Hebrew-language Tasnim News Agency: 🔹 The latest report by Israel’s Latet organization on poverty in Israel indicates a significant rise in the proportion of individuals…",
-   "source": "Tasnim English (Telegram)",
-   "official": "Iran (IRGC-affiliated Tasnim)",
-   "link": "https://t.me/Tasnimnews_en/53489",
-   "date": "2026-12-16T06:06:56.000Z"
-  },
-  {
-   "headline": "\"Iran Daily\" front page December 16, 2026. 📲 @Irna_en",
-   "source": "IRNA English (Telegram)",
-   "official": "Iran (state agency IRNA)",
-   "link": "https://t.me/Irna_en/43289",
-   "date": "2026-12-16T05:54:14.000Z"
-  },
-  {
-   "headline": "🎙 Armed Forces ordered to take steps to break blockade: Iran security chief 📌 Tehran, IRNA – The secretary of Iran’s Supreme National Security Council (SNSC) has announced that steps to break a blockade are already underway, alongside measures to neutralize its effects. In…",
-   "source": "IRNA English (Telegram)",
-   "official": "Iran (state agency IRNA)",
-   "link": "https://t.me/Irna_en/43288",
-   "date": "2026-12-16T05:53:28.000Z"
-  },
-  {
    "headline": "Israel and EU's top diplomats promise to repair strained relations",
    "source": "BBC News Middle East",
    "link": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-15T14:46:47.000Z"
-  },
-  {
-   "headline": "EU top chief hails Israel's shift from 'extremist' policies on visit to mend ties",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/middle-east/20261215-eu-top-chief-visits-israel-as-new-government-seeks-to-mend-ties-with-west",
-   "date": "2026-12-15T07:01:28.000Z"
   },
   {
    "headline": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
@@ -1276,94 +1252,16 @@
    "date": "2026-12-14T12:00:00.000Z"
   },
   {
-   "headline": "Israel’s new government approves inquiry into Oct. 7 attacks security failures",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/middle-east/20261214-israel-eisenkot-probe-inquirysecurity-failures-october-7-attacks-hamas-hostages",
-   "date": "2026-12-14T07:04:34.000Z"
-  },
-  {
-   "headline": "Houthi drone intercepted near Riyadh civilian site, Saudi-led coalition says",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/middle-east/20261214-live-iran-has-targeted-us-drone-communication-centre-in-kuwait-guards-say",
-   "date": "2026-12-14T06:10:48.000Z"
-  },
-  {
    "headline": "Trump to host new Israeli PM in Florida next week",
    "source": "BBC News Middle East",
    "link": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-14T05:17:58.000Z"
   },
   {
-   "headline": "Israel's Eisenkot expected to meet Trump in Florida later this month",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/middle-east/20261213-israel-s-eisenkot-expected-to-meet-trump-in-florida-later-this-month",
-   "date": "2026-12-13T21:07:59.000Z"
-  },
-  {
    "headline": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
    "source": "BBC News Middle East",
    "link": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-13T18:45:13.000Z"
-  },
-  {
-   "headline": "Israel to probe October 7 failures",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/israel-to-probe-october-7-failures",
-   "date": "2026-12-13T13:46:15.000Z"
-  },
-  {
-   "headline": "New Israel FM vows to restore diplomatic relations and address Palestinian suffering",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/middle-east/20261213-new-israel-fm-vows-to-address-palestinian-suffering-and-restore-diplomatic-relations",
-   "date": "2026-12-13T12:47:26.000Z"
-  },
-  {
-   "headline": "2024 pagers explosives victims turn to theatre",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/2024-pagers-explosives-victims-turn-to-theatre",
-   "date": "2026-12-13T12:32:32.000Z"
-  },
-  {
-   "headline": "The week in pictures: Hezbollah supporters protest, new Israeli PM, blast rips Serbian factory",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/middle-east/20261213-the-week-in-pictures-hezbollah-supporters-protest-new-israeli-pm-blast-rips-serbian-factory",
-   "date": "2026-12-13T11:15:34.000Z"
-  },
-  {
-   "headline": "Israelis hold rival rallies for and against Eisenkot, Netanyahu supporters clash with police",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/israelis-hold-rival-rallies-for-and-against-eisenkot",
-   "date": "2026-12-13T06:43:19.000Z"
-  },
-  {
-   "headline": "Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/middle-east/20261212-new-houthi-strikes-in-saudi-arabia-following-attack-in-yemen",
-   "date": "2026-12-12T21:59:37.000Z"
-  },
-  {
-   "headline": "Iran's Mojtaba Khamenei declines title of top religious authority",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/middle-east/20261212-iran-s-mojtaba-khamenei-declines-title-of-top-religious-authority",
-   "date": "2026-12-12T21:24:15.000Z"
-  },
-  {
-   "headline": "Israelis hold rival rallies for and against Eisenkot, Netanyahu supporters clash with police",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/middle-east/20261212-israelis-hold-rival-rallies-for-and-against-eisenkot-police-clashes-erupt",
-   "date": "2026-12-12T21:03:26.000Z"
-  },
-  {
-   "headline": "Houthis say 55 killed in prison strike",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/houthis-say-55-killed-in-prison-strike",
-   "date": "2026-12-12T15:01:57.000Z"
-  },
-  {
-   "headline": "Gaza doctors save baby from womb of mother killed in Israeli airstrike",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/middle-east/20261212-gaza-doctors-say-saved-baby-from-womb-of-mother-killed-in-israeli-strike",
-   "date": "2026-12-12T14:45:27.000Z"
   },
   {
    "headline": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
@@ -1378,40 +1276,10 @@
    "date": "2026-12-12T12:00:00.000Z"
   },
   {
-   "headline": "Gadi Eisenkot moves to rein in settlers",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/gadi-eisenkot-moves-to-rein-in-settlers",
-   "date": "2026-12-12T09:18:46.000Z"
-  },
-  {
    "headline": "What does Israel's new leader mean for the US and Trump?",
    "source": "BBC News Middle East",
    "link": "https://www.bbc.co.uk/news/videos/cmy86enw85g2o?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-11T21:52:18.000Z"
-  },
-  {
-   "headline": "Israel's Eisenkot vows to boost military, meets Netanyahu on first day in office",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/middle-east/20261211-israel-s-new-pm-eisenkot-vows-to-boost-military-meets-netanyahu-on-first-day-in-office",
-   "date": "2026-12-11T18:02:58.000Z"
-  },
-  {
-   "headline": "Iraq closes Kurdistan border crossings with Iran",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/middle-east/20261211-iraq-closes-kurdistan-border-crossings-iran",
-   "date": "2026-12-11T17:25:59.000Z"
-  },
-  {
-   "headline": "What could Israel’s new Eisenkot government mean for Palestinian territories?",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/middle-east/20261211-what-could-eisenkot-new-government-mean-for-palestinian-territories",
-   "date": "2026-12-11T14:39:54.000Z"
-  },
-  {
-   "headline": "Iran declares another public holiday as authorities fight energy shortages",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/middle-east/20261211-iran-declares-new-public-holiday-to-save-energy-as-war-exacerbates-shortages",
-   "date": "2026-12-11T14:27:28.000Z"
   },
   {
    "headline": "Lyse Doucet: Ousted and in opposition, Netanyahu is already plotting his comeback",
@@ -1420,22 +1288,10 @@
    "date": "2026-12-11T13:18:53.000Z"
   },
   {
-   "headline": "Israel: Tel Aviv erupts in joy as Gadi Eisenkot becomes new PM",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/video/20261211-israel-tel-aviv-erupts-in-joy-as-gadi-eisenkot-becomes-new-pm",
-   "date": "2026-12-11T12:40:15.000Z"
-  },
-  {
    "headline": "Security Council LIVE: Syria’s fragile progress",
    "source": "UN News Middle East",
    "link": "https://news.un.org/feed/view/en/story/2026/12/1168990",
    "date": "2026-12-11T12:00:00.000Z"
-  },
-  {
-   "headline": "Bye Bye Bibi: Gadi Eisenkot becomes Israel's new prime minister",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/tv-shows/press-review/20261211-bye-bye-bibi-gadi-eisenkot-becomes-israel-s-new-prime-minister",
-   "date": "2026-12-11T09:58:54.000Z"
   },
   {
    "headline": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
@@ -1448,12 +1304,6 @@
    "source": "BBC News Middle East",
    "link": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-10T22:12:55.000Z"
-  },
-  {
-   "headline": "Israel parliament approves Eisenkot as prime minister, ousting Netanyahu",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/israel-parliament-approves-eisenkot-as-prime-minister-ousting-netanyahu",
-   "date": "2026-12-10T20:54:44.000Z"
   },
   {
    "headline": "CENTCOM Hosts 2nd Industry Forum to Promote Maritime Cooperation in Middle East",
