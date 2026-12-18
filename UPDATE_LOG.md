@@ -2,6 +2,13 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-18 12:39 Toronto — Sudan — OK
+- Added 2 event(s):
+  - `wad-banda-1215` 2026-12-15 [UNVERIFIED] Drone strike on vehicle near Umm Khairin kills seven, local sources say
+  - `adikong-1217` 2026-12-17 [UNVERIFIED] Drone strike on Adikong border area kills 10, rights groups report
+- 2 new source link(s)
+- Totals: 50 events, 4 stats, 69 sources; coverage 2026-10-19 to 2026-12-17
+
 ## 2026-12-18 06:37 Toronto — Middle East — OK
 - Lanes: 1 updated
 - Totals: 336 events, 18 stats, 590 sources; coverage 2026-10-06 to 2026-12-18
