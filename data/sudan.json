@@ -2,13 +2,11 @@
  "schemaVersion": 1,
  "map": "sudan",
  "meta": {
-  "lastUpdated": "2026-12-17T07:25:17-05:00",
-  "coverage": "2026-10-19 to 2026-12-16",
+  "lastUpdated": "2026-12-18T12:39:41-05:00",
+  "coverage": "2026-10-19 to 2026-12-17",
   "notes": [
-   "Refreshed Dec 17, 2026 (about 7:20 AM Toronto) from Radio Dabanga (read in full in the live browser), Sudan War Monitor (Arabic, read in full), Reuters read in full via WTBX, Addis Standard, The Sudan Times, ReliefWeb/UNICEF and the BBC (live browser). Research window from 24 hours before the Dec 16 update until now.",
-   "All seven feed sources were ok in the morning pull (DW Africa and Al Jazeera carried no Sudan items in the feed). UN News, BBC and Al Jazeera were checked directly by search; no additional major battlefield development was added from them.",
-   "Considered and not added: the Dec 16 Kigali Quintet consultations, where participating civilian and political groups endorsed a humanitarian truce but TASIS was absent and no binding ceasefire between the warring parties resulted; the US plan to end deportation protections for Sudanese nationals (BBC), with no battlefield development; UNICEF's 2027 Sudan appeal ($1.15 billion to reach 13.4 million people, including 9 million children) and November ReliefWeb dashboards and price reports, with no matching stat to refresh; a reported drone strike on a civilian vehicle near Um Khairain in West Kordofan and a WHO medicines delivery to Al-Fula, both found only in aggregators with no primary or major-outlet article opened; and the October Ed Damazin detention reported again Dec 16, already noted in the previous update.",
-   "Updated the Dec 14 Gedaref border-buildup event with Reuters' Dec 16 reporting (three residents on the Ethiopian side said RSF fighters were present) and the G7/EU/Sweden restraint statement; it remains DISPUTED."
+   "Refreshed Dec 18, 2026 (about 7:20 AM Toronto) from Radio Dabanga (read in full in the live browser), Sudan War Monitor (Arabic, read in full), and ReliefWeb (IOM and UNHCR releases read in full). Research window from 24 hours before the Dec 17 update until now.",
+   "Radio Dabanga's Dec 17 West Kordofan report covered two vehicle strikes: the El Ghubeish-Bilala strike is already recorded as ghubaysh-1214 and was not duplicated; the Umm Khairin (Wad Banda locality) strike is new. The IOM Blue Nile release posted Dec 18 (originally published Dec 8) repeats the more-than-257,000 displaced figure already in the stats, so no stat was refreshed. Sudanese political and civilian groups meeting in Kigali agreed on Dec 16 to pursue a humanitarian truce before political dialogue (Radio Dabanga); it is not mapped because Kigali is outside the Sudan map bounds. All seven feed sources reported ok."
   ]
  },
  "events": [
@@ -1397,6 +1395,29 @@
    "read": "full"
   },
   {
+   "id": "wad-banda-1215",
+   "date": "2026-12-15",
+   "region": "kordofan",
+   "oblast": "West Kordofan",
+   "front": "Kordofan & Darfur",
+   "type": "drone",
+   "status": "UNVERIFIED",
+   "title": "Drone strike on vehicle near Umm Khairin kills seven, local sources say",
+   "caption": "Radio Dabanga reported on Dec 17 that a drone strike attributed to the Sudanese Armed Forces hit a commercial transport vehicle near the entrance to Umm Khairin in Wad Banda locality, West Kordofan, on Tuesday Dec 15, killing seven people and injuring eight, according to local sources; the injured were taken to hospital. Those named among the dead were the vehicle's owner Khalil Ibrahim Ahmed, Abdul Shafi'a Adam, Zaker Kamel, Youssef Abdullah, Riad Ibrahim Youssef and Halima Issa. No SAF response was reported, and the account rests on local sources relayed by Dabanga. The marker sits at Wad Banda, the locality centre; Umm Khairin is not in the gazetteer.",
+   "lat": 13.1,
+   "lon": 27.95,
+   "coordPrecision": "approx",
+   "place": "Wad Banda",
+   "sources": [
+    {
+     "id": "dabanga_1217_wkordofan",
+     "title": "Radio Dabanga: SAF drone strikes kill 16 civilians in West Kordofan, Dec 17",
+     "url": "https://www.dabangasudan.org/en/all-news/article/saf-drone-strikes-kill-16-civilians-in-west-kordofan"
+    }
+   ],
+   "read": "full"
+  },
+  {
    "id": "al-qadarif-1216",
    "date": "2026-12-16",
    "region": "east",
@@ -1490,6 +1511,29 @@
      "source": "swm_1217_roseires"
     }
    ]
+  },
+  {
+   "id": "adikong-1217",
+   "date": "2026-12-17",
+   "region": "darfur",
+   "oblast": "West Darfur",
+   "front": "Kordofan & Darfur",
+   "type": "drone",
+   "status": "UNVERIFIED",
+   "title": "Drone strike on Adikong border area kills 10, rights groups report",
+   "caption": "Sudan War Monitor reported that Sudanese army drones struck the Adikong area of West Darfur, near the Adre border crossing with Chad, on Thursday Dec 17. A rights group cited in the report said it was the fifth such attack on the area in 2026, after documented attacks on Feb 15, Mar 12, Mar 26 and Apr 14, despite Adikong's importance as a humanitarian and relief route into Darfur; another group said 10 people were killed and more than 30 civilians injured. The report noted UN OCHA's announcement that 4,000 trucks had crossed via the neighbouring Adre crossing, while relief trucks bound for East Darfur and West Kordofan have been held in El Obeid since the start of December. The casualty figures rest on the groups cited by Sudan War Monitor and are not independently confirmed. The marker sits at El Geneina, the nearest gazetteer town; Adikong is not in the gazetteer.",
+   "lat": 13.4526,
+   "lon": 22.4473,
+   "coordPrecision": "approx",
+   "place": "El Geneina",
+   "sources": [
+    {
+     "id": "swm_1218_adikong",
+     "title": "Sudan War Monitor: drone targeting of the Adikong area in West Darfur (Arabic), Dec 18",
+     "url": "https://sudanwarmonitor.com/p/0f5"
+    }
+   ],
+   "read": "full"
   }
  ],
  "lanes": [],
@@ -1942,6 +1986,16 @@
    "id": "reuters_1216_gedaref",
    "title": "Reuters via WTBX: G7 nations concerned by reported military build-up along Sudan-Ethiopia border, Dec 16",
    "url": "https://wtbx.com/2026/12/16/g7-countries-concerned-by-reported-military-build-up-along-sudan-ethiopia-border/"
+  },
+  {
+   "id": "dabanga_1217_wkordofan",
+   "title": "Radio Dabanga: SAF drone strikes kill 16 civilians in West Kordofan, Dec 17",
+   "url": "https://www.dabangasudan.org/en/all-news/article/saf-drone-strikes-kill-16-civilians-in-west-kordofan"
+  },
+  {
+   "id": "swm_1218_adikong",
+   "title": "Sudan War Monitor: drone targeting of the Adikong area in West Darfur (Arabic), Dec 18",
+   "url": "https://sudanwarmonitor.com/p/0f5"
   }
  ]
 }
