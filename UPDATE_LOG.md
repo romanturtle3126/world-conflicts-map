@@ -2,6 +2,30 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-18 06:37 Toronto — Middle East — OK
+- Lanes: 1 updated
+- Totals: 336 events, 18 stats, 590 sources; coverage 2026-10-06 to 2026-12-18
+
+## 2026-12-18 06:36 Toronto — Middle East — OK (partial — 1 quarantined)
+- Added 7 event(s):
+  - `djibouti-1216` 2026-12-16 [CONFIRMED] Tanker Lilac catches fire off Djibouti after reported projectile hit; 7 missing, 19 rescued
+  - `fujairah-1217` 2026-12-17 [DISPUTED] Reuters sources: Iran hit at least eight oil tankers in 24 hours, most since the war began; IRGC cites mines
+  - `hillah-1218` 2026-12-18 [ONE_PARTY] Iraq says Kataib Hezbollah has pulled back from Jurf al-Sakhr, Akashat and al-Qaim; army enters Jurf al-Sakhr
+  - `cairo-1217` 2026-12-17 [CONFIRMED] Board of Peace and Egypt sign deal to train a new civilian police force for Gaza
+  - `ramallah-1218` 2026-12-18 [ONE_PARTY] IDF, Shin Bet and police say ~1,000 questioned and ~230 arrested in a week of West Bank raids on Hamas and PIJ
+  - `riyadh-1217` 2026-12-17 [ONE_PARTY] Saudi-led coalition says it downed two Houthi drones aimed at Riyadh; Houthis claim 144 Saudi raids in 24 hours
+  - `gaza-1218` 2026-12-18 [ONE_PARTY] Gaza health ministry says a 33-day-old girl died of extreme cold, the third child this winter
+- Updated 1 event(s):
+  - `quneitra-1216` changed caption, sources, claims
+- Lanes: 1 updated
+- Quarantined 1 item(s) — NOT merged:
+  - lane "hormuz-lane": missing text
+- 17 new source link(s)
+- Totals: 336 events, 18 stats, 590 sources; coverage 2026-10-06 to 2026-12-18
+- warning: link https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o returned 403 (site may block bots)
+- warning: link https://www.bbc.co.uk/news/articles/ckg5rrpvl33go returned 403 (site may block bots)
+- warning: source "aj_1218_qatar" is not used by any event or stat
+
 ## 2026-12-18 06:04 Toronto — Ukraine — OK
 - Added 4 event(s):
   - `kerch-1218` 2026-12-18 [ONE_PARTY] Missiles and drones again hit Crimean Bridge area; rail traffic suspended for hours
