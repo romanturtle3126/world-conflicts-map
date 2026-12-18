@@ -2,6 +2,17 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-18 06:04 Toronto — Ukraine — OK
+- Added 4 event(s):
+  - `kerch-1218` 2026-12-18 [ONE_PARTY] Missiles and drones again hit Crimean Bridge area; rail traffic suspended for hours
+  - `dnipro-1218` 2026-12-18 [ONE_PARTY] Overnight Russian attack on Dnipro injures at least three, damages church and administrative building
+  - `zaporizhzhia-1217` 2026-12-17 [ONE_PARTY] Double-tap drone strike injures five rescue workers in Zaporizhzhia
+  - `mykolaiv-1218` 2026-12-18 [DISPUTED] Russian drone attack on Mykolaiv leaves homes without heating; Russia claims thermal power plant hit
+- Stats: 2 updated, 2 added
+- 10 new source link(s)
+- Totals: 311 events, 109 stats, 568 sources; coverage 2026-10-10 to 2026-12-18
+- warning: link https://www.bbc.co.uk/news/articles/cvglrr7804rro returned 403 (site may block bots)
+
 ## 2026-12-17 07:25 Toronto — Sudan — OK
 - Added 4 event(s):
   - `basunda-1214` 2026-12-14 [CONFIRMED] 50 more people flee Alam village in Basunda locality, IOM says
