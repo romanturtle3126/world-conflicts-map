@@ -83,7 +83,7 @@ Create `data/incoming/ukraine.json` (create the folder if needed):
 {
   "map": "ukraine",
   "notes": [
-    "Refreshed <date> (<time> Toronto) from <which sources were read>.",
+    "Refreshed <date> (<time> Eastern Time) from <which sources were read>.",
     "<Anything missing, e.g. 'ISW assessment for <date> not yet published'>",
     "Coordinates are city-level or approximate (see coordPrecision); markers flagged 'oblast' are not geolocated.",
     "Casualty figures are as reported by the cited outlet at time of writing and may have been revised."
