@@ -1,12 +1,12 @@
 {
  "meta": {
-  "lastUpdated": "2026-12-18T01:38:37+00:00",
+  "lastUpdated": "2026-12-18T09:39:54+00:00",
   "note": "Auto-pulled headlines. Unverified until reviewed.",
   "feeds": [
    {
     "source": "Al Jazeera",
     "ok": true,
-    "count": 7
+    "count": 5
    },
    {
     "source": "BBC News Middle East",
@@ -61,7 +61,7 @@
    {
     "source": "Gaza Ministry of Health (Telegram)",
     "ok": true,
-    "count": 14
+    "count": 15
    },
    {
     "source": "Houthi military spokesman (Telegram)",
@@ -71,7 +71,7 @@
    {
     "source": "Tasnim English (Telegram)",
     "ok": true,
-    "count": 7
+    "count": 5
    },
    {
     "source": "IRNA English (Telegram)",
@@ -82,27 +82,140 @@
  },
  "items": [
   {
+   "headline": "Joint IDF, ISA and Israel Police announcement: An extensive operation against the Hamas and Islamic Jihad terrorist organizations was conducted in Judea and Samaria over the past week The IDF, together with the ISA and the Israel Border Police, are conducting an extensive…",
+   "source": "IDF (Telegram)",
+   "official": "Israel (IDF)",
+   "link": "https://t.me/idfofficial/19626",
+   "date": "2026-12-18T09:33:16.000Z"
+  },
+  {
+   "headline": "Israel arrests 11 as right-wing pro-Netanyahu protests turn violent",
+   "source": "Al Jazeera",
+   "link": "https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent?traffic_source=rss",
+   "date": "2026-12-18T09:12:12.000Z"
+  },
+  {
+   "headline": "💬 Baqaei hails US serviceman’s decision to quit military over Iran war 📌 Tehran, IRNA – Foreign Ministry spokesperson Esmaeil Baqaei has expressed respect for a US Air Force officer who resigned in protest against the US war on Iran and its atrocities, particularly the…",
+   "source": "IRNA English (Telegram)",
+   "official": "Iran (state agency IRNA)",
+   "link": "https://t.me/Irna_en/43336",
+   "date": "2026-12-18T08:54:09.000Z"
+  },
+  {
+   "headline": "Iraqi forces enter Jarf al-Sakhr 🔹On Friday morning, units from the Iraqi Army, for the first time in 12 years, entered the center of this district in northern Babil Province following the withdrawal of Kataib Hezbollah forces. Security forces have now fully taken over…",
+   "source": "Tasnim English (Telegram)",
+   "official": "Iran (IRGC-affiliated Tasnim)",
+   "link": "https://t.me/Tasnimnews_en/53883",
+   "date": "2026-12-18T08:49:52.000Z"
+  },
+  {
+   "headline": "Traffic restrictions on the Chalus Road starting at 2 p.m. Head of the Traffic Police of Faraja: 🔹Starting at 2 p.m. today, November 27, vehicles traveling from south to north on the Tehran-North Expressway and Chalus Road, from Amir Kabir Square toward Marzanabad, will be…",
+   "source": "Tasnim English (Telegram)",
+   "official": "Iran (IRGC-affiliated Tasnim)",
+   "link": "https://t.me/Tasnimnews_en/53880",
+   "date": "2026-12-18T08:25:53.000Z"
+  },
+  {
+   "headline": "Attack on a Saudi ship off the coast of Djibouti 🔹Regional Arab media have published images of an attack on a Saudi ship near the coast of Djibouti, showing smoke rising into the sky as a result of the attack. @TasnimNews",
+   "source": "Tasnim English (Telegram)",
+   "official": "Iran (IRGC-affiliated Tasnim)",
+   "link": "https://t.me/Tasnimnews_en/53877",
+   "date": "2026-12-18T08:09:45.000Z"
+  },
+  {
+   "headline": "🎙 Baqaei: US relocation of troops to hotels in Persian Gulf states violates international law 📌 Tehran, IRNA – Foreign Ministry spokesperson Esmaeil Baqaei says the relocation of US military personnel to hotels and civilian buildings in Persian Gulf states to shield them…",
+   "source": "IRNA English (Telegram)",
+   "official": "Iran (state agency IRNA)",
+   "link": "https://t.me/Irna_en/43335",
+   "date": "2026-12-18T08:02:06.000Z"
+  },
+  {
+   "headline": "US F-18 fighter jet declares emergency near Strait of Hormuz 🔹On the evening of December 17, a US Navy F/A-18F Super Hornet transmitted a 7700 emergency code while approaching the Strait of Hormuz. 🔸This code is used in international aviation to signal a general emergency,…",
+   "source": "Tasnim English (Telegram)",
+   "official": "Iran (IRGC-affiliated Tasnim)",
+   "link": "https://t.me/Tasnimnews_en/53874",
+   "date": "2026-12-18T07:59:13.000Z"
+  },
+  {
+   "headline": "Qatar continuing mediation efforts between US and Iran, prime minister says",
+   "source": "Al Jazeera",
+   "link": "https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says?traffic_source=rss",
+   "date": "2026-12-18T07:57:35.000Z"
+  },
+  {
+   "headline": "UN envoys demand accountability over Israeli killing of peacekeepers",
+   "source": "Al Jazeera",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
+   "date": "2026-12-18T07:49:13.000Z"
+  },
+  {
+   "headline": "Death of 33-day-old Palestinian infant due to extreme cold 🔹The Palestinian Ministry of Health in Gaza reported the death of 33-day-old Palestinian girl “Rejaa Abu Hatab” due to extreme cold. 🔹Consequently, the number of Palestinian children who have died from extreme cold…",
+   "source": "Tasnim English (Telegram)",
+   "official": "Iran (IRGC-affiliated Tasnim)",
+   "link": "https://t.me/Tasnimnews_en/53873",
+   "date": "2026-12-18T07:39:45.000Z"
+  },
+  {
+   "headline": "Israel’s Defence Minister Lieberman to meet Board of Peace: How will it go?",
+   "source": "Al Jazeera",
+   "link": "https://www.aljazeera.com/news/2026/12/18/israels-defence-minister-lieberman-to-meet-board-of-peace-how-will-it-go?traffic_source=rss",
+   "date": "2026-12-18T07:30:34.000Z"
+  },
+  {
+   "headline": "*🇵🇸وزارة الصحةالفلسطينية-غزة 🇵🇸* ▪️وفاة الطفلة *رجاء ابو حطب (33 يوماً ) نتيجة البرد الشديد* وقد مكثت في العناية المركزة 6 أيام وفارقت الحياة صباح هذا اليوم ، وبذلك يرتفع عدد وفيات البرد منذ بداية الشتاء الى 3 اطفال . *وزارة الصحة* *18 ديسمبر 2026*",
+   "source": "Gaza Ministry of Health (Telegram)",
+   "official": "Gaza (Ministry of Health)",
+   "link": "https://t.me/MOHMediaGaza/7838",
+   "date": "2026-12-18T07:27:26.000Z"
+  },
+  {
+   "headline": "🖥 No serious negotiations underway between Iran and US: Araghchi 📌 Tehran, IRNA – Foreign Minister Abbas Araghchi says there is currently no serious negotiating process between Iran and the United States, noting that messages continue to be exchanged through intermediaries,…",
+   "source": "IRNA English (Telegram)",
+   "official": "Iran (state agency IRNA)",
+   "link": "https://t.me/Irna_en/43334",
+   "date": "2026-12-18T07:22:03.000Z"
+  },
+  {
+   "headline": "Analysis-Iran's economy is under siege, but resisting collapse",
+   "source": "Al-Monitor",
+   "link": "https://www.al-monitor.com/originals/2026/12/analysis-irans-economy-under-siege-resisting-collapse",
+   "date": "2026-12-18T06:46:30.000Z"
+  },
+  {
+   "headline": "Nepal minister to visit Syria, Israel amid protests over peacekeeper deaths",
+   "source": "Al-Monitor",
+   "link": "https://www.al-monitor.com/originals/2026/12/nepal-minister-visit-syria-israel-amid-protests-over-peacekeeper-deaths",
+   "date": "2026-12-18T06:46:30.000Z"
+  },
+  {
+   "headline": "🌍 Four violating tankers catch fire in Strait of Hormuz in one day: IRGC Navy 📌 Tehran, IRNA – The Islamic Revolution Guards Corps (IRGC) Navy says four oil tankers violating maritime regulations caught fire after striking naval mines in the Strait of Hormuz on Thursday. In…",
+   "source": "IRNA English (Telegram)",
+   "official": "Iran (state agency IRNA)",
+   "link": "https://t.me/Irna_en/43333",
+   "date": "2026-12-18T06:02:55.000Z"
+  },
+  {
+   "headline": "Israelis block roads in violent anti-government protests",
+   "source": "Al Jazeera",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israelis-block-roads-in-violent-anti-government-protests?traffic_source=rss",
+   "date": "2026-12-18T03:53:14.000Z"
+  },
+  {
+   "headline": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+   "source": "BBC News Middle East",
+   "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T02:02:10.000Z"
+  },
+  {
    "headline": "Britain's Miliband to visit Berlin for Iran talks",
    "source": "Al-Monitor",
    "link": "https://www.al-monitor.com/originals/2026/12/britains-miliband-visit-berlin-iran-talks",
    "date": "2026-12-18T00:46:27.000Z"
   },
   {
-   "headline": "Egypt signs agreement with Board of Peace, Gaza body for police training",
-   "source": "Al Jazeera",
-   "link": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss",
-   "date": "2026-12-18T00:07:56.000Z"
-  },
-  {
-   "headline": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
-   "source": "Al Jazeera",
-   "link": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
-   "date": "2026-12-18T00:00:00.000Z"
-  },
-  {
-   "headline": "Australian inquiry into Bondi Beach mass shooting submits final report",
+   "headline": "Australia's Bondi inquiry says attack may not have been preventable",
    "source": "Al-Monitor",
-   "link": "https://www.al-monitor.com/originals/2026/12/australian-inquiry-bondi-beach-mass-shooting-submits-final-report",
+   "link": "https://www.al-monitor.com/originals/2026/12/australias-bondi-inquiry-says-attack-may-not-have-been-preventable",
    "date": "2026-12-17T23:46:28.000Z"
   },
   {
@@ -201,24 +314,6 @@
    "date": "2026-12-17T20:45:22.000Z"
   },
   {
-   "headline": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
-   "source": "Al Jazeera",
-   "link": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
-   "date": "2026-12-17T20:39:15.000Z"
-  },
-  {
-   "headline": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report",
-   "source": "Al Jazeera",
-   "link": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss",
-   "date": "2026-12-17T20:27:04.000Z"
-  },
-  {
-   "headline": "Iranian FM visits western Africa to build trade and security relations",
-   "source": "Al Jazeera",
-   "link": "https://www.aljazeera.com/video/inside-story/2026/12/17/iranian-fm-visits-western-africa-to-build-trade-and-security-relations?traffic_source=rss",
-   "date": "2026-12-17T20:20:31.000Z"
-  },
-  {
    "headline": "US unlawfully hid troops in Gulf hotels, offices during Iran war, Amnesty says",
    "source": "Middle East Eye",
    "link": "https://www.middleeasteye.net/live-blog/live-blog-update/us-unlawfully-hid-troops-gulf-hotels-offices-during-iran-war-amnesty",
@@ -236,12 +331,6 @@
    "source": "Al-Monitor",
    "link": "https://www.al-monitor.com/originals/2026/12/iranian-born-engineer-avoids-prison-us-scheme-export-parts-iran",
    "date": "2026-12-17T19:46:30.000Z"
-  },
-  {
-   "headline": "Iran attacks most tankers in single day since start of war",
-   "source": "Al Jazeera",
-   "link": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss",
-   "date": "2026-12-17T19:44:09.000Z"
   },
   {
    "headline": "China sought safe transit from Houthis for Red Sea oil shipments: Report",
@@ -268,12 +357,6 @@
    "official": "Houthis (Yemeni Armed Forces)",
    "link": "https://t.me/army21ye/4265",
    "date": "2026-12-17T19:29:53.000Z"
-  },
-  {
-   "headline": "Israeli settlers attempt to burn down mosque in occupied West Bank",
-   "source": "Al Jazeera",
-   "link": "https://www.aljazeera.com/news/2026/12/17/israeli-settlers-attempt-to-burn-down-mosque-in-occupied-west-bank?traffic_source=rss",
-   "date": "2026-12-17T19:22:09.000Z"
   },
   {
    "headline": "Araqchi: One of our missions is to facilitate diplomatic issues and negotiations; our next mission is to enhance the country’s resilience. Most importantly, we’ve tried to be the voice of the Iranian people. @TasnimNews",
@@ -1169,83 +1252,6 @@
    "date": "2026-12-16T05:53:28.000Z"
   },
   {
-   "headline": "⚡️ Iran FM Araghchi condemns US ambassador’s interference in Lebanon 📌 Tehran, IRNA — Iranian Foreign Minister Abbas Araghchi has criticized the US ambassador in Beirut for threatening a Lebanese community and interfering in Lebanon’s internal affairs. In a post on X on…",
-   "source": "IRNA English (Telegram)",
-   "official": "Iran (state agency IRNA)",
-   "link": "https://t.me/Irna_en/43287",
-   "date": "2026-12-16T05:46:28.000Z"
-  },
-  {
-   "headline": "#Clip | #Interview 💠 Iran is the father of world civilization..!! Dr. Khosro Mo'tazed 📌 By examining historical records, we see that Westerners have always been known for savagery and plunder, while the Iranians have always been known for knowledge and self-sacrifice. For…",
-   "source": "Tasnim English (Telegram)",
-   "official": "Iran (IRGC-affiliated Tasnim)",
-   "link": "https://t.me/Tasnimnews_en/53486",
-   "date": "2026-12-16T05:46:20.000Z"
-  },
-  {
-   "headline": "The President will visit Fars Province Fars Province Governor: 🔹 Masoud Pezeshkian will travel to Shiraz today, Wednesday, December 16th, as the 25th destination in the 14th government’s provincial tour. 🔹 The President, after visiting the holy shrine of Imam Ahmad ibn Musa…",
-   "source": "Tasnim English (Telegram)",
-   "official": "Iran (IRGC-affiliated Tasnim)",
-   "link": "https://t.me/Tasnimnews_en/53472",
-   "date": "2026-12-16T04:41:07.000Z"
-  },
-  {
-   "headline": "Onset of a new precipitation system starting this evening Iranian Meteorological Organization: 🔹 A new precipitation system will enter the country this afternoon. 🔹 Cloudiness, rain, and snow are expected in the western, southwestern regions, parts of the northwestern…",
-   "source": "Tasnim English (Telegram)",
-   "official": "Iran (IRGC-affiliated Tasnim)",
-   "link": "https://t.me/Tasnimnews_en/53468",
-   "date": "2026-12-16T03:29:23.000Z"
-  },
-  {
-   "headline": "Badr Organization issues stern warning to Iraq’s Prime Minister: Don’t rush the country toward bloodshed 🔸 Hadi Taki al-Amiri, head of the Badr bloc in Iraq’s Parliament, issued a statement warning Prime Minister Mohammed Shia al-Sudani about the consequences of escalating…",
-   "source": "Tasnim English (Telegram)",
-   "official": "Iran (IRGC-affiliated Tasnim)",
-   "link": "https://t.me/Tasnimnews_en/53464",
-   "date": "2026-12-16T00:41:57.000Z"
-  },
-  {
-   "headline": "▪️ Saba News Agency: Saudi warplanes targeted Sanaa and the customs center in Al-Jawf province in northeastern Yemen @TasnimNews",
-   "source": "Tasnim English (Telegram)",
-   "official": "Iran (IRGC-affiliated Tasnim)",
-   "link": "https://t.me/Tasnimnews_en/53462",
-   "date": "2026-12-15T23:22:26.000Z"
-  },
-  {
-   "headline": "IDF: A short while ago, an interceptor was launched toward an IDF craft in southern Lebanon following a false identification. The incident is being examined. No sirens were sounded in accordance with protocol.",
-   "source": "IDF (Telegram)",
-   "official": "Israel (IDF)",
-   "link": "https://t.me/idfofficial/19617",
-   "date": "2026-12-15T22:24:27.000Z"
-  },
-  {
-   "headline": "2 martyrs and 8 injured in Saudi airstrike on a clinic 🔹Yemen’s Saba News Agency: In an airstrike by Saudi warplanes on the Al-Kuwait Clinic in the western coastal city of Al-Mukha, a Yemeni citizen and his young daughter were killed, while 8 others were injured. @TasnimNews",
-   "source": "Tasnim English (Telegram)",
-   "official": "Iran (IRGC-affiliated Tasnim)",
-   "link": "https://t.me/Tasnimnews_en/53458",
-   "date": "2026-12-15T21:41:00.000Z"
-  },
-  {
-   "headline": "Baqaei: Iran reaffirms its commitment to supporting and standing by friendly countries in the Global South ▪️ Statement by the Foreign Ministry spokesperson at the conclusion of the Foreign Minister’s African tour Spokesperson of the Foreign Ministry: 🔹 We had a very…",
-   "source": "Tasnim English (Telegram)",
-   "official": "Iran (IRGC-affiliated Tasnim)",
-   "link": "https://t.me/Tasnimnews_en/53456",
-   "date": "2026-12-15T21:05:07.000Z"
-  },
-  {
-   "headline": "134 Saudi airstrikes on Yemen in the past 24 hours Yemeni Armed Forces spokesperson “Yahya Saree”: 🔹 In the past 24 hours, Saudi warplanes carried out 134 airstrikes on civilian targets in Sanaa, Taiz, Lahij, Saada, Hudaydah, Al-Bayda, Dhamar, Amran, Al-Hudaydah, and Al-Jawf…",
-   "source": "Tasnim English (Telegram)",
-   "official": "Iran (IRGC-affiliated Tasnim)",
-   "link": "https://t.me/Tasnimnews_en/53455",
-   "date": "2026-12-15T20:50:20.000Z"
-  },
-  {
-   "headline": "Night 290: The glorious uprising of the Iranian people @TasnimNews",
-   "source": "Tasnim English (Telegram)",
-   "official": "Iran (IRGC-affiliated Tasnim)",
-   "link": "https://t.me/Tasnimnews_en/53453",
-   "date": "2026-12-15T20:15:13.000Z"
-  },
-  {
    "headline": "Israel and EU's top diplomats promise to repair strained relations",
    "source": "BBC News Middle East",
    "link": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
@@ -1424,12 +1430,6 @@
    "source": "UN News Middle East",
    "link": "https://news.un.org/feed/view/en/story/2026/12/1168990",
    "date": "2026-12-11T12:00:00.000Z"
-  },
-  {
-   "headline": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-   "source": "BBC News Middle East",
-   "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-11T11:40:39.000Z"
   },
   {
    "headline": "Bye Bye Bibi: Gadi Eisenkot becomes Israel's new prime minister",
