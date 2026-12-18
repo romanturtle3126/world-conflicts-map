@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastUpdated": "2026-12-18T17:40:06+00:00",
+  "lastUpdated": "2026-12-18T17:40:58+00:00",
   "note": "Auto-pulled headlines. Unverified until reviewed.",
   "feeds": [
    {
@@ -15,8 +15,8 @@
    },
    {
     "source": "ReliefWeb Sudan",
-    "ok": false,
-    "error": "HTTP 406"
+    "ok": true,
+    "count": 20
    },
    {
     "source": "BBC News Africa",
@@ -41,6 +41,18 @@
   ]
  },
  "items": [
+  {
+   "headline": "Sudan: Le HCR appelle à une aide d'urgence et des investissements alors que le Tchad continue d'accueillir les réfugiés soudanais",
+   "source": "ReliefWeb Sudan",
+   "link": "https://reliefweb.int/report/sudan/le-hcr-appelle-une-aide-durgence-et-des-investissements-alors-que-le-tchad-continue-daccueillir-les-refugies-soudanais",
+   "date": "2026-12-18T13:33:19.000Z"
+  },
+  {
+   "headline": "Sudan Emergency: Population movements from Sudan (14 December 2026)",
+   "source": "ReliefWeb Sudan",
+   "link": "https://reliefweb.int/report/sudan/sudan-emergency-population-movements-sudan-14-december-2026",
+   "date": "2026-12-18T11:03:09.000Z"
+  },
   {
    "headline": "اسامة صلاح الدين العائد من مصر اعتقلته الاجهزة الامنية وما زال مختف قسريا منذ مارس 2026",
    "source": "Sudan War Monitor",
@@ -72,6 +84,24 @@
    "date": "2026-12-17T12:00:00.000Z"
   },
   {
+   "headline": "Sudan: Essential Commodities Prices, Availability, and Market Actors’ Perceptions, November 2026",
+   "source": "ReliefWeb Sudan",
+   "link": "https://reliefweb.int/report/sudan/essential-commodities-prices-availability-and-market-actors-perceptions-november-2026",
+   "date": "2026-12-17T11:13:08.000Z"
+  },
+  {
+   "headline": "Sudan | Conflict and population displacement (November 2026) - DG ECHO Daily Map | 02/12/2026",
+   "source": "ReliefWeb Sudan",
+   "link": "https://reliefweb.int/map/sudan/sudan-conflict-and-population-displacement-november-2026-dg-echo-daily-map-02122026",
+   "date": "2026-12-17T10:17:42.000Z"
+  },
+  {
+   "headline": "Humanitarian Action for Children 2027 - Sudan",
+   "source": "ReliefWeb Sudan",
+   "link": "https://reliefweb.int/report/sudan/humanitarian-action-children-2027-sudan",
+   "date": "2026-12-17T06:39:05.000Z"
+  },
+  {
    "headline": "موجات نزوح من المناطق الحدودية بولاية القضارف وانباء عن استهداف الفرقة الثانية مشاة",
    "source": "Sudan War Monitor",
    "link": "https://sudanwarmonitor.com/p/46e",
@@ -82,6 +112,30 @@
    "source": "Sudan War Monitor",
    "link": "https://sudanwarmonitor.com/p/d23",
    "date": "2026-12-17T05:48:52.000Z"
+  },
+  {
+   "headline": "Statement: USCRI Opposes Termination of Temporary Protected Status for Sudan",
+   "source": "ReliefWeb Sudan",
+   "link": "https://reliefweb.int/report/sudan/statement-uscri-opposes-termination-temporary-protected-status-sudan",
+   "date": "2026-12-17T02:26:28.000Z"
+  },
+  {
+   "headline": "Sudan: Digitalization of nature-based solutions for fragile, and conflict-affected settings - From static interventions to adaptive, anticipatory and learning systems (December 2026)",
+   "source": "ReliefWeb Sudan",
+   "link": "https://reliefweb.int/report/sudan/sudan-digitalization-nature-based-solutions-fragile-and-conflict-affected-settings-static-interventions-adaptive-anticipatory-and-learning-systems-december-2026",
+   "date": "2026-12-17T00:41:42.000Z"
+  },
+  {
+   "headline": "Faith Leaders Call for Urgent Action as Sudan Needs Deepen",
+   "source": "ReliefWeb Sudan",
+   "link": "https://reliefweb.int/report/sudan/faith-leaders-call-urgent-action-sudan-needs-deepen",
+   "date": "2026-12-17T00:00:00.000Z"
+  },
+  {
+   "headline": "US ends protection from deportation for Sudanese nationals as world's largest humanitarian crisis deepens",
+   "source": "ReliefWeb Sudan",
+   "link": "https://reliefweb.int/report/sudan/us-ends-protection-deportation-sudanese-nationals-worlds-largest-humanitarian-crisis-deepens",
+   "date": "2026-12-16T23:33:07.000Z"
   },
   {
    "headline": "نزوح 50 شخصا من قرية علام التابعة لمحلية باسندة",
@@ -96,6 +150,60 @@
    "date": "2026-12-16T20:31:03.000Z"
   },
   {
+   "headline": "Sudan Humanitarian Fund (SHF) US Award Second Tranche",
+   "source": "ReliefWeb Sudan",
+   "link": "https://reliefweb.int/report/sudan/sudan-humanitarian-fund-shf-us-award-second-tranche",
+   "date": "2026-12-16T13:45:35.000Z"
+  },
+  {
+   "headline": "Attacks on Health Care in Sudan, 16-30 November 2026",
+   "source": "ReliefWeb Sudan",
+   "link": "https://reliefweb.int/report/sudan/attacks-health-care-sudan-16-30-november-2026",
+   "date": "2026-12-16T13:43:46.000Z"
+  },
+  {
+   "headline": "CORE Sudan: Influx from South Sudan - 30 November 2026",
+   "source": "ReliefWeb Sudan",
+   "link": "https://reliefweb.int/report/sudan/core-sudan-influx-south-sudan-30-november-2026",
+   "date": "2026-12-16T10:03:52.000Z"
+  },
+  {
+   "headline": "CORE Sudan: Sudanese Returns from Abroad - 30 November 2026",
+   "source": "ReliefWeb Sudan",
+   "link": "https://reliefweb.int/report/sudan/core-sudan-sudanese-returns-abroad-30-november-2026",
+   "date": "2026-12-16T10:03:42.000Z"
+  },
+  {
+   "headline": "UNHCR Sudan - Ethiopian Refugees in Sudan Dashboard as of 30 November 2026",
+   "source": "ReliefWeb Sudan",
+   "link": "https://reliefweb.int/report/sudan/unhcr-sudan-ethiopian-refugees-sudan-dashboard-30-november-2026",
+   "date": "2026-12-16T10:03:21.000Z"
+  },
+  {
+   "headline": "Sudan: Eritrean Refugees Overview in Sudan (as of 30 November 2026)",
+   "source": "ReliefWeb Sudan",
+   "link": "https://reliefweb.int/report/sudan/sudan-eritrean-refugees-overview-sudan-30-november-2026",
+   "date": "2026-12-16T10:03:10.000Z"
+  },
+  {
+   "headline": "UNHCR Sudan - South Sudanese Refugees in Sudan Dashboard, as of 30 November 2026",
+   "source": "ReliefWeb Sudan",
+   "link": "https://reliefweb.int/report/sudan/unhcr-sudan-south-sudanese-refugees-sudan-dashboard-30-november-2026",
+   "date": "2026-12-16T09:04:12.000Z"
+  },
+  {
+   "headline": "Sudan: Population Dashboard - Overview of Refugees and IDPs in Sudan Dashboard (as of 30 November 2026)",
+   "source": "ReliefWeb Sudan",
+   "link": "https://reliefweb.int/report/sudan/sudan-population-dashboard-overview-refugees-and-idps-sudan-dashboard-30-november-2026",
+   "date": "2026-12-16T09:04:00.000Z"
+  },
+  {
+   "headline": "UNHCR Sudan - Overview of Refugees and Asylum-seekers in Sudan Dashboard, as of 30 November 2026",
+   "source": "ReliefWeb Sudan",
+   "link": "https://reliefweb.int/report/sudan/unhcr-sudan-overview-refugees-and-asylum-seekers-sudan-dashboard-30-november-2026",
+   "date": "2026-12-16T09:03:48.000Z"
+  },
+  {
    "headline": "مصفوفة تتبع النزوح تسجل نسبة العائدين من مصر الي السودان تقدر ب 79% وتشاد اقل من 20%",
    "source": "Sudan War Monitor",
    "link": "https://sudanwarmonitor.com/p/79-20",
@@ -106,6 +214,18 @@
    "source": "Sudan War Monitor",
    "link": "https://sudanwarmonitor.com/p/aa3",
    "date": "2026-12-16T07:52:55.000Z"
+  },
+  {
+   "headline": "Sudan: Ngok Dinka and Misseriya communities reaffirm commitment to peaceful coexistence ahead of the 2026–2027 cattle migration season",
+   "source": "ReliefWeb Sudan",
+   "link": "https://reliefweb.int/report/sudan/ngok-dinka-and-misseriya-communities-reaffirm-commitment-peaceful-coexistence-ahead-2026-2027-cattle-migration-season",
+   "date": "2026-12-16T05:43:50.000Z"
+  },
+  {
+   "headline": "Sudan, Africa | Complex Emergency - Revised Emergency Appeal (MDRSD033), Revision #3",
+   "source": "ReliefWeb Sudan",
+   "link": "https://reliefweb.int/report/sudan/sudan-africa-complex-emergency-revised-emergency-appeal-mdrsd033-revision-3",
+   "date": "2026-12-16T00:36:51.000Z"
   },
   {
    "headline": "الطيران المسير يوقع 10 قتلى واصابة امرأتين في منطقة غبيش",
