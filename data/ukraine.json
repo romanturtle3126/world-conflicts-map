@@ -2,11 +2,11 @@
  "schemaVersion": 1,
  "map": "ukraine",
  "meta": {
-  "lastUpdated": "2026-12-18T06:04:14-05:00",
-  "coverage": "2026-10-10 to 2026-12-18",
+  "lastUpdated": "2026-12-19T06:04:25-05:00",
+  "coverage": "2026-10-10 to 2026-12-19",
   "notes": [
-   "Refreshed 2026-12-18 (about 11:00 UTC run) from the headline leads, Telegram previews of kpszsu, GeneralStaffZSU and mod_russia, ISW's Dec 17 assessment (via criticalthreats.org), and BBC, Kyiv Independent and Ukrinform articles opened in full.",
-   "No X posts were read this run (no x.com searches were made). The kpszsu Telegram preview showed only live alert traffic, so Ukraine's overnight tally comes from the Air Force report as relayed by Ukrinform. ISW's Dec 18 assessment was not yet published. Ukrainska Pravda pages were blocked and not used; the Lipetsk air-base explosion and the Sloviansk and Kryvyi Rih strikes appeared only as headlines and were not added.",
+   "Refreshed 2026-12-19 (about 06:00 Eastern Time) from the headline leads, Telegram previews of kpszsu, GeneralStaffZSU and mod_russia, ISW's Dec 18 assessment (via criticalthreats.org), and Kyiv Independent and Ukrinform articles opened in full.",
+   "No X posts could be read: site:x.com searches returned no x.com results. The kpszsu Telegram preview showed only live alert traffic, so Ukraine's overnight tally comes from the Air Force report as relayed by Ukrinform. ISW's Dec 19 assessment was not yet published. Ukrainska Pravda pages were not opened. Strikes on Odesa, Kharkiv, Lutsk and Novovolynsk appeared only as headlines and were not added.",
    "Coordinates are city-level or approximate (see coordPrecision); markers flagged 'oblast' are not geolocated.",
    "Casualty figures are as reported by the cited outlet at time of writing and may have been revised."
   ]
@@ -9267,17 +9267,155 @@
     }
    ],
    "read": "full"
+  },
+  {
+   "id": "zhytomyr-1218",
+   "date": "2026-12-18",
+   "region": "rear",
+   "oblast": "Zhytomyr",
+   "front": "Rear (Zhytomyr)",
+   "type": "drone",
+   "status": "ONE_PARTY",
+   "title": "Russian strike on Zhytomyr apartment buildings injures four, including a child",
+   "caption": "Zhytomyr Regional Military Administration head Vitalii Bunechko says a Russian attack on the evening of Dec 18 hit ordinary apartment buildings in Zhytomyr, starting fires that were later put out. Four people, including one child, were hospitalised. The weapon type was not stated.",
+   "lat": 50.2624,
+   "lon": 28.6791,
+   "coordPrecision": "city",
+   "place": "Zhytomyr",
+   "sources": [
+    {
+     "id": "ukrinform_zhytomyr_1218",
+     "title": "Ukrinform: Russian strike on Zhytomyr residential buildings injures four, including child (Dec 18)",
+     "url": "https://www.ukrinform.net/rubric-ato/4196882-russian-strike-on-zhytomyr-residential-buildings-injures-four-including-child.html"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "ilsky-1218",
+   "date": "2026-12-18",
+   "region": "russia",
+   "oblast": "Krasnodar Krai",
+   "front": "Russia (deep strikes)",
+   "type": "deep-strike",
+   "status": "UNVERIFIED",
+   "title": "Ilsky oil refinery in Krasnodar Krai reportedly hit by Ukrainian drones; large fire reported",
+   "caption": "The Ukrainian monitoring channel Exilenova Plus reported a large fire at the Ilsky refinery late on Dec 18, and the independent Russian channel Astra said Russian forces in Krasnodar Krai were repelling a Ukrainian attack. The Kyiv Independent could not verify the reports, and neither Ukraine nor Russia had commented. The refinery processes about 6.6 million tonnes a year and was hit previously on Nov 16.",
+   "lat": 44.8422,
+   "lon": 38.5669,
+   "coordPrecision": "city",
+   "place": "Il’skiy",
+   "sources": [
+    {
+     "id": "ki_ilsky_1218",
+     "title": "Kyiv Independent: Ukraine reportedly strikes Russia's Ilsky oil refinery (Dec 18)",
+     "url": "https://kyivindependent.com/ukraine-reportedly-strikes-russias-ilsky-oil-refinery/"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "sulina-1218",
+   "date": "2026-12-18",
+   "region": "crimea-sea",
+   "oblast": "Black Sea (Romanian coast)",
+   "front": "Black Sea",
+   "type": "naval",
+   "status": "ONE_PARTY",
+   "title": "Drones hit three commercial ships off Romania's Black Sea coast; one on fire",
+   "caption": "Romanian officials say drones struck three ships in two incidents on Dec 18: the Panama-flagged Oris Sofi about 13 km southeast of Sulina (bound for Ukraine's Ismail port, deck fire; all 14 crew rescued, the captain injured), the Togo-flagged GMA Sultan about 4.3 km off the coast and the Cyprus-flagged Queen B II about 8.7 km off the coast. Romania's Foreign Ministry blamed Russia's war against Ukraine, calling it an irresponsible escalation, but authorities did not say where the drones came from. Russia has not claimed these strikes in the sources read.",
+   "lat": 45.1556,
+   "lon": 29.654,
+   "coordPrecision": "approx",
+   "place": "Sulina",
+   "sources": [
+    {
+     "id": "ki_ships_1219",
+     "title": "Kyiv Independent: Drones strike 3 ships off Romania's Black Sea coast (Dec 19)",
+     "url": "https://kyivindependent.com/drones-strike-3-ships-off-romanias-black-sea-coast/"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "cherkasy-1219",
+   "date": "2026-12-19",
+   "region": "rear",
+   "oblast": "Cherkasy",
+   "front": "Rear (Cherkasy)",
+   "type": "missile",
+   "status": "ONE_PARTY",
+   "title": "Overnight ballistic missile and drone strike on Cherkasy kills one, injures four",
+   "caption": "Cherkasy Regional Military Administration head Ihor Taburets says Russian ballistic missiles and jet-powered drones hit Cherkasy city overnight. A 65-year-old man was killed, his body recovered from a burning residential building, and four people were injured. At least three residential buildings were damaged, one destroyed. He also reports damage to a critical infrastructure facility in Cherkasy district and a private enterprise in Uman district.",
+   "lat": 49.4445,
+   "lon": 32.0574,
+   "coordPrecision": "city",
+   "place": "Cherkasy",
+   "sources": [
+    {
+     "id": "ukrinform_cherkasy_1219",
+     "title": "Ukrinform: Russian ballistic missile and drone strikes on Cherkasy kill one and injure four overnight (Dec 19)",
+     "url": "https://www.ukrinform.net/rubric-ato/4196939-russian-ballistic-missile-and-drone-strikes-on-cherkasy-kill-one-and-injure-four-overnight.html"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "zaporizhzhia-1219",
+   "date": "2026-12-19",
+   "region": "south",
+   "oblast": "Zaporizhzhia",
+   "front": "Zaporizhzhia",
+   "type": "drone",
+   "status": "ONE_PARTY",
+   "title": "Overnight Russian attack on Zaporizhzhia kills one, injures three including a 5-year-old girl",
+   "caption": "Zaporizhzhia Oblast Governor Mykhailo Semikin says an overnight Russian attack killed a 44-year-old man and injured three people, including a 5-year-old girl, a 58-year-old man and a 60-year-old woman. A residential building in Voznesenivskyi district and three other houses were damaged. The weapon type was not stated; Ukrinform later reported further injuries in the city that morning.",
+   "lat": 47.8517,
+   "lon": 35.1171,
+   "coordPrecision": "city",
+   "place": "Zaporizhzhya",
+   "sources": [
+    {
+     "id": "ki_zap_1219",
+     "title": "Kyiv Independent: Russian attack on Zaporizhzhia kills 1, injures 3, including 5-year-old child (Dec 19)",
+     "url": "https://kyivindependent.com/russian-attack-on-zaporizhzhia-kills-1-injures-3-including-5-year-old-child/"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "rostov-1219",
+   "date": "2026-12-19",
+   "region": "russia",
+   "oblast": "Rostov",
+   "front": "Russia (deep strikes)",
+   "type": "deep-strike",
+   "status": "UNVERIFIED",
+   "title": "Drone attack on Rostov-on-Don; smoke reported near Rostvertol helicopter plant",
+   "caption": "Telegram monitoring channels reported a Ukrainian drone attack on Rostov-on-Don overnight, with smoke near the Rostvertol aviation plant, one of Russia's largest military helicopter makers. ASTRA found drone damage to buildings less than 1 km from the factory and said it was likely hit. Governor Yuri Slyusar says a drone attack damaged six apartment buildings. Ukraine's military had not commented, and the Kyiv Independent could not verify the damage to the plant.",
+   "lat": 47.22,
+   "lon": 39.7077,
+   "coordPrecision": "city",
+   "place": "Rostov-on-Don",
+   "sources": [
+    {
+     "id": "ki_rostov_1219",
+     "title": "Kyiv Independent: Smoke seen near aviation plant in Russia's Rostov Oblast amid Ukrainian attack (Dec 19)",
+     "url": "https://kyivindependent.com/smoke-seen-near-aviation-plant-in-russias-rostov-oblast-amid-ukrainian-attack/"
+    }
+   ],
+   "read": "full"
   }
  ],
  "stats": [
   {
    "label": "Russian military personnel losses (cumulative, since Feb 24, 2022)",
    "category": "casualties",
-   "asOf": "2026-12-18",
+   "asOf": "2026-12-19",
    "status": "ONE_PARTY",
    "ukraine": {
-    "value": "About 1,693,039 killed and wounded as of Dec 18, including +1,526 over the past day (General Staff)",
-    "source": "gs_loss_1218"
+    "value": "About 1,694,757 killed and wounded as of Dec 19, including +1,718 over the past day (General Staff)",
+    "source": "gs_loss_1219"
    },
    "russia": {
     "value": "No official cumulative figure published",
@@ -9311,11 +9449,11 @@
   {
    "label": "Russian equipment losses (cumulative)",
    "category": "equipment",
-   "asOf": "2026-12-18",
+   "asOf": "2026-12-19",
    "status": "ONE_PARTY",
    "ukraine": {
-    "value": "12,564 tanks; 26,342 AFVs; 53,733 artillery; 2,354 MLRS; 1,817 air defence; 457 aircraft; 356 helicopters; 647,872 operational-tactical UAVs (General Staff, Dec 18)",
-    "source": "gs_loss_1218"
+    "value": "12,566 tanks; 26,350 AFVs; 53,754 artillery; 2,358 MLRS; 1,818 air defence; 457 aircraft; 356 helicopters; 648,550 operational-tactical UAVs (General Staff, Dec 19)",
+    "source": "gs_loss_1219"
    },
    "russia": {
     "value": "No official figure published",
@@ -11047,6 +11185,36 @@
    "russia": {
     "value": "MoD claims 341 fixed-wing drones destroyed overnight over Belgorod, Bryansk, Kursk, Lipetsk and Rostov oblasts, Krasnodar krai, Crimea and the Black and Azov seas",
     "source": "mod_pvo_1218"
+   },
+   "independent": []
+  },
+  {
+   "label": "Russian drones and missiles launched at Ukraine (night of Dec 18-19)",
+   "category": "shootdowns",
+   "asOf": "2026-12-19",
+   "status": "ONE_PARTY",
+   "ukraine": {
+    "value": "Air Force (prelim., 07:30): 155 Shahed-type strike drones from 18:00 on Dec 18 (127 jet-powered), three ballistic missiles from Voronezh region, plus Gerbera and Parodiya decoys; 126 drones downed or suppressed; hits at 14 locations, debris at 12",
+    "source": "air_force_1219"
+   },
+   "russia": {
+    "value": "MoD says it struck the Preobrazhensky road-rail bridge in Zaporizhzhia, the Kharkiv Oblast CHP-2 and a 110 kV substation at Kryzhopil (Vinnytsia Oblast); no launch count",
+    "source": "mod_strikes_1219"
+   },
+   "independent": []
+  },
+  {
+   "label": "Ukrainian drones shot down over Russia (night of Dec 18-19)",
+   "category": "shootdowns",
+   "asOf": "2026-12-19",
+   "status": "ONE_PARTY",
+   "ukraine": {
+    "value": "No count published",
+    "source": null
+   },
+   "russia": {
+    "value": "MoD claims 180 fixed-wing drones destroyed overnight over Rostov Oblast, Krasnodar krai, Crimea and the Azov and Black seas",
+    "source": "mod_pvo_1219"
    },
    "independent": []
   }
@@ -13891,6 +14059,56 @@
    "id": "ukrinform_mykolaiv_1218",
    "title": "Ukrinform: Russian invaders attack Mykolaiv with drones, leaving residential buildings without heating (Dec 18)",
    "url": "https://www.ukrinform.net/rubric-ato/4196608-russian-invaders-attack-mykolaiv-with-drones-leaving-residential-buildings-without-heating.html"
+  },
+  {
+   "id": "air_force_1219",
+   "title": "Ukrinform: Air defences shoot down 126 Russian drones launched against Ukraine since evening (Dec 19)",
+   "url": "https://www.ukrinform.net/rubric-ato/4196934-air-defences-shoot-down-126-russian-drones-launched-against-ukraine-since-evening.html"
+  },
+  {
+   "id": "mod_strikes_1219",
+   "title": "Russian Defence Ministry (Telegram): strikes on Ukrainian infrastructure (Dec 19)",
+   "url": "https://t.me/mod_russia/70094"
+  },
+  {
+   "id": "mod_pvo_1219",
+   "title": "Russian Defence Ministry (Telegram): 180 Ukrainian drones destroyed overnight (Dec 19)",
+   "url": "https://t.me/mod_russia/70095"
+  },
+  {
+   "id": "gs_loss_1219",
+   "title": "General Staff of Ukraine (Telegram): Russian combat losses as of Dec 19",
+   "url": "https://t.me/GeneralStaffZSU/43231"
+  },
+  {
+   "id": "ukrinform_cherkasy_1219",
+   "title": "Ukrinform: Russian ballistic missile and drone strikes on Cherkasy kill one and injure four overnight (Dec 19)",
+   "url": "https://www.ukrinform.net/rubric-ato/4196939-russian-ballistic-missile-and-drone-strikes-on-cherkasy-kill-one-and-injure-four-overnight.html"
+  },
+  {
+   "id": "ukrinform_zhytomyr_1218",
+   "title": "Ukrinform: Russian strike on Zhytomyr residential buildings injures four, including child (Dec 18)",
+   "url": "https://www.ukrinform.net/rubric-ato/4196882-russian-strike-on-zhytomyr-residential-buildings-injures-four-including-child.html"
+  },
+  {
+   "id": "ki_zap_1219",
+   "title": "Kyiv Independent: Russian attack on Zaporizhzhia kills 1, injures 3, including 5-year-old child (Dec 19)",
+   "url": "https://kyivindependent.com/russian-attack-on-zaporizhzhia-kills-1-injures-3-including-5-year-old-child/"
+  },
+  {
+   "id": "ki_rostov_1219",
+   "title": "Kyiv Independent: Smoke seen near aviation plant in Russia's Rostov Oblast amid Ukrainian attack (Dec 19)",
+   "url": "https://kyivindependent.com/smoke-seen-near-aviation-plant-in-russias-rostov-oblast-amid-ukrainian-attack/"
+  },
+  {
+   "id": "ki_ilsky_1218",
+   "title": "Kyiv Independent: Ukraine reportedly strikes Russia's Ilsky oil refinery (Dec 18)",
+   "url": "https://kyivindependent.com/ukraine-reportedly-strikes-russias-ilsky-oil-refinery/"
+  },
+  {
+   "id": "ki_ships_1219",
+   "title": "Kyiv Independent: Drones strike 3 ships off Romania's Black Sea coast (Dec 19)",
+   "url": "https://kyivindependent.com/drones-strike-3-ships-off-romanias-black-sea-coast/"
   }
  ]
 }
