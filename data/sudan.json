@@ -2,11 +2,10 @@
  "schemaVersion": 1,
  "map": "sudan",
  "meta": {
-  "lastUpdated": "2026-12-18T12:39:41-05:00",
+  "lastUpdated": "2026-12-19T07:23:17-05:00",
   "coverage": "2026-10-19 to 2026-12-17",
   "notes": [
-   "Refreshed Dec 18, 2026 (about 7:20 AM Toronto) from Radio Dabanga (read in full in the live browser), Sudan War Monitor (Arabic, read in full), and ReliefWeb (IOM and UNHCR releases read in full). Research window from 24 hours before the Dec 17 update until now.",
-   "Radio Dabanga's Dec 17 West Kordofan report covered two vehicle strikes: the El Ghubeish-Bilala strike is already recorded as ghubaysh-1214 and was not duplicated; the Umm Khairin (Wad Banda locality) strike is new. The IOM Blue Nile release posted Dec 18 (originally published Dec 8) repeats the more-than-257,000 displaced figure already in the stats, so no stat was refreshed. Sudanese political and civilian groups meeting in Kigali agreed on Dec 16 to pursue a humanitarian truce before political dialogue (Radio Dabanga); it is not mapped because Kigali is outside the Sudan map bounds. All seven feed sources reported ok."
+   "Stat refresh retry Dec 19, 2026: row 'who' shortened to the 120-character schema limit after the first merge quarantined the stat; event al-qadarif-1216-2 already merged in the same run."
   ]
  },
  "events": [
@@ -1513,6 +1512,29 @@
    ]
   },
   {
+   "id": "al-qadarif-1216-2",
+   "date": "2026-12-16",
+   "region": "east",
+   "oblast": "Gedaref",
+   "front": "East & Port Sudan",
+   "type": "other",
+   "status": "CONFIRMED",
+   "title": "225 people flee Gedaref city as insecurity rises, IOM says",
+   "caption": "The International Organization for Migration reported that 225 people were displaced on Wednesday Dec 16, 2026 from Gedaref city, the capital of Gedaref state, because of increasing insecurity. According to the IOM, the displaced went to locations in Port Sudan locality in Red Sea state and New Halfa locality in Kassala state. Sudan War Monitor reported the IOM figures on Dec 19.",
+   "lat": 14.0349,
+   "lon": 35.3834,
+   "coordPrecision": "city",
+   "place": "Al Qadarif",
+   "sources": [
+    {
+     "id": "swm_1219_gedaref",
+     "title": "Sudan War Monitor: 225 people displaced from Gedaref city, East Sudan (IOM) (Arabic), Dec 19",
+     "url": "https://sudanwarmonitor.com/p/225-c30"
+    }
+   ],
+   "read": "full"
+  },
+  {
    "id": "adikong-1217",
    "date": "2026-12-17",
    "region": "darfur",
@@ -1575,8 +1597,8 @@
   {
    "label": "Sudan: acute food insecurity",
    "category": "humanitarian",
-   "asOf": "2026-10-26",
-   "asOfNote": "Oct 26, 2026",
+   "asOf": "2026-12-19",
+   "asOfNote": "Dec 19, 2026",
    "status": "CONFIRMED",
    "rows": [
     {
@@ -1588,11 +1610,17 @@
      "who": "Same statement",
      "value": "5 million people at emergency levels of hunger; more than 825,000 children could suffer severe acute malnutrition",
      "source": "dabanga_1127_famine"
+    },
+    {
+     "who": "Senior Team of the Sudan Preparedness Plan (joint statement, Dec 19)",
+     "value": "Partners urgently call for $1.35 billion, prioritising 3.7 million people facing acute needs across Darfur and Kordofan regions and Blue Nile State; every warning threshold under the Preparedness Plan activated in November has been crossed, and child malnutrition has exceeded emergency thresholds in nearly half of areas surveyed",
+     "source": "reliefweb_1219_food"
     }
    ],
-   "note": "The statement named the war — displacement, infrastructure damage and disrupted food production — as the main driver, and urged both sides to allow unimpeded aid deliveries.",
+   "note": "The Oct 26 statement named the war as the main driver. The Dec 19 joint statement said an El Nino-induced drought, soaring food prices and conflict have devastated livelihoods, and warned more families will face emergency and catastrophic hunger in 2027 without urgent action ahead of the lean season.",
    "sources": [
-    "dabanga_1127_famine"
+    "dabanga_1127_famine",
+    "reliefweb_1219_food"
    ]
   },
   {
@@ -1996,6 +2024,16 @@
    "id": "swm_1218_adikong",
    "title": "Sudan War Monitor: drone targeting of the Adikong area in West Darfur (Arabic), Dec 18",
    "url": "https://sudanwarmonitor.com/p/0f5"
+  },
+  {
+   "id": "swm_1219_gedaref",
+   "title": "Sudan War Monitor: 225 people displaced from Gedaref city, East Sudan (IOM) (Arabic), Dec 19",
+   "url": "https://sudanwarmonitor.com/p/225-c30"
+  },
+  {
+   "id": "reliefweb_1219_food",
+   "title": "ReliefWeb: Joint statement - Urgent action needed to avert a worsening food and nutrition catastrophe in Sudan, Dec 19",
+   "url": "https://reliefweb.int/report/sudan/joint-statement-urgent-action-needed-avert-worsening-food-and-nutrition-catastrophe-sudan"
   }
  ]
 }

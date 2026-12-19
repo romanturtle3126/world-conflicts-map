@@ -2,6 +2,22 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-19 07:23 Toronto — Sudan — OK
+- Stats: 1 updated, 0 added
+- Totals: 51 events, 4 stats, 71 sources; coverage 2026-10-19 to 2026-12-17
+
+## 2026-12-19 07:23 Toronto — FAILED (data not changed)
+- incoming file data/incoming/sudan.json missing or not valid JSON: ENOENT: no such file or directory, open '/tmp/sudan-rescue-1219/data/incoming/sudan.json'
+
+## 2026-12-19 07:22 Toronto — Sudan — OK (partial — 1 quarantined)
+- Added 1 event(s):
+  - `al-qadarif-1216-2` 2026-12-16 [CONFIRMED] 225 people flee Gedaref city as insecurity rises, IOM says
+- Quarantined 1 item(s) — NOT merged:
+  - stat "Sudan: acute food insecurity": stats[1] "Sudan: acute food insecurity": row #3 needs "who" and "value"
+- 2 new source link(s)
+- Totals: 51 events, 4 stats, 71 sources; coverage 2026-10-19 to 2026-12-17
+- warning: source "reliefweb_1219_food" is not used by any event or stat
+
 ## 2026-12-19 06:36 Toronto — Middle East — OK
 - Added 5 event(s):
   - `nablus-1219` 2026-12-19 [CONFIRMED] Israel raises West Bank readiness and shuts 50+ checkpoints; IDF cites no specific threat
