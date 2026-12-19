@@ -2,6 +2,18 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-19 06:36 Toronto — Middle East — OK
+- Added 5 event(s):
+  - `nablus-1219` 2026-12-19 [CONFIRMED] Israel raises West Bank readiness and shuts 50+ checkpoints; IDF cites no specific threat
+  - `maghazi-1219` 2026-12-19 [ONE_PARTY] Medics and Wafa say Israeli strike on a home in Maghazi camp killed a mother and her 14-year-old daughter
+  - `khasab-1219` 2026-12-19 [DISPUTED] Iran says two more tankers hit mines and burned in Hormuz on Dec 19; AFP analysis finds no confirmed mine strike in ~200 attacks
+  - `beirut-1218` 2026-12-18 [CONFIRMED] UN Security Council votes for phased withdrawal of UNIFIL from Lebanon during 2027
+  - `riyadh-1218` 2026-12-18 [ONE_PARTY] Houthis claim five operations on Riyadh refinery, power station, Jazan and Hawiyah gas plant, and 132 Saudi raids in 24 hours
+- Stats: 2 updated, 0 added
+- Lanes: 2 updated
+- 13 new source link(s)
+- Totals: 341 events, 18 stats, 603 sources; coverage 2026-10-06 to 2026-12-19
+
 ## 2026-12-19 06:04 Toronto — Ukraine — OK
 - Added 6 event(s):
   - `cherkasy-1219` 2026-12-19 [ONE_PARTY] Overnight ballistic missile and drone strike on Cherkasy kills one, injures four

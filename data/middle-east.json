@@ -2,10 +2,12 @@
  "schemaVersion": 1,
  "map": "middle-east",
  "meta": {
-  "lastUpdated": "2026-12-18T06:37:08-05:00",
-  "coverage": "2026-10-06 to 2026-12-18",
+  "lastUpdated": "2026-12-19T06:36:54-05:00",
+  "coverage": "2026-10-06 to 2026-12-19",
   "notes": [
-   "Hormuz lane text shortened to fit the 1500-character limit; other items of the Dec 18 run merged earlier in the day."
+   "Refreshed Dec 19 2026 (about 7:00 am Eastern Time) from the headline leads file, official IDF, IRNA, Tasnim, Houthi and Gaza MoH Telegram posts, Al Jazeera, Al-Monitor (Reuters, AFP), Middle East Eye, BBC, CTP-ISW Iran Update of Dec 18 and the UN OCHA oPt situation report of Dec 17.",
+   "Not read: UKMTO (site blocked) and the ISW site (blocked; the CTP copy was read, with nothing significant on strikes). X searches returned no posts; CENTCOM was checked through its press-release feed only. No CENTCOM or Saudi reply to the Dec 18-19 claims was read.",
+   "Marker positions are approximate (see coordPrecision)."
   ]
  },
  "events": [
@@ -10888,6 +10890,226 @@
      "source": "tg_mohgaza_7838"
     }
    ]
+  },
+  {
+   "id": "beirut-1218",
+   "date": "2026-12-18",
+   "region": "lebanon",
+   "oblast": "Lebanon (UN Security Council)",
+   "front": "Lebanon & Syria",
+   "type": "diplomacy",
+   "status": "CONFIRMED",
+   "title": "UN Security Council votes for phased withdrawal of UNIFIL from Lebanon during 2027",
+   "caption": "The 15-member council adopted France's resolution on Dec 18: UNIFIL withdraws over a year, continuing some tasks such as demining south of the Litani and army liaison, with a decision on future multilateral support due by end of March. Lebanon's PM Nawaf Salam welcomed it but said it fell short as it did not call for a permanent ceasefire. Hezbollah says it disregards Israel's occupation of parts of south Lebanon. The marker is at Beirut.",
+   "lat": 33.8933,
+   "lon": 35.5016,
+   "coordPrecision": "city",
+   "place": "Beirut",
+   "read": "full",
+   "sources": [
+    {
+     "id": "am_1218_unifil",
+     "title": "Al-Monitor (Reuters), UN Security Council backs phased UNIFIL exit from Lebanon (Dec 18)",
+     "url": "https://www.al-monitor.com/originals/2026/12/un-security-council-backs-phased-unifil-exit-lebanon"
+    },
+    {
+     "id": "mee_1219_hezb",
+     "title": "Middle East Eye live blog (AFP), Hezbollah says UN resolution disregards Israel's occupation of south Lebanon (Dec 19)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-says-un-resolution-disregards-israels-occupation-south-lebanon"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Lebanon (PM Nawaf Salam)",
+     "says": "Welcomes the resolution, which helps prevent a security vacuum, but it falls short of Lebanon's expectations, including a call for a permanent ceasefire.",
+     "source": "am_1218_unifil"
+    },
+    {
+     "who": "France (FM Barrot)",
+     "says": "Allows a gradual, orderly UNIFIL withdrawal through 2027 without a security vacuum.",
+     "source": "am_1218_unifil"
+    },
+    {
+     "who": "Hezbollah",
+     "says": "The resolution is a dangerous turning point that disregards Israel's occupation and attacks.",
+     "source": "mee_1219_hezb"
+    }
+   ]
+  },
+  {
+   "id": "riyadh-1218",
+   "date": "2026-12-18",
+   "region": "yemen",
+   "oblast": "Riyadh, Jazan, Eastern Province (Saudi Arabia) / Yemen",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "missile",
+   "status": "ONE_PARTY",
+   "title": "Houthis claim five operations on Riyadh refinery, power station, Jazan and Hawiyah gas plant, and 132 Saudi raids in 24 hours",
+   "caption": "The Houthi military statement of Dec 18 names the Riyadh refinery and distillation towers, Riyadh's ninth power station, a Jazan power station, the Hawiyah gas plant in the Eastern Province and Saudi concentrations in Taiz and eastern al-Jawf. A separate statement claims 132 Saudi air raids and missiles on Sanaa, Taiz, Lahij, Saada, Hajjah, Hodeidah and al-Jawf, 8,300 in total since the escalation. Middle East Eye reports Houthi-affiliated media saying a Dec 19 coalition attack on Sanaa wounded a child and two women. No Saudi or coalition account of these claims was read; the claims are unverified. The marker is at Riyadh.",
+   "lat": 24.6877,
+   "lon": 46.7219,
+   "coordPrecision": "oblast",
+   "place": "Riyadh",
+   "read": "full",
+   "sources": [
+    {
+     "id": "tg_army21ye_4270",
+     "title": "Houthi military spokesman Telegram (Arabic), five operations on Riyadh refinery and other Saudi sites, Dec 18",
+     "url": "https://t.me/army21ye/4270"
+    },
+    {
+     "id": "tg_army21ye_4273",
+     "title": "Houthi military spokesman Telegram (Arabic), 132 Saudi raids in 24 hours, Dec 18",
+     "url": "https://t.me/army21ye/4273"
+    },
+    {
+     "id": "mee_1219_sanaa",
+     "title": "Middle East Eye live blog, Child, two women injured in Saudi-led coalition's attack on Sanaa (Dec 19)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/child-two-women-injured-saudi-led-coalitions-attack-sanaa"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Houthi military spokesman",
+     "says": "Five operations on Saudi sites and Saudi concentrations in Taiz and al-Jawf on Dec 18.",
+     "source": "tg_army21ye_4270"
+    },
+    {
+     "who": "Houthi military spokesman",
+     "says": "Saudi aircraft and missiles made 132 raids in 24 hours on seven areas, killing and wounding civilians including children and women.",
+     "source": "tg_army21ye_4273"
+    },
+    {
+     "who": "Houthi-affiliated media (via Middle East Eye)",
+     "says": "A coalition attack on Sanaa on Dec 19 wounded a child and two women.",
+     "source": "mee_1219_sanaa"
+    }
+   ]
+  },
+  {
+   "id": "nablus-1219",
+   "date": "2026-12-19",
+   "region": "westbank",
+   "oblast": "West Bank",
+   "front": "Gaza & West Bank",
+   "type": "ground",
+   "status": "CONFIRMED",
+   "title": "Israel raises West Bank readiness and shuts 50+ checkpoints; IDF cites no specific threat",
+   "caption": "The IDF says Central Command raised its readiness overnight and reinforced forces after a situational assessment, with no specific instructions to the public. Al Jazeera correspondents report more than 50 checkpoints closed, including around Ramallah, Nablus, Qalqilya, Salfit and Tubas, and at least 16 Palestinians detained in overnight raids; Wafa says all gates around Nablus were closed. Palestinian analyst Xavier Abu Eid called the deployment unusual. The marker is at Nablus as a general position for the West Bank.",
+   "lat": 32.2211,
+   "lon": 35.2544,
+   "coordPrecision": "oblast",
+   "place": "Nablus",
+   "read": "full",
+   "sources": [
+    {
+     "id": "aj_1219_wb",
+     "title": "Al Jazeera, Israeli army shuts roads, tightens restrictions across occupied West Bank (Dec 19)",
+     "url": "https://www.aljazeera.com/news/2026/12/19/israeli-army-shuts-roads-tightens-restrictions-across-occupied-west-bank"
+    },
+    {
+     "id": "tg_idf_19628",
+     "title": "IDF Telegram, Central Command raises readiness and reinforces forces, Dec 19",
+     "url": "https://t.me/idfofficial/19628"
+    }
+   ],
+   "claims": [
+    {
+     "who": "IDF",
+     "says": "Central Command raised readiness and reinforced forces; proactive offensive operations continue; no specific instructions to the public; asked people not to share unofficial reports.",
+     "source": "tg_idf_19628"
+    },
+    {
+     "who": "Wafa (via Al Jazeera)",
+     "says": "Israeli forces closed all checkpoints and gates around Nablus and crossings between Ramallah and Jerusalem.",
+     "source": "aj_1219_wb"
+    }
+   ]
+  },
+  {
+   "id": "maghazi-1219",
+   "date": "2026-12-19",
+   "region": "gaza",
+   "oblast": "Gaza Strip (central)",
+   "front": "Gaza & West Bank",
+   "type": "airstrike",
+   "status": "ONE_PARTY",
+   "title": "Medics and Wafa say Israeli strike on a home in Maghazi camp killed a mother and her 14-year-old daughter",
+   "caption": "Al Jazeera, citing medical sources and Wafa, says the pre-dawn strike hit an apartment of the Abu Shawarib family; Suha Abu Shawarib, 43, and Alma Ismail, 14, were killed and several people were wounded. The Gaza health ministry's Dec 19 report counts 6 deaths and 12 injuries in 48 hours and 1,794 killed since the Oct 2025 ceasefire. No Israeli comment on this strike was found. The marker is at Deir el-Balah, the nearest listed town; the camp is within about 5 km.",
+   "lat": 31.4183,
+   "lon": 34.3493,
+   "coordPrecision": "approx",
+   "place": "Dayr al Balah",
+   "read": "full",
+   "sources": [
+    {
+     "id": "aj_1219_maghazi",
+     "title": "Al Jazeera, Israeli air attack on central Gaza kills mother and her teenage daughter (Dec 19)",
+     "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter"
+    },
+    {
+     "id": "tg_mohgaza_7839",
+     "title": "Gaza Ministry of Health Telegram (Arabic), daily statistical report, Dec 19",
+     "url": "https://t.me/MOHMediaGaza/7839"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Gaza medical sources and Wafa (via Al Jazeera)",
+     "says": "An Israeli air strike on an apartment in Maghazi camp killed a woman and her teenage daughter before dawn on Dec 19.",
+     "source": "aj_1219_maghazi"
+    },
+    {
+     "who": "Gaza Ministry of Health",
+     "says": "6 deaths (4 new, 2 from earlier wounds) and 12 injuries reached hospitals in 48 hours; 1,794 killed since the ceasefire.",
+     "source": "tg_mohgaza_7839"
+    }
+   ]
+  },
+  {
+   "id": "khasab-1219",
+   "date": "2026-12-19",
+   "region": "gulf",
+   "oblast": "Strait of Hormuz",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "naval",
+   "status": "DISPUTED",
+   "title": "Iran says two more tankers hit mines and burned in Hormuz on Dec 19; AFP analysis finds no confirmed mine strike in ~200 attacks",
+   "caption": "The Iranian Navy and the IRGC say two oil tankers on an unauthorised route struck mines and caught fire, one north of Umm al-Ghanam island and one east of the strait. AFP reviewed incident reports for about 200 attacks since Feb 28 and says none mentions a mine; BIMCO, Orbital Risk Intelligence and others say ships are being hit by drones and anti-ship missiles, and the IRGC has blamed mines more than 40 times in three months. The tankers' names and any US response were not found. The marker is at Khasab as a general position.",
+   "lat": 26.1799,
+   "lon": 56.2477,
+   "coordPrecision": "oblast",
+   "place": "Khasab",
+   "read": "full",
+   "sources": [
+    {
+     "id": "tg_irna_43354",
+     "title": "IRNA English Telegram, Iranian Navy: second violating tanker catches fire after striking a mine, Dec 19",
+     "url": "https://t.me/Irna_en/43354"
+    },
+    {
+     "id": "mee_1219_tankers",
+     "title": "Middle East Eye live blog, IRGC says two tankers violating restrictions catch fire after hitting mines (Dec 19)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-two-oil-tankers-violating-navigation-restrictions-fire-after"
+    },
+    {
+     "id": "am_1219_afp_mines",
+     "title": "Al-Monitor (AFP), Ships in Hormuz hit by strikes, not mines: sources, AFP analysis (Dec 19)",
+     "url": "https://www.al-monitor.com/originals/2026/12/ships-hormuz-hit-strikes-not-mines-sources-afp-analysis"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Iran (Navy, IRGC)",
+     "says": "Two violating tankers struck naval mines east of Hormuz and north of Umm al-Ghanam and caught fire on Dec 19.",
+     "source": "tg_irna_43354"
+    },
+    {
+     "who": "Shipping industry and experts (via AFP)",
+     "says": "No incident report among about 200 attacks mentions a mine; ships are hit by drones and missiles. The US military says it has cleared mines from the main routes.",
+     "source": "am_1219_afp_mines"
+    }
+   ]
   }
  ],
  "lanes": [
@@ -10895,17 +11117,27 @@
    "id": "hormuz-lane",
    "name": "Strait of Hormuz",
    "status": "DISPUTED",
-   "text": "Dec 17: Reuters, citing maritime security sources, says Iran hit at least eight oil tankers in 24 hours, the most in a day since the war began, including off Fujairah, where UKMTO says vessels reported projectile debris. The IRGC Navy declares a 'new phase of management' of the strait and says tankers in unauthorised ship-to-ship transfers will be watched more closely (Iranian claims; the US has disputed several mine claims). Dec 16-17: the IRGC Navy says six tankers exploded in Hormuz and the Iranian Army says it downed a US MQM-170 drone south of Qeshm (Iranian claims; no US reply read). Dec 14: Nakilat says Qatari LNG carrier Al Kharsaah was hit by an unidentified object, crew safe.",
+   "text": "Dec 19: the Iranian Navy and IRGC say two more tankers on an unauthorised route hit mines and burned, one north of Umm al-Ghanam island and one east of the strait; an AFP analysis of about 200 attacks since Feb 28 finds no mine strike, with experts pointing to drones and anti-ship missiles (the US says it cleared the main routes of mines). Dec 17: Reuters sources say Iran hit at least eight tankers in 24 hours, the most in a day since the war began, including off Fujairah. The IRGC Navy declares a 'new phase of management' of the strait and warns of firmer action on ship-to-ship transfers (Iranian claims).",
    "sources": [
+    {
+     "id": "tg_irna_43354",
+     "title": "IRNA English Telegram, Iranian Navy: second violating tanker catches fire after striking a mine, Dec 19",
+     "url": "https://t.me/Irna_en/43354"
+    },
+    {
+     "id": "mee_1219_tankers",
+     "title": "Middle East Eye live blog, IRGC says two tankers violating restrictions catch fire after hitting mines (Dec 19)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-two-oil-tankers-violating-navigation-restrictions-fire-after"
+    },
+    {
+     "id": "am_1219_afp_mines",
+     "title": "Al-Monitor (AFP), Ships in Hormuz hit by strikes, not mines: sources, AFP analysis (Dec 19)",
+     "url": "https://www.al-monitor.com/originals/2026/12/ships-hormuz-hit-strikes-not-mines-sources-afp-analysis"
+    },
     {
      "id": "am_1217_8tankers",
      "title": "Al-Monitor (Reuters), Iran hits at least eight oil tankers in a day, sources say (Dec 17)",
      "url": "https://www.al-monitor.com/originals/2026/12/iran-hits-least-eight-oil-tankers-day-sources-say"
-    },
-    {
-     "id": "mee_1217_fujairah",
-     "title": "Middle East Eye, UKMTO reports multiple unknown projectile debris at UAE's Fujairah anchorage (Dec 17)",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-reports-multiple-unknown-projectile-debris-uaes-fujairah-anchorage"
     },
     {
      "id": "aj_1218_hormuz",
@@ -10921,74 +11153,19 @@
      "id": "tg_irna_43317",
      "title": "IRNA English Telegram, IRGC Navy: four oil tankers explode east and west of the Strait of Hormuz, Dec 16",
      "url": "https://t.me/Irna_en/43317"
-    },
-    {
-     "id": "tg_tasnim_53713",
-     "title": "Tasnim English Telegram, IRGC Navy: two rogue tankers exploded east of Hormuz, Dec 17",
-     "url": "https://t.me/Tasnimnews_en/53713"
-    },
-    {
-     "id": "tg_tasnim_53718",
-     "title": "Tasnim English Telegram, Army PR: MQM-170 drone intercepted south of Qeshm, Dec 17",
-     "url": "https://t.me/Tasnimnews_en/53718"
-    },
-    {
-     "id": "tg_irna_43294",
-     "title": "IRNA English Telegram, IRGC Navy says it seized third US unmanned surface vessel, Dec 15-16",
-     "url": "https://t.me/Irna_en/43294"
-    },
-    {
-     "id": "tg_irna_43296",
-     "title": "IRNA English Telegram, Iranian Navy says tanker caught fire after striking a sea mine east of Hormuz, Dec 16",
-     "url": "https://t.me/Irna_en/43296"
-    },
-    {
-     "id": "mee_1215_usv",
-     "title": "Middle East Eye, Iran captures third US unmanned vessel in Strait of Hormuz, IRGC says (Dec 15)",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-captures-third-us-unmanned-vessel-strait-hormuz-irgc-says"
-    },
-    {
-     "id": "tg_irna_43274",
-     "title": "IRNA English Telegram, IRGC: two tankers explode after hitting mines north of Khasab, Dec 15",
-     "url": "https://t.me/Irna_en/43274"
-    },
-    {
-     "id": "tg_irna_43263",
-     "title": "IRNA English Telegram, IRGC Navy: two tankers hit sea mines north of Ghannam Island, Dec 14-15",
-     "url": "https://t.me/Irna_en/43263"
-    },
-    {
-     "id": "aj_1215_nakilat",
-     "title": "Al Jazeera, Qatar LNG carrier hit by unidentified object in Strait of Hormuz (Dec 15)",
-     "url": "https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz"
-    },
-    {
-     "id": "am_1215_indian",
-     "title": "Al-Monitor (Reuters), Two Indian seafarers missing after attack on ship off Oman coast (Dec 15)",
-     "url": "https://www.al-monitor.com/originals/2026/12/two-indian-seafarers-missing-after-attack-ship-oman-coast"
-    },
-    {
-     "id": "tg_tasnim_52724",
-     "title": "Tasnim English Telegram, IRGC Navy: explosion and fire on a supertanker south of the Strait of Hormuz, Dec 12",
-     "url": "https://t.me/Tasnimnews_en/52724"
-    },
-    {
-     "id": "mee_1212_tanker",
-     "title": "Middle East Eye live blog: Tanker struck by unknown projectile near Strait of Hormuz, UKMTO says (Dec 12)",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-struck-unknown-projectile-near-strait-hormuz-ukmto-says"
-    },
-    {
-     "id": "tg_tasnim_52682",
-     "title": "Tasnim English Telegram, oil tanker hit near Oman's Khasab port, relaying UKMTO, Dec 12",
-     "url": "https://t.me/Tasnimnews_en/52682"
-    },
-    {
-     "id": "mee_1212_centcom",
-     "title": "Middle East Eye live blog: Centcom claims 170 vessels redirected during Iran naval blockade (Dec 12)",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/centcom-claims-170-vessels-redirected-during-iran-naval-blockade"
     }
    ],
    "claims": [
+    {
+     "who": "Iran (Navy, IRGC)",
+     "says": "Two violating tankers hit naval mines and caught fire on Dec 19.",
+     "source": "tg_irna_43354"
+    },
+    {
+     "who": "Shipping industry and experts (via AFP)",
+     "says": "No incident among about 200 attacks involved a mine; ships are hit by drones and missiles.",
+     "source": "am_1219_afp_mines"
+    },
     {
      "who": "Maritime security sources (via Reuters)",
      "says": "At least eight tankers hit in 24 hours, the biggest daily number since February; Iran is targeting vessels used for ship-to-ship transfers off Fujairah.",
@@ -11008,81 +11185,6 @@
      "who": "Iran (IRGC Navy)",
      "says": "Four tankers exploded in eastern and western Hormuz on Dec 16 and two more on Dec 17 after mine strikes, with US jets covering them; the strait is under IRGC control.",
      "source": "tg_irna_43317"
-    },
-    {
-     "who": "Iran (Army)",
-     "says": "Intercepted a US MQM-170 drone south of Qeshm on Dec 17.",
-     "source": "tg_tasnim_53718"
-    },
-    {
-     "who": "Iran (IRGC Navy)",
-     "says": "Seized a third US unmanned surface vessel (Corsair, hull 307) in the strait on Dec 15; the strait is fully under IRGC Navy control.",
-     "source": "tg_irna_43294"
-    },
-    {
-     "who": "Iran (Navy)",
-     "says": "A tanker with its positioning systems off hit a mine east of Hormuz and caught fire on Dec 16.",
-     "source": "tg_irna_43296"
-    },
-    {
-     "who": "Iran (IRGC Navy)",
-     "says": "Two tankers hit mines north of Khasab / Ghannam Island overnight Dec 14-15; Hormuz remains under IRGC control.",
-     "source": "tg_irna_43274"
-    },
-    {
-     "who": "UKMTO (via Middle East Eye)",
-     "says": "A tanker was struck by an unknown projectile 15 nm north-east of Khasab on Dec 11; crew safe.",
-     "source": "mee_1212_tanker"
-    },
-    {
-     "who": "Iran (IRGC Navy)",
-     "says": "A supertanker with about 2 million barrels hit a mine south of Hormuz overnight Dec 11-12.",
-     "source": "tg_tasnim_52724"
-    },
-    {
-     "who": "US military (CENTCOM, via Middle East Eye)",
-     "says": "170 commercial vessels redirected since the blockade of Iran was reimposed on July 14, as of Dec 11.",
-     "source": "mee_1212_centcom"
-    },
-    {
-     "who": "Iran (IRGC Navy)",
-     "says": "Two tankers hit mines north of Qeshm and in eastern Hormuz on Dec 11; a third US underwater drone seized.",
-     "source": "tg_tasnim_52580"
-    },
-    {
-     "who": "Iran (Army)",
-     "says": "Downed a US MQM-170 drone over the Gulf and Hormuz on Dec 11.",
-     "source": "tg_irna_43133"
-    },
-    {
-     "who": "Iran (IRGC Navy)",
-     "says": "Two tankers with navigation systems off exploded during a ship-to-ship crude transfer in eastern Hormuz on Dec 9, on unauthorised routes.",
-     "source": "tg_irna_43113"
-    },
-    {
-     "who": "Iran (Navy)",
-     "says": "Tankers hit mines in a restricted area east of Hormuz on Dec 7 and Dec 8; strait closed until demands met.",
-     "source": "tg_irna_43078"
-    },
-    {
-     "who": "Iran (IRGC Navy)",
-     "says": "Five 'violating' tankers on an unauthorised route were struck by explosions and fires in the eastern strait on Dec 5.",
-     "source": "mee_1206_fivetankers"
-    },
-    {
-     "who": "Iran (IRGC Navy)",
-     "says": "A tanker exploded during a ship-to-ship transfer east of the strait; exports from the region stay suspended until the US blockade ends; a US unmanned vessel was seized.",
-     "source": "tg_irna_42909"
-    },
-    {
-     "who": "US CENTCOM",
-     "says": "Destroyed a second IRGC mine-laying sea drone on Dec 3; transit lanes clear of mines.",
-     "source": "cent_1203_seadrone"
-    },
-    {
-     "who": "Iran (IRGC Navy)",
-     "says": "Three more tankers hit mines on Dec 4 north of Khasab; two turned back; the whole strait is under IRGC Navy control.",
-     "source": "tg_irna_42884"
     }
    ],
    "points": [
@@ -11121,17 +11223,27 @@
    "id": "red-sea-lane",
    "name": "Red Sea / Bab el-Mandeb",
    "status": "ONE_PARTY",
-   "text": "Dec 16: the Saudi-linked tanker Lilac caught fire in the Gulf of Aden about 33 nm off Djibouti after a reported projectile hit; seven are missing and 19 rescued; the Houthis have not claimed it (maritime security sources suspect them). Dec 17: the coalition says it downed two Houthi drones aimed at Riyadh. Dec 15: the Houthis claim six operations on Saudi targets incl. Riyadh and Jeddah port (Saudi Arabia did not immediately confirm). UKMTO reports a bulk carrier boarded by an unknown small craft about 98 nm south of Nishtun in the Gulf of Aden, ship damaged, boarders gone. Dec 12: the Houthis claim five strikes on Saudi targets including Jeddah port and an East-West pipeline pumping station and warn of attacks on oil facilities; the coalition says it intercepted Houthi missiles and drones over Riyadh. Houthi drones hit the Yemeni coast guard headquarters in Aden after it intercepted an arms shipment. ",
+   "text": "Dec 18: the Houthis claim five operations on Saudi sites including the Riyadh refinery and Jazan and Hawiyah facilities, and 132 Saudi raids in 24 hours; Saudi authorities have not confirmed (Houthi claims). Dec 16: the Saudi-linked tanker Lilac caught fire in the Gulf of Aden about 33 nm off Djibouti after a reported projectile hit; seven are missing and 19 rescued, and the Houthis have not claimed it. Dec 17: the coalition says it downed two Houthi drones aimed at Riyadh. Dec 15: UKMTO reports a bulk carrier boarded by an unknown small craft about 98 nm south of Nishtun, Yemen.",
    "sources": [
+    {
+     "id": "tg_army21ye_4270",
+     "title": "Houthi military spokesman Telegram (Arabic), five operations on Riyadh refinery and other Saudi sites, Dec 18",
+     "url": "https://t.me/army21ye/4270"
+    },
+    {
+     "id": "tg_army21ye_4273",
+     "title": "Houthi military spokesman Telegram (Arabic), 132 Saudi raids in 24 hours, Dec 18",
+     "url": "https://t.me/army21ye/4273"
+    },
+    {
+     "id": "mee_1219_sanaa",
+     "title": "Middle East Eye live blog, Child, two women injured in Saudi-led coalition's attack on Sanaa (Dec 19)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/child-two-women-injured-saudi-led-coalitions-attack-sanaa"
+    },
     {
      "id": "bbc_1217_lilac",
      "title": "BBC, Seven missing after fire breaks out on Saudi-linked tanker off Djibouti's coast (Dec 17)",
      "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o"
-    },
-    {
-     "id": "am_1217_8tankers",
-     "title": "Al-Monitor (Reuters), Iran hits at least eight oil tankers in a day, sources say (Dec 17)",
-     "url": "https://www.al-monitor.com/originals/2026/12/iran-hits-least-eight-oil-tankers-day-sources-say"
     },
     {
      "id": "mee_1217_coalition",
@@ -11139,116 +11251,21 @@
      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-two-houthi-drones-targeting-0"
     },
     {
-     "id": "tg_houthi_4262",
-     "title": "Houthi armed forces Telegram, statement on six operations against Saudi targets, Dec 15",
-     "url": "https://t.me/army21ye/4262"
-    },
-    {
      "id": "mee_1215_ukmto",
      "title": "Middle East Eye, UKMTO reports 'illegal boarding' of vessel off Gulf of Aden (Dec 15)",
      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-reports-illegal-boarding-vessel-gulf-aden"
-    },
-    {
-     "id": "tg_army21ye_4246",
-     "title": "Houthi military spokesman Telegram (English): five military operations in Saudi Arabia, Dec 12",
-     "url": "https://t.me/army21ye/4246"
-    },
-    {
-     "id": "am_1212_aden",
-     "title": "Al-Monitor (AFP): Yemeni authorities say four killed in Houthi strike on Aden coastguards after arms seizure (Dec 12)",
-     "url": "https://www.al-monitor.com/originals/2026/12/yemeni-authorities-say-four-killed-houthi-strike-aden-coastguards-after-arms"
-    },
-    {
-     "id": "tg_army21ye_4215",
-     "title": "Houthi military spokesman Telegram, claim of strike on the financial centre in Riyadh, Dec 5",
-     "url": "https://t.me/army21ye/4215"
-    },
-    {
-     "id": "mee_1205_riyadh",
-     "title": "Middle East Eye live blog, Saudi-led coalition says Houthi missile fired towards Riyadh intercepted, Dec 5",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-houthi-missile-fired-towards-riyadh-0"
-    },
-    {
-     "id": "tg_army21ye_4211",
-     "title": "Houthi military spokesman Telegram (Arabic), 52 Saudi strikes in 24 hours, Dec 4",
-     "url": "https://t.me/army21ye/4211"
-    },
-    {
-     "id": "mee_1205_bab",
-     "title": "Middle East Eye live blog, Bab al-Mandab ship traffic hits highest level since December 2023, Dec 5",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/bab-al-mandab-ship-traffic-hits-highest-level-december-2023"
-    },
-    {
-     "id": "tg_army21ye_4139",
-     "title": "Houthi military spokesman (Telegram), claim on Rabigh refinery and Dawasir radar, Nov 22",
-     "url": "https://t.me/army21ye/4139"
-    },
-    {
-     "id": "mee_1123_hod",
-     "title": "Middle East Eye live blog, Saudi attack on Yemen's Hodeidah kills four, wounds 18, Nov 23",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-attack-yemens-hodeida-kills-four-wounds-18-others"
-    },
-    {
-     "id": "mee_1113_ukmto",
-     "title": "Middle East Eye live blog, UKMTO says seven Hormuz tanker attacks recorded in a week, Nov 13-14",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-says-seven-hormuz-tanker-attacks-recorded-week"
-    },
-    {
-     "id": "mee_1121_ukmto",
-     "title": "Middle East Eye live blog, UKMTO weekly report says six vessels attacked in and around Hormuz, Nov 21",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-weekly-report-says-six-vessels-attacked-and-around-hormuz"
-    },
-    {
-     "id": "am_1120_houthi",
-     "title": "Al-Monitor, Yemen's Houthis launch strikes after Saudi coalition's special operation, Nov 20",
-     "url": "https://www.al-monitor.com/originals/2026/11/yemens-houthis-launch-strikes-after-saudi-coalitions-special-operation"
-    },
-    {
-     "id": "aj_1125_intercept",
-     "title": "Al Jazeera, Saudi-led coalition intercepts Houthi attacks after Hodeidah strike, Nov 25",
-     "url": "https://www.aljazeera.com/news/2026/11/25/saudi-led-coalition-intercepts-houthi-attacks-after-hodeidah-strike"
-    },
-    {
-     "id": "tg_army21ye_4145",
-     "title": "Houthi military spokesman Telegram, warning that Jeddah and Saudi Red Sea ports will be targets, Nov 24",
-     "url": "https://t.me/army21ye/4145"
-    },
-    {
-     "id": "mee_1128_riyadh",
-     "title": "Middle East Eye live blog, Saudi air defences destroy Houthi cruise missile over Riyadh, Nov 28",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-air-defences-destroy-houthi-cruise-missile-over-riyadh"
-    },
-    {
-     "id": "mee_1128_khamis",
-     "title": "Middle East Eye live blog, Saudi coalition reports Houthi ballistic missile launch towards kingdom's south, Nov 28",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-coalition-says-it-intercepts-houthi-ballistic-missile-targeting"
-    },
-    {
-     "id": "am_1206_faisaliah",
-     "title": "Al-Monitor (Reuters), Riyadh's iconic Faisaliah Tower struck by drone in Houthi attack, Dec 6",
-     "url": "https://www.al-monitor.com/originals/2026/12/riyadhs-iconic-faisaliah-tower-struck-drone-houthi-attack"
-    },
-    {
-     "id": "tg_army21ye_4221",
-     "title": "Houthi military spokesman Telegram, claim of strike on Faisaliah Tower, Dec 6",
-     "url": "https://t.me/army21ye/4221"
-    },
-    {
-     "id": "mee_1207_128",
-     "title": "Middle East Eye live blog, Saudi-led coalition carried out 128 attacks in seven governorates, Houthis say, Dec 7",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-carried-out-128-attacks-seven-governorates-houthis"
     }
    ],
    "claims": [
     {
+     "who": "Houthi military spokesman",
+     "says": "Five operations on Saudi sites on Dec 18; 132 Saudi raids on Yemen in 24 hours.",
+     "source": "tg_army21ye_4270"
+    },
+    {
      "who": "Djibouti government (via BBC)",
      "says": "Tanker Lilac caught fire off Djibouti on Dec 16; 19 rescued, seven missing; cause unknown.",
      "source": "bbc_1217_lilac"
-    },
-    {
-     "who": "Houthis (via Reuters)",
-     "says": "No claim; officials did not respond to a request for comment.",
-     "source": "am_1217_8tankers"
     },
     {
      "who": "Saudi-led coalition (via Middle East Eye)",
@@ -11256,38 +11273,9 @@
      "source": "mee_1217_coalition"
     },
     {
-     "who": "Houthi armed forces",
-     "says": "Six operations on Dec 15 on Riyadh, Jeddah port, Jubail and Jizan targets; all achieved their aims.",
-     "source": "tg_houthi_4262"
-    },
-    {
      "who": "UKMTO (via Middle East Eye)",
      "says": "Unknown small craft boarded a bulk carrier in the transit corridor about 98 nm south of Nishtun on Dec 15; crew regained control; considerable damage.",
      "source": "mee_1215_ukmto"
-    },
-    {
-     "who": "Houthi military spokesman",
-     "says": "Five operations on Saudi sites incl. Jeddah port and the East-West pipeline; wider attacks on oil facilities to follow.",
-     "source": "tg_army21ye_4246"
-    },
-    {
-     "who": "Saudi-led coalition",
-     "says": "Intercepted missiles and drones fired at Riyadh and western Saudi Arabia on Dec 12.",
-     "source": "am_1212_riyadh"
-    },
-    {
-     "who": "Saudi-led coalition (via Middle East Eye, Nov 28)",
-     "says": "Destroyed a Houthi cruise missile over Riyadh and a ballistic missile aimed at the south.",
-     "source": "mee_1128_riyadh"
-    },
-    {
-     "who": "UKMTO (via Middle East Eye)",
-     "says": "No Red Sea attacks since Aug 24; Bab al-Mandab transits about 24% below pre-blockade levels."
-    },
-    {
-     "who": "Houthi armed forces (Nov 20)",
-     "says": "Jeddah and all Saudi Red Sea ports are targets if Hodeidah port is bombed.",
-     "source": "tg_army21ye_4126"
     }
    ],
    "points": [
@@ -11361,43 +11349,48 @@
   {
    "label": "Gaza: killed since Oct 2023",
    "category": "casualties",
-   "asOf": "2026-12-17",
-   "asOfNote": "Dec 17, 2026",
+   "asOf": "2026-12-19",
+   "asOfNote": "Dec 19, 2026",
    "status": "DISPUTED",
    "rows": [
     {
-     "who": "Gaza health ministry (Telegram, Dec 17)",
-     "value": "74,908 killed, 176,626 injured (does not separate fighters)",
-     "source": "tg_mohgaza_7833"
+     "who": "Gaza health ministry (Telegram, Dec 19)",
+     "value": "74,933 killed, 176,638 injured (does not separate fighters); includes 19 deaths added after committee approval",
+     "source": "tg_mohgaza_7839"
     },
     {
      "who": "Israeli military",
      "value": "No comparable total; says many killed were fighters"
     }
    ],
-   "note": "Figure was 74,906 on Dec 16 and 74,905 on Dec 15. Cumulative total as posted by the ministry on Dec 17.",
+   "note": "Figure was 74,908 on Dec 17 and 74,903 on Dec 14 (OCHA). Cumulative total as posted by the ministry on Dec 19.",
    "sources": [
+    "tg_mohgaza_7839",
     "tg_mohgaza_7833",
     "tg_mohgaza_7831",
     "tg_mohgaza_7817",
     "tg_mohgaza_7812",
     "tg_mohgaza_7810",
     "tg_mohgaza_7808",
-    "tg_mohgaza_7807",
-    "tg_mohgaza_7805"
+    "tg_mohgaza_7807"
    ]
   },
   {
    "label": "Gaza: killed since the Oct 10, 2025 ceasefire",
    "category": "casualties",
-   "asOf": "2026-12-17",
-   "asOfNote": "Dec 17, 2026 (Gaza health ministry Telegram; OCHA to Dec 7)",
+   "asOf": "2026-12-19",
+   "asOfNote": "Dec 19, 2026 (Gaza health ministry Telegram; OCHA to Dec 14)",
    "status": "DISPUTED",
    "rows": [
     {
-     "who": "Gaza health ministry (Telegram, Dec 17)",
-     "value": "1,788 killed, 6,480 injured since the ceasefire; 860 bodies recovered; 2 deaths (1 new, 1 from earlier wounds) and 10 injuries reached hospitals in the 24 hours to Dec 17",
-     "source": "tg_mohgaza_7833"
+     "who": "Gaza health ministry (Telegram, Dec 19)",
+     "value": "1,794 killed, 6,490 injured since the ceasefire; 860 bodies recovered; 6 deaths (4 new, 2 from earlier wounds) and 12 injuries reached hospitals in the 48 hours to Dec 19",
+     "source": "tg_mohgaza_7839"
+    },
+    {
+     "who": "Gaza health ministry (via UN OCHA situation report of Dec 17)",
+     "value": "1,783 killed and 6,432 injured since the ceasefire to Dec 14; 39 killed and 129 injured Dec 8-14, with 46 further deaths added retroactively",
+     "source": "ocha_1217"
     },
     {
      "who": "Gaza health ministry (via UN OCHA, report of Nov 18)",
@@ -11426,6 +11419,8 @@
    ],
    "note": "UN verification lags; counts cover different periods. The MoH post dates the ceasefire to Oct 11; the map keeps the Oct 10 label. The Israeli military row dates from Nov 11 (Reuters).",
    "sources": [
+    "tg_mohgaza_7839",
+    "ocha_1217",
     "tg_mohgaza_7833",
     "tg_mohgaza_7831",
     "tg_mohgaza_7817",
@@ -11433,9 +11428,7 @@
     "tg_mohgaza_7810",
     "ocha_1210",
     "tg_mohgaza_7808",
-    "tg_mohgaza_7807",
-    "tg_mohgaza_7805",
-    "tg_mohgaza_7800"
+    "tg_mohgaza_7807"
    ]
   },
   {
@@ -14744,6 +14737,71 @@
    "id": "aj_1218_qatar",
    "title": "Al Jazeera, Qatar continuing mediation efforts between US and Iran, prime minister says (Dec 18)",
    "url": "https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says"
+  },
+  {
+   "id": "tg_mohgaza_7839",
+   "title": "Gaza Ministry of Health Telegram (Arabic), daily statistical report, Dec 19",
+   "url": "https://t.me/MOHMediaGaza/7839"
+  },
+  {
+   "id": "ocha_1217",
+   "title": "UN OCHA oPt, Humanitarian Situation Report (Dec 17, reporting period Dec 8-14)",
+   "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026"
+  },
+  {
+   "id": "aj_1219_wb",
+   "title": "Al Jazeera, Israeli army shuts roads, tightens restrictions across occupied West Bank (Dec 19)",
+   "url": "https://www.aljazeera.com/news/2026/12/19/israeli-army-shuts-roads-tightens-restrictions-across-occupied-west-bank"
+  },
+  {
+   "id": "tg_idf_19628",
+   "title": "IDF Telegram, Central Command raises readiness and reinforces forces, Dec 19",
+   "url": "https://t.me/idfofficial/19628"
+  },
+  {
+   "id": "aj_1219_maghazi",
+   "title": "Al Jazeera, Israeli air attack on central Gaza kills mother and her teenage daughter (Dec 19)",
+   "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter"
+  },
+  {
+   "id": "tg_irna_43354",
+   "title": "IRNA English Telegram, Iranian Navy: second violating tanker catches fire after striking a mine, Dec 19",
+   "url": "https://t.me/Irna_en/43354"
+  },
+  {
+   "id": "mee_1219_tankers",
+   "title": "Middle East Eye live blog, IRGC says two tankers violating restrictions catch fire after hitting mines (Dec 19)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-two-oil-tankers-violating-navigation-restrictions-fire-after"
+  },
+  {
+   "id": "am_1219_afp_mines",
+   "title": "Al-Monitor (AFP), Ships in Hormuz hit by strikes, not mines: sources, AFP analysis (Dec 19)",
+   "url": "https://www.al-monitor.com/originals/2026/12/ships-hormuz-hit-strikes-not-mines-sources-afp-analysis"
+  },
+  {
+   "id": "am_1218_unifil",
+   "title": "Al-Monitor (Reuters), UN Security Council backs phased UNIFIL exit from Lebanon (Dec 18)",
+   "url": "https://www.al-monitor.com/originals/2026/12/un-security-council-backs-phased-unifil-exit-lebanon"
+  },
+  {
+   "id": "mee_1219_hezb",
+   "title": "Middle East Eye live blog (AFP), Hezbollah says UN resolution disregards Israel's occupation of south Lebanon (Dec 19)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-says-un-resolution-disregards-israels-occupation-south-lebanon"
+  },
+  {
+   "id": "tg_army21ye_4270",
+   "title": "Houthi military spokesman Telegram (Arabic), five operations on Riyadh refinery and other Saudi sites, Dec 18",
+   "url": "https://t.me/army21ye/4270"
+  },
+  {
+   "id": "tg_army21ye_4273",
+   "title": "Houthi military spokesman Telegram (Arabic), 132 Saudi raids in 24 hours, Dec 18",
+   "url": "https://t.me/army21ye/4273"
+  },
+  {
+   "id": "mee_1219_sanaa",
+   "title": "Middle East Eye live blog, Child, two women injured in Saudi-led coalition's attack on Sanaa (Dec 19)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/child-two-women-injured-saudi-led-coalitions-attack-sanaa"
   }
  ]
 }
