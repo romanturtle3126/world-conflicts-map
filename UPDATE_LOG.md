@@ -2,6 +2,18 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-19 06:04 Toronto — Ukraine — OK
+- Added 6 event(s):
+  - `cherkasy-1219` 2026-12-19 [ONE_PARTY] Overnight ballistic missile and drone strike on Cherkasy kills one, injures four
+  - `zhytomyr-1218` 2026-12-18 [ONE_PARTY] Russian strike on Zhytomyr apartment buildings injures four, including a child
+  - `zaporizhzhia-1219` 2026-12-19 [ONE_PARTY] Overnight Russian attack on Zaporizhzhia kills one, injures three including a 5-year-old girl
+  - `rostov-1219` 2026-12-19 [UNVERIFIED] Drone attack on Rostov-on-Don; smoke reported near Rostvertol helicopter plant
+  - `ilsky-1218` 2026-12-18 [UNVERIFIED] Ilsky oil refinery in Krasnodar Krai reportedly hit by Ukrainian drones; large fire reported
+  - `sulina-1218` 2026-12-18 [ONE_PARTY] Drones hit three commercial ships off Romania's Black Sea coast; one on fire
+- Stats: 2 updated, 2 added
+- 10 new source link(s)
+- Totals: 317 events, 111 stats, 578 sources; coverage 2026-10-10 to 2026-12-19
+
 ## 2026-12-18 12:39 Toronto — Sudan — OK
 - Added 2 event(s):
   - `wad-banda-1215` 2026-12-15 [UNVERIFIED] Drone strike on vehicle near Umm Khairin kills seven, local sources say
