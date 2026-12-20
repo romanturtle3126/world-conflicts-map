@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastUpdated": "2026-12-20T11:38:08+00:00",
+  "lastUpdated": "2026-12-20T12:22:51+00:00",
   "note": "Auto-pulled headlines. Unverified until reviewed.",
   "feeds": [
    {
@@ -51,11 +51,42 @@
    {
     "source": "Russian Defence Ministry (Telegram)",
     "ok": true,
-    "count": 17
+    "count": 18
    }
   ]
  },
  "items": [
+  {
+   "headline": "Ukraine's accession breakthrough: how the EU met Kyiv halfway and what role Hungary played",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/articles/2026/12/20/8068602/",
+   "date": "2026-12-20T12:12:00.000Z"
+  },
+  {
+   "headline": "Russian attack on Zaporizhzhia injures two, damages homes",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-ato/4197231-20yearold-man-injured-in-fresh-russian-attack-on-zaporizhzhia.html",
+   "date": "2026-12-20T12:07:00.000Z"
+  },
+  {
+   "headline": "Большие дроны становятся незаменимыми, когда на передовой нужно поддержать наши подразделения и доставить им снабжение, говорит оператор-инженер БПЛА с позывным «Рокер». По словам оператора, такие беспилотники позволяют обеспечивать всем необходимым передовые подразделения. В…",
+   "source": "Russian Defence Ministry (Telegram)",
+   "official": "Russia",
+   "link": "https://t.me/mod_russia/70121",
+   "date": "2026-12-20T11:57:30.000Z"
+  },
+  {
+   "headline": "Drone debris falls into river in Kyiv",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/20/8068598/",
+   "date": "2026-12-20T11:50:00.000Z"
+  },
+  {
+   "headline": "Russian drone debris falls into river in Kyiv’s Podilskyi district",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-ato/4197230-russian-drone-debris-falls-into-river-in-kyivs-podilskyi-district.html",
+   "date": "2026-12-20T11:44:00.000Z"
+  },
   {
    "headline": "'We need to hope for the best' — As Russian troops approach, Sloviansk residents cling to Christmas celebrations",
    "source": "Kyiv Independent",
@@ -196,6 +227,12 @@
    "source": "Kyiv Independent",
    "link": "https://kyivindependent.com/general-staff-russia-has-lost-1-696-624-troops-in-ukraine-since-feb-24-2022/",
    "date": "2026-12-20T07:48:35.000Z"
+  },
+  {
+   "headline": "Death toll from Russian strike on Zaporizhzhia apartment building rises to two, 17 injured – photos",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/20/8068599/",
+   "date": "2026-12-20T07:34:00.000Z"
   },
   {
    "headline": "Russian drone attack on Kharkiv injures 12 people",
@@ -403,22 +440,10 @@
    "date": "2026-12-19T21:50:34.000Z"
   },
   {
-   "headline": "Ukraine insists on total ban on maritime services for Russian oil transport, Vlasiuk says",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-economy/4196906-ukraine-insists-on-total-ban-on-maritime-services-for-russian-oil-transport-vlasiuk-says.html",
-   "date": "2026-12-19T21:36:00.000Z"
-  },
-  {
    "headline": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
    "source": "DW News",
    "link": "https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748?maca=en-rss-en-all-1573-rdf",
    "date": "2026-12-19T20:47:00.000Z"
-  },
-  {
-   "headline": "War update: 85 clashes along front line, with heaviest fighting on Pokrovsk, Kostiantynivka axes",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-ato/4197126-war-update-85-clashes-along-front-line-with-heaviest-fighting-on-pokrovsk-kostiantynivka-axes.html",
-   "date": "2026-12-19T20:39:56.000Z"
   },
   {
    "headline": "Оперативна інформація станом на 22:00 19.12.2026 щодо відбиття російського вторгнення Загалом від початку цієї доби відбулося 85 бойових зіткнень. Противник завдав 45 авіаційних ударів, скинув 138 керованих авіабомб. Крім того, залучив для ураження 5391 дрон-камікадзе та…",
@@ -448,22 +473,10 @@
    "date": "2026-12-19T18:25:31.000Z"
   },
   {
-   "headline": "US intelligence blames Russia's GRU for detonation at Serbian explosives plant – NYT",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/19/8068537/",
-   "date": "2026-12-19T18:21:00.000Z"
-  },
-  {
    "headline": "Russia's 'hidden' draft: Forced mobilization already underway, monthly losses could reach 100,000 in 2027, drone chief says",
    "source": "Kyiv Independent",
    "link": "https://kyivindependent.com/russias-hidden-draft-kremlin-already-conducting-forced-mobilization-monthly-losses-could-reach-100-000-in-2027-drone-chief-says/",
    "date": "2026-12-19T18:08:20.000Z"
-  },
-  {
-   "headline": "Ukraine's sports minister accuses IOC of double standards towards Ukraine and Russia",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/19/8068479/",
-   "date": "2026-12-19T17:58:00.000Z"
   },
   {
    "headline": "US intelligence believes Russian spies behind massive blasts at Serbian defense plant, sources tell NYT",
@@ -496,12 +509,6 @@
    "official": "Russia",
    "link": "https://t.me/mod_russia/70106",
    "date": "2026-12-19T17:15:32.000Z"
-  },
-  {
-   "headline": "Russians attack industrial facility in Kryvyi Rih twice",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/19/8068532/",
-   "date": "2026-12-19T16:53:00.000Z"
   },
   {
    "headline": "Минус два вражеских «гнезда» 🔥 Операторы FPV-дронов «Южной» группировки уничтожили два вражеских пункта управления БПЛА в Краматорском районе. #ВойскаБПС 🔹 MAКС – территория СВОих",
@@ -1278,13 +1285,6 @@
    "official": "Russia",
    "link": "https://t.me/mod_russia/69992",
    "date": "2026-12-17T16:13:22.000Z"
-  },
-  {
-   "headline": "Первый фактор успешного выполнения задач – устойчивое комплектование войск личным составом. ✅ В текущем году комплектование осуществлялось в плановом порядке, без сбоев. На военную службу по контракту добровольно поступило более 400 тысяч человек. Это позволило…",
-   "source": "Russian Defence Ministry (Telegram)",
-   "official": "Russia",
-   "link": "https://t.me/mod_russia/69991",
-   "date": "2026-12-17T16:12:22.000Z"
   },
   {
    "headline": "What Trump's TRIPP trade corridor means for Russia, Turkey and Iran",
