@@ -2,11 +2,11 @@
  "schemaVersion": 1,
  "map": "middle-east",
  "meta": {
-  "lastUpdated": "2026-12-19T06:36:54-05:00",
-  "coverage": "2026-10-06 to 2026-12-19",
+  "lastUpdated": "2026-12-20T06:37:25-05:00",
+  "coverage": "2026-10-06 to 2026-12-20",
   "notes": [
-   "Refreshed Dec 19 2026 (about 7:00 am Eastern Time) from the headline leads file, official IDF, IRNA, Tasnim, Houthi and Gaza MoH Telegram posts, Al Jazeera, Al-Monitor (Reuters, AFP), Middle East Eye, BBC, CTP-ISW Iran Update of Dec 18 and the UN OCHA oPt situation report of Dec 17.",
-   "Not read: UKMTO (site blocked) and the ISW site (blocked; the CTP copy was read, with nothing significant on strikes). X searches returned no posts; CENTCOM was checked through its press-release feed only. No CENTCOM or Saudi reply to the Dec 18-19 claims was read.",
+   "Refreshed Dec 20 2026 (about 6:45 am Eastern Time) from the headline leads file, official IDF, IRNA, Tasnim, Houthi and Gaza MoH Telegram posts (read via t.me), Al Jazeera, Al-Monitor (Reuters, AFP) and Middle East Eye.",
+   "Not read: UKMTO (site blocked, 403), CTP-ISW and ISW sites (blocked or not found), CENTCOM (press-release feed only; nothing new since Dec 9), X searches (no posts returned), France 24 (blocked). UN OCHA oPt's latest situation report is still Dec 17 (already used). No US reply to the Hormuz claims and no Houthi claim of the Jeddah attack were read.",
    "Marker positions are approximate (see coordPrecision)."
   ]
  },
@@ -11110,6 +11110,421 @@
      "source": "am_1219_afp_mines"
     }
    ]
+  },
+  {
+   "id": "rasisa-1219",
+   "date": "2026-12-19",
+   "region": "yemen",
+   "oblast": "Ras Isa port, Hodeidah (Yemen)",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "naval",
+   "status": "ONE_PARTY",
+   "title": "Coalition says it acted against three vessels bound for Ras Isa; Houthis call it an attack on the port and threaten Saudi ports",
+   "caption": "The Saudi-led coalition says it took action against three vessels it accused of smuggling supplies to Houthi-held Ras Isa, the main fuel entry point for Houthi areas, saying they had no permits and bypassed the UN inspection mechanism. Houthi military spokesman Yahya Saree responded by naming Jeddah and all Saudi Red Sea ports as targets and urging staff and shipping firms to leave. The vessels' names and any casualties were not found. The marker is at Al Hudaydah, the nearest listed city (Ras Isa is about 55 km north).",
+   "lat": 14.7978,
+   "lon": 42.9545,
+   "coordPrecision": "approx",
+   "place": "Al Hudaydah",
+   "read": "full",
+   "sources": [
+    {
+     "id": "am_1219_rasisa",
+     "title": "Al-Monitor (Reuters), Yemen's Houthis threaten Saudi ports after Ras Isa operation (Dec 19)",
+     "url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation"
+    },
+    {
+     "id": "tg_army21ye_4277",
+     "title": "Houthi military spokesman Telegram (Arabic), Jeddah port and all Saudi Red Sea ports will be targets, Dec 19",
+     "url": "https://t.me/army21ye/4277"
+    },
+    {
+     "id": "tg_tasnim_54194",
+     "title": "Tasnim English Telegram, Yemeni Armed Forces warning: evacuate Saudi ports, Dec 19",
+     "url": "https://t.me/Tasnimnews_en/54194"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Saudi-led coalition",
+     "says": "It took action against three vessels smuggling vital supplies to Ras Isa that entered Yemeni waters without permits and bypassed the UN inspection mechanism.",
+     "source": "am_1219_rasisa"
+    },
+    {
+     "who": "Houthi military spokesman (Yahya Saree)",
+     "says": "Calls the action an attack on Ras Isa port; Jeddah port and all Saudi Red Sea ports are legitimate targets.",
+     "source": "tg_army21ye_4277"
+    }
+   ]
+  },
+  {
+   "id": "riyadh-1219",
+   "date": "2026-12-19",
+   "region": "yemen",
+   "oblast": "Riyadh region (Saudi Arabia)",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "missile",
+   "status": "ONE_PARTY",
+   "title": "Saudi-led coalition says it intercepted and destroyed a Houthi cruise missile launched toward the Riyadh region",
+   "caption": "Middle East Eye reports the coalition's claim that its forces destroyed a cruise missile the Houthis fired toward the Riyadh region; no damage was reported. The Houthis' own account of this launch was not found. The marker is at Riyadh as a general position.",
+   "lat": 24.6877,
+   "lon": 46.7219,
+   "coordPrecision": "oblast",
+   "place": "Riyadh",
+   "read": "full",
+   "sources": [
+    {
+     "id": "mee_1220_cruise",
+     "title": "Middle East Eye live blog, Houthis threaten to strike Saudi Red Sea ports as coalition downs cruise missile (Dec 20)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-threaten-strike-saudi-red-sea-ports-coalition-downs-cruise"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Saudi-led coalition (via Middle East Eye)",
+     "says": "Its forces intercepted and destroyed a Houthi cruise missile launched toward the Riyadh region.",
+     "source": "mee_1220_cruise"
+    }
+   ]
+  },
+  {
+   "id": "jizan-1219",
+   "date": "2026-12-19",
+   "region": "yemen",
+   "oblast": "Jazan (Saudi Arabia)",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "energy",
+   "status": "DISPUTED",
+   "title": "Houthis claim strikes on three Jazan power stations and two camps with Saudi dead; Saudi Arabia reported only a brief outage",
+   "caption": "The Houthi military spokesman says it hit the Sabya, al-Madaya and al-Usaila power stations, causing wide cuts in Jazan, and later three operations on the al-Aqaba camp, the 11th Brigade camp and al-Madaya again, killing dozens of Saudi soldiers. Al Jazeera reports that on Friday Saudi Arabia said a Houthi attack on a Jazan electricity distribution station caused a fire and briefly disrupted supply. Casualty claims are unverified. The marker is at Jizan as a general position.",
+   "lat": 16.8892,
+   "lon": 42.5511,
+   "coordPrecision": "oblast",
+   "place": "Jazan",
+   "read": "full",
+   "sources": [
+    {
+     "id": "tg_army21ye_4274",
+     "title": "Houthi military spokesman Telegram (Arabic), strike on Sabya, al-Madaya and al-Usaila power stations in Jazan, Dec 19",
+     "url": "https://t.me/army21ye/4274"
+    },
+    {
+     "id": "tg_army21ye_4275",
+     "title": "Houthi military spokesman Telegram (Arabic), three operations in Jazan, Dec 19",
+     "url": "https://t.me/army21ye/4275"
+    },
+    {
+     "id": "aj_1220_jeddah",
+     "title": "Al Jazeera (AFP), Saudi-led coalition says Houthi drone hits Jeddah gas facility (Dec 20)",
+     "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Houthi military spokesman",
+     "says": "Direct hits on three Jazan power stations with wide outages, and on two camps killing dozens of Saudi soldiers and officers; also 130 Saudi air raids in 24 hours.",
+     "source": "tg_army21ye_4274"
+    },
+    {
+     "who": "Saudi Arabia (via Al Jazeera)",
+     "says": "A Houthi attack on an electricity distribution station in Jazan caused a fire and briefly disrupted power.",
+     "source": "aj_1220_jeddah"
+    }
+   ]
+  },
+  {
+   "id": "taiz-1219",
+   "date": "2026-12-19",
+   "region": "yemen",
+   "oblast": "Taiz (Yemen)",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "airstrike",
+   "status": "ONE_PARTY",
+   "title": "Yemeni government forces report 20 air strikes on Houthi positions near Taiz; siege office says four civilians killed by Houthi fire",
+   "caption": "Al Jazeera reports that forces loyal to the internationally recognised government say 20 air strikes hit Houthi positions and vehicles across Taiz, including two on a security camp east of the city and four west of it, alongside clashes on the al-Arish and Watir fronts. Taiz's Siege Affairs Office says Houthi shelling and sniping killed four civilians, including children, and wounded seven. These are claims of the parties; the Houthi account was not found.",
+   "lat": 13.5795,
+   "lon": 44.0209,
+   "coordPrecision": "approx",
+   "place": "Taiz",
+   "read": "full",
+   "sources": [
+    {
+     "id": "aj_1220_jeddah",
+     "title": "Al Jazeera (AFP), Saudi-led coalition says Houthi drone hits Jeddah gas facility (Dec 20)",
+     "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Yemeni government forces (via Al Jazeera)",
+     "says": "20 air strikes on Houthi positions and vehicles in Taiz governorate.",
+     "source": "aj_1220_jeddah"
+    },
+    {
+     "who": "Taiz Siege Affairs Office (via Al Jazeera)",
+     "says": "Houthi shelling and sniping killed four civilians including children and injured seven near Jabal Sabr and Taiz neighbourhoods.",
+     "source": "aj_1220_jeddah"
+    }
+   ]
+  },
+  {
+   "id": "khasab-1219-2",
+   "date": "2026-12-19",
+   "region": "gulf",
+   "oblast": "Strait of Hormuz",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "naval",
+   "status": "DISPUTED",
+   "title": "IRGC says four tankers have now exploded and burned in Hormuz since early Dec 19 after ship-to-ship transfers; AFP finds no mine strikes",
+   "caption": "IRNA carries an IRGC statement that two more tankers caught fire after hitting naval mines east of the strait while doing ship-to-ship crude transfers, bringing the day's total to four, and warns it will pursue violators beyond the location of the offence. Middle East Eye reports the same four-tanker claim. The AFP analysis cited in khasab-1219 found no mine strike among about 200 attacks. Tanker names, casualties and any US reply were not found. The marker is at Khasab as a general position.",
+   "lat": 26.1799,
+   "lon": 56.2477,
+   "coordPrecision": "oblast",
+   "place": "Khasab",
+   "read": "full",
+   "sources": [
+    {
+     "id": "tg_irna_43371",
+     "title": "IRNA English Telegram, IRGC says two more violating vessels hit naval mines, four so far Saturday, Dec 19",
+     "url": "https://t.me/Irna_en/43371"
+    },
+    {
+     "id": "tg_irna_43357",
+     "title": "IRNA English Telegram, IRGC Navy sternly warns violating vessels in Hormuz, Dec 19",
+     "url": "https://t.me/Irna_en/43357"
+    },
+    {
+     "id": "mee_1220_4tankers",
+     "title": "Middle East Eye live blog, IRGC says four tankers on fire in Hormuz after explosions (Dec 20)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-four-tankers-fire-hormuz-after-explosions"
+    },
+    {
+     "id": "am_1219_afp_mines",
+     "title": "Al-Monitor (AFP), Ships in Hormuz hit by strikes, not mines: sources, AFP analysis (Dec 19)",
+     "url": "https://www.al-monitor.com/originals/2026/12/ships-hormuz-hit-strikes-not-mines-sources-afp-analysis"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Iran (IRGC Navy)",
+     "says": "Two more violating tankers hit naval mines east of the strait while doing ship-to-ship transfers; four have exploded since early Saturday; violators will be pursued regardless of geography.",
+     "source": "tg_irna_43371"
+    },
+    {
+     "who": "Shipping industry and experts (via AFP)",
+     "says": "No incident among about 200 attacks involved a mine; ships are hit by drones and missiles.",
+     "source": "am_1219_afp_mines"
+    }
+   ]
+  },
+  {
+   "id": "khan-younis-1219",
+   "date": "2026-12-19",
+   "region": "gaza",
+   "oblast": "Gaza Strip",
+   "front": "Gaza & West Bank",
+   "type": "airstrike",
+   "status": "ONE_PARTY",
+   "title": "Wafa says 10-12 Palestinians killed in Israeli strikes and fire on Dec 19-20; Gaza health ministry reports 11 deaths in 24 hours",
+   "caption": "Middle East Eye, citing Wafa, says 10 people were killed across Gaza from Saturday dawn (five in Khan Younis, three in central Gaza including two in Maghazi, one in Beit Lahiya) and, citing Al Jazeera and a source at al-Aqsa Hospital, that a strike south of Deir el-Balah on Sunday killed two more, making 12. Al-Monitor (AFP) says 11 were killed on Saturday, nine by strikes and two by tank and gunfire. The Gaza health ministry's Dec 20 report lists 11 deaths (10 new) and 14 injuries in 24 hours and 1,805 killed since the Oct 2025 ceasefire. Hamas accuses Prime Minister Eisenkot of disregarding the truce. No Israeli comment on these incidents was found. The marker is at Khan Younis as a general position.",
+   "lat": 31.3402,
+   "lon": 34.3063,
+   "coordPrecision": "oblast",
+   "place": "Khan Younis",
+   "read": "full",
+   "sources": [
+    {
+     "id": "mee_1220_gaza10",
+     "title": "Middle East Eye live blog, Woman, child among 10 Palestinians killed in Israeli attacks in Gaza (Dec 20)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/woman-child-among-10-palestinians-killed-israeli-attacks-gaza"
+    },
+    {
+     "id": "mee_1220_gaza2",
+     "title": "Middle East Eye live blog, Israeli air strike kills two, wounds several others in Gaza (Dec 20)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-airstrike-kills-two-wounds-several-others-gaza"
+    },
+    {
+     "id": "am_1219_gaza11",
+     "title": "Al-Monitor (AFP), Israeli forces kill 11 as Hamas accuses Eisenkot of 'blatant disregard' for Gaza ceasefire (Dec 19)",
+     "url": "https://www.al-monitor.com/originals/2026/12/israeli-forces-kill-11-hamas-accuses-eisenkot-blatant-disregard-gaza-ceasefire"
+    },
+    {
+     "id": "tg_mohgaza_7841",
+     "title": "Gaza Ministry of Health Telegram (English), daily statistical report, Dec 20",
+     "url": "https://t.me/MOHMediaGaza/7841"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Gaza Ministry of Health",
+     "says": "11 deaths (10 new, one from earlier wounds) and 14 injuries reached hospitals in 24 hours; 1,805 killed and 6,503 injured since the ceasefire.",
+     "source": "tg_mohgaza_7841"
+    },
+    {
+     "who": "Wafa (via Middle East Eye)",
+     "says": "10 Palestinians killed across Gaza since Saturday morning.",
+     "source": "mee_1220_gaza10"
+    },
+    {
+     "who": "Hamas (Bassem Naim)",
+     "says": "Eisenkot's remark that the Gaza deployment will last a very long time is a blatant disregard for what was agreed with the Board of Peace.",
+     "source": "am_1219_gaza11"
+    }
+   ]
+  },
+  {
+   "id": "marjayoun-1219",
+   "date": "2026-12-19",
+   "region": "lebanon",
+   "oblast": "South Lebanon",
+   "front": "Lebanon & Syria",
+   "type": "airstrike",
+   "status": "ONE_PARTY",
+   "title": "IDF says it struck two Hezbollah members on a motorcycle in al-Damashqiya near the Security Zone on Dec 18",
+   "caption": "The IDF says it saw two Hezbollah members on a motorcycle in the al-Damashqiya area near the Security Zone where its troops operate, struck from the air and killed them to remove a threat, adding it remains committed to the ceasefire. Posted Dec 19 about Friday's strike. Hezbollah and the Lebanese authorities have given no account that was found, and the identities are unverified. The marker is at Marjayoun, the nearest listed town; the exact village was not found in the place list.",
+   "lat": 33.3603,
+   "lon": 35.5911,
+   "coordPrecision": "oblast",
+   "place": "Marjayoun",
+   "read": "full",
+   "sources": [
+    {
+     "id": "tg_idf_19630",
+     "title": "IDF Telegram, two Hezbollah members on a motorcycle near the Security Zone struck, Dec 19",
+     "url": "https://t.me/idfofficial/19630"
+    }
+   ],
+   "claims": [
+    {
+     "who": "IDF",
+     "says": "Eliminated two Hezbollah terrorists on a motorcycle near the Security Zone in al-Damashqiya on Dec 18 to remove a threat, while committed to the ceasefire.",
+     "source": "tg_idf_19630"
+    }
+   ]
+  },
+  {
+   "id": "tel-aviv-1220",
+   "date": "2026-12-19",
+   "region": "israel",
+   "oblast": "Tel Aviv (Israel)",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "unrest",
+   "status": "CONFIRMED",
+   "title": "Tel Aviv protest against Eisenkot government turns violent: 43 police hurt, 45 detained; Netanyahu urges more protests",
+   "caption": "Israeli police say a crowd at the Kaplan Street-Ayalon junction threw stones and iron bars, set police vehicles alight and fired pyrotechnics; 43 officers were hurt and 45 people arrested, and Magen David Adom evacuated 34 injured. Opposition leader Benjamin Netanyahu, who backed the protests, called on supporters to fight the government everywhere; Prime Minister Gadi Eisenkot said he would not surrender to violence and Security Minister Yair Golan blamed Netanyahu for incitement.",
+   "lat": 32.0809,
+   "lon": 34.7806,
+   "coordPrecision": "city",
+   "place": "Tel Aviv",
+   "read": "full",
+   "sources": [
+    {
+     "id": "aj_1220_tlv",
+     "title": "Al Jazeera, Dozens injured at Israel's biggest protest yet against new government (Dec 20)",
+     "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government"
+    },
+    {
+     "id": "am_1220_tlv",
+     "title": "Al-Monitor (AFP), Israel PM vows no 'surrender' after violent anti-government protests (Dec 20)",
+     "url": "https://www.al-monitor.com/originals/2026/12/israel-pm-vows-no-surrender-after-violent-anti-government-protests"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Israel Police",
+     "says": "Protesters threw stones, iron bars and barriers, set police vehicles on fire; 43 officers injured, 45 arrested.",
+     "source": "aj_1220_tlv"
+    },
+    {
+     "who": "Benjamin Netanyahu (opposition leader)",
+     "says": "Supporters will fight in the Knesset, in the streets and everywhere; he questions the government's legitimacy.",
+     "source": "am_1220_tlv"
+    },
+    {
+     "who": "PM Gadi Eisenkot",
+     "says": "Will not surrender to violence; urged the opposition to act responsibly.",
+     "source": "am_1220_tlv"
+    }
+   ]
+  },
+  {
+   "id": "jeddah-1220",
+   "date": "2026-12-20",
+   "region": "yemen",
+   "oblast": "Jeddah (Saudi Arabia)",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "drone",
+   "status": "ONE_PARTY",
+   "title": "Saudi-led coalition says a Houthi drone hit the Khazeen gas facility in Jeddah; Houthis had threatened Red Sea ports",
+   "caption": "Coalition spokesman Turki al-Malki said on X that the Khazeen gas company in Jeddah was attacked by a Houthi drone and authorities were responding, promising a firm response. Al Jazeera and AFP report it came hours after the Houthis warned they would target Saudi Red Sea ports. Damage and casualties were not reported. No Houthi claim of this attack was found by the time of reading; the account is the coalition's alone.",
+   "lat": 21.4901,
+   "lon": 39.1862,
+   "coordPrecision": "city",
+   "place": "Jeddah",
+   "read": "full",
+   "sources": [
+    {
+     "id": "aj_1220_jeddah",
+     "title": "Al Jazeera (AFP), Saudi-led coalition says Houthi drone hits Jeddah gas facility (Dec 20)",
+     "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility"
+    },
+    {
+     "id": "tg_army21ye_4277",
+     "title": "Houthi military spokesman Telegram (Arabic), Jeddah port and all Saudi Red Sea ports will be targets, Dec 19",
+     "url": "https://t.me/army21ye/4277"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Saudi-led coalition (Turki al-Malki)",
+     "says": "The Khazeen gas company in Jeddah was hit by a Houthi drone; authorities are responding and the attacks will be met with a firm response.",
+     "source": "aj_1220_jeddah"
+    },
+    {
+     "who": "Houthi military spokesman",
+     "says": "On Dec 19 declared Jeddah port and all Saudi Red Sea ports targets and told workers and shipping firms to evacuate; no claim of the Jeddah gas attack found.",
+     "source": "tg_army21ye_4277"
+    }
+   ]
+  },
+  {
+   "id": "beirut-1220",
+   "date": "2026-12-20",
+   "region": "lebanon",
+   "oblast": "Beirut (Lebanon)",
+   "front": "Lebanon & Syria",
+   "type": "unrest",
+   "status": "CONFIRMED",
+   "title": "Hezbollah holds 'unprecedented' mass rally in central Beirut near the PM's office as Qassem is set to address the crowd",
+   "caption": "Hezbollah supporters, bused in from the south and east, gathered in central Beirut on Sunday in what AFP calls an unprecedented show of force after nearly three weeks of road-blocking protests that began Dec 1 over the government's referral of a half-tonne explosives seizure to a national-security court. AFP says more than 150 security personnel have been wounded in the protests. Secretary-General Naim Qassem was to speak by television; Prime Minister Nawaf Salam says the government will not back down but is ready for dialogue. The rally's outcome was not yet reported at the time of reading.",
+   "lat": 33.8933,
+   "lon": 35.5016,
+   "coordPrecision": "city",
+   "place": "Beirut",
+   "read": "full",
+   "sources": [
+    {
+     "id": "am_1220_hezb",
+     "title": "Al-Monitor (AFP), Hezbollah gathers for show of force in major Beirut rally (Dec 20)",
+     "url": "https://www.al-monitor.com/originals/2026/12/hezbollah-gathers-show-force-major-beirut-rally"
+    },
+    {
+     "id": "mee_1220_hezb",
+     "title": "Middle East Eye live blog, Hezbollah chief to make televised address near PM headquarters (Dec 20)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-hold-beirut-rally-chiefs-televised-address-front-pm"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Hezbollah (Naim Qassem and supporters)",
+     "says": "The government is subject to US and Israeli demands to disarm the group and will fall; the explosives were meant for the fight against Israel.",
+     "source": "am_1220_hezb"
+    },
+    {
+     "who": "Lebanon (PM Nawaf Salam)",
+     "says": "Wants no confrontation and is ready for dialogue within constitutional institutions, but will not back down from decisions essential to rebuilding the state.",
+     "source": "am_1220_hezb"
+    }
+   ]
   }
  ],
  "lanes": [
@@ -11117,8 +11532,23 @@
    "id": "hormuz-lane",
    "name": "Strait of Hormuz",
    "status": "DISPUTED",
-   "text": "Dec 19: the Iranian Navy and IRGC say two more tankers on an unauthorised route hit mines and burned, one north of Umm al-Ghanam island and one east of the strait; an AFP analysis of about 200 attacks since Feb 28 finds no mine strike, with experts pointing to drones and anti-ship missiles (the US says it cleared the main routes of mines). Dec 17: Reuters sources say Iran hit at least eight tankers in 24 hours, the most in a day since the war began, including off Fujairah. The IRGC Navy declares a 'new phase of management' of the strait and warns of firmer action on ship-to-ship transfers (Iranian claims).",
+   "text": "Dec 19-20: the IRGC says four tankers exploded and burned since early Saturday, the latest two east of the strait after ship-to-ship transfers, and warns violators will be pursued beyond the scene; an AFP analysis of about 200 attacks since Feb 28 finds no mine strike, with experts pointing to drones and anti-ship missiles. Dec 17: Reuters sources say Iran hit at least eight tankers in 24 hours, the most in a day since the war began (Iranian claims; no US reply read).",
    "sources": [
+    {
+     "id": "tg_irna_43371",
+     "title": "IRNA English Telegram, IRGC says two more violating vessels hit naval mines, four so far Saturday, Dec 19",
+     "url": "https://t.me/Irna_en/43371"
+    },
+    {
+     "id": "mee_1220_4tankers",
+     "title": "Middle East Eye live blog, IRGC says four tankers on fire in Hormuz after explosions (Dec 20)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-four-tankers-fire-hormuz-after-explosions"
+    },
+    {
+     "id": "am_1219_afp_mines",
+     "title": "Al-Monitor (AFP), Ships in Hormuz hit by strikes, not mines: sources, AFP analysis (Dec 19)",
+     "url": "https://www.al-monitor.com/originals/2026/12/ships-hormuz-hit-strikes-not-mines-sources-afp-analysis"
+    },
     {
      "id": "tg_irna_43354",
      "title": "IRNA English Telegram, Iranian Navy: second violating tanker catches fire after striking a mine, Dec 19",
@@ -11128,11 +11558,6 @@
      "id": "mee_1219_tankers",
      "title": "Middle East Eye live blog, IRGC says two tankers violating restrictions catch fire after hitting mines (Dec 19)",
      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-two-oil-tankers-violating-navigation-restrictions-fire-after"
-    },
-    {
-     "id": "am_1219_afp_mines",
-     "title": "Al-Monitor (AFP), Ships in Hormuz hit by strikes, not mines: sources, AFP analysis (Dec 19)",
-     "url": "https://www.al-monitor.com/originals/2026/12/ships-hormuz-hit-strikes-not-mines-sources-afp-analysis"
     },
     {
      "id": "am_1217_8tankers",
@@ -11148,43 +11573,18 @@
      "id": "tg_tasnim_53897",
      "title": "Tasnim English Telegram, IRGC Navy statement on vessels in unauthorised ship-to-ship transfers, Dec 18",
      "url": "https://t.me/Tasnimnews_en/53897"
-    },
-    {
-     "id": "tg_irna_43317",
-     "title": "IRNA English Telegram, IRGC Navy: four oil tankers explode east and west of the Strait of Hormuz, Dec 16",
-     "url": "https://t.me/Irna_en/43317"
     }
    ],
    "claims": [
     {
-     "who": "Iran (Navy, IRGC)",
-     "says": "Two violating tankers hit naval mines and caught fire on Dec 19.",
-     "source": "tg_irna_43354"
+     "who": "Iran (IRGC Navy)",
+     "says": "Four violating tankers exploded and caught fire since early Dec 19, the last two after hitting naval mines east of the strait during ship-to-ship transfers.",
+     "source": "tg_irna_43371"
     },
     {
      "who": "Shipping industry and experts (via AFP)",
      "says": "No incident among about 200 attacks involved a mine; ships are hit by drones and missiles.",
      "source": "am_1219_afp_mines"
-    },
-    {
-     "who": "Maritime security sources (via Reuters)",
-     "says": "At least eight tankers hit in 24 hours, the biggest daily number since February; Iran is targeting vessels used for ship-to-ship transfers off Fujairah.",
-     "source": "am_1217_8tankers"
-    },
-    {
-     "who": "Iran (IRGC Navy)",
-     "says": "Tankers in unauthorised ship-to-ship crude transfers will be monitored more closely; a 'new phase of management' of the strait.",
-     "source": "tg_tasnim_53897"
-    },
-    {
-     "who": "US military (via Al Jazeera)",
-     "says": "Has disputed several Iranian claims of tankers sunk or set ablaze by sea mines.",
-     "source": "aj_1218_hormuz"
-    },
-    {
-     "who": "Iran (IRGC Navy)",
-     "says": "Four tankers exploded in eastern and western Hormuz on Dec 16 and two more on Dec 17 after mine strikes, with US jets covering them; the strait is under IRGC control.",
-     "source": "tg_irna_43317"
     }
    ],
    "points": [
@@ -11223,59 +11623,39 @@
    "id": "red-sea-lane",
    "name": "Red Sea / Bab el-Mandeb",
    "status": "ONE_PARTY",
-   "text": "Dec 18: the Houthis claim five operations on Saudi sites including the Riyadh refinery and Jazan and Hawiyah facilities, and 132 Saudi raids in 24 hours; Saudi authorities have not confirmed (Houthi claims). Dec 16: the Saudi-linked tanker Lilac caught fire in the Gulf of Aden about 33 nm off Djibouti after a reported projectile hit; seven are missing and 19 rescued, and the Houthis have not claimed it. Dec 17: the coalition says it downed two Houthi drones aimed at Riyadh. Dec 15: UKMTO reports a bulk carrier boarded by an unknown small craft about 98 nm south of Nishtun, Yemen.",
+   "text": "Dec 19-20: the Saudi-led coalition says it acted against three vessels bound for Houthi-held Ras Isa and later that a Houthi drone hit a gas facility in Jeddah; the Houthis named Jeddah and all Saudi Red Sea ports as targets (coalition and Houthi claims, not independently verified). Dec 16: the Saudi-linked tanker Lilac caught fire off Djibouti, seven missing.",
    "sources": [
+    {
+     "id": "aj_1220_jeddah",
+     "title": "Al Jazeera (AFP), Saudi-led coalition says Houthi drone hits Jeddah gas facility (Dec 20)",
+     "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility"
+    },
+    {
+     "id": "am_1219_rasisa",
+     "title": "Al-Monitor (Reuters), Yemen's Houthis threaten Saudi ports after Ras Isa operation (Dec 19)",
+     "url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation"
+    },
+    {
+     "id": "tg_army21ye_4277",
+     "title": "Houthi military spokesman Telegram (Arabic), Jeddah port and all Saudi Red Sea ports will be targets, Dec 19",
+     "url": "https://t.me/army21ye/4277"
+    },
     {
      "id": "tg_army21ye_4270",
      "title": "Houthi military spokesman Telegram (Arabic), five operations on Riyadh refinery and other Saudi sites, Dec 18",
      "url": "https://t.me/army21ye/4270"
-    },
-    {
-     "id": "tg_army21ye_4273",
-     "title": "Houthi military spokesman Telegram (Arabic), 132 Saudi raids in 24 hours, Dec 18",
-     "url": "https://t.me/army21ye/4273"
-    },
-    {
-     "id": "mee_1219_sanaa",
-     "title": "Middle East Eye live blog, Child, two women injured in Saudi-led coalition's attack on Sanaa (Dec 19)",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/child-two-women-injured-saudi-led-coalitions-attack-sanaa"
-    },
-    {
-     "id": "bbc_1217_lilac",
-     "title": "BBC, Seven missing after fire breaks out on Saudi-linked tanker off Djibouti's coast (Dec 17)",
-     "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o"
-    },
-    {
-     "id": "mee_1217_coalition",
-     "title": "Middle East Eye, Saudi-led coalition says it intercepted two Houthi drones targeting Riyadh region (Dec 17)",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-two-houthi-drones-targeting-0"
-    },
-    {
-     "id": "mee_1215_ukmto",
-     "title": "Middle East Eye, UKMTO reports 'illegal boarding' of vessel off Gulf of Aden (Dec 15)",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-reports-illegal-boarding-vessel-gulf-aden"
     }
    ],
    "claims": [
     {
+     "who": "Saudi-led coalition",
+     "says": "Acted against three smuggling vessels bound for Ras Isa; a Houthi drone attacked the Khazeen gas facility in Jeddah.",
+     "source": "aj_1220_jeddah"
+    },
+    {
      "who": "Houthi military spokesman",
-     "says": "Five operations on Saudi sites on Dec 18; 132 Saudi raids on Yemen in 24 hours.",
-     "source": "tg_army21ye_4270"
-    },
-    {
-     "who": "Djibouti government (via BBC)",
-     "says": "Tanker Lilac caught fire off Djibouti on Dec 16; 19 rescued, seven missing; cause unknown.",
-     "source": "bbc_1217_lilac"
-    },
-    {
-     "who": "Saudi-led coalition (via Middle East Eye)",
-     "says": "Intercepted two Houthi drones towards the Riyadh region on Dec 17.",
-     "source": "mee_1217_coalition"
-    },
-    {
-     "who": "UKMTO (via Middle East Eye)",
-     "says": "Unknown small craft boarded a bulk carrier in the transit corridor about 98 nm south of Nishtun on Dec 15; crew regained control; considerable damage.",
-     "source": "mee_1215_ukmto"
+     "says": "Jeddah port and all Saudi Red Sea ports are targets; shipping firms must evacuate.",
+     "source": "tg_army21ye_4277"
     }
    ],
    "points": [
@@ -11349,22 +11729,23 @@
   {
    "label": "Gaza: killed since Oct 2023",
    "category": "casualties",
-   "asOf": "2026-12-19",
-   "asOfNote": "Dec 19, 2026",
+   "asOf": "2026-12-20",
+   "asOfNote": "Dec 20, 2026",
    "status": "DISPUTED",
    "rows": [
     {
-     "who": "Gaza health ministry (Telegram, Dec 19)",
-     "value": "74,933 killed, 176,638 injured (does not separate fighters); includes 19 deaths added after committee approval",
-     "source": "tg_mohgaza_7839"
+     "who": "Gaza health ministry (Telegram, Dec 20)",
+     "value": "74,944 killed, 176,651 injured (does not separate fighters)",
+     "source": "tg_mohgaza_7841"
     },
     {
      "who": "Israeli military",
      "value": "No comparable total; says many killed were fighters"
     }
    ],
-   "note": "Figure was 74,908 on Dec 17 and 74,903 on Dec 14 (OCHA). Cumulative total as posted by the ministry on Dec 19.",
+   "note": "Figure was 74,933 on Dec 19, 74,908 on Dec 17 and 74,903 on Dec 14 (OCHA). Cumulative total as posted by the ministry on Dec 20.",
    "sources": [
+    "tg_mohgaza_7841",
     "tg_mohgaza_7839",
     "tg_mohgaza_7833",
     "tg_mohgaza_7831",
@@ -11378,14 +11759,14 @@
   {
    "label": "Gaza: killed since the Oct 10, 2025 ceasefire",
    "category": "casualties",
-   "asOf": "2026-12-19",
-   "asOfNote": "Dec 19, 2026 (Gaza health ministry Telegram; OCHA to Dec 14)",
+   "asOf": "2026-12-20",
+   "asOfNote": "Dec 20, 2026 (Gaza health ministry Telegram; OCHA to Dec 14)",
    "status": "DISPUTED",
    "rows": [
     {
-     "who": "Gaza health ministry (Telegram, Dec 19)",
-     "value": "1,794 killed, 6,490 injured since the ceasefire; 860 bodies recovered; 6 deaths (4 new, 2 from earlier wounds) and 12 injuries reached hospitals in the 48 hours to Dec 19",
-     "source": "tg_mohgaza_7839"
+     "who": "Gaza health ministry (Telegram, Dec 20)",
+     "value": "1,805 killed, 6,503 injured since the ceasefire; 860 bodies recovered; 11 deaths (10 new, one from earlier wounds) and 14 injuries reached hospitals in the 24 hours to Dec 20",
+     "source": "tg_mohgaza_7841"
     },
     {
      "who": "Gaza health ministry (via UN OCHA situation report of Dec 17)",
@@ -11419,6 +11800,7 @@
    ],
    "note": "UN verification lags; counts cover different periods. The MoH post dates the ceasefire to Oct 11; the map keeps the Oct 10 label. The Israeli military row dates from Nov 11 (Reuters).",
    "sources": [
+    "tg_mohgaza_7841",
     "tg_mohgaza_7839",
     "ocha_1217",
     "tg_mohgaza_7833",
@@ -11450,21 +11832,23 @@
   {
    "label": "Lebanon: killed since Mar 2, 2026",
    "category": "casualties",
-   "asOf": "2026-10-12",
-   "asOfNote": "Oct 12, 2026",
+   "asOf": "2026-12-20",
+   "asOfNote": "Dec 20, 2026 (ministry report via IRNA; counts Mar 2 to Dec 19)",
    "status": "ONE_PARTY",
    "rows": [
     {
-     "who": "Lebanon Ministry of Public Health",
-     "value": "4,389 killed, 12,424 injured (8,956 killed since Oct 8, 2023)"
+     "who": "Lebanon Ministry of Public Health (via IRNA, Dec 20)",
+     "value": "4,393 killed, 12,441 injured between Mar 2 and Dec 19; 8,960 killed and over 30,677 injured since Oct 8, 2023",
+     "source": "tg_irna_43380"
     },
     {
      "who": "Hezbollah",
      "value": "Publishes no count of its dead"
     }
    ],
-   "note": "Ministry does not separate civilians and fighters. No newer ministry total found. Anadolu (Oct 29) cites 4,386 killed, 12,407 injured and 1M+ displaced without naming its source; not used as the headline figure.",
+   "note": "Ministry does not separate civilians and fighters. Read only through Iranian state news agency IRNA's relay of the ministry statement, not the ministry's own page.",
    "sources": [
+    "tg_irna_43380",
     "moph_1012",
     "mtv_1012"
    ]
@@ -14802,6 +15186,111 @@
    "id": "mee_1219_sanaa",
    "title": "Middle East Eye live blog, Child, two women injured in Saudi-led coalition's attack on Sanaa (Dec 19)",
    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/child-two-women-injured-saudi-led-coalitions-attack-sanaa"
+  },
+  {
+   "id": "aj_1220_jeddah",
+   "title": "Al Jazeera (AFP), Saudi-led coalition says Houthi drone hits Jeddah gas facility (Dec 20)",
+   "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility"
+  },
+  {
+   "id": "am_1219_rasisa",
+   "title": "Al-Monitor (Reuters), Yemen's Houthis threaten Saudi ports after Ras Isa operation (Dec 19)",
+   "url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation"
+  },
+  {
+   "id": "mee_1220_cruise",
+   "title": "Middle East Eye live blog, Houthis threaten to strike Saudi Red Sea ports as coalition downs cruise missile (Dec 20)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-threaten-strike-saudi-red-sea-ports-coalition-downs-cruise"
+  },
+  {
+   "id": "tg_army21ye_4277",
+   "title": "Houthi military spokesman Telegram (Arabic), Jeddah port and all Saudi Red Sea ports will be targets, Dec 19",
+   "url": "https://t.me/army21ye/4277"
+  },
+  {
+   "id": "tg_army21ye_4274",
+   "title": "Houthi military spokesman Telegram (Arabic), strike on Sabya, al-Madaya and al-Usaila power stations in Jazan, Dec 19",
+   "url": "https://t.me/army21ye/4274"
+  },
+  {
+   "id": "tg_army21ye_4275",
+   "title": "Houthi military spokesman Telegram (Arabic), three operations in Jazan, Dec 19",
+   "url": "https://t.me/army21ye/4275"
+  },
+  {
+   "id": "tg_army21ye_4276",
+   "title": "Houthi military spokesman Telegram (Arabic), 130 Saudi air raids in 24 hours, Dec 19",
+   "url": "https://t.me/army21ye/4276"
+  },
+  {
+   "id": "tg_tasnim_54194",
+   "title": "Tasnim English Telegram, Yemeni Armed Forces warning: evacuate Saudi ports, Dec 19",
+   "url": "https://t.me/Tasnimnews_en/54194"
+  },
+  {
+   "id": "tg_irna_43371",
+   "title": "IRNA English Telegram, IRGC says two more violating vessels hit naval mines, four so far Saturday, Dec 19",
+   "url": "https://t.me/Irna_en/43371"
+  },
+  {
+   "id": "tg_irna_43357",
+   "title": "IRNA English Telegram, IRGC Navy sternly warns violating vessels in Hormuz, Dec 19",
+   "url": "https://t.me/Irna_en/43357"
+  },
+  {
+   "id": "mee_1220_4tankers",
+   "title": "Middle East Eye live blog, IRGC says four tankers on fire in Hormuz after explosions (Dec 20)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-four-tankers-fire-hormuz-after-explosions"
+  },
+  {
+   "id": "mee_1220_gaza10",
+   "title": "Middle East Eye live blog, Woman, child among 10 Palestinians killed in Israeli attacks in Gaza (Dec 20)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/woman-child-among-10-palestinians-killed-israeli-attacks-gaza"
+  },
+  {
+   "id": "mee_1220_gaza2",
+   "title": "Middle East Eye live blog, Israeli air strike kills two, wounds several others in Gaza (Dec 20)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-airstrike-kills-two-wounds-several-others-gaza"
+  },
+  {
+   "id": "am_1219_gaza11",
+   "title": "Al-Monitor (AFP), Israeli forces kill 11 as Hamas accuses Eisenkot of 'blatant disregard' for Gaza ceasefire (Dec 19)",
+   "url": "https://www.al-monitor.com/originals/2026/12/israeli-forces-kill-11-hamas-accuses-eisenkot-blatant-disregard-gaza-ceasefire"
+  },
+  {
+   "id": "tg_mohgaza_7841",
+   "title": "Gaza Ministry of Health Telegram (English), daily statistical report, Dec 20",
+   "url": "https://t.me/MOHMediaGaza/7841"
+  },
+  {
+   "id": "tg_idf_19630",
+   "title": "IDF Telegram, two Hezbollah members on a motorcycle near the Security Zone struck, Dec 19",
+   "url": "https://t.me/idfofficial/19630"
+  },
+  {
+   "id": "tg_irna_43380",
+   "title": "IRNA English Telegram, Lebanon's Health Ministry toll 4,393 killed since March 2 (Dec 20)",
+   "url": "https://t.me/Irna_en/43380"
+  },
+  {
+   "id": "am_1220_hezb",
+   "title": "Al-Monitor (AFP), Hezbollah gathers for show of force in major Beirut rally (Dec 20)",
+   "url": "https://www.al-monitor.com/originals/2026/12/hezbollah-gathers-show-force-major-beirut-rally"
+  },
+  {
+   "id": "mee_1220_hezb",
+   "title": "Middle East Eye live blog, Hezbollah chief to make televised address near PM headquarters (Dec 20)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-hold-beirut-rally-chiefs-televised-address-front-pm"
+  },
+  {
+   "id": "aj_1220_tlv",
+   "title": "Al Jazeera, Dozens injured at Israel's biggest protest yet against new government (Dec 20)",
+   "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government"
+  },
+  {
+   "id": "am_1220_tlv",
+   "title": "Al-Monitor (AFP), Israel PM vows no 'surrender' after violent anti-government protests (Dec 20)",
+   "url": "https://www.al-monitor.com/originals/2026/12/israel-pm-vows-no-surrender-after-violent-anti-government-protests"
   }
  ]
 }
