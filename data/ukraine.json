@@ -2,11 +2,11 @@
  "schemaVersion": 1,
  "map": "ukraine",
  "meta": {
-  "lastUpdated": "2026-12-19T06:04:25-05:00",
-  "coverage": "2026-10-10 to 2026-12-19",
+  "lastUpdated": "2026-12-20T06:04:16-05:00",
+  "coverage": "2026-10-10 to 2026-12-20",
   "notes": [
-   "Refreshed 2026-12-19 (about 06:00 Eastern Time) from the headline leads, Telegram previews of kpszsu, GeneralStaffZSU and mod_russia, ISW's Dec 18 assessment (via criticalthreats.org), and Kyiv Independent and Ukrinform articles opened in full.",
-   "No X posts could be read: site:x.com searches returned no x.com results. The kpszsu Telegram preview showed only live alert traffic, so Ukraine's overnight tally comes from the Air Force report as relayed by Ukrinform. ISW's Dec 19 assessment was not yet published. Ukrainska Pravda pages were not opened. Strikes on Odesa, Kharkiv, Lutsk and Novovolynsk appeared only as headlines and were not added.",
+   "Refreshed Dec 20 (06:30 Eastern Time) from the headline leads, Ukrinform and Kyiv Independent articles, and Telegram channels GeneralStaffZSU, mod_russia and kpszsu (previews).",
+   "Not read: X posts and the ISW assessment (not retrieved this run); the Pravda article on the Crimean Bridge returned 403. Russia's MoD claim of control of Berezhne (Kharkiv Oblast, t.me/mod_russia/70118) was not added as an event because the village could not be placed unambiguously.",
    "Coordinates are city-level or approximate (see coordPrecision); markers flagged 'oblast' are not geolocated.",
    "Casualty figures are as reported by the cited outlet at time of writing and may have been revised."
   ]
@@ -9405,17 +9405,98 @@
     }
    ],
    "read": "full"
+  },
+  {
+   "id": "kerch-1220",
+   "date": "2026-12-20",
+   "region": "crimea-sea",
+   "oblast": "Crimea (occupied)",
+   "front": "Crimea",
+   "type": "deep-strike",
+   "status": "ONE_PARTY",
+   "title": "Over 200 drones and missiles reported targeting Crimean Bridge; rail traffic halted again",
+   "caption": "Ukrinform, citing Suspilne Crimea, reports rail traffic over the Kerch (Crimean) Bridge was suspended after an attack involving more than 200 drones and missiles, and that Russian-installed Crimean head Sergei Aksyonov said passenger and commuter trains were halted. Preliminary reports say an oil depot near Kerch seaport was on fire. Ukraine had not confirmed the attack in the cited report and the extent of damage is unclear.",
+   "lat": 45.3568,
+   "lon": 36.4754,
+   "coordPrecision": "approx",
+   "place": "Kerch",
+   "sources": [
+    {
+     "id": "ukrinform_kerch_1220",
+     "title": "Ukrinform: 200+ drones and missiles target Kerch bridge, rail traffic halted (Dec 20)",
+     "url": "https://www.ukrinform.net/rubric-ato/4197195-200-drones-and-missiles-target-kerch-bridge-rail-traffic-halted.html"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Russian-installed Crimean head Aksyonov",
+     "says": "Passenger and commuter train services over the bridge have been halted.",
+     "source": "ukrinform_kerch_1220"
+    },
+    {
+     "who": "Suspilne Crimea (Telegram)",
+     "says": "Rail traffic suspended after an attack of more than 200 drones and missiles; an oil depot near Kerch seaport reportedly on fire.",
+     "source": "ukrinform_kerch_1220"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "kharkiv-1220",
+   "date": "2026-12-20",
+   "region": "north",
+   "oblast": "Kharkiv",
+   "front": "Kharkiv",
+   "type": "drone",
+   "status": "ONE_PARTY",
+   "title": "Overnight drone strikes on Kharkiv injure 12, including five children",
+   "caption": "Kharkiv mayor Ihor Terekhov said the toll from the overnight Russian drone attack had risen to 12 injured, including five children; seven had acute stress reactions and one adult a blast injury. He said more than 50 private houses and civilian facilities were damaged in seven strikes on the Osnovyanskyi district; regional governor Oleh Syniehubov reported one person hospitalised.",
+   "lat": 49.9818,
+   "lon": 36.2548,
+   "coordPrecision": "city",
+   "place": "Kharkiv",
+   "sources": [
+    {
+     "id": "ukrinform_kharkiv_1220",
+     "title": "Ukrinform: Russian drone attack on Kharkiv injures 12 people (Dec 20)",
+     "url": "https://www.ukrinform.net/rubric-ato/4197156-russian-drone-attack-on-kharkiv-injures-12-people.html"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "zaporizhzhia-1220",
+   "date": "2026-12-20",
+   "region": "south",
+   "oblast": "Zaporizhzhia",
+   "front": "Zaporizhzhia",
+   "type": "airstrike",
+   "status": "ONE_PARTY",
+   "title": "Zaporizhzhia Oblast: four killed, 65 wounded in a day of Russian attacks",
+   "caption": "The Kyiv Independent, citing Ukrainian officials, reports Russian attacks killed seven and injured at least 88 across Ukraine over the past day, with four killed and 65 injured (two children among them) in Zaporizhzhia Oblast, where 755 strikes on 47 settlements were recorded and some residents lost power. Other casualties were reported in Kharkiv, Donetsk, Kherson, Dnipropetrovsk, Kyiv, Odesa and Sumy oblasts. These are Ukrainian officials' figures.",
+   "lat": 47.8517,
+   "lon": 35.1171,
+   "coordPrecision": "oblast",
+   "place": "Zaporizhzhya",
+   "sources": [
+    {
+     "id": "ki_overnight_1220",
+     "title": "Kyiv Independent: Russian attacks kill seven, injure at least 88 across Ukraine (Dec 20)",
+     "url": "https://kyivindependent.com/russian-attacks-kill-seven-injure-at-least-88-across-ukraine-with-65-wounded-in-zaporizhzhia-oblast-alone/"
+    }
+   ],
+   "read": "full"
   }
  ],
  "stats": [
   {
    "label": "Russian military personnel losses (cumulative, since Feb 24, 2022)",
    "category": "casualties",
-   "asOf": "2026-12-19",
+   "asOf": "2026-12-20",
    "status": "ONE_PARTY",
    "ukraine": {
-    "value": "About 1,694,757 killed and wounded as of Dec 19, including +1,718 over the past day (General Staff)",
-    "source": "gs_loss_1219"
+    "value": "About 1,696,624 killed and wounded as of Dec 20, including +1,867 over the past day (General Staff)",
+    "source": "gs_loss_1220"
    },
    "russia": {
     "value": "No official cumulative figure published",
@@ -9449,11 +9530,11 @@
   {
    "label": "Russian equipment losses (cumulative)",
    "category": "equipment",
-   "asOf": "2026-12-19",
+   "asOf": "2026-12-20",
    "status": "ONE_PARTY",
    "ukraine": {
-    "value": "12,566 tanks; 26,350 AFVs; 53,754 artillery; 2,358 MLRS; 1,818 air defence; 457 aircraft; 356 helicopters; 648,550 operational-tactical UAVs (General Staff, Dec 19)",
-    "source": "gs_loss_1219"
+    "value": "12,567 tanks; 26,366 AFVs; 53,807 artillery; 2,361 MLRS; 1,820 air defence; 457 aircraft; 356 helicopters; 649,902 operational-tactical UAVs (General Staff, Dec 20)",
+    "source": "gs_loss_1220"
    },
    "russia": {
     "value": "No official figure published",
@@ -11215,6 +11296,36 @@
    "russia": {
     "value": "MoD claims 180 fixed-wing drones destroyed overnight over Rostov Oblast, Krasnodar krai, Crimea and the Azov and Black seas",
     "source": "mod_pvo_1219"
+   },
+   "independent": []
+  },
+  {
+   "label": "Russian drones and missiles launched at Ukraine (night of Dec 19-20)",
+   "category": "shootdowns",
+   "asOf": "2026-12-20",
+   "status": "DISPUTED",
+   "ukraine": {
+    "value": "Air Force (prelim., 07:30): 311 long-range drones from 18:00 on Dec 19 (125 jet-powered), 230 downed or suppressed; hits at 12 locations, debris at 5",
+    "source": "air_force_1220"
+   },
+   "russia": {
+    "value": "MoD says it struck a dry-cargo ship bound for Odesa and two locomotives near Nikopol station with drones; no launch count",
+    "source": "mod_strikes_1220"
+   },
+   "independent": []
+  },
+  {
+   "label": "Ukrainian drones shot down over Russia (night of Dec 19-20)",
+   "category": "shootdowns",
+   "asOf": "2026-12-20",
+   "status": "ONE_PARTY",
+   "ukraine": {
+    "value": "No count published",
+    "source": null
+   },
+   "russia": {
+    "value": "MoD claims 488 fixed-wing drones destroyed overnight over Arkhangelsk, Belgorod, Bryansk, Voronezh and Rostov oblasts, Krasnodar krai, Crimea and the Azov and Black seas",
+    "source": "mod_pvo_1220"
    },
    "independent": []
   }
@@ -14109,6 +14220,41 @@
    "id": "ki_ships_1219",
    "title": "Kyiv Independent: Drones strike 3 ships off Romania's Black Sea coast (Dec 19)",
    "url": "https://kyivindependent.com/drones-strike-3-ships-off-romanias-black-sea-coast/"
+  },
+  {
+   "id": "air_force_1220",
+   "title": "Ukrinform: Air defences shoot down 230 Russian drones launched against Ukraine since evening (Dec 20)",
+   "url": "https://www.ukrinform.net/rubric-ato/4197158-air-defences-shoot-down-230-russian-drones-launched-against-ukraine-since-evening.html"
+  },
+  {
+   "id": "mod_strikes_1220",
+   "title": "Russian MoD (Telegram): overnight strikes on port and rail targets (Dec 20)",
+   "url": "https://t.me/mod_russia/70114"
+  },
+  {
+   "id": "mod_pvo_1220",
+   "title": "Russian MoD (Telegram): 488 Ukrainian drones destroyed overnight (Dec 20)",
+   "url": "https://t.me/mod_russia/70115"
+  },
+  {
+   "id": "gs_loss_1220",
+   "title": "General Staff of Ukraine (Telegram): Russian losses as of Dec 20",
+   "url": "https://t.me/GeneralStaffZSU/43238"
+  },
+  {
+   "id": "ukrinform_kerch_1220",
+   "title": "Ukrinform: 200+ drones and missiles target Kerch bridge, rail traffic halted (Dec 20)",
+   "url": "https://www.ukrinform.net/rubric-ato/4197195-200-drones-and-missiles-target-kerch-bridge-rail-traffic-halted.html"
+  },
+  {
+   "id": "ukrinform_kharkiv_1220",
+   "title": "Ukrinform: Russian drone attack on Kharkiv injures 12 people (Dec 20)",
+   "url": "https://www.ukrinform.net/rubric-ato/4197156-russian-drone-attack-on-kharkiv-injures-12-people.html"
+  },
+  {
+   "id": "ki_overnight_1220",
+   "title": "Kyiv Independent: Russian attacks kill seven, injure at least 88 across Ukraine (Dec 20)",
+   "url": "https://kyivindependent.com/russian-attacks-kill-seven-injure-at-least-88-across-ukraine-with-65-wounded-in-zaporizhzhia-oblast-alone/"
   }
  ]
 }

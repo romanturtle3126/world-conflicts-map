@@ -2,6 +2,15 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-20 06:04 Toronto — Ukraine — OK
+- Added 3 event(s):
+  - `kerch-1220` 2026-12-20 [ONE_PARTY] Over 200 drones and missiles reported targeting Crimean Bridge; rail traffic halted again
+  - `kharkiv-1220` 2026-12-20 [ONE_PARTY] Overnight drone strikes on Kharkiv injure 12, including five children
+  - `zaporizhzhia-1220` 2026-12-20 [ONE_PARTY] Zaporizhzhia Oblast: four killed, 65 wounded in a day of Russian attacks
+- Stats: 2 updated, 2 added
+- 7 new source link(s)
+- Totals: 320 events, 113 stats, 585 sources; coverage 2026-10-10 to 2026-12-20
+
 ## 2026-12-19 07:23 Toronto — Sudan — OK
 - Stats: 1 updated, 0 added
 - Totals: 51 events, 4 stats, 71 sources; coverage 2026-10-19 to 2026-12-17
