@@ -2,6 +2,24 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-20 06:37 Toronto — Middle East — OK
+- Added 10 event(s):
+  - `jeddah-1220` 2026-12-20 [ONE_PARTY] Saudi-led coalition says a Houthi drone hit the Khazeen gas facility in Jeddah; Houthis had threatened Red Sea ports
+  - `rasisa-1219` 2026-12-19 [ONE_PARTY] Coalition says it acted against three vessels bound for Ras Isa; Houthis call it an attack on the port and threaten Saudi ports
+  - `riyadh-1219` 2026-12-19 [ONE_PARTY] Saudi-led coalition says it intercepted and destroyed a Houthi cruise missile launched toward the Riyadh region
+  - `jizan-1219` 2026-12-19 [DISPUTED] Houthis claim strikes on three Jazan power stations and two camps with Saudi dead; Saudi Arabia reported only a brief outage
+  - `taiz-1219` 2026-12-19 [ONE_PARTY] Yemeni government forces report 20 air strikes on Houthi positions near Taiz; siege office says four civilians killed by Houthi fire
+  - `khasab-1219-2` 2026-12-19 [DISPUTED] IRGC says four tankers have now exploded and burned in Hormuz since early Dec 19 after ship-to-ship transfers; AFP finds no mine strikes
+  - `khan-younis-1219` 2026-12-19 [ONE_PARTY] Wafa says 10-12 Palestinians killed in Israeli strikes and fire on Dec 19-20; Gaza health ministry reports 11 deaths in 24 hours
+  - `marjayoun-1219` 2026-12-19 [ONE_PARTY] IDF says it struck two Hezbollah members on a motorcycle in al-Damashqiya near the Security Zone on Dec 18
+  - `beirut-1220` 2026-12-20 [CONFIRMED] Hezbollah holds 'unprecedented' mass rally in central Beirut near the PM's office as Qassem is set to address the crowd
+  - `tel-aviv-1220` 2026-12-19 [CONFIRMED] Tel Aviv protest against Eisenkot government turns violent: 43 police hurt, 45 detained; Netanyahu urges more protests
+- Stats: 3 updated, 0 added
+- Lanes: 2 updated
+- 21 new source link(s)
+- Totals: 351 events, 18 stats, 624 sources; coverage 2026-10-06 to 2026-12-20
+- warning: source "tg_army21ye_4276" is not used by any event or stat
+
 ## 2026-12-20 06:04 Toronto — Ukraine — OK
 - Added 3 event(s):
   - `kerch-1220` 2026-12-20 [ONE_PARTY] Over 200 drones and missiles reported targeting Crimean Bridge; rail traffic halted again
