@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastUpdated": "2026-12-19T19:55:23+00:00",
+  "lastUpdated": "2026-12-20T01:17:53+00:00",
   "note": "Auto-pulled headlines. Unverified until reviewed.",
   "feeds": [
    {
@@ -21,7 +21,7 @@
    {
     "source": "DW News",
     "ok": true,
-    "count": 11
+    "count": 12
    },
    {
     "source": "BBC News Europe",
@@ -36,7 +36,7 @@
    {
     "source": "Al Jazeera",
     "ok": true,
-    "count": 2
+    "count": 0
    },
    {
     "source": "UK Ministry of Defence (GOV.UK)",
@@ -57,6 +57,67 @@
  },
  "items": [
   {
+   "headline": "Estonian intelligence sees no imminent Russian threat to NATO",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-ato/4197028-estonian-intelligence-sees-no-imminent-russian-threat-to-nato.html",
+   "date": "2026-12-20T00:20:00.000Z"
+  },
+  {
+   "headline": "Explosions reported near Crimean Bridge amid suspected renewed attack",
+   "source": "Kyiv Independent",
+   "link": "https://kyivindependent.com/explosions-reported-near-crimean-bridge-amid-suspected-renewed-attack/",
+   "date": "2026-12-20T00:14:35.000Z"
+  },
+  {
+   "headline": "Sybiha: Attacks on ships off Romania shows Russia has no intention of ending war",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-ato/4197007-sybiha-attacks-on-ships-off-romania-shows-russia-has-no-intention-of-ending-war.html",
+   "date": "2026-12-19T23:28:00.000Z"
+  },
+  {
+   "headline": "Russia attacks Naftogaz facilities eight times in one week",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-economy/4197040-russia-attacks-naftogaz-facilities-eight-times-in-one-week.html",
+   "date": "2026-12-19T22:24:00.000Z"
+  },
+  {
+   "headline": "Ukraine wants to return 2,000 civilians imprisoned by Russia, ombudsman says",
+   "source": "Kyiv Independent",
+   "link": "https://kyivindependent.com/ukraine-wants-to-return-2-000-civilians-imprisoned-by-russia-ombudsman-says/",
+   "date": "2026-12-19T21:50:34.000Z"
+  },
+  {
+   "headline": "Ukraine insists on total ban on maritime services for Russian oil transport, Vlasiuk says",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-economy/4196906-ukraine-insists-on-total-ban-on-maritime-services-for-russian-oil-transport-vlasiuk-says.html",
+   "date": "2026-12-19T21:36:00.000Z"
+  },
+  {
+   "headline": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
+   "source": "DW News",
+   "link": "https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748?maca=en-rss-en-all-1573-rdf",
+   "date": "2026-12-19T20:47:00.000Z"
+  },
+  {
+   "headline": "War update: 85 clashes along front line, with heaviest fighting on Pokrovsk, Kostiantynivka axes",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-ato/4197126-war-update-85-clashes-along-front-line-with-heaviest-fighting-on-pokrovsk-kostiantynivka-axes.html",
+   "date": "2026-12-19T20:39:56.000Z"
+  },
+  {
+   "headline": "Russian attack injures one, damages infrastructure in Vinnytsia region",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-ato/4197122-russian-attack-injures-one-damages-infrastructure-in-vinnytsia-region.html",
+   "date": "2026-12-19T20:17:00.000Z"
+  },
+  {
+   "headline": "Оперативна інформація станом на 22:00 19.12.2026 щодо відбиття російського вторгнення Загалом від початку цієї доби відбулося 85 бойових зіткнень. Противник завдав 45 авіаційних ударів, скинув 138 керованих авіабомб. Крім того, залучив для ураження 5391 дрон-камікадзе та…",
+   "source": "General Staff of Ukraine (Telegram)",
+   "official": "Ukraine",
+   "link": "https://t.me/GeneralStaffZSU/43237",
+   "date": "2026-12-19T20:01:30.000Z"
+  },
+  {
    "headline": "Fire breaks out at major aviation, defense company in France",
    "source": "Kyiv Independent",
    "link": "https://kyivindependent.com/fire-breaks-out-at-major-aviation-defense-company-in-france/",
@@ -70,7 +131,7 @@
    "date": "2026-12-19T19:21:47.000Z"
   },
   {
-   "headline": "Russian attack on Zaporizhzhia kills one, injures four",
+   "headline": "Russian attacks on Zaporizhzhia kill two, injure eight",
    "source": "Ukrinform",
    "link": "https://www.ukrinform.net/rubric-ato/4197115-russian-attack-on-zaporizhzhia-kills-one-injures-four.html",
    "date": "2026-12-19T19:15:00.000Z"
@@ -312,12 +373,6 @@
    "date": "2026-12-19T14:21:00.000Z"
   },
   {
-   "headline": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
-   "source": "Al Jazeera",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss",
-   "date": "2026-12-19T14:07:34.000Z"
-  },
-  {
    "headline": "🔥 Удар по базі «Шахедів» на Кубані: уражено дронопорт у Приморсько-Ахтарську У ніч на 19 грудня під удар потрапив дронопорт у Приморсько-Ахтарську Краснодарського краю, звідки ворог запускає ударні дрони по наших містах. 💥 Дронопорт, Приморсько-Ахтарськ Тут противник…",
    "source": "General Staff of Ukraine (Telegram)",
    "official": "Ukraine",
@@ -354,12 +409,6 @@
    "official": "Russia",
    "link": "https://t.me/mod_russia/70100",
    "date": "2026-12-19T13:24:31.000Z"
-  },
-  {
-   "headline": "Russia kills one, injures three in attacks on Ukraine’s Zaporizhzhia",
-   "source": "Al Jazeera",
-   "link": "https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia?traffic_source=rss",
-   "date": "2026-12-19T13:21:25.000Z"
   },
   {
    "headline": "🔥 Сили оборони уразили «Ільський», один із найбільших НПЗ на півдні рф Увечері 18 грудня та в ніч на 19 грудня в Сєверському районі Краснодарського краю пролунали численні вибухи й спалахнули пожежі. Завод, що щороку переробляє близько 6,6 млн тонн нафти, забезпечує паливом…",
@@ -436,12 +485,6 @@
    "date": "2026-12-19T11:20:00.000Z"
   },
   {
-   "headline": "All EU accession negotiation clusters for Ukraine now open – Zelensky",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-polytics/4197015-all-eu-accession-negotiation-clusters-for-ukraine-now-open-zelensky.html",
-   "date": "2026-12-19T11:15:00.000Z"
-  },
-  {
    "headline": "SBU formally identifies suspect behind Kyiv car bomb attack that killed 3 military servicemen",
    "source": "Kyiv Independent",
    "link": "https://kyivindependent.com/sbu-formally-identifies-suspect-behind-kyiv-car-bomb-attack-that-killed-3-military-servicemen/",
@@ -460,12 +503,6 @@
    "date": "2026-12-19T10:23:00.000Z"
   },
   {
-   "headline": "Japan to provide Ukraine with $3.5B in budget support",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-economy/4196994-japan-to-provide-ukraine-with-35b-in-budget-support.html",
-   "date": "2026-12-19T10:17:00.000Z"
-  },
-  {
    "headline": "Attack on three ships near Romania proves Russia doesn't want to end war, says Ukrainian foreign minister",
    "source": "Ukrainska Pravda",
    "link": "https://www.pravda.com.ua/eng/news/2026/12/19/8068495/",
@@ -478,12 +515,6 @@
    "date": "2026-12-19T10:06:48.000Z"
   },
   {
-   "headline": "Russia strikes Zaporizhzhia again, injuring two",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-ato/4196989-russia-strikes-zaporizhzhia-again-injuring-two.html",
-   "date": "2026-12-19T10:01:00.000Z"
-  },
-  {
    "headline": "❗️ Оперативно-тактической авиацией, ударными беспилотными летательными аппаратами, ракетными войсками и артиллерией группировок войск Вооруженных Сил Российской Федерации нанесено поражение объектам транспортной и энергетической инфраструктуры, используемым в интересах ВСУ,…",
    "source": "Russian Defence Ministry (Telegram)",
    "official": "Russia",
@@ -491,28 +522,10 @@
    "date": "2026-12-19T09:52:54.000Z"
   },
   {
-   "headline": "Russian attacks hit two Zaporizhzhia districts, injuring three",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-ato/4196987-russian-attacks-hit-two-zaporizhzhia-districts-injuring-three.html",
-   "date": "2026-12-19T09:50:00.000Z"
-  },
-  {
-   "headline": "Russia strikes Odesa and its suburbs in morning attack",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-ato/4196979-russia-strikes-odesa-and-its-suburbs-in-morning-attack.html",
-   "date": "2026-12-19T09:35:00.000Z"
-  },
-  {
    "headline": "Russians attack mobile air defence unit in Zaporizhzhia with self-guided drone – videos",
    "source": "Ukrainska Pravda",
    "link": "https://www.pravda.com.ua/eng/news/2026/12/19/8068490/",
    "date": "2026-12-19T09:26:00.000Z"
-  },
-  {
-   "headline": "Drones strike three ships in Black Sea off Romanian coast",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-ato/4196973-drones-strike-three-ships-in-black-sea-off-romanian-coast.html",
-   "date": "2026-12-19T09:16:00.000Z"
   },
   {
    "headline": "Romania holds security meeting with president after drone strikes on three ships",
@@ -525,12 +538,6 @@
    "source": "Ukrainska Pravda",
    "link": "https://www.pravda.com.ua/eng/news/2026/12/19/8068485/",
    "date": "2026-12-19T08:16:00.000Z"
-  },
-  {
-   "headline": "General Staff: Russia has lost 1,694,757 troops in Ukraine since Feb. 24, 2022",
-   "source": "Kyiv Independent",
-   "link": "https://kyivindependent.com/general-staff-russia-has-lost-1-694-757-troops-in-ukraine-since-feb-24-2022/",
-   "date": "2026-12-19T07:52:22.000Z"
   },
   {
    "headline": "No part of Ukraine is safe: Council of Europe commissioner urges continued protection for refugees",
@@ -551,12 +558,6 @@
    "official": "Ukraine",
    "link": "https://t.me/GeneralStaffZSU/43232",
    "date": "2026-12-19T06:05:56.000Z"
-  },
-  {
-   "headline": "Smoke seen near aviation plant in Russia's Rostov Oblast amid Ukrainian attack",
-   "source": "Kyiv Independent",
-   "link": "https://kyivindependent.com/smoke-seen-near-aviation-plant-in-russias-rostov-oblast-amid-ukrainian-attack/",
-   "date": "2026-12-19T05:50:47.000Z"
   },
   {
    "headline": "Ювелирная работа в частном секторе ▫️ Штурмовики 80-го гвардейского танкового полка группировки «Центр» готовятся к новым задачам на Днепропетровском направлении. 👉 Основной упор – на зачистку населённых пунктов с плотной одноэтажной застройкой. В таких условиях от бойцов…",
@@ -1296,13 +1297,6 @@
    "official": "Russia",
    "link": "https://t.me/mod_russia/69967",
    "date": "2026-12-17T07:17:12.000Z"
-  },
-  {
-   "headline": "Оперативна інформація станом на 08:00 17.12.2026 щодо відбиття російського вторгнення Слава Україні! Розпочалася 1758-ма доба широкомасштабної збройної агресії рф проти України. Загалом минулої доби втрати російських загарбників склали 1766 осіб. Сили оборони уразили один…",
-   "source": "General Staff of Ukraine (Telegram)",
-   "official": "Ukraine",
-   "link": "https://t.me/GeneralStaffZSU/43219",
-   "date": "2026-12-17T06:33:21.000Z"
   },
   {
    "headline": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
