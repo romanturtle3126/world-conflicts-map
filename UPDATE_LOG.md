@@ -2,6 +2,17 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-20 07:22 Toronto — Sudan — OK
+- Added 2 event(s):
+  - `nyala-1219` 2026-12-19 [CONFIRMED] Drone strikes hit Nyala camp market and football field; dozens killed, OCHA says
+  - `zalingei-1219` 2026-12-19 [UNVERIFIED] Drone reported over Zalingei ministries complex; vehicles also targeted
+- 2 new source link(s)
+- Totals: 53 events, 4 stats, 73 sources; coverage 2026-10-19 to 2026-12-19
+
+## 2026-12-20 07:21 Toronto — Sudan — FAILED (data not changed)
+- event "nyala-1219": source #1 needs id, title and an http(s) url; event "nyala-1219": source #2 needs id, title and an http(s) url
+- event "zalingei-1219": source #1 needs id, title and an http(s) url
+
 ## 2026-12-20 06:37 Toronto — Middle East — OK
 - Added 10 event(s):
   - `jeddah-1220` 2026-12-20 [ONE_PARTY] Saudi-led coalition says a Houthi drone hit the Khazeen gas facility in Jeddah; Houthis had threatened Red Sea ports
