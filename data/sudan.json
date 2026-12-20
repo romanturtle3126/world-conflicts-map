@@ -2,10 +2,10 @@
  "schemaVersion": 1,
  "map": "sudan",
  "meta": {
-  "lastUpdated": "2026-12-19T07:23:17-05:00",
-  "coverage": "2026-10-19 to 2026-12-17",
+  "lastUpdated": "2026-12-20T07:22:03-05:00",
+  "coverage": "2026-10-19 to 2026-12-19",
   "notes": [
-   "Stat refresh retry Dec 19, 2026: row 'who' shortened to the 120-character schema limit after the first merge quarantined the stat; event al-qadarif-1216-2 already merged in the same run."
+   "Refreshed Dec 20, 2026 (07:20 Toronto) from OCHA via ReliefWeb and Sudan War Monitor, read in full. The scheduled run was interrupted by an execution-risk check; this payload was completed by the main agent under Aaron's Dec 12 standing approval. White Nile detainees report (SWM, Dec 19) skipped: detention conditions, no battlefield event. DW Africa crisis overview and ReliefWeb population-movement reports carried no new mappable event."
   ]
  },
  "events": [
@@ -1556,6 +1556,69 @@
     }
    ],
    "read": "full"
+  },
+  {
+   "id": "nyala-1219",
+   "date": "2026-12-19",
+   "region": "darfur",
+   "oblast": "South Darfur",
+   "front": "Kordofan & Darfur",
+   "type": "drone",
+   "status": "CONFIRMED",
+   "title": "Drone strikes hit Nyala camp market and football field; dozens killed, OCHA says",
+   "caption": "OCHA said drone strikes in Nyala on Dec 19 reportedly killed dozens of civilians and injured hundreds more: one strike hit a market in Derig displacement camp and another killed young people playing football nearby. Sudan War Monitor's field sources said an SAF drone struck the sports ground beside Derig market at about 6:30 PM as it was crowded with young people and children, killing at least 10 civilians, and that a second strike hit the Tanqunj night market in the Domaya neighbourhood. OCHA did not attribute the strikes; the Tasees-allied coalition blamed SAF drones. A strike on an RSF site in the city reportedly killed a brigadier, which the RSF had not confirmed.",
+   "lat": 12.0489,
+   "lon": 24.8807,
+   "coordPrecision": "city",
+   "place": "Nyala",
+   "sources": [
+    {
+     "id": "ocha_1220_nyala",
+     "title": "ReliefWeb: Statement by OCHA Sudan on deadly drone strikes in Nyala, Dec 20",
+     "url": "https://reliefweb.int/report/sudan/statement-ocha-sudan-deadly-drone-strikes-nyala"
+    },
+    {
+     "id": "swm_1219_nyala",
+     "title": "Sudan War Monitor: Army drone strikes on two Nyala markets and strikes in Zalingei leave dozens killed and injured (Arabic), Dec 19",
+     "url": "https://sudanwarmonitor.com/p/fc6"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Tasees-allied coalition spokesman Ahmed Taqad Lisan",
+     "says": "The Derig camp market strike killed 80 civilians and injured at least 130, and a second strike on the Domaya market killed 40 civilians and injured dozens; he blamed SAF drones and called the attacks part of a campaign against civilian gatherings and markets.",
+     "source": "swm_1219_nyala"
+    },
+    {
+     "who": "OCHA Sudan",
+     "says": "Drone strikes on Dec 19 in Nyala reportedly killed dozens of civilians and injured hundreds more; a strike hit a market in Derig displacement camp and another killed several young people playing football. OCHA named no perpetrator.",
+     "source": "ocha_1220_nyala"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "zalingei-1219",
+   "date": "2026-12-19",
+   "region": "darfur",
+   "oblast": "Central Darfur",
+   "front": "Kordofan & Darfur",
+   "type": "drone",
+   "status": "UNVERIFIED",
+   "title": "Drone reported over Zalingei ministries complex; vehicles also targeted",
+   "caption": "Local sources told Sudan War Monitor that an SAF drone struck the ministries complex in the Kilo 2 area of Zalingei, Central Darfur, at about 1 PM on Dec 19, with no confirmed information on casualties or damage. The sources said a civilian car at the city entrance and a goods vehicle travelling from Nyala toward Zalingei were also targeted, with no details on the occupants.",
+   "lat": 12.9092,
+   "lon": 23.4706,
+   "coordPrecision": "city",
+   "place": "Zalinjay",
+   "sources": [
+    {
+     "id": "swm_1219_nyala",
+     "title": "Sudan War Monitor: Army drone strikes on two Nyala markets and strikes in Zalingei leave dozens killed and injured (Arabic), Dec 19",
+     "url": "https://sudanwarmonitor.com/p/fc6"
+    }
+   ],
+   "read": "full"
   }
  ],
  "lanes": [],
@@ -2034,6 +2097,16 @@
    "id": "reliefweb_1219_food",
    "title": "ReliefWeb: Joint statement - Urgent action needed to avert a worsening food and nutrition catastrophe in Sudan, Dec 19",
    "url": "https://reliefweb.int/report/sudan/joint-statement-urgent-action-needed-avert-worsening-food-and-nutrition-catastrophe-sudan"
+  },
+  {
+   "id": "ocha_1220_nyala",
+   "title": "ReliefWeb: Statement by OCHA Sudan on deadly drone strikes in Nyala, Dec 20",
+   "url": "https://reliefweb.int/report/sudan/statement-ocha-sudan-deadly-drone-strikes-nyala"
+  },
+  {
+   "id": "swm_1219_nyala",
+   "title": "Sudan War Monitor: Army drone strikes on two Nyala markets and strikes in Zalingei leave dozens killed and injured (Arabic), Dec 19",
+   "url": "https://sudanwarmonitor.com/p/fc6"
   }
  ]
 }
