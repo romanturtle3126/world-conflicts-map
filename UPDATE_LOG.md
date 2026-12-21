@@ -2,6 +2,15 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-21 07:23 Toronto — Sudan — OK
+- Added 2 event(s):
+  - `abbassiya-1216` 2026-12-16 [CONFIRMED] 485 more people flee Al-Abbassiya locality villages, IOM says
+  - `abu-karinka-1220` 2026-12-20 [UNVERIFIED] Drone strike on Abu Karinka sets homes ablaze; toll unknown
+- Updated 1 event(s):
+  - `nyala-1219` changed caption, sources, claims
+- 2 new source link(s)
+- Totals: 55 events, 4 stats, 75 sources; coverage 2026-10-19 to 2026-12-20
+
 ## 2026-12-21 06:37 Toronto — Middle East — OK
 - Added 9 event(s):
   - `jizan-1220` 2026-12-20 [ONE_PARTY] Saudi ministry says a Jazan port strike killed a Filipino worker; Houthis claim hits on Jazan, Jeddah and a Riyadh pumping station
