@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastUpdated": "2026-12-21T19:53:35+00:00",
+  "lastUpdated": "2026-12-21T23:11:26+00:00",
   "note": "Auto-pulled headlines. Unverified until reviewed.",
   "feeds": [
    {
@@ -21,12 +21,12 @@
    {
     "source": "DW News",
     "ok": true,
-    "count": 12
+    "count": 11
    },
    {
     "source": "BBC News Europe",
     "ok": true,
-    "count": 8
+    "count": 9
    },
    {
     "source": "UN News Europe",
@@ -36,7 +36,7 @@
    {
     "source": "Al Jazeera",
     "ok": true,
-    "count": 3
+    "count": 1
    },
    {
     "source": "UK Ministry of Defence (GOV.UK)",
@@ -56,6 +56,55 @@
   ]
  },
  "items": [
+  {
+   "headline": "Government approves insulation program for apartment buildings on Kyiv’s left bank",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-society/4197524-government-approves-insulation-program-for-apartment-buildings-on-kyivs-left-bank.html",
+   "date": "2026-12-21T22:37:00.000Z"
+  },
+  {
+   "headline": "Kyiv implements free public transportation program to offset disruptions of Russian attacks",
+   "source": "Kyiv Independent",
+   "link": "https://kyivindependent.com/kyiv-implements-free-public-transportation-program-to-offset-disruptions-of-russian-attacks/",
+   "date": "2026-12-21T21:34:06.000Z"
+  },
+  {
+   "headline": "Russian drone attack on Zhmerynka kills teenager and injures 18 people",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-ato/4197676-russian-drone-attack-on-zhmerynka-kills-teenager-and-injures-18-people.html",
+   "date": "2026-12-21T21:28:00.000Z"
+  },
+  {
+   "headline": "Zelensky warned of preparations for new Russian missile strikes on Ukraine",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-ato/4197662-zelensky-warned-of-preparations-for-new-russian-missile-strikes-on-ukraine.html",
+   "date": "2026-12-21T20:59:00.000Z"
+  },
+  {
+   "headline": "Zelensky says former ambassadors Zvarych and Bodnar will become deputy foreign ministers",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-polytics/4197659-zelensky-says-former-ambassadors-zvarych-and-bodnar-will-become-deputy-foreign-ministers.html",
+   "date": "2026-12-21T20:30:00.000Z"
+  },
+  {
+   "headline": "Russian forces strike centre of Zhmerynka in Vinnytsia Oblast: teenager killed, eight taken to hospital",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/21/8068765/",
+   "date": "2026-12-21T20:26:00.000Z"
+  },
+  {
+   "headline": "Оперативна інформація станом на 22:00 21.12.2026 щодо відбиття російського вторгнення Загалом від початку цієї доби відбулося 209 бойових зіткнень. Противник завдав 23 авіаційні удари, скинув 79 керованих авіабомб. Крім того, залучив для ураження 1928 дронів-камікадзе та…",
+   "source": "General Staff of Ukraine (Telegram)",
+   "official": "Ukraine",
+   "link": "https://t.me/GeneralStaffZSU/43251",
+   "date": "2026-12-21T20:06:31.000Z"
+  },
+  {
+   "headline": "Part of Ternopil remains without power after Russian attack",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-society/4197653-part-of-ternopil-remains-without-power-after-russian-attack.html",
+   "date": "2026-12-21T19:57:00.000Z"
+  },
   {
    "headline": "📆 Главное за день 💬 Укрепляем военное сотрудничество: Министр обороны Российской Федерации Андрей Белоусов провел переговоры с министром обороны Федеративной Республики Нигерии Кристофером Мусой. 🤝 Награда для дроноводов: Андрей Белоусов подписал приказ об учреждении…",
    "source": "Russian Defence Ministry (Telegram)",
@@ -112,6 +161,12 @@
    "source": "Ukrinform",
    "link": "https://www.ukrinform.net/rubric-ato/4197641-russian-combined-attack-on-zaporizhzhia-injures-at-least-19-strikes-ongoing.html",
    "date": "2026-12-21T18:39:00.000Z"
+  },
+  {
+   "headline": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+   "source": "BBC News Europe",
+   "link": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-21T18:35:49.000Z"
   },
   {
    "headline": "Drone attack on Zhmerynka leaves 12 injured, one dead",
@@ -288,7 +343,7 @@
    "date": "2026-12-21T15:58:35.000Z"
   },
   {
-   "headline": "Russian daytime strike kills 16-year-old boy in Vinnytsia Oblast",
+   "headline": "Russian daytime strike in Vinnytsia Oblast kills 16-year-old boy, injures 18",
    "source": "Kyiv Independent",
    "link": "https://kyivindependent.com/russian-daytime-strike-kills-16-year-old-boy-in-vinnytsia-oblast/",
    "date": "2026-12-21T15:54:33.000Z"
@@ -325,12 +380,6 @@
    "date": "2026-12-21T14:57:00.000Z"
   },
   {
-   "headline": "Russian forces strike centre of Zhmerynka in Vinnytsia Oblast: teenager killed, eight taken to hospital",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/21/8068765/",
-   "date": "2026-12-21T14:54:00.000Z"
-  },
-  {
    "headline": "SSU arrests ‘sleeper’ Russian agent suspected of directing attacks on Dnipro",
    "source": "Ukrinform",
    "link": "https://www.ukrinform.net/rubric-crime/4197540-ssu-arrests-sleeper-russian-agent-suspected-of-directing-attacks-on-dnipro.html",
@@ -355,27 +404,21 @@
    "date": "2026-12-21T14:34:44.000Z"
   },
   {
-   "headline": "Russia rejects links to Serbia blast as EU investigators launch probe",
-   "source": "Al Jazeera",
-   "link": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss",
-   "date": "2026-12-21T14:34:22.000Z"
-  },
-  {
    "headline": "National Book Infoboom ranking 2026 announces winners",
    "source": "Ukrinform",
    "link": "https://www.ukrinform.net/rubric-society/4197537-national-book-infoboom-ranking-2026-announces-winners.html",
    "date": "2026-12-21T14:30:00.000Z"
   },
   {
-   "headline": "Ukrainian military reveals structure and command of Russia's Rubicon drone centre",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/21/8068759/",
-   "date": "2026-12-21T14:30:00.000Z"
-  },
-  {
    "headline": "Ukrainian strikes destroy fuel tanks at Russian Ilsky oil refinery – video",
    "source": "Ukrainska Pravda",
    "link": "https://www.pravda.com.ua/eng/news/2026/12/21/8068758/",
+   "date": "2026-12-21T14:30:00.000Z"
+  },
+  {
+   "headline": "Ukrainian military reveals structure and command of Russia's Rubicon drone centre",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/21/8068759/",
    "date": "2026-12-21T14:30:00.000Z"
   },
   {
@@ -416,12 +459,6 @@
    "date": "2026-12-21T13:27:40.000Z"
   },
   {
-   "headline": "Serbia seeks probe into blasts: Why is Russia being blamed?",
-   "source": "Al Jazeera",
-   "link": "https://www.aljazeera.com/news/2026/12/21/serbia-seeks-probe-into-blasts-why-is-russia-being-blamed?traffic_source=rss",
-   "date": "2026-12-21T13:24:24.000Z"
-  },
-  {
    "headline": "Ukraine's foreign minister: Ukraine expects new aid packages, with Patriot interceptors as top priority",
    "source": "Ukrainska Pravda",
    "link": "https://www.pravda.com.ua/eng/news/2026/12/21/8068749/",
@@ -453,12 +490,6 @@
    "date": "2026-12-21T12:38:00.000Z"
   },
   {
-   "headline": "Zelensky says air defences in Zaporizhzhia will be strengthened and interceptor teams expanded",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-ato/4197497-zelensky-says-air-defences-in-zaporizhzhia-will-be-strengthened-and-interceptor-teams-expanded.html",
-   "date": "2026-12-21T12:36:00.000Z"
-  },
-  {
    "headline": "Ukraine wants to build business ties in Africa. It's proving harder than expected",
    "source": "Kyiv Independent",
    "link": "https://kyivindependent.com/ukraine-wants-to-build-business-ties-in-africa-its-proving-harder-than-expected/",
@@ -478,23 +509,11 @@
    "date": "2026-12-21T12:14:00.000Z"
   },
   {
-   "headline": "Russian attack destroys clinic building in Sumy region",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-ato/4197473-russian-attack-destroys-clinic-building-in-sumy-region.html",
-   "date": "2026-12-21T11:58:00.000Z"
-  },
-  {
    "headline": "Закопали глубже, чем сидели 💥 Расчёт «Мсты-С» из состава 120-й гвардейской артиллерийской бригады группировки «Центр», применив высокоточный снаряд «Краснополь-М2», уничтожил заглубленный пункт управления беспилотниками ВСУ. 📍 Днепропетровское направление ▫️ Канал…",
    "source": "Russian Defence Ministry (Telegram)",
    "official": "Russia",
    "link": "https://t.me/mod_russia/70156",
    "date": "2026-12-21T11:37:33.000Z"
-  },
-  {
-   "headline": "Ukrainian forces strike five Russian targets in Luhansk, Donetsk and Zaporizhzhia regions over two nights",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-ato/4197467-ukrainian-forces-strike-five-russian-targets-in-luhansk-donetsk-and-zaporizhzhia-regions-over-two-nights.html",
-   "date": "2026-12-21T11:32:00.000Z"
   },
   {
    "headline": "Russia to transport passengers to occupied Crimea by ferry following Ukrainian attack on Crimean Bridge",
@@ -515,12 +534,6 @@
    "date": "2026-12-21T11:10:33.000Z"
   },
   {
-   "headline": "FM Sybiha reveals plans for reciprocal visits between Ukraine and Israel",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-polytics/4197455-fm-sybiha-reveals-plans-for-reciprocal-visits-between-ukraine-and-israel.html",
-   "date": "2026-12-21T11:04:00.000Z"
-  },
-  {
    "headline": "Тимофей Матвеев — один из самых молодых Героев России. Подписав контракт после срочной службы, на момент начала СВО Тимофей занимал должность водителя-механика в составе 76-ой гвардейской десантно-штурмовой дивизии ВДВ. &nbsp; Золотую Звезду он получил за бой на херсонском…",
    "source": "Russian Defence Ministry (Telegram)",
    "official": "Russia",
@@ -533,18 +546,6 @@
    "official": "Ukraine",
    "link": "https://t.me/GeneralStaffZSU/43248",
    "date": "2026-12-21T11:00:01.000Z"
-  },
-  {
-   "headline": "Ukrainian Armed Forces transition to digital target management",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-ato/4197450-ukrainian-armed-forces-transition-to-digital-target-management.html",
-   "date": "2026-12-21T10:35:00.000Z"
-  },
-  {
-   "headline": "Ukraine retakes another 100 square kilometers in Donbas, eliminates over 5,000 Russian troops in Operation Vivaldi, military says",
-   "source": "Kyiv Independent",
-   "link": "https://kyivindependent.com/ukraine-retakes-another-100-square-kilometers-in-donbas-eliminates-over-5-000-russian-troops-in-operation-vivaldi-military-says/",
-   "date": "2026-12-21T10:28:31.000Z"
   },
   {
    "headline": "🎯 Попали под раздачу – бежать некуда Подразделения войск БПС Ивановских десантников перемалывают личный состав и технику ВСУ в кольце окружения в районе населенного пункта Кирово. 📍 Запорожская область #ВойскаБПС 🔹 Канал Минобороны России в MAКС – боевая работа 24/7",
@@ -995,13 +996,6 @@
    "date": "2026-12-19T02:07:01.000Z"
   },
   {
-   "headline": "Оперативна інформація станом на 22:00 18.12.2026 щодо відбиття російського вторгнення Загалом від початку цієї доби відбулося 100 бойових зіткнень. Противник завдав 51 авіаційний удар, скинув 158 керованих авіабомб. Крім того, залучив для ураження 3781 дрон-камікадзе та…",
-   "source": "General Staff of Ukraine (Telegram)",
-   "official": "Ukraine",
-   "link": "https://t.me/GeneralStaffZSU/43230",
-   "date": "2026-12-18T20:05:10.000Z"
-  },
-  {
    "headline": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
    "source": "DW News",
    "link": "https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-all-1573-rdf",
@@ -1078,12 +1072,6 @@
    "source": "DW News",
    "link": "https://www.dw.com/en/ukrainian-steel-town-in-dire-straits-as-russia-s-war-grinds-on/a-80193361?maca=en-rss-en-all-1573-rdf",
    "date": "2026-12-13T06:48:00.000Z"
-  },
-  {
-   "headline": "EU's delayed budget showdown puts Ukraine support in 'limbo'",
-   "source": "DW News",
-   "link": "https://www.dw.com/en/eu-s-delayed-budget-showdown-puts-ukraine-support-in-limbo/a-80202489?maca=en-rss-en-all-1573-rdf",
-   "date": "2026-12-11T16:56:00.000Z"
   },
   {
    "headline": "‘The issue is political’: UN ready to help move critical goods across Black Sea, says UNOPS chief",
