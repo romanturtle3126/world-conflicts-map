@@ -2,6 +2,23 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-21 06:04 Toronto — Ukraine — OK
+- Added 3 event(s):
+  - `chernihiv-1221` 2026-12-21 [ONE_PARTY] Overnight drone attack on power facility leaves about 124,000 customers without electricity in Chernihiv region
+  - `zaporizhzhia-1221` 2026-12-21 [DISPUTED] Russia's MoD claims drone hit on Zaporizhzhia cable-stayed bridge; Ukrainian officials report house damage and one wounded
+  - `kurhanne-1221` 2026-12-21 [ONE_PARTY] Russia's MoD claims capture of Kurhanne in Kharkiv Oblast
+- Totals: 323 events, 115 stats, 590 sources; coverage 2026-10-10 to 2026-12-21
+
+## 2026-12-21 06:04 Toronto — Ukraine — OK (partial — 3 quarantined)
+- Stats: 2 updated, 2 added
+- Quarantined 3 item(s) — NOT merged:
+  - event "chernihiv-1221": type "strike" must be one of missile, drone, airstrike, artillery, energy, deep-strike, frontline, claim, ceasefire, naval, ground, diplomacy, unrest, other
+  - event "zaporizhzhia-1221": type "strike" must be one of missile, drone, airstrike, artillery, energy, deep-strike, frontline, claim, ceasefire, naval, ground, diplomacy, unrest, other
+  - event "kurhanne-1221": type "territorial" must be one of missile, drone, airstrike, artillery, energy, deep-strike, frontline, claim, ceasefire, naval, ground, diplomacy, unrest, other
+- 5 new source link(s)
+- Totals: 320 events, 115 stats, 590 sources; coverage 2026-10-10 to 2026-12-20
+- warning: source "mod_kurhanne_1221" is not used by any event or stat
+
 ## 2026-12-20 07:22 Toronto — Sudan — OK
 - Added 2 event(s):
   - `nyala-1219` 2026-12-19 [CONFIRMED] Drone strikes hit Nyala camp market and football field; dozens killed, OCHA says

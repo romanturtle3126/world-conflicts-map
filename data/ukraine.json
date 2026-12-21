@@ -2,11 +2,11 @@
  "schemaVersion": 1,
  "map": "ukraine",
  "meta": {
-  "lastUpdated": "2026-12-20T06:04:16-05:00",
-  "coverage": "2026-10-10 to 2026-12-20",
+  "lastUpdated": "2026-12-21T06:04:19-05:00",
+  "coverage": "2026-10-10 to 2026-12-21",
   "notes": [
-   "Refreshed Dec 20 (06:30 Eastern Time) from the headline leads, Ukrinform and Kyiv Independent articles, and Telegram channels GeneralStaffZSU, mod_russia and kpszsu (previews).",
-   "Not read: X posts and the ISW assessment (not retrieved this run); the Pravda article on the Crimean Bridge returned 403. Russia's MoD claim of control of Berezhne (Kharkiv Oblast, t.me/mod_russia/70118) was not added as an event because the village could not be placed unambiguously.",
+   "Refreshed Dec 21 (06:15 Eastern Time) from the headline leads, a Kyiv Post article, and Telegram channels GeneralStaffZSU, mod_russia and kpszsu (previews).",
+   "Not read: X posts and the ISW assessment (not retrieved this run); the Air Force overnight summary post was not in the kpszsu preview, so its figures come from Kyiv Post. Air Force figures are preliminary (07:30).",
    "Coordinates are city-level or approximate (see coordPrecision); markers flagged 'oblast' are not geolocated.",
    "Casualty figures are as reported by the cited outlet at time of writing and may have been revised."
   ]
@@ -9486,17 +9486,110 @@
     }
    ],
    "read": "full"
+  },
+  {
+   "id": "chernihiv-1221",
+   "date": "2026-12-21",
+   "region": "north",
+   "oblast": "Chernihiv",
+   "front": "North",
+   "type": "energy",
+   "status": "ONE_PARTY",
+   "title": "Overnight drone attack on power facility leaves about 124,000 customers without electricity in Chernihiv region",
+   "caption": "Kyiv Post reports an attack on an electricity facility left about 124,000 customers in Nizhyn and Pryluky districts without power. Distributor Chernihivoblenergo said repairs would begin once the security situation allows and gave no restoration time. No casualties were reported in the article.",
+   "lat": 51.0477,
+   "lon": 31.8884,
+   "coordPrecision": "approx",
+   "place": "Nizhyn",
+   "sources": [
+    {
+     "id": "kyivpost_overnight_1221",
+     "title": "Kyiv Post: Russia launched 126-drone overnight attack, cuts power to 124,000 (Dec 21)",
+     "url": "https://www.kyivpost.com/post/93530"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Chernihivoblenergo",
+     "says": "About 124,000 customers in Nizhyn and Pryluky districts are without power after an attack on an electricity facility; repairs start when security allows.",
+     "source": "kyivpost_overnight_1221"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "zaporizhzhia-1221",
+   "date": "2026-12-21",
+   "region": "south",
+   "oblast": "Zaporizhzhia",
+   "front": "Zaporizhzhia",
+   "type": "drone",
+   "status": "DISPUTED",
+   "title": "Russia's MoD claims drone hit on Zaporizhzhia cable-stayed bridge; Ukrainian officials report house damage and one wounded",
+   "caption": "Russia's MoD says drones overnight hit the cable-stayed road bridge in Zaporizhzhia, which it says is used to move military cargo. Kyiv Post, citing acting governor Mykhailo Semikin, reports a house and nearby homes were damaged in the city's Zavodskyi district and a 71-year-old woman was wounded. Ukraine has not confirmed damage to the bridge in the cited reports.",
+   "lat": 47.8517,
+   "lon": 35.1171,
+   "coordPrecision": "city",
+   "place": "Zaporizhzhya",
+   "sources": [
+    {
+     "id": "mod_strikes_1221",
+     "title": "Russian MoD (Telegram): overnight strikes on bridge, port and ship (Dec 21)",
+     "url": "https://t.me/mod_russia/70142"
+    },
+    {
+     "id": "kyivpost_overnight_1221",
+     "title": "Kyiv Post: Russia launched 126-drone overnight attack, cuts power to 124,000 (Dec 21)",
+     "url": "https://www.kyivpost.com/post/93530"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Russia's MoD",
+     "says": "Drones hit the cable-stayed road bridge in Zaporizhzhia, used for transit of military equipment and cargo.",
+     "source": "mod_strikes_1221"
+    },
+    {
+     "who": "Ukrainian regional officials (via Kyiv Post)",
+     "says": "A house and nearby homes were damaged in Zavodskyi district; a 71-year-old woman was wounded.",
+     "source": "kyivpost_overnight_1221"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "kurhanne-1221",
+   "date": "2026-12-21",
+   "region": "north",
+   "oblast": "Kharkiv",
+   "front": "Kupiansk",
+   "type": "claim",
+   "status": "ONE_PARTY",
+   "title": "Russia's MoD claims capture of Kurhanne in Kharkiv Oblast",
+   "caption": "Russia's Ministry of Defence says units of its Sever (North) group took control of Kurhanne in Kharkiv Oblast. Ukraine has not commented in the cited material and no independent assessment was found; the village match is approximate because several places share the name.",
+   "lat": 50.1588,
+   "lon": 37.4554,
+   "coordPrecision": "approx",
+   "place": "Kurhanne",
+   "sources": [
+    {
+     "id": "mod_kurhanne_1221",
+     "title": "Russian MoD (Telegram): Sever group takes control of Kurhanne, Kharkiv Oblast (Dec 21)",
+     "url": "https://t.me/mod_russia/70152"
+    }
+   ],
+   "read": "snippet"
   }
  ],
  "stats": [
   {
    "label": "Russian military personnel losses (cumulative, since Feb 24, 2022)",
    "category": "casualties",
-   "asOf": "2026-12-20",
+   "asOf": "2026-12-21",
    "status": "ONE_PARTY",
    "ukraine": {
-    "value": "About 1,696,624 killed and wounded as of Dec 20, including +1,867 over the past day (General Staff)",
-    "source": "gs_loss_1220"
+    "value": "About 1,698,574 killed and wounded as of Dec 21, including +1,950 over the past day (General Staff)",
+    "source": "gs_loss_1221"
    },
    "russia": {
     "value": "No official cumulative figure published",
@@ -9530,11 +9623,11 @@
   {
    "label": "Russian equipment losses (cumulative)",
    "category": "equipment",
-   "asOf": "2026-12-20",
+   "asOf": "2026-12-21",
    "status": "ONE_PARTY",
    "ukraine": {
-    "value": "12,567 tanks; 26,366 AFVs; 53,807 artillery; 2,361 MLRS; 1,820 air defence; 457 aircraft; 356 helicopters; 649,902 operational-tactical UAVs (General Staff, Dec 20)",
-    "source": "gs_loss_1220"
+    "value": "12,568 tanks; 26,372 AFVs; 53,832 artillery; 2,362 MLRS; 1,822 air defence; 457 aircraft; 356 helicopters; 650,874 operational-tactical UAVs (General Staff, Dec 21)",
+    "source": "gs_loss_1221"
    },
    "russia": {
     "value": "No official figure published",
@@ -11326,6 +11419,36 @@
    "russia": {
     "value": "MoD claims 488 fixed-wing drones destroyed overnight over Arkhangelsk, Belgorod, Bryansk, Voronezh and Rostov oblasts, Krasnodar krai, Crimea and the Azov and Black seas",
     "source": "mod_pvo_1220"
+   },
+   "independent": []
+  },
+  {
+   "label": "Russian drones and missiles launched at Ukraine (night of Dec 20-21)",
+   "category": "shootdowns",
+   "asOf": "2026-12-21",
+   "status": "DISPUTED",
+   "ukraine": {
+    "value": "Air Force (prelim., 07:30): 126 drones from 18:00 on Dec 20 (113 jet-powered), 101 downed or suppressed; impacts at 10 locations, debris at 5",
+    "source": "kyivpost_overnight_1221"
+   },
+   "russia": {
+    "value": "MoD says drones struck the Zaporizhzhia cable-stayed bridge, port infrastructure at Chornomorsk and a dry-cargo ship bound for Odesa; no launch count",
+    "source": "mod_strikes_1221"
+   },
+   "independent": []
+  },
+  {
+   "label": "Ukrainian drones shot down over Russia (night of Dec 20-21)",
+   "category": "shootdowns",
+   "asOf": "2026-12-21",
+   "status": "ONE_PARTY",
+   "ukraine": {
+    "value": "No count published",
+    "source": null
+   },
+   "russia": {
+    "value": "MoD claims 164 fixed-wing drones destroyed overnight over Belgorod, Bryansk, Voronezh and Rostov oblasts, Krasnodar and Stavropol krais, Adygea, North Ossetia, Crimea and the Azov Sea",
+    "source": "mod_pvo_1221"
    },
    "independent": []
   }
@@ -14255,6 +14378,31 @@
    "id": "ki_overnight_1220",
    "title": "Kyiv Independent: Russian attacks kill seven, injure at least 88 across Ukraine (Dec 20)",
    "url": "https://kyivindependent.com/russian-attacks-kill-seven-injure-at-least-88-across-ukraine-with-65-wounded-in-zaporizhzhia-oblast-alone/"
+  },
+  {
+   "id": "gs_loss_1221",
+   "title": "General Staff of Ukraine (Telegram): Russian losses as of Dec 21",
+   "url": "https://t.me/GeneralStaffZSU/43244"
+  },
+  {
+   "id": "mod_pvo_1221",
+   "title": "Russian MoD (Telegram): 164 Ukrainian drones destroyed overnight (Dec 21)",
+   "url": "https://t.me/mod_russia/70143"
+  },
+  {
+   "id": "kyivpost_overnight_1221",
+   "title": "Kyiv Post: Russia launched 126-drone overnight attack, cuts power to 124,000 (Dec 21)",
+   "url": "https://www.kyivpost.com/post/93530"
+  },
+  {
+   "id": "mod_strikes_1221",
+   "title": "Russian MoD (Telegram): overnight strikes on bridge, port and ship (Dec 21)",
+   "url": "https://t.me/mod_russia/70142"
+  },
+  {
+   "id": "mod_kurhanne_1221",
+   "title": "Russian MoD (Telegram): Sever group takes control of Kurhanne, Kharkiv Oblast (Dec 21)",
+   "url": "https://t.me/mod_russia/70152"
   }
  ]
 }
