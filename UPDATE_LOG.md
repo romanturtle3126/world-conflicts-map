@@ -2,6 +2,23 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-21 06:37 Toronto — Middle East — OK
+- Added 9 event(s):
+  - `jizan-1220` 2026-12-20 [ONE_PARTY] Saudi ministry says a Jazan port strike killed a Filipino worker; Houthis claim hits on Jazan, Jeddah and a Riyadh pumping station
+  - `khasab-1220` 2026-12-20 [DISPUTED] UKMTO says a tanker and a bulk carrier caught fire after projectile hits in Hormuz on Dec 20; Iran's navy cites a mine for a tanker
+  - `beirut-1220-2` 2026-12-20 [CONFIRMED] One man killed by gunfire in Beirut as Hezbollah's mass rally breaks up; army says it arrested the shooter
+  - `burin-1220` 2026-12-20 [CONFIRMED] Settlers torch a home and cars in Burin, wounding at least five Palestinians; IDF confirms arson and injuries, opens inquiry
+  - `safadasht-1220` 2026-12-20 [ONE_PARTY] Car explosion at Safadasht west of Tehran kills two; Iranian media call it a targeted assassination, no one claims it
+  - `gaza-1221` 2026-12-21 [ONE_PARTY] Gaza civil defence and a hospital say Israeli strikes killed eight on Dec 21; health ministry counts 1,808 dead since ceasefire
+  - `deir-el-balah-1220` 2026-12-20 [UNVERIFIED] Al Jazeera reports Israeli tanks advance into south-eastern Deir al-Balah displacement areas; two killed in a strike south of the city
+  - `rafah-1221` 2026-12-21 [CONFIRMED] French FM Barrot briefly enters Gaza at Kerem Shalom, the first foreign minister to do so in the war; Eisenkot and Sisi speak on Hamas
+  - `gaza-1221-2` 2026-12-21 [ONE_PARTY] Gaza health ministry says two more infants died of cold on Dec 20-21, raising its count of cold deaths this winter to five
+- Stats: 2 updated, 0 added
+- Lanes: 2 updated
+- 19 new source link(s)
+- Totals: 360 events, 18 stats, 643 sources; coverage 2026-10-06 to 2026-12-21
+- warning: link https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o returned 403 (site may block bots)
+
 ## 2026-12-21 06:04 Toronto — Ukraine — OK
 - Added 3 event(s):
   - `chernihiv-1221` 2026-12-21 [ONE_PARTY] Overnight drone attack on power facility leaves about 124,000 customers without electricity in Chernihiv region
