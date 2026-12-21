@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastUpdated": "2026-12-21T11:05:08+00:00",
+  "lastUpdated": "2026-12-21T19:53:44+00:00",
   "note": "Auto-pulled headlines. Unverified until reviewed.",
   "feeds": [
    {
@@ -15,8 +15,8 @@
    },
    {
     "source": "ReliefWeb Sudan",
-    "ok": true,
-    "count": 20
+    "ok": false,
+    "error": "HTTP 406"
    },
    {
     "source": "BBC News Africa",
@@ -31,16 +31,76 @@
    {
     "source": "UN News Africa",
     "ok": true,
-    "count": 5
+    "count": 6
    },
    {
     "source": "Al Jazeera",
     "ok": true,
-    "count": 0
+    "count": 3
    }
   ]
  },
  "items": [
+  {
+   "headline": "Survivors return to Sudan town amid allegations of RSF water poisoning",
+   "source": "Al Jazeera",
+   "link": "https://www.aljazeera.com/features/2026/12/21/survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning?traffic_source=rss",
+   "date": "2026-12-21T19:35:52.000Z"
+  },
+  {
+   "headline": "قوات العمل الخاص تعتقل محمد محجوب محمد بابكر و يقضي 23 شهرا في الإخفاء السري",
+   "source": "Sudan War Monitor",
+   "link": "https://sudanwarmonitor.com/p/23-dde",
+   "date": "2026-12-21T19:25:46.000Z"
+  },
+  {
+   "headline": "استهداف معسكر دريج بنيالا يسفر عن مقتل 10 افراد ويخلف 17 جريحا نتيجة استهداف طائرة مسيرة تتبع للقوات المسلحة",
+   "source": "Sudan War Monitor",
+   "link": "https://sudanwarmonitor.com/p/10-17",
+   "date": "2026-12-21T18:15:18.000Z"
+  },
+  {
+   "headline": "Sudan gold mine collapse kills at least 30 people",
+   "source": "Al Jazeera",
+   "link": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss",
+   "date": "2026-12-21T17:32:06.000Z"
+  },
+  {
+   "headline": "Nyala, South Darfur: 10 children among 43 dead as drones hit market, sports field",
+   "source": "Radio Dabanga",
+   "link": "https://www.dabangasudan.org/en/all-news/article/nyala-south-darfur-10-children-among-43-dead-as-drones-hit-market-sports-field",
+   "date": "2026-12-21T15:56:33.000Z"
+  },
+  {
+   "headline": "Sudan drone attack kills more than 40 civilians, says MSF",
+   "source": "Al Jazeera",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/sudan-drone-attack-kills-more-than-40-civilians-says-msf?traffic_source=rss",
+   "date": "2026-12-21T15:48:12.000Z"
+  },
+  {
+   "headline": "Sudan: 35 miners killed in Kassala shaft collapse",
+   "source": "Radio Dabanga",
+   "link": "https://www.dabangasudan.org/en/all-news/article/sudan-35-miners-killed-in-kassala-shaft-collapse",
+   "date": "2026-12-21T15:09:28.000Z"
+  },
+  {
+   "headline": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
+   "source": "UN News Africa",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169038",
+   "date": "2026-12-21T12:00:00.000Z"
+  },
+  {
+   "headline": "Human Rights Watch: ‘Civilians, including aid workers, arbitrarily detained in Sudan’s Nuba Mountains’",
+   "source": "Radio Dabanga",
+   "link": "https://www.dabangasudan.org/en/all-news/article/human-rights-watch-civilians-including-aid-workers-arbitrarily-detained-in-sudans-nuba-mountains",
+   "date": "2026-12-21T10:36:00.000Z"
+  },
+  {
+   "headline": "Call for action in Sudan’s Kassala as felling devastates Abu Alaqa gum arabic forest",
+   "source": "Radio Dabanga",
+   "link": "https://www.dabangasudan.org/en/all-news/article/call-for-action-in-sudans-kassala-as-felling-encroachment-devastate-abu-alaqa-forest",
+   "date": "2026-12-21T09:31:00.000Z"
+  },
   {
    "headline": "الخلية الامنية تنفذ عملية اعتقال المواطن محمد عباس محمد في فبراير 2025 الي الان اسرته لا تعرف مكان احتجازه",
    "source": "Sudan War Monitor",
@@ -90,12 +150,6 @@
    "date": "2026-12-20T10:49:00.000Z"
   },
   {
-   "headline": "Statement by OCHA Sudan on deadly drone strikes in Nyala",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/statement-ocha-sudan-deadly-drone-strikes-nyala",
-   "date": "2026-12-20T09:02:03.000Z"
-  },
-  {
    "headline": "قصف مسيرات الجيش على سوقين في نيالا وضربات في زالنجي يخلف عشرات القتلي والمصابين",
    "source": "Sudan War Monitor",
    "link": "https://sudanwarmonitor.com/p/fc6",
@@ -112,12 +166,6 @@
    "source": "Radio Dabanga",
    "link": "https://www.dabangasudan.org/en/all-news/article/international-migrants-day-2026-beyond-the-journey-how-migration-is-reshaping-sudan-and-its-people",
    "date": "2026-12-19T11:55:00.000Z"
-  },
-  {
-   "headline": "Joint statement: Urgent action needed to avert a worsening food and nutrition catastrophe in Sudan",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/joint-statement-urgent-action-needed-avert-worsening-food-and-nutrition-catastrophe-sudan",
-   "date": "2026-12-19T09:12:15.000Z"
   },
   {
    "headline": "Sudan’s Drone Warfare Fuels Tensions with Ethiopia",
@@ -138,30 +186,6 @@
    "date": "2026-12-19T03:16:16.000Z"
   },
   {
-   "headline": "Sudan: Líderes religiosos piden medidas urgentes ante el agravamiento de las necesidades en Sudán",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/lideres-religiosos-piden-medidas-urgentes-ante-el-agravamiento-de-las-necesidades-en-sudan",
-   "date": "2026-12-18T16:03:11.000Z"
-  },
-  {
-   "headline": "Sudan: Des responsables religieux appellent à une action urgente face à l’augmentation des besoins humanitaires au Soudan",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/des-responsables-religieux-appellent-une-action-urgente-face-laugmentation-des-besoins-humanitaires-au-soudan",
-   "date": "2026-12-18T15:33:14.000Z"
-  },
-  {
-   "headline": "Sudan: Le HCR appelle à une aide d'urgence et des investissements alors que le Tchad continue d'accueillir les réfugiés soudanais",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/le-hcr-appelle-une-aide-durgence-et-des-investissements-alors-que-le-tchad-continue-daccueillir-les-refugies-soudanais",
-   "date": "2026-12-18T13:33:19.000Z"
-  },
-  {
-   "headline": "Sudan Emergency: Population movements from Sudan (14 December 2026)",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/sudan-emergency-population-movements-sudan-14-december-2026",
-   "date": "2026-12-18T11:03:09.000Z"
-  },
-  {
    "headline": "اسامة صلاح الدين العائد من مصر اعتقلته الاجهزة الامنية وما زال مختف قسريا منذ مارس 2026",
    "source": "Sudan War Monitor",
    "link": "https://sudanwarmonitor.com/p/2026-88f",
@@ -180,34 +204,10 @@
    "date": "2026-12-17T13:11:06.000Z"
   },
   {
-   "headline": "Kigali meeting agrees on humanitarian truce before Sudan political dialogue",
-   "source": "Radio Dabanga",
-   "link": "https://www.dabangasudan.org/en/all-news/article/kigali-meeting-agrees-on-humanitarian-truce-before-sudan-political-dialogue",
-   "date": "2026-12-17T13:06:56.000Z"
-  },
-  {
    "headline": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
    "source": "UN News Africa",
    "link": "https://news.un.org/feed/view/en/story/2026/12/1169023",
    "date": "2026-12-17T12:00:00.000Z"
-  },
-  {
-   "headline": "Sudan: Essential Commodities Prices, Availability, and Market Actors’ Perceptions, November 2026",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/essential-commodities-prices-availability-and-market-actors-perceptions-november-2026",
-   "date": "2026-12-17T11:13:08.000Z"
-  },
-  {
-   "headline": "Sudan | Conflict and population displacement (November 2026) - DG ECHO Daily Map | 02/12/2026",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/map/sudan/sudan-conflict-and-population-displacement-november-2026-dg-echo-daily-map-02122026",
-   "date": "2026-12-17T10:17:42.000Z"
-  },
-  {
-   "headline": "Humanitarian Action for Children 2027 - Sudan",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/humanitarian-action-children-2027-sudan",
-   "date": "2026-12-17T06:39:05.000Z"
   },
   {
    "headline": "موجات نزوح من المناطق الحدودية بولاية القضارف وانباء عن استهداف الفرقة الثانية مشاة",
@@ -222,82 +222,10 @@
    "date": "2026-12-17T05:48:52.000Z"
   },
   {
-   "headline": "Statement: USCRI Opposes Termination of Temporary Protected Status for Sudan",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/statement-uscri-opposes-termination-temporary-protected-status-sudan",
-   "date": "2026-12-17T02:26:28.000Z"
-  },
-  {
-   "headline": "Sudan: Digitalization of nature-based solutions for fragile, and conflict-affected settings - From static interventions to adaptive, anticipatory and learning systems (December 2026)",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/sudan-digitalization-nature-based-solutions-fragile-and-conflict-affected-settings-static-interventions-adaptive-anticipatory-and-learning-systems-december-2026",
-   "date": "2026-12-17T00:41:42.000Z"
-  },
-  {
-   "headline": "Faith Leaders Call for Urgent Action as Sudan Needs Deepen",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/faith-leaders-call-urgent-action-sudan-needs-deepen",
-   "date": "2026-12-17T00:00:00.000Z"
-  },
-  {
-   "headline": "US ends protection from deportation for Sudanese nationals as world's largest humanitarian crisis deepens",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/us-ends-protection-deportation-sudanese-nationals-worlds-largest-humanitarian-crisis-deepens",
-   "date": "2026-12-16T23:33:07.000Z"
-  },
-  {
    "headline": "نزوح 50 شخصا من قرية علام التابعة لمحلية باسندة",
    "source": "Sudan War Monitor",
    "link": "https://sudanwarmonitor.com/p/50-077",
    "date": "2026-12-16T21:16:38.000Z"
-  },
-  {
-   "headline": "Drone attacks on El Gedaref target SAF HQ and kills intelligence officer",
-   "source": "Radio Dabanga",
-   "link": "https://www.dabangasudan.org/en/all-news/article/drone-attacks-on-el-gedaref-target-saf-hq-and-kills-intelligence-officer",
-   "date": "2026-12-16T20:31:03.000Z"
-  },
-  {
-   "headline": "Sudan Humanitarian Fund (SHF) US Award Second Tranche",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/sudan-humanitarian-fund-shf-us-award-second-tranche",
-   "date": "2026-12-16T13:45:35.000Z"
-  },
-  {
-   "headline": "Attacks on Health Care in Sudan, 16-30 November 2026",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/attacks-health-care-sudan-16-30-november-2026",
-   "date": "2026-12-16T13:43:46.000Z"
-  },
-  {
-   "headline": "CORE Sudan: Influx from South Sudan - 30 November 2026",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/core-sudan-influx-south-sudan-30-november-2026",
-   "date": "2026-12-16T10:03:52.000Z"
-  },
-  {
-   "headline": "CORE Sudan: Sudanese Returns from Abroad - 30 November 2026",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/core-sudan-sudanese-returns-abroad-30-november-2026",
-   "date": "2026-12-16T10:03:42.000Z"
-  },
-  {
-   "headline": "UNHCR Sudan - Ethiopian Refugees in Sudan Dashboard as of 30 November 2026",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/unhcr-sudan-ethiopian-refugees-sudan-dashboard-30-november-2026",
-   "date": "2026-12-16T10:03:21.000Z"
-  },
-  {
-   "headline": "Sudan: Eritrean Refugees Overview in Sudan (as of 30 November 2026)",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/sudan-eritrean-refugees-overview-sudan-30-november-2026",
-   "date": "2026-12-16T10:03:10.000Z"
-  },
-  {
-   "headline": "UNHCR Sudan - South Sudanese Refugees in Sudan Dashboard, as of 30 November 2026",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/unhcr-sudan-south-sudanese-refugees-sudan-dashboard-30-november-2026",
-   "date": "2026-12-16T09:04:12.000Z"
   },
   {
    "headline": "مصفوفة تتبع النزوح تسجل نسبة العائدين من مصر الي السودان تقدر ب 79% وتشاد اقل من 20%",
@@ -318,22 +246,10 @@
    "date": "2026-12-15T21:22:11.000Z"
   },
   {
-   "headline": "At least 33 civilians killed in drone attacks and landmine explosions across West Kordofan and Blue Nile",
-   "source": "Radio Dabanga",
-   "link": "https://www.dabangasudan.org/en/all-news/article/at-least-33-civilians-killed-in-drone-attacks-and-landmine-explosions-across-west-kordofan-and-blue-nile",
-   "date": "2026-12-15T15:44:54.000Z"
-  },
-  {
    "headline": "نزوح 260 شخصا من منطقة منطقتي دوكة والحمراء بمحلية القلابات الشرقية",
    "source": "Sudan War Monitor",
    "link": "https://sudanwarmonitor.com/p/260-779",
    "date": "2026-12-15T15:03:49.000Z"
-  },
-  {
-   "headline": "Eight countries warn against military escalation on Sudan’s eastern borders",
-   "source": "Radio Dabanga",
-   "link": "https://www.dabangasudan.org/en/all-news/article/eight-countries-warn-against-military-escalation-on-sudans-eastern-borders",
-   "date": "2026-12-15T15:00:25.000Z"
   },
   {
    "headline": "وزارة الخارجية السودانية الحكومة الاثيوبية تقدم الاسناد العسكري واللوجستي لقوات الدعم السريع",
@@ -358,18 +274,6 @@
    "source": "Sudan War Monitor",
    "link": "https://sudanwarmonitor.com/p/3bf",
    "date": "2026-12-14T11:34:09.000Z"
-  },
-  {
-   "headline": "نزوح 1,350 فردا من قري محلية قلي باقليم النيل الابيض",
-   "source": "Sudan War Monitor",
-   "link": "https://sudanwarmonitor.com/p/1350",
-   "date": "2026-12-14T05:55:35.000Z"
-  },
-  {
-   "headline": "طيران الجيش السوداني يقصف رهيد البردي والردوم",
-   "source": "Sudan War Monitor",
-   "link": "https://sudanwarmonitor.com/p/4f1",
-   "date": "2026-12-14T04:59:54.000Z"
   },
   {
    "headline": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties",
