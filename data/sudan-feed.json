@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastUpdated": "2026-12-21T23:11:36+00:00",
+  "lastUpdated": "2026-12-22T11:05:40+00:00",
   "note": "Auto-pulled headlines. Unverified until reviewed.",
   "feeds": [
    {
@@ -31,16 +31,40 @@
    {
     "source": "UN News Africa",
     "ok": true,
-    "count": 6
+    "count": 7
    },
    {
     "source": "Al Jazeera",
     "ok": true,
-    "count": 4
+    "count": 1
    }
   ]
  },
  "items": [
+  {
+   "headline": "Famine to hit several areas of South Sudan imminently, experts warn",
+   "source": "Al Jazeera",
+   "link": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn?traffic_source=rss",
+   "date": "2026-12-22T07:43:20.000Z"
+  },
+  {
+   "headline": "Sudan: Emergency and Resilience Plan 2026–2028 (2027 Update)",
+   "source": "ReliefWeb Sudan",
+   "link": "https://reliefweb.int/report/sudan/sudan-emergency-and-resilience-plan-2026-2028-2027-update",
+   "date": "2026-12-22T02:17:47.000Z"
+  },
+  {
+   "headline": "Empowering Communities: Health Access, Livelihoods and Basic Needs Support for Young Women, Girls, and Displaced Women and Their Households in Northern and North Kordofan States, Sudan (December 2026)",
+   "source": "ReliefWeb Sudan",
+   "link": "https://reliefweb.int/report/sudan/empowering-communities-health-access-livelihoods-and-basic-needs-support-young-women-girls-and-displaced-women-and-their-households-northern-and-north-kordofan-states-sudan-december-2026",
+   "date": "2026-12-22T01:46:01.000Z"
+  },
+  {
+   "headline": "WHO scales up emergency health response as violence drives mass displacement in Sudan’s Blue Nile State",
+   "source": "ReliefWeb Sudan",
+   "link": "https://reliefweb.int/report/sudan/who-scales-emergency-health-response-violence-drives-mass-displacement-sudans-blue-nile-state",
+   "date": "2026-12-22T00:00:30.000Z"
+  },
   {
    "headline": "مرور 3 سنوات علي اعتقال مدنيين من قبل الاستخبارات العسكرية للقوات المسلحة في مدينة الكاملين",
    "source": "Sudan War Monitor",
@@ -48,22 +72,10 @@
    "date": "2026-12-21T22:49:19.000Z"
   },
   {
-   "headline": "Famine threatens South Sudan as millions face worsening hunger",
-   "source": "Al Jazeera",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger?traffic_source=rss",
-   "date": "2026-12-21T21:41:29.000Z"
-  },
-  {
    "headline": "UN food agency scales up efforts to prevent famine in South Sudan",
    "source": "DW Africa",
    "link": "https://www.dw.com/en/un-food-agency-scales-up-efforts-to-prevent-famine-in-south-sudan/a-80273094?maca=en-rss-en-africa-8291-rdf",
    "date": "2026-12-21T20:46:00.000Z"
-  },
-  {
-   "headline": "Survivors return to Sudan town amid allegations of RSF water poisoning",
-   "source": "Al Jazeera",
-   "link": "https://www.aljazeera.com/features/2026/12/21/survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning?traffic_source=rss",
-   "date": "2026-12-21T19:35:52.000Z"
   },
   {
    "headline": "قوات العمل الخاص تعتقل محمد محجوب محمد بابكر و يقضي 23 شهرا في الإخفاء السري",
@@ -78,22 +90,16 @@
    "date": "2026-12-21T18:15:18.000Z"
   },
   {
-   "headline": "Sudan gold mine collapse kills at least 30 people",
-   "source": "Al Jazeera",
-   "link": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss",
-   "date": "2026-12-21T17:32:06.000Z"
+   "headline": "Remarks by the Assistant Secretary-General to the Security Council on Sudan [as delivered]",
+   "source": "ReliefWeb Sudan",
+   "link": "https://reliefweb.int/report/sudan/remarks-assistant-secretary-general-security-council-sudan-delivered",
+   "date": "2026-12-21T17:03:06.000Z"
   },
   {
    "headline": "Nyala, South Darfur: 10 children among 43 dead as drones hit market, sports field",
    "source": "Radio Dabanga",
    "link": "https://www.dabangasudan.org/en/all-news/article/nyala-south-darfur-10-children-among-43-dead-as-drones-hit-market-sports-field",
    "date": "2026-12-21T15:56:33.000Z"
-  },
-  {
-   "headline": "Sudan drone attack kills more than 40 civilians, says MSF",
-   "source": "Al Jazeera",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/sudan-drone-attack-kills-more-than-40-civilians-says-msf?traffic_source=rss",
-   "date": "2026-12-21T15:48:12.000Z"
   },
   {
    "headline": "Sudan: 35 miners killed in Kassala shaft collapse",
@@ -112,6 +118,12 @@
    "source": "ReliefWeb Sudan",
    "link": "https://reliefweb.int/report/sudan/sudan-msf-condemns-drone-attack-nyala-killed-least-43-people",
    "date": "2026-12-21T13:24:30.000Z"
+  },
+  {
+   "headline": "Famine projected in three areas of South Sudan by March",
+   "source": "UN News Africa",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169040",
+   "date": "2026-12-21T12:00:00.000Z"
   },
   {
    "headline": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
@@ -340,30 +352,6 @@
    "source": "ReliefWeb Sudan",
    "link": "https://reliefweb.int/report/sudan/sudan-humanitarian-fund-shf-us-award-second-tranche",
    "date": "2026-12-16T13:45:35.000Z"
-  },
-  {
-   "headline": "Attacks on Health Care in Sudan, 16-30 November 2026",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/attacks-health-care-sudan-16-30-november-2026",
-   "date": "2026-12-16T13:43:46.000Z"
-  },
-  {
-   "headline": "CORE Sudan: Influx from South Sudan - 30 November 2026",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/core-sudan-influx-south-sudan-30-november-2026",
-   "date": "2026-12-16T10:03:52.000Z"
-  },
-  {
-   "headline": "CORE Sudan: Sudanese Returns from Abroad - 30 November 2026",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/core-sudan-sudanese-returns-abroad-30-november-2026",
-   "date": "2026-12-16T10:03:42.000Z"
-  },
-  {
-   "headline": "UNHCR Sudan - Ethiopian Refugees in Sudan Dashboard as of 30 November 2026",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/unhcr-sudan-ethiopian-refugees-sudan-dashboard-30-november-2026",
-   "date": "2026-12-16T10:03:21.000Z"
   },
   {
    "headline": "مصفوفة تتبع النزوح تسجل نسبة العائدين من مصر الي السودان تقدر ب 79% وتشاد اقل من 20%",
