@@ -2,10 +2,10 @@
  "schemaVersion": 1,
  "map": "sudan",
  "meta": {
-  "lastUpdated": "2026-12-21T07:23:09-05:00",
+  "lastUpdated": "2026-12-22T10:01:42-05:00",
   "coverage": "2026-10-19 to 2026-12-20",
   "notes": [
-   "Refreshed Dec 21, 2026 (07:20 Toronto) from Sudan War Monitor and Radio Dabanga, read in full (Radio Dabanga via the live browser after the plain fetcher was blocked). Added: IOM-recorded displacement of 485 people from Al-Abbassiya locality villages (Dec 15-16) and a reported drone strike on Abu Karinka, East Darfur (Dec 20, toll unknown). Updated nyala-1219 with the Emergency Lawyers toll (13 killed at the Dreij football pitch) reported by Radio Dabanga. Skipped: SWM report on a detainee held since Feb 2025 (detention case, no battlefield event); Hamdok famine warning (statement only, no new figures); Radio Dabanga's Blue Nile camp snapshot (Sudan Doctors Network figures for Kurmuk displaced in Damazin/Roseires camps, no new dated displacement or IOM total, so no stat change); reported Gedaref curfew (minor, single aggregator mention only). Al Jazeera's own feed carried no items today; its Nyala coverage matched OCHA/Dabanga reporting already used."
+   "Refreshed Dec 22, 2026 (10:01 Toronto) from MSF via ReliefWeb and Sudan War Monitor, read in full. The scheduled run and a first rescue attempt were interrupted by an execution-risk check; Aaron confirmed 'Go ahead' in chat and this payload was completed under that confirmation plus the Dec 12 standing approval. Dabanga's own site was blocked to the fetcher; its Nyala reporting was already attached Dec 21. SWM Dec 21 items on long-running detentions in Jazira and White Nile skipped: no battlefield event. WHO Blue Nile displacement item carried no new dated event beyond existing coverage."
   ]
  },
  "events": [
@@ -1582,6 +1582,29 @@
    "read": "full"
   },
   {
+   "id": "domaya-1218",
+   "date": "2026-12-18",
+   "region": "darfur",
+   "oblast": "South Darfur",
+   "front": "Kordofan & Darfur",
+   "type": "drone",
+   "status": "CONFIRMED",
+   "title": "Drone strike hits food market in Nyala's Domaya neighbourhood, MSF says",
+   "caption": "MSF reported that a drone strike hit a food market in Nyala's Domaya neighbourhood on Friday Dec 18, a day before the larger Dec 19 attack on the Derig camp market and football field. MSF gave no separate toll for the Dec 18 strike. Nyala's markets have been hit at least four times since mid-October, including an earlier strike on the same Domaya market in late October that hospital teams said killed 36 people.",
+   "lat": 12.0489,
+   "lon": 24.8807,
+   "coordPrecision": "city",
+   "place": "Nyala",
+   "sources": [
+    {
+     "id": "msf_1221_nyala",
+     "title": "ReliefWeb / MSF: MSF condemns drone attack in Nyala that killed at least 43 people, Dec 21",
+     "url": "https://reliefweb.int/report/sudan/sudan-msf-condemns-drone-attack-nyala-killed-least-43-people"
+    }
+   ],
+   "read": "full"
+  },
+  {
    "id": "nyala-1219",
    "date": "2026-12-19",
    "region": "darfur",
@@ -1589,8 +1612,8 @@
    "front": "Kordofan & Darfur",
    "type": "drone",
    "status": "CONFIRMED",
-   "title": "Drone strikes hit Nyala camp market and football field; dozens killed, OCHA says",
-   "caption": "OCHA said drone strikes in Nyala on Dec 19 reportedly killed dozens of civilians and injured hundreds more: one strike hit a market in Derig displacement camp and another killed young people playing football nearby. Sudan War Monitor's field sources said an SAF drone struck the sports ground beside Derig market at about 6:30 PM as it was crowded with young people and children, killing at least 10 civilians, and that a second strike hit the Tanqunj night market in the Domaya neighbourhood. The Sudanese rights group Emergency Lawyers put the football-pitch toll at 13 civilians, including four children, in an initial count reported Dec 20. OCHA did not attribute the strikes; the Tasees-allied coalition blamed SAF drones. A strike on an RSF site in the city reportedly killed a brigadier, which the RSF had not confirmed.",
+   "title": "Drone strikes hit Nyala camp market and football field; at least 43 killed, MSF says",
+   "caption": "MSF said the Dec 19 drone attack on a crowded market serving Derig displacement camp and a nearby football field in Nyala killed at least 43 people, including 10 children, and wounded more than 150, according to medical teams at Nyala Teaching Hospital. OCHA likewise reported dozens killed and hundreds injured and named no perpetrator. Sudan War Monitor's field sources said an SAF drone struck the sports ground beside the market at about 6:30 PM, killing at least 10 civilians there; the displaced people's coordination put the pitch toll at 10 killed and 17 injured, and Emergency Lawyers at 13 including four children. The Tasees-allied coalition blamed SAF drones. MSF dates a separate strike on a food market in Nyala's Domaya neighbourhood to Dec 18 (tracked separately); Sudan War Monitor also reported the Domaya night market hit on Dec 19. A strike on an RSF site in the city reportedly killed a brigadier, which the RSF had not confirmed.",
    "lat": 12.0489,
    "lon": 24.8807,
    "coordPrecision": "city",
@@ -1610,6 +1633,11 @@
      "id": "dabanga_1221_darfur",
      "title": "Radio Dabanga: More civilians die in Darfur drone strikes, UN raises alarm, Dec 20",
      "url": "https://www.dabangasudan.org/en/all-news/article/sudan-war-more-civilians-die-in-darfur-drone-strikes-un-raises-alarm"
+    },
+    {
+     "id": "msf_1221_nyala",
+     "title": "ReliefWeb / MSF: MSF condemns drone attack in Nyala that killed at least 43 people, Dec 21",
+     "url": "https://reliefweb.int/report/sudan/sudan-msf-condemns-drone-attack-nyala-killed-least-43-people"
     }
    ],
    "claims": [
@@ -1627,6 +1655,11 @@
      "who": "Emergency Lawyers (Sudanese rights group)",
      "says": "A drone strike on a football pitch in the Dreij neighbourhood killed 13 civilians, including four children, in an initial toll; the group blamed the SAF, said the pitch was a clearly civilian site with no military objectives, and called for an independent investigation.",
      "source": "dabanga_1221_darfur"
+    },
+    {
+     "who": "MSF (Nyala Teaching Hospital teams)",
+     "says": "The Dec 19 attack killed at least 43 people, including 10 children, and wounded more than 150; the market serves Dereig camp and children and young people were playing on the football field when it was hit.",
+     "source": "msf_1221_nyala"
     }
    ],
    "read": "full"
@@ -2181,6 +2214,11 @@
    "id": "dabanga_1221_darfur",
    "title": "Radio Dabanga: More civilians die in Darfur drone strikes, UN raises alarm, Dec 20",
    "url": "https://www.dabangasudan.org/en/all-news/article/sudan-war-more-civilians-die-in-darfur-drone-strikes-un-raises-alarm"
+  },
+  {
+   "id": "msf_1221_nyala",
+   "title": "ReliefWeb / MSF: MSF condemns drone attack in Nyala that killed at least 43 people, Dec 21",
+   "url": "https://reliefweb.int/report/sudan/sudan-msf-condemns-drone-attack-nyala-killed-least-43-people"
   }
  ]
 }
