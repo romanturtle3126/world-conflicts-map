@@ -2,6 +2,27 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-22 06:04 Toronto — Ukraine — OK
+- Added 1 event(s):
+  - `zaporizhzhia-1221-2` 2026-12-21 [ONE_PARTY] Evening Russian strikes on Zaporizhzhia injure at least 19, damage university and apartment blocks
+- Totals: 328 events, 115 stats, 596 sources; coverage 2026-10-10 to 2026-12-22
+
+## 2026-12-22 06:04 Toronto — FAILED (data not changed)
+- incoming file data/incoming/ukraine.json missing or not valid JSON: ENOENT: no such file or directory, open '/home/user/world-conflicts-map/data/incoming/ukraine.json'
+
+## 2026-12-22 06:04 Toronto — Ukraine — OK (partial — 1 quarantined)
+- Added 4 event(s):
+  - `zhmerynka-1221` 2026-12-21 [ONE_PARTY] Russian drone strike on Zhmerynka city centre kills 16-year-old boy, injures 18
+  - `ternopil-1221` 2026-12-21 [ONE_PARTY] Russian drone attacks on Ternopil energy facilities leave parts of the city without power and water
+  - `donetsk-1221` 2026-12-21 [ONE_PARTY] Russian drone strike in Donetsk Oblast kills three utility workers, injures two civilians
+  - `malakhove-1222` 2026-12-22 [ONE_PARTY] Russia's MoD claims capture of Malakhove in Kharkiv Oblast
+- Stats: 2 updated, 0 added
+- Quarantined 1 item(s) — NOT merged:
+  - event "zaporizhzhia-1221-2": type "combined" must be one of missile, drone, airstrike, artillery, energy, deep-strike, frontline, claim, ceasefire, naval, ground, diplomacy, unrest, other
+- 6 new source link(s)
+- Totals: 327 events, 115 stats, 596 sources; coverage 2026-10-10 to 2026-12-22
+- warning: source "ukrinform_zap_1221" is not used by any event or stat
+
 ## 2026-12-21 07:23 Toronto — Sudan — OK
 - Added 2 event(s):
   - `abbassiya-1216` 2026-12-16 [CONFIRMED] 485 more people flee Al-Abbassiya locality villages, IOM says

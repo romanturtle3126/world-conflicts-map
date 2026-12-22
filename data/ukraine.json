@@ -2,13 +2,10 @@
  "schemaVersion": 1,
  "map": "ukraine",
  "meta": {
-  "lastUpdated": "2026-12-21T06:04:19-05:00",
-  "coverage": "2026-10-10 to 2026-12-21",
+  "lastUpdated": "2026-12-22T06:04:57-05:00",
+  "coverage": "2026-10-10 to 2026-12-22",
   "notes": [
-   "Refreshed Dec 21 (06:15 Eastern Time) from the headline leads, a Kyiv Post article, and Telegram channels GeneralStaffZSU, mod_russia and kpszsu (previews).",
-   "Not read: X posts and the ISW assessment (not retrieved this run); the Air Force overnight summary post was not in the kpszsu preview, so its figures come from Kyiv Post. Air Force figures are preliminary (07:30).",
-   "Coordinates are city-level or approximate (see coordPrecision); markers flagged 'oblast' are not geolocated.",
-   "Casualty figures are as reported by the cited outlet at time of writing and may have been revised."
+   "Refreshed Dec 22 from Ukrinform (follow-up merge of one event quarantined for an invalid type in the first pass)."
   ]
  },
  "events": [
@@ -9579,17 +9576,132 @@
     }
    ],
    "read": "snippet"
+  },
+  {
+   "id": "zhmerynka-1221",
+   "date": "2026-12-21",
+   "region": "rear",
+   "oblast": "Vinnytsia",
+   "front": "Rear",
+   "type": "drone",
+   "status": "ONE_PARTY",
+   "title": "Russian drone strike on Zhmerynka city centre kills 16-year-old boy, injures 18",
+   "caption": "Kyiv Independent, citing Vinnytsia Oblast Governor Natalia Zabolotna, reports a Russian daytime drone strike on the centre of Zhmerynka killed a boy believed to be 16 and injured 18 people, including three hospitalised children. Residential and administrative buildings and a large store were damaged. Russia has not commented in the cited material.",
+   "lat": 49.0352,
+   "lon": 28.1141,
+   "coordPrecision": "city",
+   "place": "Zhmerynka",
+   "sources": [
+    {
+     "id": "ki_zhmerynka_1221",
+     "title": "Kyiv Independent: Russian daytime strike in Vinnytsia Oblast kills 16-year-old boy, injures 18 (Dec 21)",
+     "url": "https://kyivindependent.com/russian-daytime-strike-kills-16-year-old-boy-in-vinnytsia-oblast/"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "ternopil-1221",
+   "date": "2026-12-21",
+   "region": "rear",
+   "oblast": "Ternopil",
+   "front": "Rear",
+   "type": "drone",
+   "status": "ONE_PARTY",
+   "title": "Russian drone attacks on Ternopil energy facilities leave parts of the city without power and water",
+   "caption": "Ukrinform, citing Mayor Serhii Nadal, reports a Russian drone attack damaged an energy facility in Ternopil in the morning and another energy facility in the region was hit in the afternoon. Parts of the city, including the Skhidnyi and Tsentr districts, were still without power at 20:30 and electricity and water supplies were interrupted. No independent confirmation was found.",
+   "lat": 49.554,
+   "lon": 25.5907,
+   "coordPrecision": "city",
+   "place": "Ternopil",
+   "sources": [
+    {
+     "id": "ukrinform_ternopil_1221",
+     "title": "Ukrinform: Part of Ternopil remains without power after Russian attack (Dec 21)",
+     "url": "https://www.ukrinform.net/rubric-society/4197653-part-of-ternopil-remains-without-power-after-russian-attack.html"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "donetsk-1221",
+   "date": "2026-12-21",
+   "region": "donbas",
+   "oblast": "Donetsk",
+   "front": "Kramatorsk",
+   "type": "drone",
+   "status": "ONE_PARTY",
+   "title": "Russian drone strike in Donetsk Oblast kills three utility workers, injures two civilians",
+   "caption": "Ukrinform, relaying Donetsk Regional Military Administration head Vadym Filashkin, reports a Russian Shahed-type drone killed three utility workers on their way to work and injured two other civilians. The exact town is not named in the cited article, so the marker is oblast-level only.",
+   "lat": 48.7311,
+   "lon": 37.5678,
+   "coordPrecision": "oblast",
+   "place": "Kramatorsk",
+   "sources": [
+    {
+     "id": "ukrinform_donetsk_1221",
+     "title": "Ukrinform: Russian drone strike in Donetsk region kills three utility workers and injures two other civilians (Dec 21)",
+     "url": "https://www.ukrinform.net/rubric-ato/4197651-russian-drone-strike-in-donetsk-region-kills-three-utility-workers-and-injures-two-other-civilians.html"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "zaporizhzhia-1221-2",
+   "date": "2026-12-21",
+   "region": "south",
+   "oblast": "Zaporizhzhia",
+   "front": "Zaporizhzhia",
+   "type": "drone",
+   "status": "ONE_PARTY",
+   "title": "Evening Russian strikes on Zaporizhzhia injure at least 19, damage university and apartment blocks",
+   "caption": "Ukrinform reports at least 19 people were injured in Russian strikes on Zaporizhzhia on the evening of Dec 21, with the attack still ongoing and figures being clarified. The regional prosecutor's office says a student dormitory, a university building, apartment blocks, homes and cars were damaged; acting regional head Mykhailo Semikin said civilian vehicles in the city centre were targeted. Russia's MoD separately claims it hit the city's cable-stayed bridge overnight (see zaporizhzhia-1221).",
+   "lat": 47.8517,
+   "lon": 35.1171,
+   "coordPrecision": "city",
+   "place": "Zaporizhzhya",
+   "sources": [
+    {
+     "id": "ukrinform_zap_1221",
+     "title": "Ukrinform: Russian combined attack on Zaporizhzhia injures at least 19, strikes ongoing (Dec 21)",
+     "url": "https://www.ukrinform.net/rubric-ato/4197641-russian-combined-attack-on-zaporizhzhia-injures-at-least-19-strikes-ongoing.html"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "malakhove-1222",
+   "date": "2026-12-22",
+   "region": "north",
+   "oblast": "Kharkiv",
+   "front": "Kupiansk",
+   "type": "claim",
+   "status": "ONE_PARTY",
+   "title": "Russia's MoD claims capture of Malakhove in Kharkiv Oblast",
+   "caption": "Russia's Ministry of Defence says units of its Sever (North) group took control of Malakhove in Kharkiv Oblast. Ukraine has not commented in the cited material and no independent assessment was found; the village match is approximate because several places share the name. Read from the Telegram preview only.",
+   "lat": 50.1422,
+   "lon": 37.3143,
+   "coordPrecision": "approx",
+   "place": "Malakhove",
+   "sources": [
+    {
+     "id": "mod_malakhove_1222",
+     "title": "Russian MoD (Telegram): Sever group takes control of Malakhove, Kharkiv Oblast (Dec 22)",
+     "url": "https://t.me/mod_russia/70187"
+    }
+   ],
+   "read": "snippet"
   }
  ],
  "stats": [
   {
    "label": "Russian military personnel losses (cumulative, since Feb 24, 2022)",
    "category": "casualties",
-   "asOf": "2026-12-21",
+   "asOf": "2026-12-22",
    "status": "ONE_PARTY",
    "ukraine": {
-    "value": "About 1,698,574 killed and wounded as of Dec 21, including +1,950 over the past day (General Staff)",
-    "source": "gs_loss_1221"
+    "value": "About 1,700,473 killed and wounded as of Dec 22, including +1,899 over the past day (General Staff)",
+    "source": "gs_loss_1222"
    },
    "russia": {
     "value": "No official cumulative figure published",
@@ -9623,11 +9735,11 @@
   {
    "label": "Russian equipment losses (cumulative)",
    "category": "equipment",
-   "asOf": "2026-12-21",
+   "asOf": "2026-12-22",
    "status": "ONE_PARTY",
    "ukraine": {
-    "value": "12,568 tanks; 26,372 AFVs; 53,832 artillery; 2,362 MLRS; 1,822 air defence; 457 aircraft; 356 helicopters; 650,874 operational-tactical UAVs (General Staff, Dec 21)",
-    "source": "gs_loss_1221"
+    "value": "12,576 tanks; 26,454 AFVs; 53,844 artillery; 2,362 MLRS; 1,822 air defence; 457 aircraft; 356 helicopters; 651,284 operational-tactical UAVs (General Staff, Dec 22)",
+    "source": "gs_loss_1222"
    },
    "russia": {
     "value": "No official figure published",
@@ -14403,6 +14515,36 @@
    "id": "mod_kurhanne_1221",
    "title": "Russian MoD (Telegram): Sever group takes control of Kurhanne, Kharkiv Oblast (Dec 21)",
    "url": "https://t.me/mod_russia/70152"
+  },
+  {
+   "id": "gs_loss_1222",
+   "title": "General Staff of Ukraine (Telegram): Russian losses as of Dec 22, 2026",
+   "url": "https://t.me/GeneralStaffZSU/43252"
+  },
+  {
+   "id": "ki_zhmerynka_1221",
+   "title": "Kyiv Independent: Russian daytime strike in Vinnytsia Oblast kills 16-year-old boy, injures 18 (Dec 21)",
+   "url": "https://kyivindependent.com/russian-daytime-strike-kills-16-year-old-boy-in-vinnytsia-oblast/"
+  },
+  {
+   "id": "ukrinform_zap_1221",
+   "title": "Ukrinform: Russian combined attack on Zaporizhzhia injures at least 19, strikes ongoing (Dec 21)",
+   "url": "https://www.ukrinform.net/rubric-ato/4197641-russian-combined-attack-on-zaporizhzhia-injures-at-least-19-strikes-ongoing.html"
+  },
+  {
+   "id": "ukrinform_ternopil_1221",
+   "title": "Ukrinform: Part of Ternopil remains without power after Russian attack (Dec 21)",
+   "url": "https://www.ukrinform.net/rubric-society/4197653-part-of-ternopil-remains-without-power-after-russian-attack.html"
+  },
+  {
+   "id": "ukrinform_donetsk_1221",
+   "title": "Ukrinform: Russian drone strike in Donetsk region kills three utility workers and injures two other civilians (Dec 21)",
+   "url": "https://www.ukrinform.net/rubric-ato/4197651-russian-drone-strike-in-donetsk-region-kills-three-utility-workers-and-injures-two-other-civilians.html"
+  },
+  {
+   "id": "mod_malakhove_1222",
+   "title": "Russian MoD (Telegram): Sever group takes control of Malakhove, Kharkiv Oblast (Dec 22)",
+   "url": "https://t.me/mod_russia/70187"
   }
  ]
 }
