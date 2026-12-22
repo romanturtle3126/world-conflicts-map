@@ -2,6 +2,14 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-22 10:01 Toronto — Sudan — OK
+- Added 1 event(s):
+  - `domaya-1218` 2026-12-18 [CONFIRMED] Drone strike hits food market in Nyala's Domaya neighbourhood, MSF says
+- Updated 1 event(s):
+  - `nyala-1219` changed title, caption, sources, claims
+- 1 new source link(s)
+- Totals: 56 events, 4 stats, 76 sources; coverage 2026-10-19 to 2026-12-20
+
 ## 2026-12-22 06:37 Toronto — Middle East — OK
 - Added 6 event(s):
   - `nasiriyah-1221` 2026-12-21 [DISPUTED] Drone strike on a car in Dhi Qar kills three Iranians and an Iraqi; Axios cites a US official, Iran and Kataib Hezbollah blame the US
