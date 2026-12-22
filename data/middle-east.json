@@ -2,11 +2,11 @@
  "schemaVersion": 1,
  "map": "middle-east",
  "meta": {
-  "lastUpdated": "2026-12-21T06:37:28-05:00",
-  "coverage": "2026-10-06 to 2026-12-21",
+  "lastUpdated": "2026-12-22T06:37:11-05:00",
+  "coverage": "2026-10-06 to 2026-12-22",
   "notes": [
-   "Refreshed Dec 21 2026 (about 6:40 am Eastern Time) from the headline leads file, IDF, Gaza MoH, Houthi, Tasnim and IRNA Telegram posts (read via t.me), Al Jazeera, Al-Monitor (Reuters, AFP), BBC and Middle East Eye.",
-   "Not read: UKMTO (site blocked, 403; UKMTO's Dec 20 advisory seen only via Al Jazeera), ISW and CTP (blocked or not found), OCHA oPt (updates page loaded without content; latest report still Dec 17), France 24 (denied), Sky News (empty page), Al Jazeera live blog (script-only). X searches and the X embed service were not available this run. CENTCOM press feed shows nothing new since Dec 9; its blockade figures come via Al Jazeera. The Jazan and Gaza Dec 21 strike reports were read only in a short Middle East Eye recap. No US reply to the Hormuz hits and no Israeli account of the Dec 21 Gaza strikes were read.",
+   "Refreshed Dec 22 2026 (about 6:45 am Eastern Time) from the headline leads file, IDF, Gaza MoH, Tasnim and IRNA Telegram posts (read via t.me), Al Jazeera, Al-Monitor (Reuters), BBC, Middle East Eye and ISW/CTP Iran Update of Dec 21.",
+   "Not read: UKMTO (site blocked, 403), ISW own site (403; CTP copy read), OCHA oPt (latest report still Dec 17), France 24 (page empty), CENTCOM (no new release since Dec 9; no US statement on Jask or Kuwait found), Houthi Telegram Dec 21-22 posts read only as headlines. Two X web searches returned no X posts, so no X posts were read.",
    "Marker positions are approximate (see coordPrecision)."
   ]
  },
@@ -11905,6 +11905,296 @@
      "source": "tg_mohgaza_7844"
     }
    ]
+  },
+  {
+   "id": "nasiriyah-1221",
+   "date": "2026-12-21",
+   "region": "iraq",
+   "oblast": "Dhi Qar",
+   "front": "Iraq & Iran internal",
+   "type": "drone",
+   "status": "DISPUTED",
+   "title": "Drone strike on a car in Dhi Qar kills three Iranians and an Iraqi; Axios cites a US official, Iran and Kataib Hezbollah blame the US",
+   "caption": "Iraq's security media cell says four charred bodies were found in a vehicle hit by a drone on Dec 21 in al-Batha, Dhi Qar, on the Karbala-Basra road; Iran's consul in Basra says three Iranians died. Kataib Hezbollah names four members killed and blames the US and Israel; Axios cites an unnamed US official saying US forces carried out the strike. Iraq's prime minister called it a flagrant violation of sovereignty and ordered an investigation. No on-the-record US statement was found.",
+   "lat": 31.058,
+   "lon": 46.2573,
+   "coordPrecision": "approx",
+   "place": "Nasiriyah",
+   "read": "full",
+   "sources": [
+    {
+     "id": "aj_1222_iraq",
+     "title": "Al Jazeera, Iran blames US for Iraq strike that kills three Iranians and an Iraqi (Dec 22)",
+     "url": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi"
+    },
+    {
+     "id": "am_1222_iraq",
+     "title": "Al-Monitor (Reuters), Iran condemns US attack in Iraq that killed three Iranians (Dec 22)",
+     "url": "https://www.al-monitor.com/originals/2026/12/iran-condemns-us-attack-iraq-killed-three-iranians"
+    },
+    {
+     "id": "mee_1221_axios",
+     "title": "Middle East Eye live blog, US kills Iranian officials in Iraq, Axios reports (Dec 21)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-kills-iranian-officials-iraq-axios-reports"
+    },
+    {
+     "id": "tg_tasnim_54668",
+     "title": "Tasnim English Telegram, Kataib Hezbollah statement naming four members killed in Dhi Qar, Dec 21",
+     "url": "https://t.me/Tasnimnews_en/54668"
+    },
+    {
+     "id": "tg_irna_43473",
+     "title": "IRNA English Telegram, Iran consul in Basra on three Iranians killed in Dhi Qar, Dec 22",
+     "url": "https://t.me/Irna_en/43473"
+    }
+   ],
+   "claims": [
+    {
+     "who": "US (unnamed official, via Axios)",
+     "says": "US forces carried out the strike targeting Iranian elements.",
+     "source": "mee_1221_axios"
+    },
+    {
+     "who": "Iran (foreign ministry, consul in Basra)",
+     "says": "Three Iranians were killed; blames the US and vows to use all means to defend its nationals.",
+     "source": "am_1222_iraq"
+    },
+    {
+     "who": "Kataib Hezbollah",
+     "says": "Four of its members were killed in an attack by the \"Zionist-American enemy\".",
+     "source": "tg_tasnim_54668"
+    },
+    {
+     "who": "Iraqi government",
+     "says": "A drone attacked the vehicle; a flagrant violation of sovereignty and an investigation is ordered.",
+     "source": "am_1222_iraq"
+    }
+   ]
+  },
+  {
+   "id": "gaza-1221-3",
+   "date": "2026-12-21",
+   "region": "gaza",
+   "oblast": "Gaza Strip",
+   "front": "Gaza & West Bank",
+   "type": "artillery",
+   "status": "ONE_PARTY",
+   "title": "Civil defence says shells on a closed UN office used as shelter in Gaza City killed three; IDF cites two men over Yellow Line",
+   "caption": "BBC reports Civil Defence says a child, a woman and a man died when artillery hit a building in Tuffah, Gaza City, where displaced families lived; UNRWA says two shells hit the second floor of its closed Gaza East office and no staff were hurt. Civil Defence also reports three killed in Zeitoun and one near a mosque in Nuseirat. An Israeli military official said forces targeted two men who crossed the Yellow Line and posed a threat, and that it is aware of reports that uninvolved people were harmed; it said the Zeitoun and Nuseirat strikes hit two Hamas members. The IDF and ISA say they struck two weapons manufacturing sites in Nuseirat and Gaza City. Gaza's ministry counts at least 53 killed since Eisenkot took office 11 days ago (BBC).",
+   "lat": 31.5016,
+   "lon": 34.4667,
+   "coordPrecision": "city",
+   "place": "Gaza",
+   "read": "full",
+   "sources": [
+    {
+     "id": "bbc_1221_gaza",
+     "title": "BBC, Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace (Dec 21)",
+     "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo"
+    },
+    {
+     "id": "tg_idf_19644",
+     "title": "IDF Telegram, IDF and ISA struck two weapons manufacturing sites in Nuseirat and Gaza City, Dec 21",
+     "url": "https://t.me/idfofficial/19644"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Gaza civil defence",
+     "says": "Artillery killed a child, a woman and a man in a shelter building in Tuffah; three more killed in Zeitoun and one in Nuseirat.",
+     "source": "bbc_1221_gaza"
+    },
+    {
+     "who": "UNRWA",
+     "says": "Two shells hit the second floor of its non-operational Gaza East office; no staff casualties reported.",
+     "source": "bbc_1221_gaza"
+    },
+    {
+     "who": "Israeli military",
+     "says": "Targeted Hamas members who crossed the Yellow Line; aware of reports of uninvolved people harmed.",
+     "source": "bbc_1221_gaza"
+    },
+    {
+     "who": "IDF and ISA",
+     "says": "Struck and dismantled two weapons manufacturing sites in Nuseirat and Gaza City after identifying Hamas operatives there, with advance warnings.",
+     "source": "tg_idf_19644"
+    }
+   ]
+  },
+  {
+   "id": "kuwait-city-1222",
+   "date": "2026-12-22",
+   "region": "gulf",
+   "oblast": "Kuwait",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "missile",
+   "status": "DISPUTED",
+   "title": "IRGC says it hit a US Patriot site at Ali Al Salem air base in Kuwait; Kuwait says its air defences met missiles and drones",
+   "caption": "The IRGC says its Aerospace Force fired surface-to-surface missiles at the Patriot site at Ali Al Salem air base in retaliation for what it calls a failed US attack on positions in Jask, southern Iran. Kuwait's armed forces said air defences confronted hostile missile and drone attacks and attributed explosions to interceptions; Kuwait's foreign ministry condemned the attacks. On the Dec 14 attack on the same base a US official said the IRGC damage claims were false. No US statement on Jask or on this attack was found. Position is the base area west of Kuwait City, approximate.",
+   "lat": 29.367,
+   "lon": 47.9743,
+   "coordPrecision": "approx",
+   "place": "Kuwait City",
+   "read": "full",
+   "sources": [
+    {
+     "id": "aj_1222_kuwait",
+     "title": "Al Jazeera, Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site (Dec 22)",
+     "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military"
+    },
+    {
+     "id": "tg_tasnim_54669",
+     "title": "Tasnim English Telegram, IRGC Aerospace Force statement on Patriot site at Ali Al Salem, Dec 21-22",
+     "url": "https://t.me/Tasnimnews_en/54669"
+    },
+    {
+     "id": "mee_1222_kuwait",
+     "title": "Middle East Eye live blog, Kuwait says it intercepts missiles and drones (Dec 22)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/kuwait-says-it-intercepts-missiles-drones"
+    }
+   ],
+   "claims": [
+    {
+     "who": "IRGC",
+     "says": "Hit the Patriot missile defence site at Ali Al Salem with surface-to-surface missiles in response to a failed US attack in Jask.",
+     "source": "tg_tasnim_54669"
+    },
+    {
+     "who": "Kuwait (armed forces, foreign ministry)",
+     "says": "Air defences intercepted hostile missiles and drones; explosions were from interceptions; condemns the attacks.",
+     "source": "aj_1222_kuwait"
+    }
+   ]
+  },
+  {
+   "id": "khasab-1222",
+   "date": "2026-12-22",
+   "region": "gulf",
+   "oblast": "Strait of Hormuz",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "naval",
+   "status": "ONE_PARTY",
+   "title": "Iran's navy and IRGC say two or three tankers hit mines and caught fire in Hormuz on Dec 21-22",
+   "caption": "Tasnim and IRNA carry statements from the Iranian Navy and IRGC Navy that tankers that had switched off radar caught fire after hitting mines east and west of the strait; the number reported varies between two and three. Iran says ships must coordinate with its armed forces before transit. No independent confirmation of these incidents was found. BBC Verify counts at least 13 vessels attacked in and around Hormuz on Dec 14-20, a weekly record from UKMTO data, and UKMTO reported an unknown projectile hit a tanker north of Sohar, Oman, on Dec 21 (via Al Jazeera). An AFP analysis found no mine strike among about 200 attacks. No US reply read.",
+   "lat": 26.1799,
+   "lon": 56.2477,
+   "coordPrecision": "oblast",
+   "place": "Khasab",
+   "read": "full",
+   "sources": [
+    {
+     "id": "tg_tasnim_54665",
+     "title": "Tasnim English Telegram, IRGC Navy: two tankers exploded after hitting mines in Hormuz, Dec 21",
+     "url": "https://t.me/Tasnimnews_en/54665"
+    },
+    {
+     "id": "tg_irna_43468",
+     "title": "IRNA English Telegram, three tankers catch fire in Hormuz after hitting sea mines (Navy/IRGC Navy), Dec 22",
+     "url": "https://t.me/Irna_en/43468"
+    },
+    {
+     "id": "mee_1222_hormuz",
+     "title": "Middle East Eye live blog, Two tankers explode in Hormuz, Iran says (Dec 22)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-tankers-explode-hormuz-iran-says"
+    },
+    {
+     "id": "bbc_1221_hormuz",
+     "title": "BBC Verify, Hormuz ship attacks reach new weekly record (Dec 21)",
+     "url": "https://www.bbc.co.uk/news/articles/cmn002vzxyg9o"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Iranian Navy / IRGC Navy",
+     "says": "Violating tankers caught fire after hitting naval mines in the eastern and western strait.",
+     "source": "tg_tasnim_54665"
+    },
+    {
+     "who": "BBC Verify (UKMTO data)",
+     "says": "At least 13 vessels attacked in and around Hormuz on Dec 14-20, a record; traffic about 33 vessels a day in December.",
+     "source": "bbc_1221_hormuz"
+    }
+   ]
+  },
+  {
+   "id": "taiz-1222",
+   "date": "2026-12-22",
+   "region": "yemen",
+   "oblast": "Taiz",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "frontline",
+   "status": "CONFIRMED",
+   "title": "Houthis press assault on besieged Taiz; WFP warns of famine between February and May if the siege continues",
+   "caption": "Al Jazeera reports artillery exchanges between government forces and Houthis around Jabal Sabr, shells falling on residential areas, and the WFP warning of possible famine in Taiz governorate. ISW/CTP assesses the Houthis have concentrated on capturing Taiz City since Dec 9 and report government counterattacks on Dec 19-20. A government spokesperson says 178 Houthi fighters were killed or wounded (unverified). Houthi health officials report more than 50 civilian casualties from Saudi-led strikes on Sanaa in 48 hours (unverified); the Houthi military spokesman says Saudi aircraft flew 124 raids in 24 hours (Telegram, not read in full). No Houthi comment on Taiz was found.",
+   "lat": 13.5795,
+   "lon": 44.0209,
+   "coordPrecision": "city",
+   "place": "Taiz",
+   "read": "full",
+   "sources": [
+    {
+     "id": "aj_1222_yemen",
+     "title": "Al Jazeera, Saudi-led coalition strikes Houthi targets as UN warns of Taiz famine (Dec 22)",
+     "url": "https://www.aljazeera.com/news/2026/12/22/saudi-led-coalition-strikes-houthi-targets-as-un-warns-of-taiz-famine"
+    },
+    {
+     "id": "ct_1221",
+     "title": "ISW/CTP, Iran Update, December 21, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-21-2026"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Yemeni government forces",
+     "says": "178 Houthi fighters killed or wounded in the latest clashes (unverified).",
+     "source": "aj_1222_yemen"
+    },
+    {
+     "who": "WFP",
+     "says": "Taiz could face famine from February to May if the siege continues.",
+     "source": "aj_1222_yemen"
+    }
+   ]
+  },
+  {
+   "id": "riyadh-1222",
+   "date": "2026-12-22",
+   "region": "yemen",
+   "oblast": "Saudi Arabia",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "drone",
+   "status": "ONE_PARTY",
+   "title": "Saudi-led coalition says it intercepted two Houthi drones aimed at Riyadh; Tasnim reports a Yemeni missile attack on the city",
+   "caption": "The coalition announced early on Dec 22 that it destroyed two Houthi drones targeting the Riyadh region. Tasnim posted a short report of a Yemeni missile attack on Riyadh and relayed a Saudi civil defence warning in the Eastern Region. No Houthi claim for this attack and no damage report was found.",
+   "lat": 24.6877,
+   "lon": 46.7219,
+   "coordPrecision": "approx",
+   "place": "Riyadh",
+   "read": "snippet",
+   "sources": [
+    {
+     "id": "mee_1222_riyadh",
+     "title": "Middle East Eye live blog, Saudi-led coalition says it intercepted drones targeting Riyadh (Dec 22)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-drones-targeting-riyadh"
+    },
+    {
+     "id": "tg_tasnim_54666",
+     "title": "Tasnim English Telegram, Yemeni missile attack on Riyadh, Dec 21",
+     "url": "https://t.me/Tasnimnews_en/54666"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Saudi-led coalition",
+     "says": "Intercepted and destroyed two Houthi drones targeting the Riyadh region.",
+     "source": "mee_1222_riyadh"
+    },
+    {
+     "who": "Tasnim (Iranian media)",
+     "says": "Reports a Yemeni missile attack on Riyadh.",
+     "source": "tg_tasnim_54666"
+    }
+   ]
   }
  ],
  "lanes": [
@@ -11912,8 +12202,23 @@
    "id": "hormuz-lane",
    "name": "Strait of Hormuz",
    "status": "DISPUTED",
-   "text": "Dec 20-21: UKMTO says a tanker and a bulk carrier were hit by projectiles and caught fire on Dec 20 (no casualties), while Iran's Navy says a tanker hit a mine in a restricted zone east of the strait; CENTCOM says its blockade has redirected 174 vessels and disabled seven. Dec 19: an AFP analysis of about 200 attacks since Feb 28 found no mine strike (Iranian claims; no US reply on the Dec 20 hits read).",
+   "text": "Dec 21-22: Iran's navy and IRGC say two or three tankers hit mines and burned in the strait (not independently confirmed); BBC Verify counts at least 13 vessels attacked Dec 14-20, a weekly record, while about 33 vessels a day still transit with US escorts. Dec 20: UKMTO reported projectile hits on a tanker and a bulk carrier; an AFP analysis found no mine strikes among about 200 attacks.",
    "sources": [
+    {
+     "id": "bbc_1221_hormuz",
+     "title": "BBC Verify, Hormuz ship attacks reach new weekly record (Dec 21)",
+     "url": "https://www.bbc.co.uk/news/articles/cmn002vzxyg9o"
+    },
+    {
+     "id": "mee_1222_hormuz",
+     "title": "Middle East Eye live blog, Two tankers explode in Hormuz, Iran says (Dec 22)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-tankers-explode-hormuz-iran-says"
+    },
+    {
+     "id": "tg_irna_43468",
+     "title": "IRNA English Telegram, three tankers catch fire in Hormuz after hitting sea mines (Navy/IRGC Navy), Dec 22",
+     "url": "https://t.me/Irna_en/43468"
+    },
     {
      "id": "aj_1221_hormuz",
      "title": "Al Jazeera, Two more ships attacked in Hormuz as Iran remains defiant (Dec 21)",
@@ -11928,24 +12233,14 @@
      "id": "tg_tasnim_54490",
      "title": "Tasnim English Telegram, container ship in Hormuz Southern Corridor hit and on fire, Dec 20",
      "url": "https://t.me/Tasnimnews_en/54490"
-    },
-    {
-     "id": "tg_irna_43371",
-     "title": "IRNA English Telegram, IRGC says two more violating vessels hit naval mines, four so far Saturday, Dec 19",
-     "url": "https://t.me/Irna_en/43371"
-    },
-    {
-     "id": "mee_1220_4tankers",
-     "title": "Middle East Eye live blog, IRGC says four tankers on fire in Hormuz after explosions (Dec 20)",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-four-tankers-fire-hormuz-after-explosions"
-    },
-    {
-     "id": "am_1219_afp_mines",
-     "title": "Al-Monitor (AFP), Ships in Hormuz hit by strikes, not mines: sources, AFP analysis (Dec 19)",
-     "url": "https://www.al-monitor.com/originals/2026/12/ships-hormuz-hit-strikes-not-mines-sources-afp-analysis"
     }
    ],
    "claims": [
+    {
+     "who": "Iranian Navy / IRGC Navy",
+     "says": "Tankers that ignored its rules hit mines and caught fire in the eastern and western strait on Dec 21-22.",
+     "source": "tg_irna_43468"
+    },
     {
      "who": "UKMTO (via Al Jazeera)",
      "says": "Tanker and bulk carrier hit by projectiles on Dec 20 and caught fire; no casualties.",
@@ -12135,10 +12430,15 @@
   {
    "label": "Gaza: killed since the Oct 10, 2025 ceasefire",
    "category": "casualties",
-   "asOf": "2026-12-21",
-   "asOfNote": "Dec 21, 2026 (Gaza health ministry Telegram; OCHA to Dec 14)",
+   "asOf": "2026-12-22",
+   "asOfNote": "Dec 22, 2026 (Gaza health ministry Telegram; OCHA to Dec 14)",
    "status": "DISPUTED",
    "rows": [
+    {
+     "who": "Gaza health ministry (Telegram, Dec 22)",
+     "value": "1,817 killed, 6,561 injured since the ceasefire; 860 bodies recovered; nine new deaths and 32 injuries reached hospitals in the 24 hours to Dec 22; 74,956 killed overall",
+     "source": "tg_mohgaza_7845"
+    },
     {
      "who": "Gaza health ministry (Telegram, Dec 21)",
      "value": "1,808 killed, 6,529 injured since the ceasefire; 860 bodies recovered; three new deaths and 26 injuries reached hospitals in the 24 hours to Dec 21 (1,805 and 6,503 on Dec 20)",
@@ -12176,6 +12476,7 @@
    ],
    "note": "UN verification lags; counts cover different periods. The MoH post dates the ceasefire to Oct 11; the map keeps the Oct 10 label. The Israeli military row dates from Nov 11 (Reuters).",
    "sources": [
+    "tg_mohgaza_7845",
     "tg_mohgaza_7843",
     "tg_mohgaza_7841",
     "tg_mohgaza_7839",
@@ -12186,8 +12487,7 @@
     "tg_mohgaza_7812",
     "tg_mohgaza_7810",
     "ocha_1210",
-    "tg_mohgaza_7808",
-    "tg_mohgaza_7807"
+    "tg_mohgaza_7808"
    ]
   },
   {
@@ -15763,6 +16063,101 @@
    "id": "tg_mohgaza_7844",
    "title": "Gaza Ministry of Health Telegram (Arabic), 12-day-old infant dies of cold, fifth case, Dec 21",
    "url": "https://t.me/MOHMediaGaza/7844"
+  },
+  {
+   "id": "aj_1222_iraq",
+   "title": "Al Jazeera, Iran blames US for Iraq strike that kills three Iranians and an Iraqi (Dec 22)",
+   "url": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi"
+  },
+  {
+   "id": "am_1222_iraq",
+   "title": "Al-Monitor (Reuters), Iran condemns US attack in Iraq that killed three Iranians (Dec 22)",
+   "url": "https://www.al-monitor.com/originals/2026/12/iran-condemns-us-attack-iraq-killed-three-iranians"
+  },
+  {
+   "id": "mee_1221_axios",
+   "title": "Middle East Eye live blog, US kills Iranian officials in Iraq, Axios reports (Dec 21)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-kills-iranian-officials-iraq-axios-reports"
+  },
+  {
+   "id": "tg_tasnim_54668",
+   "title": "Tasnim English Telegram, Kataib Hezbollah statement naming four members killed in Dhi Qar, Dec 21",
+   "url": "https://t.me/Tasnimnews_en/54668"
+  },
+  {
+   "id": "tg_irna_43473",
+   "title": "IRNA English Telegram, Iran consul in Basra on three Iranians killed in Dhi Qar, Dec 22",
+   "url": "https://t.me/Irna_en/43473"
+  },
+  {
+   "id": "aj_1222_kuwait",
+   "title": "Al Jazeera, Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site (Dec 22)",
+   "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military"
+  },
+  {
+   "id": "tg_tasnim_54669",
+   "title": "Tasnim English Telegram, IRGC Aerospace Force statement on Patriot site at Ali Al Salem, Dec 21-22",
+   "url": "https://t.me/Tasnimnews_en/54669"
+  },
+  {
+   "id": "mee_1222_kuwait",
+   "title": "Middle East Eye live blog, Kuwait says it intercepts missiles and drones (Dec 22)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/kuwait-says-it-intercepts-missiles-drones"
+  },
+  {
+   "id": "tg_tasnim_54665",
+   "title": "Tasnim English Telegram, IRGC Navy: two tankers exploded after hitting mines in Hormuz, Dec 21",
+   "url": "https://t.me/Tasnimnews_en/54665"
+  },
+  {
+   "id": "tg_irna_43468",
+   "title": "IRNA English Telegram, three tankers catch fire in Hormuz after hitting sea mines (Navy/IRGC Navy), Dec 22",
+   "url": "https://t.me/Irna_en/43468"
+  },
+  {
+   "id": "bbc_1221_hormuz",
+   "title": "BBC Verify, Hormuz ship attacks reach new weekly record (Dec 21)",
+   "url": "https://www.bbc.co.uk/news/articles/cmn002vzxyg9o"
+  },
+  {
+   "id": "mee_1222_hormuz",
+   "title": "Middle East Eye live blog, Two tankers explode in Hormuz, Iran says (Dec 22)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-tankers-explode-hormuz-iran-says"
+  },
+  {
+   "id": "bbc_1221_gaza",
+   "title": "BBC, Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace (Dec 21)",
+   "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo"
+  },
+  {
+   "id": "tg_idf_19644",
+   "title": "IDF Telegram, IDF and ISA struck two weapons manufacturing sites in Nuseirat and Gaza City, Dec 21",
+   "url": "https://t.me/idfofficial/19644"
+  },
+  {
+   "id": "tg_mohgaza_7845",
+   "title": "Gaza Ministry of Health Telegram (Arabic), daily report, 9 killed and 32 injured in 24 hours, Dec 22",
+   "url": "https://t.me/MOHMediaGaza/7845"
+  },
+  {
+   "id": "aj_1222_yemen",
+   "title": "Al Jazeera, Saudi-led coalition strikes Houthi targets as UN warns of Taiz famine (Dec 22)",
+   "url": "https://www.aljazeera.com/news/2026/12/22/saudi-led-coalition-strikes-houthi-targets-as-un-warns-of-taiz-famine"
+  },
+  {
+   "id": "ct_1221",
+   "title": "ISW/CTP, Iran Update, December 21, 2026",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-december-21-2026"
+  },
+  {
+   "id": "mee_1222_riyadh",
+   "title": "Middle East Eye live blog, Saudi-led coalition says it intercepted drones targeting Riyadh (Dec 22)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-drones-targeting-riyadh"
+  },
+  {
+   "id": "tg_tasnim_54666",
+   "title": "Tasnim English Telegram, Yemeni missile attack on Riyadh, Dec 21",
+   "url": "https://t.me/Tasnimnews_en/54666"
   }
  ]
 }
