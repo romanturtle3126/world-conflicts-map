@@ -2,6 +2,21 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-22 06:37 Toronto — Middle East — OK
+- Added 6 event(s):
+  - `nasiriyah-1221` 2026-12-21 [DISPUTED] Drone strike on a car in Dhi Qar kills three Iranians and an Iraqi; Axios cites a US official, Iran and Kataib Hezbollah blame the US
+  - `kuwait-city-1222` 2026-12-22 [DISPUTED] IRGC says it hit a US Patriot site at Ali Al Salem air base in Kuwait; Kuwait says its air defences met missiles and drones
+  - `khasab-1222` 2026-12-22 [ONE_PARTY] Iran's navy and IRGC say two or three tankers hit mines and caught fire in Hormuz on Dec 21-22
+  - `gaza-1221-3` 2026-12-21 [ONE_PARTY] Civil defence says shells on a closed UN office used as shelter in Gaza City killed three; IDF cites two men over Yellow Line
+  - `taiz-1222` 2026-12-22 [CONFIRMED] Houthis press assault on besieged Taiz; WFP warns of famine between February and May if the siege continues
+  - `riyadh-1222` 2026-12-22 [ONE_PARTY] Saudi-led coalition says it intercepted two Houthi drones aimed at Riyadh; Tasnim reports a Yemeni missile attack on the city
+- Stats: 1 updated, 0 added
+- Lanes: 1 updated
+- 19 new source link(s)
+- Totals: 366 events, 18 stats, 662 sources; coverage 2026-10-06 to 2026-12-22
+- warning: link https://www.bbc.co.uk/news/articles/cmn002vzxyg9o returned 403 (site may block bots)
+- warning: link https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo returned 403 (site may block bots)
+
 ## 2026-12-22 06:04 Toronto — Ukraine — OK
 - Added 1 event(s):
   - `zaporizhzhia-1221-2` 2026-12-21 [ONE_PARTY] Evening Russian strikes on Zaporizhzhia injure at least 19, damage university and apartment blocks
