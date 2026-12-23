@@ -261,6 +261,9 @@ nav#tabs button.active svg{transform:translateY(-1px) scale(1.08)}
 .mr-listen{flex:none;display:flex;align-items:center;padding:0 12px;border:1px solid #1d3a55;border-radius:10px;background:#08121c;color:var(--cyan);text-decoration:none;font:700 12px var(--mono)}
 .mrarch{padding:8px 14px}
 .mr-archbtn{width:100%;text-align:left;background:none;border:0;padding:4px 0;cursor:pointer;display:flex;flex-direction:column;gap:1px}
+.upd-actions{display:flex;gap:8px;margin-top:8px}
+.updbtn{display:inline-flex;align-items:center;padding:8px 14px;border:1px solid #1d3a55;border-radius:10px;background:#08121c;color:var(--cyan);text-decoration:none;font:700 12.5px var(--mono);cursor:pointer}
+.updbtn.ghost{background:#0a0d12;border-color:var(--line);color:var(--mut)}
 .mr-link{color:var(--cyan)}
 #map.spot g.mk{opacity:.14}
 #map.spot g.mk.spot{opacity:1}
