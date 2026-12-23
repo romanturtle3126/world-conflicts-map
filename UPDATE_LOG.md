@@ -2,6 +2,25 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-23 06:37 Toronto — Middle East — OK
+- Added 11 event(s):
+  - `gaza-1223` 2026-12-23 [ONE_PARTY] Gaza authorities say Israeli strikes killed at least five on Dec 23, including a health ministry engineer; 1,823 dead since ceasefire
+  - `dayr-al-balah-1221` 2026-12-21 [ONE_PARTY] IDF says an air strike in Deir al-Balah killed Hamas military wing commander Muhammad Aidi, accused of moving tens of millions of NIS
+  - `tubas-1222` 2026-12-22 [DISPUTED] Israeli forces kill a Palestinian in Tubas raid; Wafa says a 16-year-old child, IDF says an attacker threw an explosive device
+  - `baalbek-1223` 2026-12-23 [ONE_PARTY] IDF says its air force struck a former Hezbollah missile-production site at Janta in the Beqaa, citing activity by Hezbollah operatives
+  - `beirut-1223` 2026-12-23 [CONFIRMED] Hezbollah supporters block Beirut roads including the airport road in the most extensive protests since Dec 1
+  - `sanaa-1222` 2026-12-22 [DISPUTED] Strike on Ahfad Bilal camp in Sanaa kills at least 17, Houthi ministry blames a Saudi air strike, government says Houthi missile
+  - `hofuf-1222` 2026-12-22 [DISPUTED] Houthis claim strikes on Aramco HQ, Uthmaniyah gas plant, Jizan port and a Samtah base; Saudi says it intercepted drones and a missile
+  - `al-faw-1222` 2026-12-22 [CONFIRMED] Unclaimed drone and projectile strikes hit tankers off Iraq; AFP counts at least seven, experts blame Iran, Iraq sends a team to Tehran
+  - `khasab-1223` 2026-12-23 [ONE_PARTY] IRGC Navy says two more tankers hit mines north of Khasab and east of Musandam; Iranian Navy reports a third on Dec 23
+  - `fujairah-1222` 2026-12-22 [ONE_PARTY] CENTCOM says a US aircraft disabled the Panama-flagged M/V Ken G with precision munitions in the Gulf of Oman for running the blockade
+  - `jerusalem-1222` 2026-12-22 [CONFIRMED] Trump hosts PM Eisenkot: no immediate plan to strike Iran, backs force on Hamas if it will not disarm, Syria dialogue agreed
+- Stats: 2 updated, 0 added
+- Lanes: 2 updated
+- 22 new source link(s)
+- Totals: 377 events, 18 stats, 684 sources; coverage 2026-10-06 to 2026-12-23
+- warning: link https://www.bbc.co.uk/news/articles/crz99pyd2xn3o returned 403 (site may block bots)
+
 ## 2026-12-23 06:04 Toronto — Ukraine — OK
 - Added 5 event(s):
   - `kyiv-1223` 2026-12-23 [CONFIRMED] Russian missile and drone attack on Kyiv kills at least 2, injures about 20, ahead of Christmas truce
