@@ -24,10 +24,11 @@
   function badge(st) { return '<span class="badge b-' + esc(st) + '">' + esc(STATUS[st] || st) + "</span>"; }
   function fmtDate(d) { return new Date(d + "T12:00:00Z").toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" }); }
   function fmtStamp(s) { var t = new Date(s); return isNaN(t) ? String(s) : t.toLocaleString("en-US", { month: "short", day: "numeric", year: "numeric", hour: "numeric", minute: "2-digit" }); }
+  function fmtMS(sec) { sec = Math.max(0, Math.round(+sec || 0)); return Math.floor(sec / 60) + ":" + String(sec % 60).padStart(2, "0"); }
   function store(k, v) { try { if (v === undefined) return JSON.parse(localStorage.getItem(k)); localStorage.setItem(k, JSON.stringify(v)); } catch (e) { return null; } }
   function localDay() { var d = new Date(); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); }
 
-  var S = { maps: [], cfg: null, doc: null, from: "", fetchedAt: 0, srcById: {}, groups: new Set(), newIds: new Set(), updIds: new Set(), heads: null, loading: false, failed: false };
+  var S = { maps: [], cfg: null, doc: null, from: "", fetchedAt: 0, srcById: {}, groups: new Set(), newIds: new Set(), updIds: new Set(), heads: null, podcast: null, spot: new Set(), loading: false, failed: false };
   var GROUP = {}; // region id -> group
   function groupOf(e) { return GROUP[e.region] || { id: "x", label: e.region, color: "#9ca3af" }; }
 
@@ -73,7 +74,7 @@
             if (b.dataset.map === S.cfg.id || S.loading) return;
             setCfg(S.maps.filter(function (x) { return x.id === b.dataset.map; })[0]); store("map", S.cfg.id); mark();
             var si = $("#search"); if (si) si.value = ""; var sr = $("#searchresults"); if (sr) { sr.hidden = true; sr.innerHTML = ""; }
-            S.doc = null; S.heads = null; S.failed = false; geo = null; vb = null; selId = null; stop();
+            S.doc = null; S.heads = null; S.podcast = null; S.spot = new Set(); S.failed = false; geo = null; vb = null; selId = null; stop();
             if (route().ev) nav(route().tab, null, true);
             refresh(false);
           };
@@ -94,6 +95,7 @@
     var oldStamp = stampOf(S.doc), first = !S.doc;
     var cfgNow = S.cfg;
     if (cfgNow.feed) loadOne(cfgNow.feed, function (d) { return d && Array.isArray(d.items); }).then(function (r) { if (S.cfg === cfgNow) { S.heads = r.doc; if (S.doc) renderFeed(); } }, function () {});
+    loadOne("data/podcast.json", function (d) { return d && Array.isArray(d.episodes); }).then(function (r) { if (S.cfg === cfgNow) { S.podcast = r.doc; if (S.doc) renderFeed(); } }, function () {});
     return Promise.all([loadOne(S.cfg.data, looksLikeData), loadGeo(S.cfg)])
       .then(function (r) {
         S.doc = r[0].doc; S.from = r[0].from; S.fetchedAt = Date.now(); S.failed = r[0].from !== "live" && (!!REMOTE || manual);
@@ -228,7 +230,7 @@
         if (!g) S.groups.clear(); else if (S.groups.has(g)) S.groups.delete(g); else S.groups.add(g);
         if (S.groups.size === S.cfg.groups.length) S.groups.clear();
         store("groups:" + S.cfg.id, Array.from(S.groups));
-        renderChips(); applyDay(true); renderFeed();
+        clearSpot(); renderChips(); applyDay(true); renderFeed();
       };
     });
   }
@@ -372,7 +374,7 @@
     gClu.innerHTML = ""; clusters = [];
     marks.forEach(function (m) { m.g.classList.remove("clustered"); });
     var T = 34 * Math.max(0.35, Math.min(1, Math.sqrt(vb.w / (HOME.w / 16)))) * lastS, used = {};
-    var cand = marks.filter(function (m) { return m.shown && m.i.id !== selId; });
+    var cand = marks.filter(function (m) { return m.shown && m.i.id !== selId && !S.spot.has(m.i.id); });
     cand.forEach(function (m) {
       if (used[m.i.id]) return;
       var grp = [m]; used[m.i.id] = 1;
@@ -520,7 +522,7 @@
             if (t.w >= vb.w * 0.99) showClusterPick(c); else animateTo(t, 450);
           }
           else if (start.id) nav("map", start.id, !!route().ev, false);
-          else if (route().ev) closeSheet();
+          else { clearSpot(); if (route().ev) closeSheet(); }
         }
         start = null;
       }
@@ -547,7 +549,7 @@
     function markDayOnly() { dob.classList.toggle("on", dayOnly); dob.setAttribute("aria-pressed", dayOnly); }
     markDayOnly();
     dob.onclick = function () { dayOnly = !dayOnly; store("dayOnly", dayOnly); markDayOnly(); applyDay(false); toast(dayOnly ? "SHOWING ONLY THIS DAY" : "SHOWING ALL DAYS UP TO THIS ONE"); };
-    s.oninput = function () { stop(); applyDay(false); };
+    s.oninput = function () { stop(); clearSpot(); applyDay(false); };
     $("#play").onclick = function () {
       if (timer) { stop(); return; }
       if (+s.value >= days.length - 1) { s.value = 0; marks.forEach(function (m) { m.shown = false; }); }
@@ -636,6 +638,8 @@
       '<div class="slab">WHAT HAPPENED</div><p>' + esc(i.caption) + "</p>";
     if (i.claims) h += '<div class="slab">WHO SAYS WHAT</div>' + partyBlock(i.claims);
     if (i.numbers) h += '<div class="slab">' + esc(i.numbers.label).toUpperCase() + "</div>" + claimsBlock(i.numbers, i.numbers.independent ? [i.numbers.independent] : []);
+    var cov = mapRoomCoverage(i.id);
+    if (cov) h += '<div class="slab">IN THE PODCAST</div><p><a class="mr-link" href="' + esc(spotifyUrl(cov.ep, cov.ch)) + '">Covered in The Map Room — ' + esc(fmtDate(cov.ep.date)) + ", at " + esc(fmtMS(cov.ch.startSec)) + "</a></p>";
     h += '<div class="slab">SOURCES</div>' + quality(i) + srcList(i.sources);
     $("#sheetbody").innerHTML = h; $(".close").onclick = closeSheet; $(".share").onclick = function () { share(i.id, i.title); };
     var sh = $("#sheet"); sh.style.transform = ""; sh.classList.add("open"); sh.setAttribute("aria-hidden", "false"); sh.scrollTop = 0;
@@ -687,6 +691,77 @@
     document.addEventListener("click", function (e) { if (!wrap.contains(e.target)) close(); });
   }
 
+  /* ---------- The Map Room (podcast index: data/podcast.json; absent = no card, no error) ---------- */
+  function spotifyUrl(ep, ch) { return "https://open.spotify.com/episode/" + encodeURIComponent(ep.spotifyEpisodeId) + "?t=" + Math.max(0, Math.round(+ch.startSec || 0)); }
+  function episodesForMap() {
+    if (!S.podcast || !Array.isArray(S.podcast.episodes)) return [];
+    return S.podcast.episodes.filter(function (e) { return e && e.map === S.cfg.id && e.spotifyEpisodeId && Array.isArray(e.chapters); })
+      .slice().sort(function (a, b) { return a.date < b.date ? 1 : -1; });
+  }
+  function mapRoomCoverage(id) {
+    var eps = episodesForMap(), r = null;
+    eps.forEach(function (ep) { ep.chapters.forEach(function (ch) { if (!r && (ch.eventIds || []).indexOf(id) >= 0) r = { ep: ep, ch: ch }; }); });
+    return r;
+  }
+  function chapterRow(ep, ch) {
+    var n = (ch.eventIds || []).length;
+    return '<div class="mr-chap"><button class="mr-main" data-ep="' + esc(ep.date) + '" data-sec="' + (+ch.startSec || 0) + '"><span class="mr-t">' + esc(ch.title) + '</span><span class="mr-m">' + esc(fmtMS(ch.startSec)) + (n ? " · " + n + " event" + (n === 1 ? "" : "s") + " on the map" : "") + '</span></button>' +
+      '<a class="mr-listen" href="' + esc(spotifyUrl(ep, ch)) + '" aria-label="Listen to this chapter on Spotify at ' + esc(fmtMS(ch.startSec)) + '">▶ ' + esc(fmtMS(ch.startSec)) + "</a></div>";
+  }
+  function mapRoomHTML() {
+    var eps = episodesForMap(); if (!eps.length) return "";
+    var ep = eps[0];
+    var h = '<div class="sect">THE MAP ROOM · WEEKLY PODCAST</div><div class="scard mrcard"><div class="sthead"><h3>' + esc(ep.title) + '</h3></div><div class="asof">' + esc(fmtDate(ep.date)) + " · covers " + esc(fmtDate(ep.window && ep.window[0])) + " – " + esc(fmtDate(ep.window && ep.window[1])) + '</div>' +
+      '<p class="note">Tap a chapter to highlight its events on the map; ▶ opens Spotify at that moment.</p><div class="mr-chaps">' + ep.chapters.map(function (ch) { return chapterRow(ep, ch); }).join("") + "</div></div>";
+    if (eps.length > 1) {
+      h += '<div class="sect">MAP ROOM ARCHIVE</div>' + eps.slice(1).map(function (e2, ai) {
+        return '<div class="scard mrarch"><button class="mr-archbtn" data-ai="' + ai + '"><span class="mr-t">' + esc(e2.title) + '</span><span class="mr-m">' + esc(fmtDate(e2.date)) + " · " + e2.chapters.length + ' chapters</span></button><div class="mr-chaps" data-arch="' + ai + '" hidden>' + e2.chapters.map(function (ch) { return chapterRow(e2, ch); }).join("") + "</div></div>";
+      }).join("");
+    }
+    return h;
+  }
+  function clearSpot() {
+    if (!S.spot.size) return;
+    S.spot = new Set();
+    if (svg) svg.classList.remove("spot");
+    marks.forEach(function (m) { m.g.classList.remove("spot"); });
+    layoutClusters();
+  }
+  // Chapter tap: spotlight the chapter's events at their true positions and fly to them.
+  function spotlightChapter(ep, ch) {
+    var ids = (ch.eventIds || []).filter(function (id) { return marks.some(function (m) { return m.i.id === id; }); });
+    nav("map", null, false);
+    if (!ids.length) { toast("NO EVENTS ON THE MAP FOR THIS CHAPTER"); return; }
+    if (ids.some(function (id) { var m = marks.filter(function (x) { return x.i.id === id; })[0]; return m && !passes(m.i); })) { S.groups.clear(); store("groups:" + S.cfg.id, []); renderChips(); }
+    stop(); var s = $("#day"); if (+s.value !== days.length - 1) { s.value = days.length - 1; }
+    S.spot = new Set(ids);
+    applyDay(true);
+    svg.classList.add("spot");
+    marks.forEach(function (m) { m.g.classList.toggle("spot", S.spot.has(m.i.id)); });
+    layoutClusters();
+    var sel = marks.filter(function (m) { return S.spot.has(m.i.id); });
+    if (sel.length) {
+      var x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
+      sel.forEach(function (m) { x0 = Math.min(x0, m.x); y0 = Math.min(y0, m.y); x1 = Math.max(x1, m.x); y1 = Math.max(y1, m.y); });
+      animateTo(boxTarget({ x: x0 - 4, y: y0 - 4, w: Math.max(x1 - x0, 8) + 8, h: Math.max(y1 - y0, 8) + 8 }, 24), 700);
+    }
+    toast("CHAPTER HIGHLIGHTED · " + ids.length + " EVENT" + (ids.length === 1 ? "" : "S") + " · TAP ▶ IN THE FEED TO LISTEN");
+  }
+  function wireMapRoom() {
+    var eps = episodesForMap(); if (!eps.length) return;
+    var byDate = {}; eps.forEach(function (e) { byDate[e.date] = e; });
+    $$("#feed .mr-main").forEach(function (b) {
+      b.onclick = function () {
+        var ep = byDate[b.dataset.ep]; if (!ep) return;
+        var ch = ep.chapters.filter(function (c) { return (+c.startSec || 0) === +b.dataset.sec; })[0]; if (!ch) return;
+        spotlightChapter(ep, ch);
+      };
+    });
+    $$("#feed .mr-archbtn").forEach(function (b) {
+      b.onclick = function () { var box = $('#feed .mr-chaps[data-arch="' + b.dataset.ai + '"]'); if (box) box.hidden = !box.hidden; };
+    });
+  }
+
   /* ---------- Feed ---------- */
   function changeStrip() {
     var n = [], u = [];
@@ -712,10 +787,11 @@
   }
   function renderFeed() {
     var list = S.doc.events.filter(passes).sort(function (a, b) { return a.date === b.date ? 0 : a.date < b.date ? 1 : -1; });
-    $("#feed").innerHTML = changeStrip() + list.map(function (i, n) {
+    $("#feed").innerHTML = mapRoomHTML() + changeStrip() + list.map(function (i, n) {
       return '<article class="fcard" data-id="' + esc(i.id) + '" style="--c:' + esc(groupOf(i).color) + ";animation-delay:" + Math.min(n * 35, 500) + 'ms"><div class="fmeta"><span>' +
         esc(dateText(i)) + " · " + esc(TYPE_NAME[i.type] || i.type) + " · " + esc(i.oblast) + "</span><span>" + badge(i.status) + tags(i) + "</span></div><h3>" + esc(i.title) + "</h3><p>" + esc(i.caption) + "</p>" + quality(i) + srcList(i.sources) + "</article>";
     }).join("") + (list.length ? "" : '<div class="empty">No events for this filter.</div>') + headlines();
+    wireMapRoom();
     $$(".fcard").forEach(function (c) { c.onclick = function () { nav("map", c.dataset.id, false, true); }; });
     $$(".chg a").forEach(function (a) { a.onclick = function (e) { e.preventDefault(); nav("map", a.dataset.go, false, true); }; });
   }
