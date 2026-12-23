@@ -31,7 +31,7 @@ jobs:
           git fetch origin main
           CHANGED=$(git diff --name-only origin/main...HEAD)
           echo "Changed files:"; echo "$CHANGED"
-          BAD=$(echo "$CHANGED" | grep -v -E '^(data/(ukraine|middle-east|sudan)\.json|data/incoming/.*\.json|UPDATE_LOG\.md)$' || true)
+          BAD=$(echo "$CHANGED" | grep -v -E '^(data/podcast\.json|data/(ukraine|middle-east|sudan)\.json|data/incoming/.*\.json|UPDATE_LOG\.md)$' || true)
           if [ -n "$BAD" ]; then echo "::error::Daily update touched files it is not allowed to change: $BAD"; exit 1; fi
           if [ -z "$CHANGED" ]; then echo "Nothing to merge"; fi
 
