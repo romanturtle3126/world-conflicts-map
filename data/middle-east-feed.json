@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastUpdated": "2026-12-23T11:44:38+00:00",
+  "lastUpdated": "2026-12-23T12:23:21+00:00",
   "note": "Auto-pulled headlines. Unverified until reviewed.",
   "feeds": [
    {
@@ -25,8 +25,8 @@
    },
    {
     "source": "France 24 Middle East",
-    "ok": true,
-    "count": 25
+    "ok": false,
+    "error": "HTTP 403"
    },
    {
     "source": "Al-Monitor",
@@ -71,7 +71,7 @@
    {
     "source": "Tasnim English (Telegram)",
     "ok": true,
-    "count": 12
+    "count": 10
    },
    {
     "source": "IRNA English (Telegram)",
@@ -81,6 +81,45 @@
   ]
  },
  "items": [
+  {
+   "headline": "Collective Quran Reading Campaign 🔹On the occasion of the birth of Imam Ali (AS), Father’s Day, and as a gift for Mr. Shahid and all fathers who are martyrs. Wednesday, 2 Dey 1405 | 8 PM Revolution Square, Tehran – simultaneously at squares across the country…",
+   "source": "Tasnim English (Telegram)",
+   "official": "Iran (IRGC-affiliated Tasnim)",
+   "link": "https://t.me/Tasnimnews_en/54941",
+   "date": "2026-12-23T12:22:36.000Z"
+  },
+  {
+   "headline": "Eisenkot's first gift to Trump: An olive sculpture made from the rubble of Gaza's Jabalia",
+   "source": "Middle East Eye",
+   "link": "https://www.middleeasteye.net/news/eisenkots-first-gift-trump-olive-sculpture-made-rubble-gazas-jabalia",
+   "date": "2026-12-23T12:20:11.000Z"
+  },
+  {
+   "headline": "Esteghlal Tehran vs. Malavan Bandar Anzali lineup ⚽️Channel 3 ⚽️3:15 PM #Football @TasnimNews",
+   "source": "Tasnim English (Telegram)",
+   "official": "Iran (IRGC-affiliated Tasnim)",
+   "link": "https://t.me/Tasnimnews_en/54940",
+   "date": "2026-12-23T12:19:55.000Z"
+  },
+  {
+   "headline": "Syrian families turn to Argentina in their search for the disappeared",
+   "source": "Middle East Eye",
+   "link": "https://www.middleeasteye.net/news/syrian-families-turn-argentina-their-search-disappeared",
+   "date": "2026-12-23T12:16:16.000Z"
+  },
+  {
+   "headline": "🎥 Lebanon’s capital came to a standstill due to widespread protests in various areas @TasnimNews",
+   "source": "Tasnim English (Telegram)",
+   "official": "Iran (IRGC-affiliated Tasnim)",
+   "link": "https://t.me/Tasnimnews_en/54939",
+   "date": "2026-12-23T12:13:59.000Z"
+  },
+  {
+   "headline": "Spain boycotts 2027 Eurovision contest over Israel's presence",
+   "source": "Al-Monitor",
+   "link": "https://www.al-monitor.com/originals/2026/12/spain-boycotts-2027-eurovision-contest-over-israels-presence",
+   "date": "2026-12-23T11:46:26.000Z"
+  },
   {
    "headline": "Iraq is taking initiatives to mediate between Iran and the U.S. 🔹 Condemning any aggression against Iraqi territory, Iraqi Foreign Minister Fuad Hussein stated that Baghdad aims to keep Iraq out of regional wars and conflicts, while also pursuing diplomatic efforts to…",
    "source": "Tasnim English (Telegram)",
@@ -135,7 +174,7 @@
    "date": "2026-12-23T11:10:24.000Z"
   },
   {
-   "headline": "🌍 Leader: Imam Ali’s (PBUH) birth anniversary a reminder of all human virtues 📌 Tehran, IRNA - Leader of the Islamic Revolution Ayatollah Sayyid Mojtaba Hosseini Khamenei has extended congratulations on the birth anniversary of Imam Ali (PBUH), saying the occasion serves as…",
+   "headline": "🔊 Leader: Imam Ali’s (PBUH) birth anniversary a reminder of all human virtues 📌 Tehran, IRNA - Leader of the Islamic Revolution Ayatollah Sayyid Mojtaba Hosseini Khamenei has extended congratulations on the birth anniversary of Imam Ali (PBUH), saying the occasion serves as…",
    "source": "IRNA English (Telegram)",
    "official": "Iran (state agency IRNA)",
    "link": "https://t.me/Irna_en/43505",
@@ -326,12 +365,6 @@
    "date": "2026-12-23T08:11:56.000Z"
   },
   {
-   "headline": "Hezbollah supporters block roads in escalated anti-government protests in Beirut",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut",
-   "date": "2026-12-23T08:10:13.000Z"
-  },
-  {
    "headline": "📄 Iran, Afghanistan discuss strengthening mutual ties 📌 Tehran, IRNA – Mohammadreza Bahrami, Director General for South Asian Affairs at Iran’s Ministry of Foreign Affairs, has met with Afghan Foreign Minister Amir Khan Muttaqi in Kabul. During the meeting on Tuesday, the…",
    "source": "IRNA English (Telegram)",
    "official": "Iran (state agency IRNA)",
@@ -415,12 +448,6 @@
    "official": "Iran (IRGC-affiliated Tasnim)",
    "link": "https://t.me/Tasnimnews_en/54838",
    "date": "2026-12-23T01:03:29.000Z"
-  },
-  {
-   "headline": "Trump has 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot",
-   "date": "2026-12-23T00:39:40.000Z"
   },
   {
    "headline": "Trump: Israel and Saudi Arabia are moving closer to normalizing relations 🔹Trump claimed in a meeting with Eisenkot: I believe Saudi Arabia is getting closer to joining the Abraham Accords. @TasnimNews",
@@ -736,23 +763,11 @@
    "date": "2026-12-22T17:41:11.000Z"
   },
   {
-   "headline": "Gaza rejects France's claim that Israeli blockade lifted",
-   "source": "Middle East Eye",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/gaza-rejects-french-fms-claim-israeli-blockade-has-been-lifted",
-   "date": "2026-12-22T17:37:57.000Z"
-  },
-  {
    "headline": "Sardar Shakerchi: The humiliated U.S. Army lacks the power to approach Iranian waters Senior spokesperson for Iran’s Armed Forces: 🔹The commander of CENTCOM must understand that power does not lie in media rhetoric or displaying rusty, decrepit ships, outdated equipment, and…",
    "source": "Tasnim English (Telegram)",
    "official": "Iran (IRGC-affiliated Tasnim)",
    "link": "https://t.me/Tasnimnews_en/54796",
    "date": "2026-12-22T17:32:14.000Z"
-  },
-  {
-   "headline": "Lebanon: French president has vowed to support government",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/lebanon-french-president-has-vowed-to-support-government",
-   "date": "2026-12-22T17:12:37.000Z"
   },
   {
    "headline": "Houthis and Yemen government trade blame after strike kills 17",
@@ -766,12 +781,6 @@
    "official": "Iran (IRGC-affiliated Tasnim)",
    "link": "https://t.me/Tasnimnews_en/54793",
    "date": "2026-12-22T17:10:52.000Z"
-  },
-  {
-   "headline": "UK condemns Houthi attacks in Yemen's Taiz governorate",
-   "source": "Middle East Eye",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/uk-condemns-houthi-attacks-taiz-governorate",
-   "date": "2026-12-22T17:03:38.000Z"
   },
   {
    "headline": "IDF: The IDF eliminated a Hamas military wing commander who was involved in the transfer of tens of millions of NIS to the Hamas terrorist organization Yesterday (Monday), the IDF struck in the Deir al-Balah area in the Gaza Strip and eliminated the terrorist Muhammad Salah…",
@@ -806,12 +815,6 @@
    "source": "Al-Monitor",
    "link": "https://www.al-monitor.com/originals/2026/12/israeli-arabs-live-fear-after-attacks-followed-pro-netanyahu-protests",
    "date": "2026-12-22T16:46:32.000Z"
-  },
-  {
-   "headline": "Macron pledges support for Lebanese reconstruction",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/video/20261222-macron-pledges-support-for-lebanese-reconstruction",
-   "date": "2026-12-22T16:46:12.000Z"
   },
   {
    "headline": "Araqchi: The accusations made by the Israeli regime are admissions of their own crimes 🔹Foreign Minister: Any accusation made by Israel (and supporters of ‘Israel First’) is always an admission of their own crimes. @TasnimNews",
@@ -853,12 +856,6 @@
    "official": "Gaza (Ministry of Health)",
    "link": "https://t.me/MOHMediaGaza/7847",
    "date": "2026-12-22T16:15:18.000Z"
-  },
-  {
-   "headline": "Knesset to probe claims of Iran strike",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/knesset-to-probe-claims-of-iran-strike",
-   "date": "2026-12-22T16:10:32.000Z"
   },
   {
    "headline": "Libya's Tripoli parliament rejects rival chamber's appointment of army chief",
@@ -932,12 +929,6 @@
    "official": "Iran (IRGC-affiliated Tasnim)",
    "link": "https://t.me/Tasnimnews_en/54775",
    "date": "2026-12-22T14:03:29.000Z"
-  },
-  {
-   "headline": "Turkey’s finance minister warns of ‘plan B’ over EU’s Made in Europe push",
-   "source": "Al-Monitor",
-   "link": "https://www.al-monitor.com/originals/2026/12/turkeys-finance-minister-warns-plan-b-over-eus-made-europe-push",
-   "date": "2026-12-22T13:54:57.000Z"
   },
   {
    "headline": "🔊 Tehran condemns US attack in Iraq that killed three Iranians 📌 Tehran, IRNA — The Ministry of Foreign Affairs has strongly condemned a US attack on a vehicle in Iraq’s southern Dhi Qar Governorate that killed three Iranians and one Iraqi citizen, describing it as a…",
@@ -1127,24 +1118,6 @@
    "date": "2026-12-22T09:42:22.000Z"
   },
   {
-   "headline": "Gadi Eisenkot to meet with Trump in Florida",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/gadi-eisenkot-to-meet-with-trump-in-florida",
-   "date": "2026-12-22T09:27:48.000Z"
-  },
-  {
-   "headline": "Prominent arrests over 2020 Beirut blast",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/prominent-arrests-over-2020-beirut-blast",
-   "date": "2026-12-22T09:26:53.000Z"
-  },
-  {
-   "headline": "Emmanuel Macron visits French troops in Lebanon",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/emmanuel-macron-visits-french-troops-in-lebanon",
-   "date": "2026-12-22T09:25:38.000Z"
-  },
-  {
    "headline": "🎙 Iran’s security chief vows painful retaliation against enemies 📌 Tehran, IRNA – Secretary of Iran’s Supreme National Security Council (SNSC), Major General Mohsen Rezaei, says the country’s enemies, having suffered defeats on the battlefield and failed to achieve their…",
    "source": "IRNA English (Telegram)",
    "official": "Iran (state agency IRNA)",
@@ -1249,43 +1222,10 @@
    "date": "2026-12-22T05:34:00.000Z"
   },
   {
-   "headline": "Trump and Eisenkot discuss Hamas, Syria and Lebanon in first face-to-face talks",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/middle-east/20261222-live-un-raises-appeal-to-4-6-billion-in-2027-as-gazans-struggle-to-survive",
-   "date": "2026-12-22T04:33:21.000Z"
-  },
-  {
    "headline": "Iran wakes up to third national shutdown in a month",
    "source": "BBC News Middle East",
    "link": "https://www.bbc.co.uk/news/articles/cmx2254qlqpvo?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-22T04:24:02.000Z"
-  },
-  {
-   "headline": "IDF: Following the sirens that sounded a short while ago in the areas of Arab al-Aramshe and Hanita, an interceptor was launched toward a false target. Sirens were sounded in accordance with protocol. There is no concern of a security incident. The incident is under review.",
-   "source": "IDF (Telegram)",
-   "official": "Israel (IDF)",
-   "link": "https://t.me/idfofficial/19640",
-   "date": "2026-12-22T04:16:19.000Z"
-  },
-  {
-   "headline": "IDF: Initial report - Sirens sound in the area of Arab al-Aramshe. The details are under review.",
-   "source": "IDF (Telegram)",
-   "official": "Israel (IDF)",
-   "link": "https://t.me/idfofficial/19639",
-   "date": "2026-12-22T03:50:41.000Z"
-  },
-  {
-   "headline": "Israel's Eisenkot to meet Trump for first time, seeking reset in ties after Netanyahu",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/middle-east/20261222-israel-s-eisenkot-to-meet-trump-for-first-time-seeking-reset-in-ties-after-netanyahu",
-   "date": "2026-12-22T02:05:19.000Z"
-  },
-  {
-   "headline": "Islamic Revolutionary Guards Corps Aerospace Force responds to U.S. military aggression near Jask; Patriot system at Kuwait’s Al-Salim Air Base targeted Public Relations of the Islamic Revolutionary Guards Corps: 🔹By the grace and help of God, in response to the violation of…",
-   "source": "Tasnim English (Telegram)",
-   "official": "Iran (IRGC-affiliated Tasnim)",
-   "link": "https://t.me/Tasnimnews_en/54669",
-   "date": "2026-12-21T23:02:18.000Z"
   },
   {
    "headline": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
@@ -1312,52 +1252,10 @@
    "date": "2026-12-21T16:51:00.000Z"
   },
   {
-   "headline": "Macron calls for new force, Israeli withdrawal from Lebanon during UN peacekeeper visit",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/middle-east/20261221-macron-in-lebanon-calls-for-new-international-force-for-southern-lebanon",
-   "date": "2026-12-21T16:13:33.000Z"
-  },
-  {
    "headline": "Hormuz ship attacks reach new weekly record",
    "source": "BBC News Middle East",
    "link": "https://www.bbc.co.uk/news/articles/cmn002vzxyg9o?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-21T14:02:10.000Z"
-  },
-  {
-   "headline": "Saddam Haftar takes over from his father as head of eastern Libya's military",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/middle-east/20261221-saddam-haftar-takes-over-from-his-father-as-head-of-eastern-libya-s-military",
-   "date": "2026-12-21T14:01:14.000Z"
-  },
-  {
-   "headline": "France's Barrot steps into Gaza to deliver aid in first for a foreign minister since war",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/middle-east/20261221-france-barrot-steps-into-gaza-to-deliver-aid-in-first-for-foreign-minister-since-war",
-   "date": "2026-12-21T13:47:40.000Z"
-  },
-  {
-   "headline": "Iranian teen becomes symbol of defiance after pitch invasion",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/iranian-teen-becomes-symbol-of-defiance-after-pitch-invasion",
-   "date": "2026-12-21T13:31:00.000Z"
-  },
-  {
-   "headline": "French foreign minister Barrot briefly enters Gaza",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/french-foreign-minister-barrot-briefly-enters-gaza",
-   "date": "2026-12-21T13:29:45.000Z"
-  },
-  {
-   "headline": "Israel names first-ever ambassador to Morocco, reciprocating kingdom's move",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/middle-east/20261221-israel-names-meir-cohen-as-first-ambassador-to-morocco-reciprocating-kingdom-s-move",
-   "date": "2026-12-21T12:45:40.000Z"
-  },
-  {
-   "headline": "France's Barrot first FM to enter Gaza since war",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/video/20261221-france-s-barrot-first-fm-to-enter-gaza-since-war",
-   "date": "2026-12-21T11:18:34.000Z"
   },
   {
    "headline": "Twelve killed after lorry hits bus on highway in UAE's Sharjah",
@@ -1366,46 +1264,16 @@
    "date": "2026-12-21T10:43:28.000Z"
   },
   {
-   "headline": "Lebanon arrests former top officials as judge issues Beirut port blast indictment",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/middle-east/20261221-lebanon-arrests-ex-army-chief-three-senior-officials-over-2020-beirut-port-blast",
-   "date": "2026-12-21T09:50:55.000Z"
-  },
-  {
    "headline": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
    "source": "BBC News Middle East",
    "link": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-21T09:28:34.000Z"
   },
   {
-   "headline": "French school pupils volunteering on Israeli military bases, investigation finds",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/french-school-pupils-volunteering-on-israeli-military-bases-investigation-finds",
-   "date": "2026-12-21T09:23:40.000Z"
-  },
-  {
-   "headline": "Jordan executes nine convicted of terrorism offences",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/middle-east/20261221-jordan-executes-nine-convicted-of-terrorism-offences",
-   "date": "2026-12-21T07:41:45.000Z"
-  },
-  {
    "headline": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
    "source": "BBC News Middle East",
    "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-21T03:20:39.000Z"
-  },
-  {
-   "headline": "Investigation reveals French students sent to help Israeli army",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/investigation-reveals-french-students-sent-to-help-israeli-army",
-   "date": "2026-12-20T20:53:13.000Z"
-  },
-  {
-   "headline": "Macron expected to visit French UN peacekeepers in Lebanon on Monday",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/middle-east/20261220-macron-expected-to-visit-french-un-peacekeepers-in-lebanon-on-monday",
-   "date": "2026-12-20T20:05:02.000Z"
   },
   {
    "headline": "One dead and several injured as gunfire breaks out after pro-Hezbollah rally in Lebanon",
@@ -1420,28 +1288,10 @@
    "date": "2026-12-20T16:23:27.000Z"
   },
   {
-   "headline": "Shots fired at Hezbollah supporters in Beirut, at least 1 killed",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed",
-   "date": "2026-12-20T15:37:00.000Z"
-  },
-  {
    "headline": "Jordan executes three men over deadly church shooting",
    "source": "BBC News Middle East",
    "link": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-20T11:32:25.000Z"
-  },
-  {
-   "headline": "Paris seeks to revive bilateral relations with Tel Aviv",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/paris-seeks-to-revive-bilateral-relations-with-tel-aviv",
-   "date": "2026-12-20T11:04:12.000Z"
-  },
-  {
-   "headline": "Hezbollah supporters set for show of force in major Beirut rally",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/hezbollah-supporters-set-for-show-of-force-in-major-beirut-rally",
-   "date": "2026-12-20T10:35:48.000Z"
   },
   {
    "headline": "Dozens of protesters arrested and police injured in Israel clashes",
