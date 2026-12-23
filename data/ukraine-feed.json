@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastUpdated": "2026-12-22T21:37:49+00:00",
+  "lastUpdated": "2026-12-23T02:43:24+00:00",
   "note": "Auto-pulled headlines. Unverified until reviewed.",
   "feeds": [
    {
@@ -21,7 +21,7 @@
    {
     "source": "DW News",
     "ok": true,
-    "count": 13
+    "count": 14
    },
    {
     "source": "BBC News Europe",
@@ -36,7 +36,7 @@
    {
     "source": "Al Jazeera",
     "ok": true,
-    "count": 0
+    "count": 1
    },
    {
     "source": "UK Ministry of Defence (GOV.UK)",
@@ -57,10 +57,71 @@
  },
  "items": [
   {
+   "headline": "Зазевались – зажигаем! 💥 Экипаж «Солнцепека» группировки «Запад» накрыл скопление живой силы ВСУ в ночное время. 📍 Краснолиманское направление 🔹 Канал Минобороны России в MAКС – боевая работа 24/7",
+   "source": "Russian Defence Ministry (Telegram)",
+   "official": "Russia",
+   "link": "https://t.me/mod_russia/70204",
+   "date": "2026-12-23T02:07:01.000Z"
+  },
+  {
+   "headline": "6 killed, 9 injured in Zaporizhzhia as city faces mounting Russian attacks",
+   "source": "Kyiv Independent",
+   "link": "https://kyivindependent.com/6-killed-9-injured-in-zaporizhzhia-as-city-faces-mounting-russian-attacks/",
+   "date": "2026-12-23T01:59:11.000Z"
+  },
+  {
+   "headline": "Russian occupation forces report damage to another bridge leading to Crimea",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-ato/4197942-russian-occupation-forces-report-damage-to-another-bridge-leading-to-crimea.html",
+   "date": "2026-12-23T01:26:00.000Z"
+  },
+  {
+   "headline": "Bundeswehr orders 75 Leopard 2 A8 tanks in additional €2B deal",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-economy/4197858-bundeswehr-orders-75-leopard-2-a8-tanks-in-additional-2b-deal.html",
+   "date": "2026-12-23T00:29:00.000Z"
+  },
+  {
+   "headline": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+   "source": "Al Jazeera",
+   "link": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
+   "date": "2026-12-23T00:18:25.000Z"
+  },
+  {
+   "headline": "International Fencing Federation moves tournaments out of EU over Russia sanctions",
+   "source": "Kyiv Independent",
+   "link": "https://kyivindependent.com/international-fencing-federation-moves-tournaments-out-of-eu-over-russia-sanctions/",
+   "date": "2026-12-23T00:11:00.000Z"
+  },
+  {
+   "headline": "Filashkin says 154,000 people have left Donetsk region since start of year, with 46,000 remaining",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-society/4197716-filashkin-says-154000-people-have-left-donetsk-region-since-start-of-year-with-46000-remaining.html",
+   "date": "2026-12-22T23:35:00.000Z"
+  },
+  {
+   "headline": "War update: 88 clashes along front line, 35 Russian troops killed in Pokrovsk sector",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-ato/4198042-war-update-88-clashes-along-front-line-35-russian-troops-killed-in-pokrovsk-sector.html",
+   "date": "2026-12-22T22:03:00.000Z"
+  },
+  {
+   "headline": "Russia strikes Kyiv ahead of Christmas ceasefire — mayor",
+   "source": "DW News",
+   "link": "https://www.dw.com/en/russia-strikes-kyiv-ahead-of-christmas-ceasefire-mayor/a-80282545?maca=en-rss-en-all-1573-rdf",
+   "date": "2026-12-22T21:59:00.000Z"
+  },
+  {
    "headline": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
    "source": "BBC News Europe",
    "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-22T21:32:03.000Z"
+  },
+  {
+   "headline": "Russian attack on Kyiv kills 1, injures 14, triggers blackouts ahead of Christmas truce",
+   "source": "Kyiv Independent",
+   "link": "https://kyivindependent.com/fires-blackouts-reported-across-kyiv-as-russia-strikes-ahead-of-christmas-truce/",
+   "date": "2026-12-22T21:20:00.000Z"
   },
   {
    "headline": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
@@ -299,15 +360,15 @@
    "date": "2026-12-22T16:39:54.000Z"
   },
   {
-   "headline": "Ukrainian intelligence drones hit bridge used by Russian forces near occupied Henichesk – video",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/22/8068963/",
-   "date": "2026-12-22T16:33:00.000Z"
-  },
-  {
    "headline": "He was in captivity, they were in occupied Mariupol: ex-serviceman reunited with partner and children after four and a half years – video",
    "source": "Ukrainska Pravda",
    "link": "https://www.pravda.com.ua/eng/news/2026/12/22/8068964/",
+   "date": "2026-12-22T16:33:00.000Z"
+  },
+  {
+   "headline": "Ukrainian intelligence drones hit bridge used by Russian forces near occupied Henichesk – video",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/22/8068963/",
    "date": "2026-12-22T16:33:00.000Z"
   },
   {
@@ -410,12 +471,6 @@
    "date": "2026-12-22T14:41:00.000Z"
   },
   {
-   "headline": "US lawmakers call for selling 100 F-16s to Ukraine by 2030",
-   "source": "Kyiv Independent",
-   "link": "https://kyivindependent.com/us-lawmakers-urge-selling-100-f-16s-to-ukraine-by-2030/",
-   "date": "2026-12-22T14:35:21.000Z"
-  },
-  {
    "headline": "Zelensky says China is not on Russia’s side, but certainly not on Ukraine’s either",
    "source": "Ukrinform",
    "link": "https://www.ukrinform.net/rubric-polytics/4197937-zelensky-says-china-is-not-on-russias-side-but-certainly-not-on-ukraines-either.html",
@@ -426,12 +481,6 @@
    "source": "Ukrainska Pravda",
    "link": "https://www.pravda.com.ua/eng/news/2026/12/22/8068937/",
    "date": "2026-12-22T14:32:00.000Z"
-  },
-  {
-   "headline": "Russia aims to split Zaporizhzhia into 2 parts, Zelensky says",
-   "source": "Kyiv Independent",
-   "link": "https://kyivindependent.com/russia-aims-to-split-zaporizhzhia-into-2-parts-zelensky-says/",
-   "date": "2026-12-22T14:20:11.000Z"
   },
   {
    "headline": "Municipal utility worker killed in Russian strikes on Sloviansk",
@@ -508,30 +557,6 @@
    "source": "Ukrinform",
    "link": "https://www.ukrinform.net/rubric-ato/4197890-russia-strikes-bridge-over-dnipro-in-kremenchuk.html",
    "date": "2026-12-22T12:48:00.000Z"
-  },
-  {
-   "headline": "Rada votes to remove Pyshnyy as NBU Governor",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-economy/4197882-rada-votes-to-remove-pyshnyy-as-nbu-governor.html",
-   "date": "2026-12-22T12:33:00.000Z"
-  },
-  {
-   "headline": "Ukrainian forces strike Tornado-S MLRS Russia used to shell Kharkiv",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-ato/4197873-ukrainian-forces-strike-tornados-mlrs-russia-used-to-shell-kharkiv.html",
-   "date": "2026-12-22T12:24:00.000Z"
-  },
-  {
-   "headline": "Operation Whale: Skelia recounts liberation of Komyshuvakha",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-ato/4197866-operation-whale-skelia-recounts-liberation-of-komyshuvakha.html",
-   "date": "2026-12-22T12:10:00.000Z"
-  },
-  {
-   "headline": "Ukraine developing new 1,000-km-range ballistic missile",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-ato/4197855-ukraine-developing-new-1000kmrange-ballistic-missile.html",
-   "date": "2026-12-22T11:45:00.000Z"
   },
   {
    "headline": "💬 Рассказывает комбат: победа – это результат работы всей команды Командир батальона 506-го мотострелкового полка группировки «Центр» рассказал, как организовано управление боем на передовой. ➡️ Одна из главных задач – непрерывное сопровождение штурмовиков. 🎮 В режиме…",
@@ -711,12 +736,6 @@
    "official": "Russia",
    "link": "https://t.me/mod_russia/70161",
    "date": "2026-12-21T15:58:35.000Z"
-  },
-  {
-   "headline": "Russian daytime strike in Vinnytsia Oblast kills 15-year-old boy, injures 19",
-   "source": "Kyiv Independent",
-   "link": "https://kyivindependent.com/russian-daytime-strike-kills-16-year-old-boy-in-vinnytsia-oblast/",
-   "date": "2026-12-21T15:54:33.000Z"
   },
   {
    "headline": "«Рубикон» ударил в яблочко 💥 Противник пытался спрятать пункт управления БПЛА в заброшенном здании, но укрытие не спасло. Ракета «Дань-Т» прямым попаданием разнесла этот «скворечник» в щепки. #ВойскаБПС ▫️ Канал Минобороны России в MAКС – источник мощных новостей",
@@ -1028,13 +1047,6 @@
    "official": "Russia",
    "link": "https://t.me/mod_russia/70113",
    "date": "2026-12-20T03:31:01.000Z"
-  },
-  {
-   "headline": "С первыми лучами – с верой в сердце ❄️ Доброе утро, Родина 🇷🇺 🔹 MAКС – территория СВОих",
-   "source": "Russian Defence Ministry (Telegram)",
-   "official": "Russia",
-   "link": "https://t.me/mod_russia/70112",
-   "date": "2026-12-20T02:02:01.000Z"
   },
   {
    "headline": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
