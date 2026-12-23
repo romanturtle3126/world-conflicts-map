@@ -2,10 +2,13 @@
  "schemaVersion": 1,
  "map": "ukraine",
  "meta": {
-  "lastUpdated": "2026-12-22T06:04:57-05:00",
-  "coverage": "2026-10-10 to 2026-12-22",
+  "lastUpdated": "2026-12-23T06:04:27-05:00",
+  "coverage": "2026-10-10 to 2026-12-23",
   "notes": [
-   "Refreshed Dec 22 from Ukrinform (follow-up merge of one event quarantined for an invalid type in the first pass)."
+   "Refreshed Dec 23, 2026 (about 6am Eastern Time) from the headline leads, Telegram previews (kpszsu, GeneralStaffZSU, mod_russia) and articles from Kyiv Independent and Al Jazeera.",
+   "Not read: X posts (no searches possible in this run), ISW assessment, BBC article (fetch blocked). The Air Force's launch/interception totals for Dec 22-23 were not found, so no overnight stat was added; Zelensky's figures are quoted in kyiv-1223.",
+   "Coordinates are city-level or approximate (see coordPrecision); markers flagged 'oblast' are not geolocated.",
+   "Casualty figures are as reported by the cited outlet at time of writing and may have been revised."
   ]
  },
  "events": [
@@ -9691,17 +9694,181 @@
     }
    ],
    "read": "snippet"
+  },
+  {
+   "id": "zaporizhzhia-1222",
+   "date": "2026-12-22",
+   "region": "south",
+   "oblast": "Zaporizhzhia",
+   "front": "Zaporizhzhia",
+   "type": "missile",
+   "status": "ONE_PARTY",
+   "title": "Russian attacks on Zaporizhzhia kill 7 and injure 17 in a day, including a mother and two girls",
+   "caption": "Kyiv Independent, citing acting Governor Mykhailo Semikin, reports 7 killed and 17 injured over the past day, among them a woman and her daughters aged 11 and 13 recovered from the rubble of a three-storey block. A hospital was damaged, about 60,000 customers briefly lost power, and the Dnipro hydroelectric plant and the cable-stayed bridge are out of service. Al Jazeera cites local authorities for 9 killed in overnight and morning attacks, so the toll differs by reporting period. Zelensky said the enemy 'wants to create two Zaporizhzhias'. Figures come from Ukrainian officials and may change.",
+   "lat": 47.8517,
+   "lon": 35.1171,
+   "coordPrecision": "city",
+   "place": "Zaporizhzhya",
+   "sources": [
+    {
+     "id": "ki_zap_1223",
+     "title": "Kyiv Independent: Zaporizhzhia city faces mounting Russian attacks (Dec 23)",
+     "url": "https://kyivindependent.com/6-killed-9-injured-in-zaporizhzhia-as-city-faces-mounting-russian-attacks/"
+    },
+    {
+     "id": "aj_1223",
+     "title": "Al Jazeera: Russia pounds Kyiv, Zaporizhzhia ahead of Christmas ceasefire (Dec 23)",
+     "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "henichesk-1222",
+   "date": "2026-12-22",
+   "region": "crimea-sea",
+   "oblast": "Kherson (occupied)",
+   "front": "Crimea",
+   "type": "deep-strike",
+   "status": "ONE_PARTY",
+   "title": "Ukraine says it struck Syvash rail bridge and Henichesk road bridge linking Crimea to the mainland",
+   "caption": "Ukraine's General Staff and military intelligence say they hit the Syvash railway bridge and the road bridge between Henichesk and the Arabat Spit, which they say supply Russian forces in the south (HUR dates the Henichesk strike to Dec 21). Kyiv Independent could not verify the damage. Russian-installed Kherson official Volodymyr Saldo said more than 10 drones targeted the Henichesk bridge and traffic was suspended and diverted via a temporary structure. The marker is at Henichesk; the Syvash bridge is near Chonhar.",
+   "lat": 46.1682,
+   "lon": 34.8086,
+   "coordPrecision": "approx",
+   "place": "Henichesk",
+   "sources": [
+    {
+     "id": "ki_bridges_1222",
+     "title": "Kyiv Independent: Ukraine strikes 2 bridges linking Crimea to occupied Kherson Oblast (Dec 22)",
+     "url": "https://kyivindependent.com/ukraine-reportedly-strikes-bridge-linking-crimea-to-russian-occupied-part-of-kherson-oblast/"
+    },
+    {
+     "id": "gs_syvash_1222",
+     "title": "General Staff of Ukraine (Telegram): strikes on Syvash bridge, repair unit, comms hub (Dec 22)",
+     "url": "https://t.me/GeneralStaffZSU/43257"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Ukraine's General Staff",
+     "says": "Struck the Syvash railway bridge, a Russian repair unit and a communications hub.",
+     "source": "gs_syvash_1222"
+    },
+    {
+     "who": "Russian-installed official Volodymyr Saldo",
+     "says": "More than 10 drones targeted the Henichesk bridge; traffic suspended and diverted via a temporary structure.",
+     "source": "ki_bridges_1222"
+    }
+   ]
+  },
+  {
+   "id": "lazurne-1222",
+   "date": "2026-12-22",
+   "region": "south",
+   "oblast": "Kherson (occupied)",
+   "front": "Kherson",
+   "type": "deep-strike",
+   "status": "ONE_PARTY",
+   "title": "Zelensky says Ukraine's FP-7 ballistic missile scored its first 'fully effective' hit on a Russian target",
+   "caption": "Zelensky and the General Staff say the domestic FP-7 ballistic missile was used against a Russian military target 'successfully'. He did not name the target. Open-source project Cyber Boroshno placed it at recreation centres near Lazurne and Prymorske in occupied Kherson Oblast; manufacturer Fire Point said a command post and a drone unit site were hit. No independent confirmation of the result was found; the marker is approximate.",
+   "lat": 46.0829,
+   "lon": 32.5256,
+   "coordPrecision": "approx",
+   "place": "Lazurne",
+   "sources": [
+    {
+     "id": "ki_fp7_1222",
+     "title": "Kyiv Independent: Ukraine uses domestic ballistic missile against Russia for 1st time, Zelensky says (Dec 22)",
+     "url": "https://kyivindependent.com/ukraine-successfully-uses-domestically-produced-ballistic-missile-against-russia-for-1st-time-zelensky-says/"
+    },
+    {
+     "id": "gs_fp7_1222",
+     "title": "General Staff of Ukraine (Telegram): FP-7 ballistic missile used (Dec 22)",
+     "url": "https://t.me/GeneralStaffZSU/43255"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "starokasianivske-1222",
+   "date": "2026-12-22",
+   "region": "south",
+   "oblast": "Dnipropetrovsk",
+   "front": "Dnipropetrovsk",
+   "type": "claim",
+   "status": "ONE_PARTY",
+   "title": "Russia's MoD claims capture of Starokasianivske in Dnipropetrovsk Oblast",
+   "caption": "Russia's Ministry of Defence says units of its Vostok group took control of Starokasianivske in Dnipropetrovsk Oblast. Ukraine has not commented in the cited material and no independent assessment was found. Read from the Telegram preview only.",
+   "lat": 47.9633,
+   "lon": 36.1319,
+   "coordPrecision": "city",
+   "place": "Starokasianivske",
+   "sources": [
+    {
+     "id": "mod_starokasianivske_1222",
+     "title": "Russian MoD (Telegram): Vostok group takes control of Starokasianivske, Dnipropetrovsk Oblast (Dec 22)",
+     "url": "https://t.me/mod_russia/70188"
+    }
+   ],
+   "read": "snippet"
+  },
+  {
+   "id": "kyiv-1223",
+   "date": "2026-12-23",
+   "region": "rear",
+   "oblast": "Kyiv",
+   "front": "Rear (Kyiv)",
+   "type": "missile",
+   "status": "CONFIRMED",
+   "title": "Russian missile and drone attack on Kyiv kills at least 2, injures about 20, ahead of Christmas truce",
+   "caption": "Kyiv Independent reports an overnight and morning Russian missile attack on Kyiv killed two people and injured at least 21 (State Emergency Service and Mayor Klitschko); Al Jazeera cites police for 2 killed and 20 injured. Residential buildings burned in Solomianskyi and Sviatoshynskyi districts, emergency power cuts were ordered, and Klitschko said a ballistic missile apparently targeted the Northern Bridge, which stayed closed. Zelensky said Russia launched nearly 30 ballistic missiles and over 140 drones since the previous evening. Russia's MoD says it struck military-industrial, energy, transport and port targets in Kyiv, Zaporizhzhia and Kyiv, Odesa and Kherson regions. The first of three agreed holiday truces starts on the night of Dec 23-24.",
+   "lat": 50.4547,
+   "lon": 30.5238,
+   "coordPrecision": "city",
+   "place": "Kyiv",
+   "sources": [
+    {
+     "id": "ki_kyiv_1223",
+     "title": "Kyiv Independent: Russian attack on Kyiv, fires and blackouts ahead of Christmas truce (Dec 22-23)",
+     "url": "https://kyivindependent.com/fires-blackouts-reported-across-kyiv-as-russia-strikes-ahead-of-christmas-truce/"
+    },
+    {
+     "id": "aj_1223",
+     "title": "Al Jazeera: Russia pounds Kyiv, Zaporizhzhia ahead of Christmas ceasefire (Dec 23)",
+     "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire"
+    },
+    {
+     "id": "mod_night_1223",
+     "title": "Russian MoD (Telegram): massed strike overnight Dec 23",
+     "url": "https://t.me/mod_russia/70207"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Ukraine (Zelensky)",
+     "says": "Russia launched nearly 30 ballistic missiles and more than 140 drones since the previous evening; Kyiv and energy and transport sites were main targets.",
+     "source": "ki_kyiv_1223"
+    },
+    {
+     "who": "Russia's MoD",
+     "says": "Struck defence-industry, energy, transport, storage and port facilities in Kyiv, Zaporizhzhia and the Kyiv, Odesa and Kherson regions with high-precision weapons and drones.",
+     "source": "mod_night_1223"
+    }
+   ]
   }
  ],
  "stats": [
   {
    "label": "Russian military personnel losses (cumulative, since Feb 24, 2022)",
    "category": "casualties",
-   "asOf": "2026-12-22",
+   "asOf": "2026-12-23",
    "status": "ONE_PARTY",
    "ukraine": {
-    "value": "About 1,700,473 killed and wounded as of Dec 22, including +1,899 over the past day (General Staff)",
-    "source": "gs_loss_1222"
+    "value": "About 1,702,011 killed and wounded as of Dec 23, including +1,538 over the past day (General Staff)",
+    "source": "gs_loss_1223"
    },
    "russia": {
     "value": "No official cumulative figure published",
@@ -9711,10 +9878,6 @@
     {
      "value": "285,023 named confirmed deaths (BBC Russian/Mediazona, Oct 30; a floor). Experts' estimate of actual deaths: 518,224-633,384",
      "source": "bbcru_losses"
-    },
-    {
-     "value": "ISW: at least 698,000 Russian casualties since Mar 11, 2025 (from General Staff data)",
-     "source": "isw_1031"
     }
    ]
   },
@@ -9735,11 +9898,11 @@
   {
    "label": "Russian equipment losses (cumulative)",
    "category": "equipment",
-   "asOf": "2026-12-22",
+   "asOf": "2026-12-23",
    "status": "ONE_PARTY",
    "ukraine": {
-    "value": "12,576 tanks; 26,454 AFVs; 53,844 artillery; 2,362 MLRS; 1,822 air defence; 457 aircraft; 356 helicopters; 651,284 operational-tactical UAVs (General Staff, Dec 22)",
-    "source": "gs_loss_1222"
+    "value": "12,577 tanks; 26,474 AFVs; 53,885 artillery; 2,363 MLRS; 1,822 air defence; 457 aircraft; 356 helicopters; 652,980 operational-tactical UAVs (General Staff, Dec 23)",
+    "source": "gs_loss_1223"
    },
    "russia": {
     "value": "No official figure published",
@@ -14545,6 +14708,56 @@
    "id": "mod_malakhove_1222",
    "title": "Russian MoD (Telegram): Sever group takes control of Malakhove, Kharkiv Oblast (Dec 22)",
    "url": "https://t.me/mod_russia/70187"
+  },
+  {
+   "id": "gs_loss_1223",
+   "title": "General Staff of Ukraine (Telegram): Russian losses as of Dec 23, 2026",
+   "url": "https://t.me/GeneralStaffZSU/43259"
+  },
+  {
+   "id": "ki_kyiv_1223",
+   "title": "Kyiv Independent: Russian attack on Kyiv, fires and blackouts ahead of Christmas truce (Dec 22-23)",
+   "url": "https://kyivindependent.com/fires-blackouts-reported-across-kyiv-as-russia-strikes-ahead-of-christmas-truce/"
+  },
+  {
+   "id": "aj_1223",
+   "title": "Al Jazeera: Russia pounds Kyiv, Zaporizhzhia ahead of Christmas ceasefire (Dec 23)",
+   "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire"
+  },
+  {
+   "id": "mod_night_1223",
+   "title": "Russian MoD (Telegram): massed strike overnight Dec 23",
+   "url": "https://t.me/mod_russia/70207"
+  },
+  {
+   "id": "ki_zap_1223",
+   "title": "Kyiv Independent: Zaporizhzhia city faces mounting Russian attacks (Dec 23)",
+   "url": "https://kyivindependent.com/6-killed-9-injured-in-zaporizhzhia-as-city-faces-mounting-russian-attacks/"
+  },
+  {
+   "id": "ki_bridges_1222",
+   "title": "Kyiv Independent: Ukraine strikes 2 bridges linking Crimea to occupied Kherson Oblast (Dec 22)",
+   "url": "https://kyivindependent.com/ukraine-reportedly-strikes-bridge-linking-crimea-to-russian-occupied-part-of-kherson-oblast/"
+  },
+  {
+   "id": "gs_syvash_1222",
+   "title": "General Staff of Ukraine (Telegram): strikes on Syvash bridge, repair unit, comms hub (Dec 22)",
+   "url": "https://t.me/GeneralStaffZSU/43257"
+  },
+  {
+   "id": "ki_fp7_1222",
+   "title": "Kyiv Independent: Ukraine uses domestic ballistic missile against Russia for 1st time, Zelensky says (Dec 22)",
+   "url": "https://kyivindependent.com/ukraine-successfully-uses-domestically-produced-ballistic-missile-against-russia-for-1st-time-zelensky-says/"
+  },
+  {
+   "id": "gs_fp7_1222",
+   "title": "General Staff of Ukraine (Telegram): FP-7 ballistic missile used (Dec 22)",
+   "url": "https://t.me/GeneralStaffZSU/43255"
+  },
+  {
+   "id": "mod_starokasianivske_1222",
+   "title": "Russian MoD (Telegram): Vostok group takes control of Starokasianivske, Dnipropetrovsk Oblast (Dec 22)",
+   "url": "https://t.me/mod_russia/70188"
   }
  ]
 }

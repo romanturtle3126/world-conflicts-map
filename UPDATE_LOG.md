@@ -2,6 +2,17 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-23 06:04 Toronto — Ukraine — OK
+- Added 5 event(s):
+  - `kyiv-1223` 2026-12-23 [CONFIRMED] Russian missile and drone attack on Kyiv kills at least 2, injures about 20, ahead of Christmas truce
+  - `zaporizhzhia-1222` 2026-12-22 [ONE_PARTY] Russian attacks on Zaporizhzhia kill 7 and injure 17 in a day, including a mother and two girls
+  - `henichesk-1222` 2026-12-22 [ONE_PARTY] Ukraine says it struck Syvash rail bridge and Henichesk road bridge linking Crimea to the mainland
+  - `lazurne-1222` 2026-12-22 [ONE_PARTY] Zelensky says Ukraine's FP-7 ballistic missile scored its first 'fully effective' hit on a Russian target
+  - `starokasianivske-1222` 2026-12-22 [ONE_PARTY] Russia's MoD claims capture of Starokasianivske in Dnipropetrovsk Oblast
+- Stats: 2 updated, 0 added
+- 10 new source link(s)
+- Totals: 333 events, 115 stats, 606 sources; coverage 2026-10-10 to 2026-12-23
+
 ## 2026-12-22 10:01 Toronto — Sudan — OK
 - Added 1 event(s):
   - `domaya-1218` 2026-12-18 [CONFIRMED] Drone strike hits food market in Nyala's Domaya neighbourhood, MSF says
