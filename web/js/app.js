@@ -81,6 +81,7 @@
         });
       }
       applyRoute();
+      checkUpdate(false);
       return refresh(false);
     }).catch(function (e) { $("#updated").textContent = "Failed to start: " + e.message; });
   }
@@ -762,6 +763,76 @@
     });
   }
 
+  /* ---------- App updates (native app only; same pattern as the Proof Tracker and Vitality apps) ----------
+     Checks GitHub Releases at most once a day, offers a newer version as a quiet card, and hands the
+     APK download + install prompt to the native WarUpdate bridge (MainActivity). Android always shows
+     its own install prompt; nothing installs silently. On the web none of this renders. */
+  var UPD_API = "https://api.github.com/repos/romanturtle3126/world-conflicts-map/releases/latest";
+  var UPD_PAGE = "https://github.com/romanturtle3126/world-conflicts-map/releases/latest";
+  var UPD = { state: "idle", latest: "", url: "", msg: "", version: "" };
+  function cmpVer(a, b) {
+    var pa = String(a || "").replace(/^v/, "").split("."), pb = String(b || "").replace(/^v/, "").split(".");
+    for (var i = 0; i < Math.max(pa.length, pb.length); i++) { var x = parseInt(pa[i], 10) || 0, y = parseInt(pb[i], 10) || 0; if (x !== y) return x < y ? -1 : 1; }
+    return 0;
+  }
+  function updBridge() { return window.WarUpdate || null; }
+  window.__WCM_UPDATE_EVENT__ = function (s) {
+    if (s === "need-permission") { UPD.state = "available"; UPD.msg = "Allow installs from this app on the system screen that just opened, then tap Update now again."; }
+    else if (s === "started") { UPD.state = "downloading"; UPD.msg = "Downloaded. Android's install prompt should be showing."; }
+    else if (s === "failed") { UPD.state = "available"; UPD.msg = "The download failed. Check your connection and try again."; }
+    if (S.doc) renderFeed();
+  };
+  function appVersion() {
+    var A = CAP && CAP.Plugins && CAP.Plugins.App;
+    if (!A || !A.getInfo) return Promise.resolve("");
+    return A.getInfo().then(function (i) { return (i && i.version) || ""; }, function () { return ""; });
+  }
+  function checkUpdate(manual) {
+    if (!NATIVE) return Promise.resolve();
+    var now = Date.now(), last = +store("updCheckedAt") || 0;
+    if (manual) { UPD.state = "checking"; UPD.msg = ""; if (S.doc) renderFeed(); }
+    return appVersion().then(function (v) {
+      UPD.version = v;
+      if (!manual && store("updLatest") !== null && now - last < 864e5) {
+        UPD.latest = store("updLatest") || ""; UPD.url = store("updUrl") || "";
+        UPD.state = UPD.latest && UPD.version && cmpVer(UPD.latest, UPD.version) > 0 ? "available" : "current";
+        if (S.doc) renderFeed();
+        return null;
+      }
+      return fetchJSON(UPD_API);
+    }).then(function (r) {
+      if (!r) return;
+      var tag = (r && r.tag_name) || "";
+      var asset = ((r && r.assets) || []).filter(function (a) { return /\.apk$/i.test(a.name || ""); })[0];
+      UPD.latest = tag; UPD.url = asset ? asset.browser_download_url : "";
+      UPD.state = tag && UPD.version && cmpVer(tag, UPD.version) > 0 ? "available" : "current";
+      UPD.msg = manual ? (UPD.state === "available" ? "" : "You have the latest version.") : "";
+      store("updCheckedAt", now); store("updLatest", tag); store("updUrl", UPD.url);
+      if (S.doc) renderFeed();
+    }, function () {
+      if (manual) { UPD.state = "idle"; UPD.msg = "Could not check just now. Try again later."; if (S.doc) renderFeed(); }
+    });
+  }
+  function updBannerHTML() {
+    if (!NATIVE || UPD.state !== "available" || !UPD.latest || store("updDismissed") === UPD.latest) return "";
+    var install = updBridge() && UPD.url ? '<button class="updbtn" data-upd-install="1">Update now</button>' : '<a class="updbtn" href="' + esc(UPD_PAGE) + '" target="_blank" rel="noopener">See the release</a>';
+    return '<div class="sect">APP UPDATE</div><div class="scard"><h3>Version ' + esc(UPD.latest.replace(/^v/, "")) + ' is available</h3>' +
+      (UPD.msg ? '<p class="note">' + esc(UPD.msg) + "</p>" : '<p class="note">Downloads inside the app; Android shows the install prompt.</p>') +
+      '<div class="upd-actions">' + install + '<button class="updbtn ghost" data-upd-dismiss="1">Not now</button></div></div>';
+  }
+  function updBoxHTML() {
+    if (!NATIVE) return "";
+    var line = UPD.state === "checking" ? "Checking…" : UPD.state === "available" ? "Version " + UPD.latest.replace(/^v/, "") + " is available above." : UPD.state === "downloading" ? "Downloading the update…" : (UPD.msg || "Map data updates itself daily; app updates are checked once a day.");
+    return '<div class="sect">APP UPDATES</div><div class="scard"><div class="asof">This app is version ' + esc(UPD.version || "—") + '</div><p class="note">' + esc(line) + '</p><div class="upd-actions"><button class="updbtn ghost" data-upd-check="1">Check for updates</button></div></div>';
+  }
+  function wireUpd() {
+    $$("[data-upd-check]").forEach(function (b) { b.onclick = function () { checkUpdate(true); }; });
+    $$("[data-upd-dismiss]").forEach(function (b) { b.onclick = function () { store("updDismissed", UPD.latest); renderFeed(); }; });
+    $$("[data-upd-install]").forEach(function (b) {
+      b.onclick = function () { var br = updBridge(); if (br && UPD.url) { UPD.state = "downloading"; UPD.msg = ""; renderFeed(); try { br.installFromUrl(UPD.url); } catch (e) { UPD.state = "available"; UPD.msg = "Something went wrong starting the download."; renderFeed(); } } };
+    });
+  }
+
   /* ---------- Feed ---------- */
   function changeStrip() {
     var n = [], u = [];
@@ -787,11 +858,11 @@
   }
   function renderFeed() {
     var list = S.doc.events.filter(passes).sort(function (a, b) { return a.date === b.date ? 0 : a.date < b.date ? 1 : -1; });
-    $("#feed").innerHTML = mapRoomHTML() + changeStrip() + list.map(function (i, n) {
+    $("#feed").innerHTML = updBannerHTML() + mapRoomHTML() + changeStrip() + list.map(function (i, n) {
       return '<article class="fcard" data-id="' + esc(i.id) + '" style="--c:' + esc(groupOf(i).color) + ";animation-delay:" + Math.min(n * 35, 500) + 'ms"><div class="fmeta"><span>' +
         esc(dateText(i)) + " · " + esc(TYPE_NAME[i.type] || i.type) + " · " + esc(i.oblast) + "</span><span>" + badge(i.status) + tags(i) + "</span></div><h3>" + esc(i.title) + "</h3><p>" + esc(i.caption) + "</p>" + quality(i) + srcList(i.sources) + "</article>";
-    }).join("") + (list.length ? "" : '<div class="empty">No events for this filter.</div>') + headlines();
-    wireMapRoom();
+    }).join("") + (list.length ? "" : '<div class="empty">No events for this filter.</div>') + headlines() + updBoxHTML();
+    wireMapRoom(); wireUpd();
     $$(".fcard").forEach(function (c) { c.onclick = function () { nav("map", c.dataset.id, false, true); }; });
     $$(".chg a").forEach(function (a) { a.onclick = function (e) { e.preventDefault(); nav("map", a.dataset.go, false, true); }; });
   }
