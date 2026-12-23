@@ -2,11 +2,11 @@
  "schemaVersion": 1,
  "map": "middle-east",
  "meta": {
-  "lastUpdated": "2026-12-22T06:37:11-05:00",
-  "coverage": "2026-10-06 to 2026-12-22",
+  "lastUpdated": "2026-12-23T06:37:18-05:00",
+  "coverage": "2026-10-06 to 2026-12-23",
   "notes": [
-   "Refreshed Dec 22 2026 (about 6:45 am Eastern Time) from the headline leads file, IDF, Gaza MoH, Tasnim and IRNA Telegram posts (read via t.me), Al Jazeera, Al-Monitor (Reuters), BBC, Middle East Eye and ISW/CTP Iran Update of Dec 21.",
-   "Not read: UKMTO (site blocked, 403), ISW own site (403; CTP copy read), OCHA oPt (latest report still Dec 17), France 24 (page empty), CENTCOM (no new release since Dec 9; no US statement on Jask or Kuwait found), Houthi Telegram Dec 21-22 posts read only as headlines. Two X web searches returned no X posts, so no X posts were read.",
+   "Refreshed Dec 23 2026 (about 7:00 am Eastern Time) from the headline leads file, IDF, Gaza MoH, Houthi military spokesman, Tasnim and IRNA Telegram posts (read via t.me and the leads file), CENTCOM release (DVIDS), Al Jazeera, Al-Monitor (Reuters, AFP), BBC, Middle East Eye (AFP) and ISW/CTP Iran Update of Dec 22.",
+   "Not read: UKMTO (site blocked by Cloudflare; only relayed through ISW and Tasnim), OCHA oPt (updates page returned no report; latest read is still Dec 17), X (two web searches returned no X posts, so none were read; CENTCOM and IDF were read via DVIDS and Telegram instead). Brent and Hormuz traffic stats not refreshed this run.",
    "Marker positions are approximate (see coordPrecision)."
   ]
  },
@@ -12022,6 +12022,36 @@
    ]
   },
   {
+   "id": "dayr-al-balah-1221",
+   "date": "2026-12-21",
+   "region": "gaza",
+   "oblast": "Gaza Strip (Deir al-Balah)",
+   "front": "Gaza & West Bank",
+   "type": "airstrike",
+   "status": "ONE_PARTY",
+   "title": "IDF says an air strike in Deir al-Balah killed Hamas military wing commander Muhammad Aidi, accused of moving tens of millions of NIS",
+   "caption": "The IDF said on Telegram on Dec 22 that on Monday (Dec 21) it struck in the Deir al-Balah area and killed Muhammad Salah Ali Aidi, a Hamas military wing commander involved in its financial transfer network, in an aerial strike it said removed a threat. The claim is the IDF's own and was not independently confirmed. No Hamas statement was found.",
+   "lat": 31.4183,
+   "lon": 34.3493,
+   "coordPrecision": "city",
+   "place": "Dayr al-Balah",
+   "read": "full",
+   "sources": [
+    {
+     "id": "tg_idf_19646",
+     "title": "IDF Telegram, Hamas military wing commander killed in Deir al-Balah, Dec 22",
+     "url": "https://t.me/idfofficial/19646"
+    }
+   ],
+   "claims": [
+    {
+     "who": "IDF",
+     "says": "Killed Hamas military wing commander Muhammad Salah Ali Aidi, who moved tens of millions of NIS to the military wing, in a Dec 21 strike.",
+     "source": "tg_idf_19646"
+    }
+   ]
+  },
+  {
    "id": "kuwait-city-1222",
    "date": "2026-12-22",
    "region": "gulf",
@@ -12195,6 +12225,436 @@
      "source": "tg_tasnim_54666"
     }
    ]
+  },
+  {
+   "id": "tubas-1222",
+   "date": "2026-12-22",
+   "region": "westbank",
+   "oblast": "West Bank (Tubas)",
+   "front": "Gaza & West Bank",
+   "type": "other",
+   "status": "DISPUTED",
+   "title": "Israeli forces kill a Palestinian in Tubas raid; Wafa says a 16-year-old child, IDF says an attacker threw an explosive device",
+   "caption": "Middle East Eye, citing Wafa, reports Israeli gunfire killed 16-year-old Mohammad Abdulsalam Daraghmeh during a raid on Tubas on Tuesday evening, that the Red Crescent was blocked from reaching him and his body was withheld, and that the Palestinian health ministry was notified of his death. An IDF Telegram statement the same evening says a terrorist threw an explosive device at soldiers during activity in the Tubas area, forces shot and killed him, and no soldiers were hurt. The IDF post gives no age or name; that both accounts describe the same person is likely but not stated.",
+   "lat": 32.3209,
+   "lon": 35.3699,
+   "coordPrecision": "city",
+   "place": "Tubas",
+   "read": "full",
+   "sources": [
+    {
+     "id": "mee_1222_tubas",
+     "title": "Middle East Eye live blog, Israeli military kills child during raid on Tubas (Dec 22)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-kills-child-during-raid-tubas"
+    },
+    {
+     "id": "tg_idf_19647",
+     "title": "IDF Telegram, Tubas, terrorist threw explosive device, killed, Dec 22",
+     "url": "https://t.me/idfofficial/19647"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Wafa / Palestinian health ministry (via Middle East Eye)",
+     "says": "A 16-year-old child was shot dead by Israeli forces; his body was withheld and ambulances blocked.",
+     "source": "mee_1222_tubas"
+    },
+    {
+     "who": "IDF",
+     "says": "A terrorist threw an explosive device at troops in the Tubas area and was shot dead; no IDF injuries.",
+     "source": "tg_idf_19647"
+    }
+   ]
+  },
+  {
+   "id": "sanaa-1222",
+   "date": "2026-12-22",
+   "region": "yemen",
+   "oblast": "Sanaa",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "airstrike",
+   "status": "DISPUTED",
+   "title": "Strike on Ahfad Bilal camp in Sanaa kills at least 17, Houthi ministry blames a Saudi air strike, government says Houthi missile",
+   "caption": "BBC reports the Houthi-run health ministry says at least 17 people including children were killed and 30 wounded in a strike on Ahfad Bilal camp, Bani al-Harith district, which hosts members of the Muhamasheen minority; the ministry blames Saudi aircraft and warns the toll may rise. There was no immediate Saudi military comment, and the Yemeni government military spokesman said a Houthi ballistic missile hit Bani al-Harith. The Houthi military spokesman posted that a Saudi F-15 struck the camp, and the Houthis said they answered with three attacks on Saudi targets. Not independently verified.",
+   "lat": 15.3545,
+   "lon": 44.2065,
+   "coordPrecision": "approx",
+   "place": "Sanaa",
+   "read": "full",
+   "sources": [
+    {
+     "id": "bbc_1222_sanaa",
+     "title": "BBC, Houthis and Yemen government trade blame after strike kills 17 (Dec 22)",
+     "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o"
+    },
+    {
+     "id": "tg_army21ye_4287",
+     "title": "Houthi military spokesman Telegram (Arabic), Saudi F-15 strike on Ahfad Bilal camp, Dec 22",
+     "url": "https://t.me/army21ye/4287"
+    },
+    {
+     "id": "tg_army21ye_4284",
+     "title": "Houthi military spokesman Telegram (Arabic), three operations against Saudi targets, Dec 22",
+     "url": "https://t.me/army21ye/4284"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Houthi health ministry / military spokesman",
+     "says": "A Saudi F-15 struck the Ahfad Bilal camp, killing dozens including women and children (ministry: at least 17).",
+     "source": "tg_army21ye_4287"
+    },
+    {
+     "who": "Yemeni government military spokesman (via BBC)",
+     "says": "A Houthi ballistic missile hit Bani al-Harith.",
+     "source": "bbc_1222_sanaa"
+    },
+    {
+     "who": "Saudi military",
+     "says": "No immediate comment (BBC).",
+     "source": "bbc_1222_sanaa"
+    }
+   ]
+  },
+  {
+   "id": "hofuf-1222",
+   "date": "2026-12-22",
+   "region": "yemen",
+   "oblast": "Saudi Arabia",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "missile",
+   "status": "DISPUTED",
+   "title": "Houthis claim strikes on Aramco HQ, Uthmaniyah gas plant, Jizan port and a Samtah base; Saudi says it intercepted drones and a missile",
+   "caption": "ISW/CTP reports the Houthi military spokesman claimed on Dec 22 strikes on Aramco headquarters in Riyadh, the Uthmaniyah Gas Plant in the Eastern Province, Jizan Port and the 11th Imam Saud Al Kabir Brigade base in Samtah; the Houthi post describes the response to the Sanaa camp strike. Saudi Joint Forces Command said air defences intercepted two Houthi drones over Riyadh and a drone and a ballistic missile over western and eastern Saudi Arabia. No damage or casualty report from Saudi authorities was found. Marker at Hofuf, nearest town to Uthmaniyah.",
+   "lat": 25.3647,
+   "lon": 49.5876,
+   "coordPrecision": "approx",
+   "place": "Hofuf",
+   "read": "full",
+   "sources": [
+    {
+     "id": "ct_1222",
+     "title": "ISW/CTP, Iran Update, December 22, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-22-2026"
+    },
+    {
+     "id": "tg_army21ye_4284",
+     "title": "Houthi military spokesman Telegram (Arabic), three operations against Saudi targets, Dec 22",
+     "url": "https://t.me/army21ye/4284"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Houthi military spokesman",
+     "says": "Hit Aramco HQ in Riyadh, Uthmaniyah gas plant, Jizan port and a brigade base in Samtah, causing heavy losses.",
+     "source": "tg_army21ye_4284"
+    },
+    {
+     "who": "Saudi Joint Forces Command (via ISW/CTP)",
+     "says": "Intercepted two Houthi drones over Riyadh and a drone and ballistic missile over western and eastern Saudi Arabia.",
+     "source": "ct_1222"
+    }
+   ]
+  },
+  {
+   "id": "al-faw-1222",
+   "date": "2026-12-22",
+   "region": "iraq",
+   "oblast": "Iraqi waters (Gulf)",
+   "front": "Iraq & Iran internal",
+   "type": "naval",
+   "status": "CONFIRMED",
+   "title": "Unclaimed drone and projectile strikes hit tankers off Iraq; AFP counts at least seven, experts blame Iran, Iraq sends a team to Tehran",
+   "caption": "ISW/CTP reports Iraq's Security Media Cell said a drone hit the tanker MT Trident 9 in Iraqi waters on Dec 21 and a suspicious object was found on deck, and UKMTO confirmed two unknown projectiles hit a tanker 23 nm south-east of al-Faw on Dec 22. AFP, via Middle East Eye, says shipping experts judge Iran likely behind unclaimed drone attacks on at least seven tankers off Iraq, and that Iraq's prime minister ordered officials to Tehran to determine the causes and motivations. No one has claimed the attacks and Iran has not commented in what was read; attribution is an expert assessment.",
+   "lat": 29.9742,
+   "lon": 48.4731,
+   "coordPrecision": "approx",
+   "place": "Al Faw",
+   "read": "full",
+   "sources": [
+    {
+     "id": "ct_1222",
+     "title": "ISW/CTP, Iran Update, December 22, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-22-2026"
+    },
+    {
+     "id": "mee_1222_iraqexperts",
+     "title": "Middle East Eye (AFP), Iran likely behind ship attacks off Iraq: maritime experts (Dec 22)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-likely-behind-ship-attacks-iraq-maritime-experts"
+    },
+    {
+     "id": "mee_1223_iraqteam",
+     "title": "Middle East Eye (AFP), Iraq orders team to Iran, implying blame for tanker attacks (Dec 23)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iraq-orders-team-iran-implying-blame-tanker-attacks"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Iraqi prime minister (via AFP)",
+     "says": "Ordered officials to Tehran to determine the causes and motivations behind the tanker attacks, implicitly pointing at Iran.",
+     "source": "mee_1223_iraqteam"
+    },
+    {
+     "who": "Maritime experts (via AFP)",
+     "says": "Iran is likely behind the unclaimed attacks to squeeze Baghdad and its oil exports.",
+     "source": "mee_1222_iraqexperts"
+    }
+   ]
+  },
+  {
+   "id": "fujairah-1222",
+   "date": "2026-12-22",
+   "region": "gulf",
+   "oblast": "Gulf of Oman",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "naval",
+   "status": "ONE_PARTY",
+   "title": "CENTCOM says a US aircraft disabled the Panama-flagged M/V Ken G with precision munitions in the Gulf of Oman for running the blockade",
+   "caption": "CENTCOM said a US military aircraft struck the stern of M/V Ken G on Dec 22, disabling its propulsion without harming the crew, after the ship left Bandar Abbas, evaded US forces and had earlier been caught and escorted; CENTCOM says it has redirected 175 vessels and disabled eight since July. Tasnim relayed the CENTCOM claim. No Iranian response specific to this ship was found. Marker is the nearest coastal town, position approximate.",
+   "lat": 25.1164,
+   "lon": 56.3414,
+   "coordPrecision": "oblast",
+   "place": "Fujairah",
+   "read": "full",
+   "sources": [
+    {
+     "id": "dvids_1222_kenG",
+     "title": "CENTCOM via DVIDS, U.S. Forces Disable Non-Compliant Merchant Vessel in Gulf of Oman (Dec 22)",
+     "url": "https://www.dvidshub.net/news/582066/us-forces-disable-non-compliant-merchant-vessel-gulf-oman"
+    },
+    {
+     "id": "tg_tasnim_54821",
+     "title": "Tasnim English Telegram, US claims to have attacked a ship in the Gulf of Oman, Dec 22",
+     "url": "https://t.me/Tasnimnews_en/54821"
+    }
+   ],
+   "claims": [
+    {
+     "who": "CENTCOM",
+     "says": "Disabled the M/V Ken G with precision munitions after the crew ignored warnings and tried to violate the blockade; crew unharmed.",
+     "source": "dvids_1222_kenG"
+    }
+   ]
+  },
+  {
+   "id": "jerusalem-1222",
+   "date": "2026-12-22",
+   "region": "israel",
+   "oblast": "Israel",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "diplomacy",
+   "status": "CONFIRMED",
+   "title": "Trump hosts PM Eisenkot: no immediate plan to strike Iran, backs force on Hamas if it will not disarm, Syria dialogue agreed",
+   "caption": "Al-Monitor and Reuters report Trump said after meeting Eisenkot on Dec 22 he has no immediate plan to resume heavy strikes on Iran and would support Israel taking action against Hamas if it refuses to disarm under his 20-point plan; Eisenkot said Hamas will be dismantled, the military has plans to disarm it by force if diplomacy fails, and that Israel agreed to a dialogue on Syria with no structure decided. Al Jazeera adds that the US-led Board of Peace called for Hamas to be disarmed and Hamas called that a violation of the ceasefire. Meeting held in Florida; marker at Jerusalem, position approximate.",
+   "lat": 31.769,
+   "lon": 35.2163,
+   "coordPrecision": "oblast",
+   "place": "Jerusalem",
+   "read": "full",
+   "sources": [
+    {
+     "id": "am_1223_trumpeisenkot",
+     "title": "Al-Monitor, Trump hosts Eisenkot, says no immediate plan to attack Iran (Dec 22)",
+     "url": "https://www.al-monitor.com/originals/2026/12/trump-hosts-eisenkot-says-no-immediate-plan-attack-iran"
+    },
+    {
+     "id": "am_1223_syria",
+     "title": "Al-Monitor (Reuters), Israel agrees to Syria dialogue, PM says after meeting Trump (Dec 23)",
+     "url": "https://www.al-monitor.com/originals/2026/12/israel-agrees-syria-dialogue-pm-says-after-meeting-trump"
+    },
+    {
+     "id": "aj_1223_trump",
+     "title": "Al Jazeera, US backs Israel on Hamas: Key takeaways from Trump-Eisenkot meeting (Dec 23)",
+     "url": "https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting"
+    },
+    {
+     "id": "aj_1223_gaza",
+     "title": "Al Jazeera, Israeli attacks kill at least four people in Gaza (Dec 23)",
+     "url": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza"
+    }
+   ],
+   "claims": [
+    {
+     "who": "US President Trump",
+     "says": "No immediate plan to resume heavy strikes on Iran; would back Israeli action against Hamas if it will not disarm.",
+     "source": "am_1223_trumpeisenkot"
+    },
+    {
+     "who": "Israeli PM Eisenkot",
+     "says": "Hamas will be dismantled, by force if diplomacy fails; agreed to a dialogue on Syria.",
+     "source": "am_1223_syria"
+    },
+    {
+     "who": "Hamas (via Al Jazeera)",
+     "says": "The Board of Peace disarmament statement is a blatant violation of the ceasefire; Hamas stays committed to the roadmap.",
+     "source": "aj_1223_gaza"
+    }
+   ]
+  },
+  {
+   "id": "gaza-1223",
+   "date": "2026-12-23",
+   "region": "gaza",
+   "oblast": "Gaza Strip",
+   "front": "Gaza & West Bank",
+   "type": "airstrike",
+   "status": "ONE_PARTY",
+   "title": "Gaza authorities say Israeli strikes killed at least five on Dec 23, including a health ministry engineer; 1,823 dead since ceasefire",
+   "caption": "Al Jazeera reports Israeli strikes hit Deir al-Balah, Khan Younis, Maghazi, az-Zawayda, al-Tufah and Nuseirat on Wednesday, killing at least five people, per local authorities. The Gaza health ministry says engineer Attiya Salem Abu Awwad was killed on his way to Al-Shifa, the second ministry staff member killed in under 24 hours after nurse Hiyam Zummat, and its daily report counts six deaths and 23 injuries reaching hospitals in 24 hours, 1,823 killed since the Oct 2025 ceasefire and 74,962 overall. Eisenkot has said targeted killings will continue. No IDF statement on the Dec 23 strikes was found.",
+   "lat": 31.5016,
+   "lon": 34.4667,
+   "coordPrecision": "oblast",
+   "place": "Gaza",
+   "read": "full",
+   "sources": [
+    {
+     "id": "aj_1223_gaza",
+     "title": "Al Jazeera, Israeli attacks kill at least four people in Gaza (Dec 23)",
+     "url": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza"
+    },
+    {
+     "id": "tg_mohgaza_7851",
+     "title": "Gaza Ministry of Health Telegram, engineer Attiya Abu Awwad killed, Dec 23",
+     "url": "https://t.me/MOHMediaGaza/7851"
+    },
+    {
+     "id": "tg_mohgaza_7853",
+     "title": "Gaza Ministry of Health Telegram, daily report, 6 killed, 1,823 since ceasefire, Dec 23",
+     "url": "https://t.me/MOHMediaGaza/7853"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Gaza Ministry of Health",
+     "says": "Engineer Abu Awwad was killed in an attack on a central-governorate neighbourhood; six killed and 23 injured in 24 hours; 1,823 killed since the ceasefire.",
+     "source": "tg_mohgaza_7853"
+    },
+    {
+     "who": "Israeli PM Eisenkot (via Al Jazeera)",
+     "says": "Promised to continue attacks on Gaza despite the ceasefire; targeted killings will continue.",
+     "source": "aj_1223_gaza"
+    }
+   ]
+  },
+  {
+   "id": "baalbek-1223",
+   "date": "2026-12-23",
+   "region": "lebanon",
+   "oblast": "Lebanon (Beqaa)",
+   "front": "Lebanon & Syria",
+   "type": "airstrike",
+   "status": "ONE_PARTY",
+   "title": "IDF says its air force struck a former Hezbollah missile-production site at Janta in the Beqaa, citing activity by Hezbollah operatives",
+   "caption": "The IDF said on Telegram on Dec 23 that the air force, guided by intelligence, struck components of a military site at Janta that Hezbollah had used to produce strategic weapons and that the IDF had struck several times in the war, after identifying activity there. It said the strike aimed to prevent Hezbollah restoring weapons production and that Israel remains committed to the ceasefire. No casualty report, Lebanese or Hezbollah statement was found. Marker is at Baalbek, the nearest town the lookup accepts.",
+   "lat": 34.0058,
+   "lon": 36.2181,
+   "coordPrecision": "approx",
+   "place": "Baalbek",
+   "read": "full",
+   "sources": [
+    {
+     "id": "tg_idf_19648",
+     "title": "IDF Telegram, air force strike on Hezbollah site in Janta, Beqaa, Dec 23",
+     "url": "https://t.me/idfofficial/19648"
+    }
+   ],
+   "claims": [
+    {
+     "who": "IDF",
+     "says": "Struck components of a former Hezbollah missile-production site at Janta to prevent it restoring weapons production, while remaining committed to the ceasefire.",
+     "source": "tg_idf_19648"
+    }
+   ]
+  },
+  {
+   "id": "beirut-1223",
+   "date": "2026-12-23",
+   "region": "lebanon",
+   "oblast": "Beirut",
+   "front": "Lebanon & Syria",
+   "type": "unrest",
+   "status": "CONFIRMED",
+   "title": "Hezbollah supporters block Beirut roads including the airport road in the most extensive protests since Dec 1",
+   "caption": "AFP, via Al-Monitor, reports Hezbollah supporters blocked roads across Beirut on Wednesday with concrete barriers, sand and burning tyres, forcing airport passengers to walk the final stretch; the state National News Agency reported extensive closures and a fire set to the Christmas tree in Martyrs' Square. The protests began Dec 1 after the government referred the seizure of half a tonne of Hezbollah explosives to the exceptional criminal court, and ISW/CTP assesses they have not changed government policy on disarming Hezbollah. No Hezbollah statement on Dec 23 was read.",
+   "lat": 33.8933,
+   "lon": 35.5016,
+   "coordPrecision": "city",
+   "place": "Beirut",
+   "read": "full",
+   "sources": [
+    {
+     "id": "am_1223_hezprotest",
+     "title": "Al-Monitor (AFP), Hezbollah supporters block Beirut roads as protests expand (Dec 23)",
+     "url": "https://www.al-monitor.com/originals/2026/12/hezbollah-supporters-block-beirut-roads-protests-expand"
+    },
+    {
+     "id": "ct_1222",
+     "title": "ISW/CTP, Iran Update, December 22, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-22-2026"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Lebanese government (via AFP)",
+     "says": "Is pursuing disarmament of Hezbollah and referred the seized explosives case to the exceptional criminal court.",
+     "source": "am_1223_hezprotest"
+    },
+    {
+     "who": "Hezbollah supporters (via AFP)",
+     "says": "Protesting against the government decision and its effort to disarm the movement.",
+     "source": "am_1223_hezprotest"
+    }
+   ]
+  },
+  {
+   "id": "khasab-1223",
+   "date": "2026-12-23",
+   "region": "gulf",
+   "oblast": "Strait of Hormuz",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "naval",
+   "status": "ONE_PARTY",
+   "title": "IRGC Navy says two more tankers hit mines north of Khasab and east of Musandam; Iranian Navy reports a third on Dec 23",
+   "caption": "IRNA carries a Dec 23 Iranian Navy statement that a third tanker caught fire after striking a mine east of the strait, and an IRGC Navy statement that two further tankers hit mines north of Khasab and east of Musandam despite US fighter escorts; Iran says ships must use approved routes. No independent confirmation of mine strikes was found. AFP, via Middle East Eye, says attacks in Hormuz now average one a day, up from one every three days since October, and a UN official reported clear progress on a UN Hormuz mechanism after meeting Iran's foreign minister on Dec 22. No US statement on these incidents was read.",
+   "lat": 26.1799,
+   "lon": 56.2477,
+   "coordPrecision": "oblast",
+   "place": "Khasab",
+   "read": "full",
+   "sources": [
+    {
+     "id": "tg_irna_43502",
+     "title": "IRNA English Telegram, two more tankers catch fire in Hormuz after mines (IRGC Navy), Dec 23",
+     "url": "https://t.me/Irna_en/43502"
+    },
+    {
+     "id": "tg_irna_43498",
+     "title": "IRNA English Telegram, third tanker catches fire in Hormuz (Iranian Navy), Dec 23",
+     "url": "https://t.me/Irna_en/43498"
+    },
+    {
+     "id": "mee_1222_iraqexperts",
+     "title": "Middle East Eye (AFP), Iran likely behind ship attacks off Iraq: maritime experts (Dec 22)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-likely-behind-ship-attacks-iraq-maritime-experts"
+    },
+    {
+     "id": "mee_1222_unhormuz",
+     "title": "Middle East Eye live blog, UN reports clear progress on Hormuz mechanism after Tehran talks (Dec 22)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/un-reports-clear-progress-hormuz-mechanism-after-tehran-talks"
+    }
+   ],
+   "claims": [
+    {
+     "who": "IRGC Navy",
+     "says": "Two tankers hit naval mines and caught fire north of Khasab and east of Musandam despite US air cover.",
+     "source": "tg_irna_43502"
+    },
+    {
+     "who": "Iranian Army Navy",
+     "says": "A third violating tanker hit a mine east of the strait and caught fire.",
+     "source": "tg_irna_43498"
+    }
+   ]
   }
  ],
  "lanes": [
@@ -12202,8 +12662,28 @@
    "id": "hormuz-lane",
    "name": "Strait of Hormuz",
    "status": "DISPUTED",
-   "text": "Dec 21-22: Iran's navy and IRGC say two or three tankers hit mines and burned in the strait (not independently confirmed); BBC Verify counts at least 13 vessels attacked Dec 14-20, a weekly record, while about 33 vessels a day still transit with US escorts. Dec 20: UKMTO reported projectile hits on a tanker and a bulk carrier; an AFP analysis found no mine strikes among about 200 attacks.",
+   "text": "Dec 23: Iran's navy and IRGC say three more tankers hit mines in or near the strait (not independently confirmed); AFP says Hormuz attacks now average one a day, and CENTCOM says it disabled the M/V Ken G in the Gulf of Oman on Dec 22. Dec 21-22: Iran also reported two to four earlier tanker fires; unclaimed drone attacks hit tankers off Iraq.",
    "sources": [
+    {
+     "id": "tg_irna_43502",
+     "title": "IRNA English Telegram, two more tankers catch fire in Hormuz after mines (IRGC Navy), Dec 23",
+     "url": "https://t.me/Irna_en/43502"
+    },
+    {
+     "id": "tg_irna_43498",
+     "title": "IRNA English Telegram, third tanker catches fire in Hormuz (Iranian Navy), Dec 23",
+     "url": "https://t.me/Irna_en/43498"
+    },
+    {
+     "id": "dvids_1222_kenG",
+     "title": "CENTCOM via DVIDS, U.S. Forces Disable Non-Compliant Merchant Vessel in Gulf of Oman (Dec 22)",
+     "url": "https://www.dvidshub.net/news/582066/us-forces-disable-non-compliant-merchant-vessel-gulf-oman"
+    },
+    {
+     "id": "mee_1222_iraqexperts",
+     "title": "Middle East Eye (AFP), Iran likely behind ship attacks off Iraq: maritime experts (Dec 22)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-likely-behind-ship-attacks-iraq-maritime-experts"
+    },
     {
      "id": "bbc_1221_hormuz",
      "title": "BBC Verify, Hormuz ship attacks reach new weekly record (Dec 21)",
@@ -12237,6 +12717,16 @@
    ],
    "claims": [
     {
+     "who": "IRGC Navy",
+     "says": "Two tankers hit mines north of Khasab and east of Musandam on Dec 23.",
+     "source": "tg_irna_43502"
+    },
+    {
+     "who": "CENTCOM",
+     "says": "Disabled the M/V Ken G in the Gulf of Oman on Dec 22 for violating the blockade.",
+     "source": "dvids_1222_kenG"
+    },
+    {
      "who": "Iranian Navy / IRGC Navy",
      "says": "Tankers that ignored its rules hit mines and caught fire in the eastern and western strait on Dec 21-22.",
      "source": "tg_irna_43468"
@@ -12250,11 +12740,6 @@
      "who": "Iran (Navy)",
      "says": "An errant tanker entered a restricted zone east of the strait and caught fire after hitting a naval mine.",
      "source": "tg_tasnim_54485"
-    },
-    {
-     "who": "Shipping industry and experts (via AFP)",
-     "says": "No incident among about 200 attacks involved a mine; ships are hit by drones and missiles.",
-     "source": "am_1219_afp_mines"
     }
    ],
    "points": [
@@ -12293,8 +12778,23 @@
    "id": "red-sea-lane",
    "name": "Red Sea / Bab el-Mandeb",
    "status": "ONE_PARTY",
-   "text": "Dec 20-21: the Houthis say they hit the Jeddah gas company and port, Jazan port and a Riyadh pipeline pumping station; Saudi Arabia says a strike on Jazan port killed a Filipino worker, and Al Jazeera shows a ship ablaze at Ras Isa after a reported coalition strike (claims, not independently verified). Dec 16: the Saudi-linked tanker Lilac caught fire off Djibouti, seven missing.",
+   "text": "Dec 22: the Houthis say they struck Saudi Aramco's Riyadh HQ, the Uthmaniyah gas plant, Jizan port and a base in Samtah after a strike on a Sanaa camp that the Houthi ministry says killed at least 17; Saudi Arabia says it intercepted drones and a missile (claims, not independently verified). Dec 20-21: reports of strikes on Jeddah, Jazan and Ras Isa.",
    "sources": [
+    {
+     "id": "ct_1222",
+     "title": "ISW/CTP, Iran Update, December 22, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-22-2026"
+    },
+    {
+     "id": "bbc_1222_sanaa",
+     "title": "BBC, Houthis and Yemen government trade blame after strike kills 17 (Dec 22)",
+     "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o"
+    },
+    {
+     "id": "tg_army21ye_4284",
+     "title": "Houthi military spokesman Telegram (Arabic), three operations against Saudi targets, Dec 22",
+     "url": "https://t.me/army21ye/4284"
+    },
     {
      "id": "mee_1221_recap",
      "title": "Middle East Eye live blog, Monday afternoon recap (Dec 21)",
@@ -12317,6 +12817,16 @@
     }
    ],
    "claims": [
+    {
+     "who": "Houthi military spokesman",
+     "says": "Struck Aramco HQ, Uthmaniyah gas plant, Jizan port and a Samtah base on Dec 22.",
+     "source": "tg_army21ye_4284"
+    },
+    {
+     "who": "Saudi Joint Forces Command (via ISW/CTP)",
+     "says": "Intercepted two drones over Riyadh and a drone and missile elsewhere.",
+     "source": "ct_1222"
+    },
     {
      "who": "Saudi energy ministry (via Middle East Eye)",
      "says": "A strike on Jazan port killed a Filipino worker and injured two.",
@@ -12399,22 +12909,23 @@
   {
    "label": "Gaza: killed since Oct 2023",
    "category": "casualties",
-   "asOf": "2026-12-21",
-   "asOfNote": "Dec 21, 2026",
+   "asOf": "2026-12-23",
+   "asOfNote": "Dec 23, 2026",
    "status": "DISPUTED",
    "rows": [
     {
-     "who": "Gaza health ministry (Telegram, Dec 21)",
-     "value": "74,947 killed, 176,677 injured (does not separate fighters)",
-     "source": "tg_mohgaza_7843"
+     "who": "Gaza health ministry (Telegram, Dec 23)",
+     "value": "74,962 killed, 176,732 injured (does not separate fighters)",
+     "source": "tg_mohgaza_7853"
     },
     {
      "who": "Israeli military",
      "value": "No comparable total; says many killed were fighters"
     }
    ],
-   "note": "Figure was 74,944 on Dec 20, 74,933 on Dec 19, 74,908 on Dec 17 and 74,903 on Dec 14 (OCHA). Cumulative total as posted by the ministry on Dec 21.",
+   "note": "Figure was 74,956 on Dec 22, 74,947 on Dec 21, 74,944 on Dec 20 and 74,933 on Dec 19. Cumulative total as posted by the ministry on Dec 23.",
    "sources": [
+    "tg_mohgaza_7853",
     "tg_mohgaza_7843",
     "tg_mohgaza_7841",
     "tg_mohgaza_7839",
@@ -12430,10 +12941,15 @@
   {
    "label": "Gaza: killed since the Oct 10, 2025 ceasefire",
    "category": "casualties",
-   "asOf": "2026-12-22",
-   "asOfNote": "Dec 22, 2026 (Gaza health ministry Telegram; OCHA to Dec 14)",
+   "asOf": "2026-12-23",
+   "asOfNote": "Dec 23, 2026 (Gaza health ministry Telegram; OCHA to Dec 14)",
    "status": "DISPUTED",
    "rows": [
+    {
+     "who": "Gaza health ministry (Telegram, Dec 23)",
+     "value": "1,823 killed, 6,583 injured since the ceasefire; 860 bodies recovered; six deaths (five new, one from earlier injuries) and 23 injuries reached hospitals in the 24 hours to Dec 23; 74,962 killed overall",
+     "source": "tg_mohgaza_7853"
+    },
     {
      "who": "Gaza health ministry (Telegram, Dec 22)",
      "value": "1,817 killed, 6,561 injured since the ceasefire; 860 bodies recovered; nine new deaths and 32 injuries reached hospitals in the 24 hours to Dec 22; 74,956 killed overall",
@@ -12476,6 +12992,7 @@
    ],
    "note": "UN verification lags; counts cover different periods. The MoH post dates the ceasefire to Oct 11; the map keeps the Oct 10 label. The Israeli military row dates from Nov 11 (Reuters).",
    "sources": [
+    "tg_mohgaza_7853",
     "tg_mohgaza_7845",
     "tg_mohgaza_7843",
     "tg_mohgaza_7841",
@@ -12486,8 +13003,7 @@
     "tg_mohgaza_7817",
     "tg_mohgaza_7812",
     "tg_mohgaza_7810",
-    "ocha_1210",
-    "tg_mohgaza_7808"
+    "ocha_1210"
    ]
   },
   {
@@ -16158,6 +16674,116 @@
    "id": "tg_tasnim_54666",
    "title": "Tasnim English Telegram, Yemeni missile attack on Riyadh, Dec 21",
    "url": "https://t.me/Tasnimnews_en/54666"
+  },
+  {
+   "id": "aj_1223_gaza",
+   "title": "Al Jazeera, Israeli attacks kill at least four people in Gaza (Dec 23)",
+   "url": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza"
+  },
+  {
+   "id": "tg_mohgaza_7851",
+   "title": "Gaza Ministry of Health Telegram, engineer Attiya Abu Awwad killed, Dec 23",
+   "url": "https://t.me/MOHMediaGaza/7851"
+  },
+  {
+   "id": "tg_mohgaza_7853",
+   "title": "Gaza Ministry of Health Telegram, daily report, 6 killed, 1,823 since ceasefire, Dec 23",
+   "url": "https://t.me/MOHMediaGaza/7853"
+  },
+  {
+   "id": "tg_idf_19646",
+   "title": "IDF Telegram, Hamas military wing commander killed in Deir al-Balah, Dec 22",
+   "url": "https://t.me/idfofficial/19646"
+  },
+  {
+   "id": "tg_idf_19647",
+   "title": "IDF Telegram, Tubas, terrorist threw explosive device, killed, Dec 22",
+   "url": "https://t.me/idfofficial/19647"
+  },
+  {
+   "id": "tg_idf_19648",
+   "title": "IDF Telegram, air force strike on Hezbollah site in Janta, Beqaa, Dec 23",
+   "url": "https://t.me/idfofficial/19648"
+  },
+  {
+   "id": "mee_1222_tubas",
+   "title": "Middle East Eye live blog, Israeli military kills child during raid on Tubas (Dec 22)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-kills-child-during-raid-tubas"
+  },
+  {
+   "id": "am_1223_hezprotest",
+   "title": "Al-Monitor (AFP), Hezbollah supporters block Beirut roads as protests expand (Dec 23)",
+   "url": "https://www.al-monitor.com/originals/2026/12/hezbollah-supporters-block-beirut-roads-protests-expand"
+  },
+  {
+   "id": "ct_1222",
+   "title": "ISW/CTP, Iran Update, December 22, 2026",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-december-22-2026"
+  },
+  {
+   "id": "bbc_1222_sanaa",
+   "title": "BBC, Houthis and Yemen government trade blame after strike kills 17 (Dec 22)",
+   "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o"
+  },
+  {
+   "id": "tg_army21ye_4287",
+   "title": "Houthi military spokesman Telegram (Arabic), Saudi F-15 strike on Ahfad Bilal camp, Dec 22",
+   "url": "https://t.me/army21ye/4287"
+  },
+  {
+   "id": "tg_army21ye_4284",
+   "title": "Houthi military spokesman Telegram (Arabic), three operations against Saudi targets, Dec 22",
+   "url": "https://t.me/army21ye/4284"
+  },
+  {
+   "id": "tg_irna_43502",
+   "title": "IRNA English Telegram, two more tankers catch fire in Hormuz after mines (IRGC Navy), Dec 23",
+   "url": "https://t.me/Irna_en/43502"
+  },
+  {
+   "id": "tg_irna_43498",
+   "title": "IRNA English Telegram, third tanker catches fire in Hormuz (Iranian Navy), Dec 23",
+   "url": "https://t.me/Irna_en/43498"
+  },
+  {
+   "id": "mee_1223_iraqteam",
+   "title": "Middle East Eye (AFP), Iraq orders team to Iran, implying blame for tanker attacks (Dec 23)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iraq-orders-team-iran-implying-blame-tanker-attacks"
+  },
+  {
+   "id": "mee_1222_iraqexperts",
+   "title": "Middle East Eye (AFP), Iran likely behind ship attacks off Iraq: maritime experts (Dec 22)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-likely-behind-ship-attacks-iraq-maritime-experts"
+  },
+  {
+   "id": "mee_1222_unhormuz",
+   "title": "Middle East Eye live blog, UN reports clear progress on Hormuz mechanism after Tehran talks (Dec 22)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/un-reports-clear-progress-hormuz-mechanism-after-tehran-talks"
+  },
+  {
+   "id": "dvids_1222_kenG",
+   "title": "CENTCOM via DVIDS, U.S. Forces Disable Non-Compliant Merchant Vessel in Gulf of Oman (Dec 22)",
+   "url": "https://www.dvidshub.net/news/582066/us-forces-disable-non-compliant-merchant-vessel-gulf-oman"
+  },
+  {
+   "id": "tg_tasnim_54821",
+   "title": "Tasnim English Telegram, US claims to have attacked a ship in the Gulf of Oman, Dec 22",
+   "url": "https://t.me/Tasnimnews_en/54821"
+  },
+  {
+   "id": "am_1223_trumpeisenkot",
+   "title": "Al-Monitor, Trump hosts Eisenkot, says no immediate plan to attack Iran (Dec 22)",
+   "url": "https://www.al-monitor.com/originals/2026/12/trump-hosts-eisenkot-says-no-immediate-plan-attack-iran"
+  },
+  {
+   "id": "am_1223_syria",
+   "title": "Al-Monitor (Reuters), Israel agrees to Syria dialogue, PM says after meeting Trump (Dec 23)",
+   "url": "https://www.al-monitor.com/originals/2026/12/israel-agrees-syria-dialogue-pm-says-after-meeting-trump"
+  },
+  {
+   "id": "aj_1223_trump",
+   "title": "Al Jazeera, US backs Israel on Hamas: Key takeaways from Trump-Eisenkot meeting (Dec 23)",
+   "url": "https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting"
   }
  ]
 }
