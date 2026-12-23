@@ -2,10 +2,10 @@
  "schemaVersion": 1,
  "map": "sudan",
  "meta": {
-  "lastUpdated": "2026-12-22T10:01:42-05:00",
+  "lastUpdated": "2026-12-23T07:22:33-05:00",
   "coverage": "2026-10-19 to 2026-12-20",
   "notes": [
-   "Refreshed Dec 22, 2026 (10:01 Toronto) from MSF via ReliefWeb and Sudan War Monitor, read in full. The scheduled run and a first rescue attempt were interrupted by an execution-risk check; Aaron confirmed 'Go ahead' in chat and this payload was completed under that confirmation plus the Dec 12 standing approval. Dabanga's own site was blocked to the fetcher; its Nyala reporting was already attached Dec 21. SWM Dec 21 items on long-running detentions in Jazira and White Nile skipped: no battlefield event. WHO Blue Nile displacement item carried no new dated event beyond existing coverage."
+   "Refreshed Dec 23, 2026 (07:22 Toronto) from Sudan War Monitor p/384 and Radio Dabanga, read in full by the scheduled run before its clone was interrupted; completed by the main agent under Aaron's Dec 12 standing approval. UNSC Dec 21 briefing skipped: statements and warnings, no battlefield change. IOM November displacement figures not added as a stat refresh: no existing stat label covers total IDPs, and the Dabanga article URL was not captured in the rescue notes."
   ]
  },
  "events": [
@@ -1688,6 +1688,29 @@
    "read": "full"
   },
   {
+   "id": "basunda-1219",
+   "date": "2026-12-19",
+   "region": "east",
+   "oblast": "Gedaref",
+   "front": "East & Port Sudan",
+   "type": "drone",
+   "status": "UNVERIFIED",
+   "title": "Suicide drones hit SAF position at Jabal Dollar near Basunda; two allied fighters reported killed",
+   "caption": "Sudan War Monitor reported that suicide drones struck an SAF defensive position at Jabal Dollar in Basunda locality, near Al-Qalabat on the Ethiopian border, on the evening of Dec 19. A spokesman for the Sudan Liberation Army - Tambour faction, which fights alongside the SAF, said two of its members were killed and six injured (other sources said seven) and attributed the attack to the RSF. Gedaref's governor then imposed a statewide 9 PM to 5 AM curfew and a motorcycle ban. The account rests on Sudan War Monitor's sourcing and the allied faction's statement.",
+   "lat": 12.9667,
+   "lon": 35.8333,
+   "coordPrecision": "approx",
+   "place": "Basunda",
+   "sources": [
+    {
+     "id": "swm_1223_east",
+     "title": "Sudan War Monitor: Weekly roundup - Basunda drone hit, Ghabish vehicle strike, Abu Karinka corroboration (Arabic), Dec 23",
+     "url": "https://sudanwarmonitor.com/p/384"
+    }
+   ],
+   "read": "full"
+  },
+  {
    "id": "abu-karinka-1220",
    "date": "2026-12-20",
    "region": "darfur",
@@ -1696,7 +1719,7 @@
    "type": "drone",
    "status": "UNVERIFIED",
    "title": "Drone strike on Abu Karinka sets homes ablaze; toll unknown",
-   "caption": "Sources told Radio Dabanga that Sudanese army drones attacked Abu Karinka locality in East Darfur on Dec 20, setting several houses on fire and causing casualties whose number Radio Dabanga could not establish. Tasees said the bombardment injured two children, set the village ablaze and killed livestock, and called the attack a war crime. No independent casualty toll has been published, so the details rest on local sources and a party claim.",
+   "caption": "Sources told Radio Dabanga that Sudanese army drones attacked Abu Karinka locality in East Darfur on Dec 20, setting several houses on fire and causing casualties whose number Radio Dabanga could not establish. Sudan War Monitor corroborated that two children were injured and that a house in the eastern neighbourhood burned, with the fire spreading to neighbouring straw houses; it also reported a military vehicle burned in a strike the same day, coinciding with an RSF wedding nearby. Tasees said the bombardment injured two children, set the village ablaze and killed livestock, and called the attack a war crime. No independent casualty toll has been published.",
    "lat": 11.5871,
    "lon": 26.5436,
    "coordPrecision": "city",
@@ -1706,6 +1729,11 @@
      "id": "dabanga_1221_darfur",
      "title": "Radio Dabanga: More civilians die in Darfur drone strikes, UN raises alarm, Dec 20",
      "url": "https://www.dabangasudan.org/en/all-news/article/sudan-war-more-civilians-die-in-darfur-drone-strikes-un-raises-alarm"
+    },
+    {
+     "id": "swm_1223_east",
+     "title": "Sudan War Monitor: Weekly roundup - Basunda drone hit, Ghabish vehicle strike, Abu Karinka corroboration (Arabic), Dec 23",
+     "url": "https://sudanwarmonitor.com/p/384"
     }
    ],
    "claims": [
@@ -1713,6 +1741,29 @@
      "who": "Tasees (Sudan Founding Alliance)",
      "says": "The bombardment of the Abu Karinka area injured two children, set the village on fire and killed livestock; Tasees called it a systematic attack and a war crime.",
      "source": "dabanga_1221_darfur"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "ghabish-1220",
+   "date": "2026-12-20",
+   "region": "kordofan",
+   "oblast": "West Kordofan",
+   "front": "Kordofan & Darfur",
+   "type": "drone",
+   "status": "UNVERIFIED",
+   "title": "Drone strike on civilian goods vehicle at Ghabish entrance kills two, Sudan War Monitor says",
+   "caption": "Sudan War Monitor reported that an SAF drone struck a civilian goods vehicle near Ayal Naim, at the entrance to Ghabish town in West Kordofan, on Dec 20, killing two men and seriously injuring a third, who suffered burns; the vehicle burned. Sudan War Monitor said it obtained video of the aftermath. The report rests on its local sources and has not been independently confirmed.",
+   "lat": 12.2167,
+   "lon": 27.75,
+   "coordPrecision": "city",
+   "place": "Ghabish",
+   "sources": [
+    {
+     "id": "swm_1223_east",
+     "title": "Sudan War Monitor: Weekly roundup - Basunda drone hit, Ghabish vehicle strike, Abu Karinka corroboration (Arabic), Dec 23",
+     "url": "https://sudanwarmonitor.com/p/384"
     }
    ],
    "read": "full"
@@ -2219,6 +2270,11 @@
    "id": "msf_1221_nyala",
    "title": "ReliefWeb / MSF: MSF condemns drone attack in Nyala that killed at least 43 people, Dec 21",
    "url": "https://reliefweb.int/report/sudan/sudan-msf-condemns-drone-attack-nyala-killed-least-43-people"
+  },
+  {
+   "id": "swm_1223_east",
+   "title": "Sudan War Monitor: Weekly roundup - Basunda drone hit, Ghabish vehicle strike, Abu Karinka corroboration (Arabic), Dec 23",
+   "url": "https://sudanwarmonitor.com/p/384"
   }
  ]
 }

@@ -2,6 +2,15 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-23 07:22 Toronto — Sudan — OK
+- Added 2 event(s):
+  - `basunda-1219` 2026-12-19 [UNVERIFIED] Suicide drones hit SAF position at Jabal Dollar near Basunda; two allied fighters reported killed
+  - `ghabish-1220` 2026-12-20 [UNVERIFIED] Drone strike on civilian goods vehicle at Ghabish entrance kills two, Sudan War Monitor says
+- Updated 1 event(s):
+  - `abu-karinka-1220` changed caption, sources
+- 1 new source link(s)
+- Totals: 58 events, 4 stats, 77 sources; coverage 2026-10-19 to 2026-12-20
+
 ## 2026-12-23 06:37 Toronto — Middle East — OK
 - Added 11 event(s):
   - `gaza-1223` 2026-12-23 [ONE_PARTY] Gaza authorities say Israeli strikes killed at least five on Dec 23, including a health ministry engineer; 1,823 dead since ceasefire
