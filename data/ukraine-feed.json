@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastUpdated": "2026-12-24T11:38:15+00:00",
+  "lastUpdated": "2026-12-24T11:49:38+00:00",
   "note": "Auto-pulled headlines. Unverified until reviewed.",
   "feeds": [
    {
@@ -36,7 +36,7 @@
    {
     "source": "Al Jazeera",
     "ok": true,
-    "count": 4
+    "count": 5
    },
    {
     "source": "UK Ministry of Defence (GOV.UK)",
@@ -56,6 +56,24 @@
   ]
  },
  "items": [
+  {
+   "headline": "Turkiye begins transfer of Russian S-400 missile systems",
+   "source": "Al Jazeera",
+   "link": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems?traffic_source=rss",
+   "date": "2026-12-24T11:43:44.000Z"
+  },
+  {
+   "headline": "Russian attacks kill 14, injure 93 across Ukraine over past day, leaving thousands without power on Christmas Eve",
+   "source": "Kyiv Independent",
+   "link": "https://kyivindependent.com/russian-attacks-kill-14-injure-93-across-ukraine-over-past-day-leaving-thousands-without-power-on-christmas-eve/",
+   "date": "2026-12-24T11:33:36.000Z"
+  },
+  {
+   "headline": "Israel’s new ambassador presents credentials to Ukraine’s president",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-polytics/4198559-israels-new-ambassador-presents-credentials-to-ukraines-president.html",
+   "date": "2026-12-24T11:32:00.000Z"
+  },
   {
    "headline": "Ukraine repatriates another 251 bodies that Russia claims are Ukrainian military personnel",
    "source": "Ukrainska Pravda",
@@ -116,6 +134,12 @@
    "source": "Ukrinform",
    "link": "https://www.ukrinform.net/rubric-economy/4198519-kyiv-faces-up-to-four-power-cuts-a-day-ukrenergo-says.html",
    "date": "2026-12-24T09:36:00.000Z"
+  },
+  {
+   "headline": "North Korea almost stops arms supplies to Russia in 2026 – Bloomberg",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/24/8069251/",
+   "date": "2026-12-24T09:35:00.000Z"
   },
   {
    "headline": "Ukraine's intelligence chief Umierov denies flying to Türkiye with ruling party faction leader, says he was meeting Macron",
@@ -482,12 +506,6 @@
    "date": "2026-12-23T20:48:00.000Z"
   },
   {
-   "headline": "Russian attacks on Zaporizhzhia injure 13, including three children",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-ato/4198396-russian-attacks-on-zaporizhzhia-injure-13-including-three-children.html",
-   "date": "2026-12-23T20:35:00.000Z"
-  },
-  {
    "headline": "Drone debris found in Moldova",
    "source": "Ukrainska Pravda",
    "link": "https://www.pravda.com.ua/eng/news/2026/12/23/8069206/",
@@ -506,12 +524,6 @@
    "official": "Russia",
    "link": "https://t.me/mod_russia/70240",
    "date": "2026-12-23T20:01:02.000Z"
-  },
-  {
-   "headline": "Ukrainian officials Arakhamiia and Umierov travelled on private jet linked to businessman Abramovych – UP investigation",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/23/8069204/",
-   "date": "2026-12-23T19:50:00.000Z"
   },
   {
    "headline": "Canada to summon Russian ambassador after strike damages diplomatic accommodation in Kyiv",
@@ -571,12 +583,6 @@
    "source": "Kyiv Independent",
    "link": "https://kyivindependent.com/why-are-we-still-letting-russia-use-foreign-children-for-propaganda/",
    "date": "2026-12-23T17:23:02.000Z"
-  },
-  {
-   "headline": "Ukraine brings back 13 citizens from Russian-occupied territories, ombudsman says",
-   "source": "Kyiv Independent",
-   "link": "https://kyivindependent.com/ukraine-brings-back-13-citizens-from-russian-occupied-territories-ombudsman-says/",
-   "date": "2026-12-23T17:10:00.000Z"
   },
   {
    "headline": "Finland says unmanned object shot down after crossing eastern border with Russia",
