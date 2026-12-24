@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastUpdated": "2026-12-24T11:05:48+00:00",
+  "lastUpdated": "2026-12-24T11:38:15+00:00",
   "note": "Auto-pulled headlines. Unverified until reviewed.",
   "feeds": [
    {
@@ -36,7 +36,7 @@
    {
     "source": "Al Jazeera",
     "ok": true,
-    "count": 5
+    "count": 4
    },
    {
     "source": "UK Ministry of Defence (GOV.UK)",
@@ -56,6 +56,18 @@
   ]
  },
  "items": [
+  {
+   "headline": "Ukraine repatriates another 251 bodies that Russia claims are Ukrainian military personnel",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/24/8069270/",
+   "date": "2026-12-24T11:06:00.000Z"
+  },
+  {
+   "headline": "'Unique opportunity' — Europe wants Christmas ceasefire in Ukraine to last beyond holidays",
+   "source": "Kyiv Independent",
+   "link": "https://kyivindependent.com/unique-opportunity-europe-wants-christmas-ceasefire-in-ukraine-to-last-beyond-holidays/",
+   "date": "2026-12-24T11:03:19.000Z"
+  },
   {
    "headline": "Russian forces launch drone towards Zaporizhzhia during Christmas truce",
    "source": "Ukrinform",
@@ -104,6 +116,12 @@
    "source": "Ukrinform",
    "link": "https://www.ukrinform.net/rubric-economy/4198519-kyiv-faces-up-to-four-power-cuts-a-day-ukrenergo-says.html",
    "date": "2026-12-24T09:36:00.000Z"
+  },
+  {
+   "headline": "Ukraine's intelligence chief Umierov denies flying to Türkiye with ruling party faction leader, says he was meeting Macron",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/24/8069249/",
+   "date": "2026-12-24T09:27:00.000Z"
   },
   {
    "headline": "Сводка Министерства обороны Российской Федерации о ходе проведения специальной военной операции по состоянию на 24 декабря 2026 г. ❗️ В соответствии с приказом Верховного Главнокомандующего Вооруженными Силами Российской Федерации все группировки войск в…",
@@ -360,12 +378,6 @@
    "date": "2026-12-24T02:33:00.000Z"
   },
   {
-   "headline": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
-   "source": "Al Jazeera",
-   "link": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
-   "date": "2026-12-24T02:10:17.000Z"
-  },
-  {
    "headline": "«Думаю остаться и построить военную карьеру»: оператор расчёта НРТК о решении продлить спецконтракт 🤖 В феврале Максим Тарабаев взял академический отпуск на 3 курсе колледжа Ульяновского государственного университета и ушёл в войска БПС. Сейчас он служит в 40-й отдельной…",
    "source": "Russian Defence Ministry (Telegram)",
    "official": "Russia",
@@ -502,12 +514,6 @@
    "date": "2026-12-23T19:50:00.000Z"
   },
   {
-   "headline": "Six people killed and 30 injured in large-scale Russian attack on Kyiv",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/23/8069165/",
-   "date": "2026-12-23T19:45:00.000Z"
-  },
-  {
    "headline": "Canada to summon Russian ambassador after strike damages diplomatic accommodation in Kyiv",
    "source": "Kyiv Independent",
    "link": "https://kyivindependent.com/canada-to-summon-russian-ambassador-after-strike-damages-diplomatic-accommodation-in-kyiv/",
@@ -532,12 +538,6 @@
    "official": "Russia",
    "link": "https://t.me/mod_russia/70239",
    "date": "2026-12-23T19:06:59.000Z"
-  },
-  {
-   "headline": "Major Russian mechanised assault halted on Orikhiv front",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/23/8069177/",
-   "date": "2026-12-23T18:34:00.000Z"
   },
   {
    "headline": "SpaceX defends Starlink speed restrictions in Ukraine, claims unauthorized drone use",
@@ -590,12 +590,6 @@
    "official": "Russia",
    "link": "https://t.me/mod_russia/70234",
    "date": "2026-12-23T16:54:34.000Z"
-  },
-  {
-   "headline": "General Zaluzhnyi plays his hand",
-   "source": "Kyiv Independent",
-   "link": "https://kyivindependent.com/general-zaluzhnyi-plays-his-hand/",
-   "date": "2026-12-23T16:21:00.000Z"
   },
   {
    "headline": "❗️ Группировка «Север» держит строй: Министр обороны РФ Андрей Белоусов проинспектировал группировку войск «Север» Министр обороны Российской Федерации Андрей Белоусов на пункте управления одного из соединений группировки войск «Север» заслушал доклады командиров о текущей…",
@@ -1116,13 +1110,6 @@
    "official": "Russia",
    "link": "https://t.me/mod_russia/70157",
    "date": "2026-12-21T12:20:53.000Z"
-  },
-  {
-   "headline": "Закопали глубже, чем сидели 💥 Расчёт «Мсты-С» из состава 120-й гвардейской артиллерийской бригады группировки «Центр», применив высокоточный снаряд «Краснополь-М2», уничтожил заглубленный пункт управления беспилотниками ВСУ. 📍 Днепропетровское направление ▫️ Канал…",
-   "source": "Russian Defence Ministry (Telegram)",
-   "official": "Russia",
-   "link": "https://t.me/mod_russia/70156",
-   "date": "2026-12-21T11:37:33.000Z"
   },
   {
    "headline": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
