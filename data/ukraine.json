@@ -2,11 +2,11 @@
  "schemaVersion": 1,
  "map": "ukraine",
  "meta": {
-  "lastUpdated": "2026-12-23T06:04:27-05:00",
-  "coverage": "2026-10-10 to 2026-12-23",
+  "lastUpdated": "2026-12-24T06:05:05-05:00",
+  "coverage": "2026-10-10 to 2026-12-24",
   "notes": [
-   "Refreshed Dec 23, 2026 (about 6am Eastern Time) from the headline leads, Telegram previews (kpszsu, GeneralStaffZSU, mod_russia) and articles from Kyiv Independent and Al Jazeera.",
-   "Not read: X posts (no searches possible in this run), ISW assessment, BBC article (fetch blocked). The Air Force's launch/interception totals for Dec 22-23 were not found, so no overnight stat was added; Zelensky's figures are quoted in kyiv-1223.",
+   "Refreshed Dec 24, 2026 (about 6am Eastern Time) from the headline leads, Telegram previews (kpszsu, GeneralStaffZSU, mod_russia) and articles from Kyiv Independent, Al Jazeera and Ukrinform.",
+   "Not read: X posts (no searches possible in this run), ISW assessment. The Dec 23-24 Air Force figure covers only 18:00-23:00 on Dec 23; the full overnight count was not yet posted.",
    "Coordinates are city-level or approximate (see coordPrecision); markers flagged 'oblast' are not geolocated.",
    "Casualty figures are as reported by the cited outlet at time of writing and may have been revised."
   ]
@@ -9822,8 +9822,8 @@
    "front": "Rear (Kyiv)",
    "type": "missile",
    "status": "CONFIRMED",
-   "title": "Russian missile and drone attack on Kyiv kills at least 2, injures about 20, ahead of Christmas truce",
-   "caption": "Kyiv Independent reports an overnight and morning Russian missile attack on Kyiv killed two people and injured at least 21 (State Emergency Service and Mayor Klitschko); Al Jazeera cites police for 2 killed and 20 injured. Residential buildings burned in Solomianskyi and Sviatoshynskyi districts, emergency power cuts were ordered, and Klitschko said a ballistic missile apparently targeted the Northern Bridge, which stayed closed. Zelensky said Russia launched nearly 30 ballistic missiles and over 140 drones since the previous evening. Russia's MoD says it struck military-industrial, energy, transport and port targets in Kyiv, Zaporizhzhia and Kyiv, Odesa and Kherson regions. The first of three agreed holiday truces starts on the night of Dec 23-24.",
+   "title": "Russian missile and drone attack on Kyiv kills at least 6-8, injures 14-35, ahead of Christmas truce",
+   "caption": "Toll revised upward from the earlier report. Kyiv City Prosecutor's Office (via Al Jazeera) says at least 6 were killed and 14 injured, including a six-year-old boy; Ukrinform, citing Kyiv City Military Administration spokesperson Kateryna Pop, says 8 killed and more than 35 injured across seven districts in attacks that began on the evening of Dec 22; Kyiv Independent reported 7 killed and 30 injured. Zelensky says Russia fired 36 ballistic missiles, 40 cruise and air-launched missiles and over 240 drones, and that few ballistic missiles were intercepted for lack of interceptors. Power, water and heating outages hit Kyiv. Figures differ by source and time of reporting.",
    "lat": 50.4547,
    "lon": 30.5238,
    "coordPrecision": "city",
@@ -9843,14 +9843,24 @@
      "id": "mod_night_1223",
      "title": "Russian MoD (Telegram): massed strike overnight Dec 23",
      "url": "https://t.me/mod_russia/70207"
+    },
+    {
+     "id": "aj_1223b",
+     "title": "Al Jazeera: Russian strikes kill at least 20 across Ukraine before Christmas ceasefire (Dec 23)",
+     "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire"
+    },
+    {
+     "id": "ukrinform_kyiv_1223",
+     "title": "Ukrinform: Russian mass attack on Kyiv kills eight and injures more than 35 (Dec 23)",
+     "url": "https://www.ukrinform.net/rubric-ato/4198329-russian-mass-attack-on-kyiv-kills-eight-and-injures-more-than-35.html"
     }
    ],
    "read": "full",
    "claims": [
     {
      "who": "Ukraine (Zelensky)",
-     "says": "Russia launched nearly 30 ballistic missiles and more than 140 drones since the previous evening; Kyiv and energy and transport sites were main targets.",
-     "source": "ki_kyiv_1223"
+     "says": "Russia launched 36 ballistic missiles, 40 cruise and air-launched missiles and over 240 drones; Kyiv and energy and transport sites were main targets; only a few ballistic missiles were downed.",
+     "source": "aj_1223b"
     },
     {
      "who": "Russia's MoD",
@@ -9858,17 +9868,141 @@
      "source": "mod_night_1223"
     }
    ]
+  },
+  {
+   "id": "kyiv-1223-2",
+   "date": "2026-12-23",
+   "region": "rear",
+   "oblast": "Kyiv",
+   "front": "Rear (Kyiv)",
+   "type": "drone",
+   "status": "CONFIRMED",
+   "title": "Drone strike hits ICRC office in central Kyiv; Red Cross centre in Zaporizhzhia also attacked",
+   "caption": "Ukrinform, citing Ombudsman Dmytro Lubinets, reports Russian forces struck the International Committee of the Red Cross office on Khreshchatyk Street while staff were inside; they reached the shelter and no one was killed or hurt. Al Jazeera reports the ICRC condemned the drone strike on its main office in Kyiv, and Foreign Minister Andrii Sybiha called it an assault on the principles of humanity. Lubinets also says a Ukrainian Red Cross Society community centre in Zaporizhzhia was attacked. Canada separately summoned Russia's ambassador after a drone hit a Canadian diplomatic residential building in Kyiv on Dec 22. No Russian comment was found.",
+   "lat": 50.4547,
+   "lon": 30.5238,
+   "coordPrecision": "city",
+   "place": "Kyiv",
+   "sources": [
+    {
+     "id": "ukrinform_redcross_1223",
+     "title": "Ukrinform: Russia strikes Red Cross facilities in Kyiv and Zaporizhzhia (Dec 23)",
+     "url": "https://www.ukrinform.net/rubric-ato/4198387-russia-strikes-red-cross-facilities-in-kyiv-and-zaporizhzhia.html"
+    },
+    {
+     "id": "aj_1223b",
+     "title": "Al Jazeera: Russian strikes kill at least 20 across Ukraine before Christmas ceasefire (Dec 23)",
+     "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "rostov-1223",
+   "date": "2026-12-23",
+   "region": "russia",
+   "oblast": "Rostov (Russia)",
+   "front": "Russia",
+   "type": "deep-strike",
+   "status": "UNVERIFIED",
+   "title": "Reported Ukrainian attack damages gas station in Rostov-on-Don before truce",
+   "caption": "Kyiv Independent, citing independent Russian outlet Astra, reports a Donregiongaz gas station was set ablaze in Rostov-on-Don's Pervomaysky district and a residential building nearby was damaged, in a reported Ukrainian attack before the truce began. Ukrainian monitoring channel Exilenova Plus says the residential damage was caused by Russian air defence. Kyiv Independent could not verify the details, and neither government's statement was found.",
+   "lat": 47.22,
+   "lon": 39.7077,
+   "coordPrecision": "city",
+   "place": "Rostov-on-Don",
+   "sources": [
+    {
+     "id": "ki_leningrad_1224",
+     "title": "Kyiv Independent: Gas station reportedly damaged in Rostov-on-Don; Ukrainian missile claimed downed over Leningrad Oblast (Dec 24)",
+     "url": "https://kyivindependent.com/gas-station-reportedly-damaged-in-southern-russia-authorities-claim-ukrainian-missile-downed-over-leningrad-oblast-for-first-time/"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "kirishi-1223",
+   "date": "2026-12-23",
+   "region": "russia",
+   "oblast": "Leningrad (Russia)",
+   "front": "Russia",
+   "type": "claim",
+   "status": "ONE_PARTY",
+   "title": "Russian officials claim a Ukrainian missile was downed over Leningrad Oblast near Lake Ladoga for the first time",
+   "caption": "Kyiv Independent reports regional government spokesperson Nikita Dontsov told Russian state media a Ukrainian missile was intercepted near Lake Ladoga, east of St. Petersburg, the first such claim for the region. The newspaper could not verify it. Kirishi is used as a rough regional anchor only; the exact interception site is not given, so the marker is not geolocated.",
+   "lat": 59.4742,
+   "lon": 32.0401,
+   "coordPrecision": "oblast",
+   "place": "Kirishi",
+   "sources": [
+    {
+     "id": "ki_leningrad_1224",
+     "title": "Kyiv Independent: Gas station reportedly damaged in Rostov-on-Don; Ukrainian missile claimed downed over Leningrad Oblast (Dec 24)",
+     "url": "https://kyivindependent.com/gas-station-reportedly-damaged-in-southern-russia-authorities-claim-ukrainian-missile-downed-over-leningrad-oblast-for-first-time/"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "kyiv-1224",
+   "date": "2026-12-24",
+   "region": "rear",
+   "oblast": "Kyiv",
+   "front": "Rear (Kyiv)",
+   "type": "claim",
+   "status": "DISPUTED",
+   "title": "Christmas ceasefire takes effect; Russia's MoD reports 346 Ukrainian violations, Ukraine reports a drone near Zaporizhzhia",
+   "caption": "The first of three US-brokered holiday truces began at 11:01 p.m. Kyiv time on Dec 23 (Kyiv Independent) and Russia's MoD said its forces were observing it from 00:01 Moscow time on Dec 24. In its midday Dec 24 summary the MoD claims Ukraine committed 346 violations (337 drones incl. 201 FPV, 80 munition drops, nine artillery or mortar attacks) while noting lower fighting intensity overall. Ukrinform reports the Air Force flagged a drone approaching Zaporizhzhia from the east during the truce and a local channel said an FPV drone hit a car. Ukraine's General Staff said it would observe the truce, and Zelensky said Ukraine would respond in kind to violations. The EU ambassador to Ukraine said Russia is almost impossible to trust. No independent monitoring result had been published at the time of writing. The marker is placed in Kyiv as a nationwide item.",
+   "lat": 50.4547,
+   "lon": 30.5238,
+   "coordPrecision": "city",
+   "place": "Kyiv",
+   "sources": [
+    {
+     "id": "mod_truce_1224",
+     "title": "Russian MoD (Telegram): summary Dec 24, 346 alleged Ukrainian ceasefire violations",
+     "url": "https://t.me/mod_russia/70247"
+    },
+    {
+     "id": "gs_truce_1223",
+     "title": "General Staff of Ukraine (Telegram): Defence Forces will observe the ceasefire (Dec 23)",
+     "url": "https://t.me/GeneralStaffZSU/43265"
+    },
+    {
+     "id": "ki_ceasefire_1223",
+     "title": "Kyiv Independent: Christmas ceasefire to begin at 11:01 p.m. Kyiv time as Russia's mass attack continues (Dec 23)",
+     "url": "https://kyivindependent.com/christmas-ceasefire-to-begin-at-11-01-p-m-kyiv-time-as-russias-mass-attack-continues/"
+    },
+    {
+     "id": "ukrinform_truce_zap_1224",
+     "title": "Ukrinform: Russian forces launch drone towards Zaporizhzhia during Christmas truce (Dec 24)",
+     "url": "https://www.ukrinform.net/rubric-ato/4198551-russian-forces-launch-drone-towards-zaporizhzhia-during-christmas-truce.html"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Russia's MoD",
+     "says": "Its forces strictly observe the ceasefire while Ukraine committed 346 violations, using 337 drones and 80 munition drops, all drones destroyed.",
+     "source": "mod_truce_1224"
+    },
+    {
+     "who": "Ukraine's Air Force (via Ukrinform)",
+     "says": "A drone was heading towards Zaporizhzhia from the east during the truce; a local channel reported an FPV drone hit a car.",
+     "source": "ukrinform_truce_zap_1224"
+    }
+   ],
+   "read": "full"
   }
  ],
  "stats": [
   {
    "label": "Russian military personnel losses (cumulative, since Feb 24, 2022)",
    "category": "casualties",
-   "asOf": "2026-12-23",
+   "asOf": "2026-12-24",
    "status": "ONE_PARTY",
    "ukraine": {
-    "value": "About 1,702,011 killed and wounded as of Dec 23, including +1,538 over the past day (General Staff)",
-    "source": "gs_loss_1223"
+    "value": "About 1,703,459 killed and wounded as of Dec 24, including +1,448 over the past day (General Staff)",
+    "source": "gs_loss_1224"
    },
    "russia": {
     "value": "No official cumulative figure published",
@@ -11724,6 +11858,36 @@
    "russia": {
     "value": "MoD claims 164 fixed-wing drones destroyed overnight over Belgorod, Bryansk, Voronezh and Rostov oblasts, Krasnodar and Stavropol krais, Adygea, North Ossetia, Crimea and the Azov Sea",
     "source": "mod_pvo_1221"
+   },
+   "independent": []
+  },
+  {
+   "label": "Russian drones and missiles launched at Ukraine (night of Dec 22-23)",
+   "category": "shootdowns",
+   "asOf": "2026-12-24",
+   "status": "DISPUTED",
+   "ukraine": {
+    "value": "Zelensky: 36 ballistic missiles, 40 cruise and air-launched missiles and more than 240 drones; only a few ballistic missiles shot down",
+    "source": "aj_1223b"
+   },
+   "russia": {
+    "value": "MoD says it carried out a massed strike with high-precision ground-based weapons and drones on Ukrainian defence-industry targets; no launch count",
+    "source": "mod_night_1223"
+   },
+   "independent": []
+  },
+  {
+   "label": "Russian drones and missiles launched at Ukraine (night of Dec 23-24)",
+   "category": "shootdowns",
+   "asOf": "2026-12-24",
+   "status": "ONE_PARTY",
+   "ukraine": {
+    "value": "Air Force (18:00-23:00 on Dec 23 only, before the truce): 52 Shahed-type drones (44 jet-powered) plus Gerbera and Parodiya decoys; 40 downed or suppressed; hits at 7 locations, debris at 2",
+    "source": "air_force_1224"
+   },
+   "russia": {
+    "value": "MoD says forces have observed a ceasefire since 00:01 Moscow time on Dec 24",
+    "source": "mod_truce_1224"
    },
    "independent": []
   }
@@ -14758,6 +14922,56 @@
    "id": "mod_starokasianivske_1222",
    "title": "Russian MoD (Telegram): Vostok group takes control of Starokasianivske, Dnipropetrovsk Oblast (Dec 22)",
    "url": "https://t.me/mod_russia/70188"
+  },
+  {
+   "id": "air_force_1224",
+   "title": "Ukraine Air Force (Telegram): 40 of 52 drones downed, Dec 23 evening",
+   "url": "https://t.me/kpszsu/107439"
+  },
+  {
+   "id": "gs_loss_1224",
+   "title": "General Staff of Ukraine (Telegram): enemy losses as of Dec 24",
+   "url": "https://t.me/GeneralStaffZSU/43267"
+  },
+  {
+   "id": "aj_1223b",
+   "title": "Al Jazeera: Russian strikes kill at least 20 across Ukraine before Christmas ceasefire (Dec 23)",
+   "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire"
+  },
+  {
+   "id": "ukrinform_kyiv_1223",
+   "title": "Ukrinform: Russian mass attack on Kyiv kills eight and injures more than 35 (Dec 23)",
+   "url": "https://www.ukrinform.net/rubric-ato/4198329-russian-mass-attack-on-kyiv-kills-eight-and-injures-more-than-35.html"
+  },
+  {
+   "id": "ukrinform_redcross_1223",
+   "title": "Ukrinform: Russia strikes Red Cross facilities in Kyiv and Zaporizhzhia (Dec 23)",
+   "url": "https://www.ukrinform.net/rubric-ato/4198387-russia-strikes-red-cross-facilities-in-kyiv-and-zaporizhzhia.html"
+  },
+  {
+   "id": "ki_leningrad_1224",
+   "title": "Kyiv Independent: Gas station reportedly damaged in Rostov-on-Don; Ukrainian missile claimed downed over Leningrad Oblast (Dec 24)",
+   "url": "https://kyivindependent.com/gas-station-reportedly-damaged-in-southern-russia-authorities-claim-ukrainian-missile-downed-over-leningrad-oblast-for-first-time/"
+  },
+  {
+   "id": "mod_truce_1224",
+   "title": "Russian MoD (Telegram): summary Dec 24, 346 alleged Ukrainian ceasefire violations",
+   "url": "https://t.me/mod_russia/70247"
+  },
+  {
+   "id": "gs_truce_1223",
+   "title": "General Staff of Ukraine (Telegram): Defence Forces will observe the ceasefire (Dec 23)",
+   "url": "https://t.me/GeneralStaffZSU/43265"
+  },
+  {
+   "id": "ki_ceasefire_1223",
+   "title": "Kyiv Independent: Christmas ceasefire to begin at 11:01 p.m. Kyiv time as Russia's mass attack continues (Dec 23)",
+   "url": "https://kyivindependent.com/christmas-ceasefire-to-begin-at-11-01-p-m-kyiv-time-as-russias-mass-attack-continues/"
+  },
+  {
+   "id": "ukrinform_truce_zap_1224",
+   "title": "Ukrinform: Russian forces launch drone towards Zaporizhzhia during Christmas truce (Dec 24)",
+   "url": "https://www.ukrinform.net/rubric-ato/4198551-russian-forces-launch-drone-towards-zaporizhzhia-during-christmas-truce.html"
   }
  ]
 }
