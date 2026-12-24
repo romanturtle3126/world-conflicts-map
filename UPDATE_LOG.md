@@ -2,6 +2,11 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-24 07:21 Toronto — Sudan — OK
+- Stats: 1 updated, 0 added
+- 1 new source link(s)
+- Totals: 58 events, 4 stats, 78 sources; coverage 2026-10-19 to 2026-12-20
+
 ## 2026-12-24 06:37 Toronto — Middle East — OK
 - Added 11 event(s):
   - `riyadh-1224` 2026-12-24 [DISPUTED] Houthis claim strikes on Riyadh power station and refinery, Yanbu refinery and Shedgum gas plant; Saudi says it downed a missile, drones

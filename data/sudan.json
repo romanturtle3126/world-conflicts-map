@@ -2,10 +2,10 @@
  "schemaVersion": 1,
  "map": "sudan",
  "meta": {
-  "lastUpdated": "2026-12-23T07:22:33-05:00",
+  "lastUpdated": "2026-12-24T07:21:41-05:00",
   "coverage": "2026-10-19 to 2026-12-20",
   "notes": [
-   "Refreshed Dec 23, 2026 (07:22 Toronto) from Sudan War Monitor p/384 and Radio Dabanga, read in full by the scheduled run before its clone was interrupted; completed by the main agent under Aaron's Dec 12 standing approval. UNSC Dec 21 briefing skipped: statements and warnings, no battlefield change. IOM November displacement figures not added as a stat refresh: no existing stat label covers total IDPs, and the Dabanga article URL was not captured in the rescue notes."
+   "Refreshed Dec 24, 2026 (07:20 Toronto) from UN News (read in full). No new battlefield events in the Dec 22-24 window: the Sudan War Monitor Dec 23 roundup covers the already-mapped Nyala, Zalingei, Ghabish, Abu Karinka and Basunda strikes; the UNSC Sudan-Chad exchange was statements only; the polio vaccine drive is a health campaign, not a map event."
   ]
  },
  "events": [
@@ -1835,11 +1835,11 @@
    ]
   },
   {
-   "asOf": "2026-12-14",
-   "asOfNote": "Dec 14, 2026",
+   "asOf": "2026-12-23",
+   "asOfNote": "Dec 23, 2026",
    "category": "humanitarian",
    "label": "Blue Nile: displaced people",
-   "note": "Displacement spread from four localities in October to ten by late November as RSF and SPLM-N forces advanced in Blue Nile. Save the Children highlighted the pace of the crisis on Dec 1, noting 53% of those displaced are now sheltering in Damazin and Roseires localities. OCHA's Dec 2 flash update added that 10,000 people have crossed into South Sudan in the past two months. UNICEF's Dec 14 update added that since mid-October at least 10 children were reportedly killed in Blue Nile, drone strikes destroyed at least four health facilities, and at least eight health facilities in Baw locality suspended operations because of insecurity. The Emergency Room's 261,000 figure covers a different period, since May.",
+   "note": "Displacement spread from four localities in October to ten by late November as RSF and SPLM-N forces advanced in Blue Nile. Save the Children highlighted the pace of the crisis on Dec 1, noting 53% of those displaced are now sheltering in Damazin and Roseires localities. OCHA's Dec 2 flash update added that 10,000 people have crossed into South Sudan in the past two months. UNICEF's Dec 14 update added that since mid-October at least 10 children were reportedly killed in Blue Nile, drone strikes destroyed at least four health facilities, and at least eight health facilities in Baw locality suspended operations because of insecurity. The Emergency Room's 261,000 figure covers a different period, since May. UN News reported on Dec 23 that in just six weeks some 150,000 people have taken refuge at the Damazine displacement camp, and that 98 per cent of the state's displaced (about 370,000 people) remain inside Blue Nile.",
    "rows": [
     {
      "source": "swm_1129_bluenile",
@@ -1865,13 +1865,19 @@
      "who": "UNICEF operational update (Dec 14)",
      "value": "More than 137,000 people displaced between Oct 15 and Nov 25, bringing this year's Blue Nile total to more than 257,000, an estimated half of them children; Blue Nile Emergency Room reporting suggests more than 261,000 people displaced since May",
      "source": "unicef_1214_bluenile"
+    },
+    {
+     "who": "IOM via UN News (Dec 23)",
+     "value": "Blue Nile hosted more than 553,000 displaced people at the end of November; violence in the state has displaced more than 378,000 people since the start of the year, and the displaced total jumped by more than 50 per cent from the roughly 251,000 recorded on Nov 25",
+     "source": "unnews_1223_bluenile"
     }
    ],
    "sources": [
     "swm_1129_bluenile",
     "stc_1201",
     "ocha_1202",
-    "unicef_1214_bluenile"
+    "unicef_1214_bluenile",
+    "unnews_1223_bluenile"
    ],
    "status": "CONFIRMED"
   },
@@ -2275,6 +2281,11 @@
    "id": "swm_1223_east",
    "title": "Sudan War Monitor: Weekly roundup - Basunda drone hit, Ghabish vehicle strike, Abu Karinka corroboration (Arabic), Dec 23",
    "url": "https://sudanwarmonitor.com/p/384"
+  },
+  {
+   "id": "unnews_1223_bluenile",
+   "title": "UN News: 380,000 people now displaced by the escalation amid 'colossal' needs, Dec 23",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1169061"
   }
  ]
 }
