@@ -2,6 +2,18 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-24 06:05 Toronto — Ukraine — OK
+- Added 4 event(s):
+  - `kyiv-1223-2` 2026-12-23 [CONFIRMED] Drone strike hits ICRC office in central Kyiv; Red Cross centre in Zaporizhzhia also attacked
+  - `rostov-1223` 2026-12-23 [UNVERIFIED] Reported Ukrainian attack damages gas station in Rostov-on-Don before truce
+  - `kirishi-1223` 2026-12-23 [ONE_PARTY] Russian officials claim a Ukrainian missile was downed over Leningrad Oblast near Lake Ladoga for the first time
+  - `kyiv-1224` 2026-12-24 [DISPUTED] Christmas ceasefire takes effect; Russia's MoD reports 346 Ukrainian violations, Ukraine reports a drone near Zaporizhzhia
+- Updated 1 event(s):
+  - `kyiv-1223` changed title, caption, sources, claims
+- Stats: 1 updated, 2 added
+- 10 new source link(s)
+- Totals: 337 events, 117 stats, 616 sources; coverage 2026-10-10 to 2026-12-24
+
 ## 2026-12-23 07:22 Toronto — Sudan — OK
 - Added 2 event(s):
   - `basunda-1219` 2026-12-19 [UNVERIFIED] Suicide drones hit SAF position at Jabal Dollar near Basunda; two allied fighters reported killed
