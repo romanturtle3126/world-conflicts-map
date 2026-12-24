@@ -2,6 +2,24 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-24 06:37 Toronto — Middle East — OK
+- Added 11 event(s):
+  - `riyadh-1224` 2026-12-24 [DISPUTED] Houthis claim strikes on Riyadh power station and refinery, Yanbu refinery and Shedgum gas plant; Saudi says it downed a missile, drones
+  - `sanaa-1223` 2026-12-23 [ONE_PARTY] Houthis say Saudi jets flew 156 raids in 24 hours; Al Jazeera reports Sanaa markets, factories and homes hit, dozens of casualties
+  - `taiz-1223` 2026-12-23 [ONE_PARTY] Taiz officials say Houthi attacks wounded 14 civilians including six children as fighting for Jabal Sabr continues
+  - `sohar-1224` 2026-12-24 [UNVERIFIED] UKMTO says an unidentified projectile hit an anchored tanker 22 nm north of Sohar, causing several casualties
+  - `khasab-1224` 2026-12-24 [ONE_PARTY] Iran's Army says four more tankers hit mines overnight (11 in two days); IRGC Navy says three more burned on Dec 24
+  - `jask-1224` 2026-12-24 [ONE_PARTY] IRGC says it shot down a 60th US MQ-9 south of Jask and destroyed a fourth US unmanned boat in Hormuz
+  - `gaza-1222` 2026-12-22 [ONE_PARTY] IDF says Gaza City strikes killed the Islamic Jihad naval chief and a Hamas naval company commander on Dec 22
+  - `khan-younis-1224` 2026-12-24 [DISPUTED] Medical sources say Israeli strikes killed a couple in Khan Younis camp and wounded six in al-Mawasi; IDF says it hit a Hamas fighter
+  - `gaza-1224` 2026-12-24 [ONE_PARTY] Gaza health ministry says al-Rantisi children's hospital's second generator failed; director warns of closure within 24 hours
+  - `beirut-1224` 2026-12-24 [CONFIRMED] Hezbollah suspends its anti-government protests on Dec 24-25 for Christmas, after its widest road blockades yet on Dec 23
+  - `damascus-1224` 2026-12-24 [UNVERIFIED] Greek Orthodox church in Jdeidet Artouz vandalised with sectarian slogans and its Christmas tree set on fire, Al Jazeera reports
+- Stats: 2 updated, 0 added
+- Lanes: 2 updated
+- 20 new source link(s)
+- Totals: 388 events, 18 stats, 704 sources; coverage 2026-10-06 to 2026-12-24
+
 ## 2026-12-24 06:05 Toronto — Ukraine — OK
 - Added 4 event(s):
   - `kyiv-1223-2` 2026-12-23 [CONFIRMED] Drone strike hits ICRC office in central Kyiv; Red Cross centre in Zaporizhzhia also attacked

@@ -2,11 +2,11 @@
  "schemaVersion": 1,
  "map": "middle-east",
  "meta": {
-  "lastUpdated": "2026-12-23T06:37:18-05:00",
-  "coverage": "2026-10-06 to 2026-12-23",
+  "lastUpdated": "2026-12-24T06:37:29-05:00",
+  "coverage": "2026-10-06 to 2026-12-24",
   "notes": [
-   "Refreshed Dec 23 2026 (about 7:00 am Eastern Time) from the headline leads file, IDF, Gaza MoH, Houthi military spokesman, Tasnim and IRNA Telegram posts (read via t.me and the leads file), CENTCOM release (DVIDS), Al Jazeera, Al-Monitor (Reuters, AFP), BBC, Middle East Eye (AFP) and ISW/CTP Iran Update of Dec 22.",
-   "Not read: UKMTO (site blocked by Cloudflare; only relayed through ISW and Tasnim), OCHA oPt (updates page returned no report; latest read is still Dec 17), X (two web searches returned no X posts, so none were read; CENTCOM and IDF were read via DVIDS and Telegram instead). Brent and Hormuz traffic stats not refreshed this run.",
+   "Refreshed Dec 24 2026 (about 7:00 am Eastern Time) from the headline leads file, IDF, Gaza MoH, Houthi military spokesman and IRNA Telegram posts (read via t.me), Al Jazeera, Middle East Eye, Al-Monitor (Reuters) and ISW/CTP Iran Update of Dec 23.",
+   "Not read: UKMTO (site blocked by Cloudflare; Sohar incident read only via Middle East Eye), OCHA oPt (latest situation report is still Dec 17, not re-read), X (searches returned no usable Dec 24 posts; CENTCOM and IDF read via DVIDS leads and Telegram). Tasnim's report of Israeli strikes on Nabatieh al-Fawqa and the Qatari LNG tanker Al Shamal attack were seen only as one-line items and not added. Brent and Hormuz traffic stats not refreshed this run.",
    "Marker positions are approximate (see coordPrecision)."
   ]
  },
@@ -12492,6 +12492,41 @@
    ]
   },
   {
+   "id": "gaza-1222",
+   "date": "2026-12-22",
+   "region": "gaza",
+   "oblast": "Gaza Strip (Gaza City)",
+   "front": "Gaza & West Bank",
+   "type": "airstrike",
+   "status": "ONE_PARTY",
+   "title": "IDF says Gaza City strikes killed the Islamic Jihad naval chief and a Hamas naval company commander on Dec 22",
+   "caption": "In two Telegram posts on Dec 23 and 24, the IDF (with the Shin Bet in the first) says an air strike in the Gaza City area on Tuesday killed Aayed Abed, head of Islamic Jihad's naval array and deputy commander of its Gaza City area, and a Hamas naval company commander, Momen Abu Mahdi, whom it accuses of taking part in the Oct 7 kidnapping of three soldiers. It says both were planning attacks in violation of the ceasefire. No statement from Hamas or Islamic Jihad was found.",
+   "lat": 31.5016,
+   "lon": 34.4667,
+   "coordPrecision": "city",
+   "place": "Gaza",
+   "read": "full",
+   "sources": [
+    {
+     "id": "tg_idf_19651",
+     "title": "IDF Telegram, IDF and ISA eliminate Islamic Jihad naval chief in Gaza City, Dec 23",
+     "url": "https://t.me/idfofficial/19651"
+    },
+    {
+     "id": "tg_idf_19654",
+     "title": "IDF Telegram, IDF eliminated a Hamas naval company commander, Dec 24",
+     "url": "https://t.me/idfofficial/19654"
+    }
+   ],
+   "claims": [
+    {
+     "who": "IDF",
+     "says": "Killed Islamic Jihad naval chief Aayed Abed and Hamas naval company commander Momen Abu Mahdi in a Gaza City strike on Dec 22.",
+     "source": "tg_idf_19651"
+    }
+   ]
+  },
+  {
    "id": "gaza-1223",
    "date": "2026-12-23",
    "region": "gaza",
@@ -12655,6 +12690,407 @@
      "source": "tg_irna_43498"
     }
    ]
+  },
+  {
+   "id": "sanaa-1223",
+   "date": "2026-12-23",
+   "region": "yemen",
+   "oblast": "Sanaa",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "airstrike",
+   "status": "ONE_PARTY",
+   "title": "Houthis say Saudi jets flew 156 raids in 24 hours; Al Jazeera reports Sanaa markets, factories and homes hit, dozens of casualties",
+   "caption": "Houthi spokesman Yahya Saree says Saudi aircraft carried out 156 air and missile strikes on Sanaa, al-Jawf, Taiz, Saada, Ibb, Dhale and Lahj in 24 hours, killing and wounding dozens including women and children. Al Jazeera reports air strikes hit factories, markets and homes in Sanaa on Dec 23, with dozens of casualties, and an AP photo shows a fire at a Sanaa market; Middle East Eye describes a reported coalition drone strike on a market. Casualty figures are not independently verified. The coalition said on Dec 22 that it struck Houthi supply sites and troop concentrations in Taiz; no coalition statement on Sanaa was read.",
+   "lat": 15.3545,
+   "lon": 44.2065,
+   "coordPrecision": "city",
+   "place": "Sanaa",
+   "read": "full",
+   "sources": [
+    {
+     "id": "tg_army21ye_4289",
+     "title": "Houthi military spokesman Telegram (Arabic), 156 Saudi air strikes in 24 hours, Dec 23",
+     "url": "https://t.me/army21ye/4289"
+    },
+    {
+     "id": "aj_1224_saudi",
+     "title": "Al Jazeera, Saudi forces down missile, drones as Houthis claim hits on energy sites (Dec 24)",
+     "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites"
+    },
+    {
+     "id": "mee_1224_yemen",
+     "title": "Middle East Eye, Attacks by Yemen's Houthis injure civilians in Taiz as clashes continue (Dec 24)",
+     "url": "https://www.middleeasteye.net/news/attacks-yemen-houthis-injure-civilians-taiz-clashes-continue-saudi-led-coalition"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Houthi military spokesman",
+     "says": "156 Saudi air and missile strikes across Sanaa and six other governorates in 24 hours, killing and wounding dozens.",
+     "source": "tg_army21ye_4289"
+    },
+    {
+     "who": "Saudi-led coalition (via Al Jazeera)",
+     "says": "Said on Dec 22 it struck Houthi supply sites and troop concentrations in Taiz; no statement on Sanaa read.",
+     "source": "aj_1224_saudi"
+    }
+   ]
+  },
+  {
+   "id": "taiz-1223",
+   "date": "2026-12-23",
+   "region": "yemen",
+   "oblast": "Taiz",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "frontline",
+   "status": "ONE_PARTY",
+   "title": "Taiz officials say Houthi attacks wounded 14 civilians including six children as fighting for Jabal Sabr continues",
+   "caption": "Taiz provincial government spokesman Osama al-Sharabi says Houthi attacks on Dec 23 wounded 14 civilians, including six children and two women. Yemeni government forces say they repelled Houthi advances and 'neutralised' 649 Houthi fighters; military sources told Al Jazeera the Houthis seized al-Arous at the summit of Jabal Sabr, which the government denies holding. ISW/CTP says the Houthis attacked from several directions on Dec 22-23 and government forces repelled them. Al Jazeera could not verify the battlefield claims. No Houthi statement on the civilian casualties was found.",
+   "lat": 13.5795,
+   "lon": 44.0209,
+   "coordPrecision": "city",
+   "place": "Taiz",
+   "read": "full",
+   "sources": [
+    {
+     "id": "aj_1224_saudi",
+     "title": "Al Jazeera, Saudi forces down missile, drones as Houthis claim hits on energy sites (Dec 24)",
+     "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites"
+    },
+    {
+     "id": "mee_1224_yemen",
+     "title": "Middle East Eye, Attacks by Yemen's Houthis injure civilians in Taiz as clashes continue (Dec 24)",
+     "url": "https://www.middleeasteye.net/news/attacks-yemen-houthis-injure-civilians-taiz-clashes-continue-saudi-led-coalition"
+    },
+    {
+     "id": "ct_1223",
+     "title": "ISW/CTP, Iran Update, December 23, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-23-2026"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Taiz provincial government",
+     "says": "Houthi attacks wounded 14 civilians, including six children and two women.",
+     "source": "mee_1224_yemen"
+    },
+    {
+     "who": "Yemeni government forces",
+     "says": "Repelled Houthi attacks and neutralised 649 fighters in recent hours.",
+     "source": "mee_1224_yemen"
+    }
+   ]
+  },
+  {
+   "id": "riyadh-1224",
+   "date": "2026-12-24",
+   "region": "yemen",
+   "oblast": "Saudi Arabia",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "missile",
+   "status": "DISPUTED",
+   "title": "Houthis claim strikes on Riyadh power station and refinery, Yanbu refinery and Shedgum gas plant; Saudi says it downed a missile, drones",
+   "caption": "Houthi spokesman Yahya Saree says three operations hit Riyadh power station no. 10, a distillation tower at the Yanbu refinery (fire) and the Riyadh refinery, followed by a strike on the Shedgum gas plant in the Eastern Province with large fires, framed as revenge for Saudi air strikes. Coalition spokesman Turki al-Maliki says Saudi forces intercepted a ballistic missile fired toward the east of the kingdom, with debris causing no injuries, and four Houthi drones aimed at Riyadh. Al Jazeera says it could not verify the claims. Positions are approximate: the sites are spread across the kingdom, marker at Riyadh.",
+   "lat": 24.6877,
+   "lon": 46.7219,
+   "coordPrecision": "oblast",
+   "place": "Riyadh",
+   "read": "full",
+   "sources": [
+    {
+     "id": "tg_army21ye_4290",
+     "title": "Houthi military spokesman Telegram (Arabic), three operations on Riyadh power station 10, Yanbu refinery and Riyadh refinery, Dec 24",
+     "url": "https://t.me/army21ye/4290"
+    },
+    {
+     "id": "tg_army21ye_4291",
+     "title": "Houthi military spokesman Telegram (Arabic), strike on Shedgum gas plant, Dec 24",
+     "url": "https://t.me/army21ye/4291"
+    },
+    {
+     "id": "aj_1224_saudi",
+     "title": "Al Jazeera, Saudi forces down missile, drones as Houthis claim hits on energy sites (Dec 24)",
+     "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites"
+    },
+    {
+     "id": "mee_1224_yemen",
+     "title": "Middle East Eye, Attacks by Yemen's Houthis injure civilians in Taiz as clashes continue (Dec 24)",
+     "url": "https://www.middleeasteye.net/news/attacks-yemen-houthis-injure-civilians-taiz-clashes-continue-saudi-led-coalition"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Houthi military spokesman",
+     "says": "Struck Riyadh power station 10, the Yanbu refinery distillation tower and the Riyadh refinery, then the Shedgum gas plant, causing fires.",
+     "source": "tg_army21ye_4290"
+    },
+    {
+     "who": "Saudi-led coalition (Turki al-Maliki, via Al Jazeera)",
+     "says": "Intercepted a Houthi ballistic missile toward the east and four drones over Riyadh; debris caused no injuries.",
+     "source": "aj_1224_saudi"
+    }
+   ]
+  },
+  {
+   "id": "sohar-1224",
+   "date": "2026-12-24",
+   "region": "gulf",
+   "oblast": "Gulf of Oman",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "naval",
+   "status": "UNVERIFIED",
+   "title": "UKMTO says an unidentified projectile hit an anchored tanker 22 nm north of Sohar, causing several casualties",
+   "caption": "Middle East Eye, citing UKMTO, reports the tanker was anchored 22 nautical miles north of Sohar, Oman, when it was hit; UKMTO reported no environmental damage. Nobody was reported to have claimed the attack, and the UKMTO advisory itself could not be read (its site blocks automated access). No party claim found.",
+   "lat": 24.3474,
+   "lon": 56.7094,
+   "coordPrecision": "approx",
+   "place": "Sohar",
+   "read": "snippet",
+   "sources": [
+    {
+     "id": "mee_1224_sohar",
+     "title": "Middle East Eye live blog, Projectile hits tanker off Oman, causing several casualties (Dec 24)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/projectile-hits-tanker-oman-causing-several-casualties"
+    }
+   ]
+  },
+  {
+   "id": "khasab-1224",
+   "date": "2026-12-24",
+   "region": "gulf",
+   "oblast": "Strait of Hormuz",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "naval",
+   "status": "ONE_PARTY",
+   "title": "Iran's Army says four more tankers hit mines overnight (11 in two days); IRGC Navy says three more burned on Dec 24",
+   "caption": "IRNA carries an Iranian Army statement that four more vessels caught fire after striking sea mines in a restricted area east of Hormuz between 10 pm Dec 23 and early Dec 24, bringing its count to 11 in two days, and an IRGC Navy statement that three tankers exploded east and west of the strait while trying to pass covertly under US air escort. Neither statement was independently confirmed and no ship names or casualty figures were given. No US statement on these incidents was read.",
+   "lat": 26.1799,
+   "lon": 56.2477,
+   "coordPrecision": "oblast",
+   "place": "Khasab",
+   "read": "full",
+   "sources": [
+    {
+     "id": "tg_irna_43514",
+     "title": "IRNA English Telegram, four more tankers catch fire after mines (Iranian Army), Dec 24",
+     "url": "https://t.me/Irna_en/43514"
+    },
+    {
+     "id": "tg_irna_43521",
+     "title": "IRNA English Telegram, three tankers hit mines in Hormuz (IRGC Navy), Dec 24",
+     "url": "https://t.me/Irna_en/43521"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Iranian Army",
+     "says": "Four more tankers hit sea mines east of Hormuz overnight; 11 vessels in two days.",
+     "source": "tg_irna_43514"
+    },
+    {
+     "who": "IRGC Navy",
+     "says": "Three tankers hit mines, one east and two west of the strait, while trying to pass under US air escort.",
+     "source": "tg_irna_43521"
+    }
+   ]
+  },
+  {
+   "id": "jask-1224",
+   "date": "2026-12-24",
+   "region": "gulf",
+   "oblast": "Strait of Hormuz",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "claim",
+   "status": "ONE_PARTY",
+   "title": "IRGC says it shot down a 60th US MQ-9 south of Jask and destroyed a fourth US unmanned boat in Hormuz",
+   "caption": "IRNA and Middle East Eye carry IRGC statements that its air defence downed an MQ-9 south of Jask at 8:41 am using a new system, and that its Navy destroyed a US Global Autonomous Reconnaissance Craft in the strait, the fourth unmanned vessel it says it has destroyed or captured. The IRGC also says it is watching flights linked to Al Dhafra air base in the UAE and reserves the right to respond 'without geographical restrictions'. No US statement on either claim was read.",
+   "lat": 25.6453,
+   "lon": 57.7755,
+   "coordPrecision": "approx",
+   "place": "Jask",
+   "read": "full",
+   "sources": [
+    {
+     "id": "tg_irna_43516",
+     "title": "IRNA English Telegram, IRGC downs 60th US MQ-9 near Jask, Dec 24",
+     "url": "https://t.me/Irna_en/43516"
+    },
+    {
+     "id": "tg_irna_43520",
+     "title": "IRNA English Telegram, fourth US unmanned surface vessel destroyed in Hormuz (IRGC Navy), Dec 24",
+     "url": "https://t.me/Irna_en/43520"
+    },
+    {
+     "id": "mee_1224_reaper",
+     "title": "Middle East Eye live blog, Iran says it has shot down 60 US Reaper drones (Dec 24)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-it-has-shot-down-60-us-reaper-drones"
+    }
+   ],
+   "claims": [
+    {
+     "who": "IRGC",
+     "says": "Shot down its 60th US MQ-9 south of Jask and destroyed a fourth US unmanned surface vessel in Hormuz.",
+     "source": "tg_irna_43516"
+    }
+   ]
+  },
+  {
+   "id": "khan-younis-1224",
+   "date": "2026-12-24",
+   "region": "gaza",
+   "oblast": "Gaza Strip (Khan Younis)",
+   "front": "Gaza & West Bank",
+   "type": "airstrike",
+   "status": "DISPUTED",
+   "title": "Medical sources say Israeli strikes killed a couple in Khan Younis camp and wounded six in al-Mawasi; IDF says it hit a Hamas fighter",
+   "caption": "Al Jazeera, citing Nasser Hospital sources, says a strike on a house on al-Barabkha Street in the Khan Younis camp early Dec 24 killed Wael and Rida Hamdan and wounded their children, and a drone later hit a tent of displaced people in al-Mawasi, wounding six. Al Jazeera says Israel's military said it struck a Hamas fighter. The Gaza health ministry's Dec 24 report lists six deaths and 18 injuries reaching hospitals in 24 hours, 1,829 killed since the Oct 2025 ceasefire and 74,968 overall.",
+   "lat": 31.3402,
+   "lon": 34.3063,
+   "coordPrecision": "city",
+   "place": "Khan Younis",
+   "read": "full",
+   "sources": [
+    {
+     "id": "aj_1224_gaza",
+     "title": "Al Jazeera, Israeli strike kills two in Gaza as children's hospital generator fails (Dec 24)",
+     "url": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails"
+    },
+    {
+     "id": "tg_mohgaza_7858",
+     "title": "Gaza Ministry of Health Telegram, daily statistical report, Dec 24",
+     "url": "https://t.me/MOHMediaGaza/7858"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Medical sources at Nasser Hospital (via Al Jazeera)",
+     "says": "A strike on a house killed a husband and wife and wounded their children; a drone hit a tent in al-Mawasi, wounding six.",
+     "source": "aj_1224_gaza"
+    },
+    {
+     "who": "Israeli military (via Al Jazeera)",
+     "says": "Said it struck a Hamas fighter.",
+     "source": "aj_1224_gaza"
+    }
+   ]
+  },
+  {
+   "id": "gaza-1224",
+   "date": "2026-12-24",
+   "region": "gaza",
+   "oblast": "Gaza Strip",
+   "front": "Gaza & West Bank",
+   "type": "other",
+   "status": "ONE_PARTY",
+   "title": "Gaza health ministry says al-Rantisi children's hospital's second generator failed; director warns of closure within 24 hours",
+   "caption": "The ministry says the hospital's second main generator stopped for lack of oil and filters days after the first failed; Al Jazeera says this shut an oxygen station that also supplies the Gaza Eye Hospital, and the director, Dr Ayman al-Zahar, says the only functioning specialist children's hospital must close unless fuel arrives. Hamas says Israel has let fewer aid trucks in since Eisenkot became prime minister. No Israeli statement on fuel deliveries was read.",
+   "lat": 31.5016,
+   "lon": 34.4667,
+   "coordPrecision": "city",
+   "place": "Gaza",
+   "read": "full",
+   "sources": [
+    {
+     "id": "tg_mohgaza_7856",
+     "title": "Gaza Ministry of Health Telegram (Arabic), second main generator at al-Rantisi children's hospital stopped, Dec 23",
+     "url": "https://t.me/MOHMediaGaza/7856"
+    },
+    {
+     "id": "mee_1224_rantisi",
+     "title": "Middle East Eye live blog, Gaza's last specialist children's hospital faces closure within 24 hours (Dec 24)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/gazas-last-specialist-childrens-hospital-faces-closure-within-24-hours"
+    },
+    {
+     "id": "aj_1224_gaza",
+     "title": "Al Jazeera, Israeli strike kills two in Gaza as children's hospital generator fails (Dec 24)",
+     "url": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Gaza health ministry",
+     "says": "Second main generator at al-Rantisi hospital stopped for lack of oil and filters.",
+     "source": "tg_mohgaza_7856"
+    },
+    {
+     "who": "Hospital director Ayman al-Zahar (via Middle East Eye)",
+     "says": "The hospital will close within 24 hours unless it receives fuel.",
+     "source": "mee_1224_rantisi"
+    },
+    {
+     "who": "Hamas (via Middle East Eye)",
+     "says": "Israel has allowed fewer aid trucks into Gaza since Eisenkot took office.",
+     "source": "mee_1224_rantisi"
+    }
+   ]
+  },
+  {
+   "id": "beirut-1224",
+   "date": "2026-12-24",
+   "region": "lebanon",
+   "oblast": "Beirut",
+   "front": "Lebanon & Syria",
+   "type": "unrest",
+   "status": "CONFIRMED",
+   "title": "Hezbollah suspends its anti-government protests on Dec 24-25 for Christmas, after its widest road blockades yet on Dec 23",
+   "caption": "Reuters, via Al-Monitor, reports Hezbollah said it would pause protests over the government's ban on its military activities and prosecution of weapons smuggling 'out of consideration for our fellow citizens' and resume after Christmas. A Christmas tree in downtown Beirut was burned before Wednesday's protests; Hezbollah denied involvement. Patriarch al-Rai backed the government's drive for a state arms monopoly and called the protests 'subversive actions'. ISW/CTP counted at least 31 Hezbollah-linked protests in the Beirut area and Bekaa on Dec 23.",
+   "lat": 33.8933,
+   "lon": 35.5016,
+   "coordPrecision": "city",
+   "place": "Beirut",
+   "read": "full",
+   "sources": [
+    {
+     "id": "am_1224_hezbollah",
+     "title": "Al-Monitor (Reuters), Hezbollah suspends Lebanon protests for Christmas holiday (Dec 24)",
+     "url": "https://www.al-monitor.com/originals/2026/12/hezbollah-suspends-lebanon-protests-christmas-holiday"
+    },
+    {
+     "id": "ct_1223",
+     "title": "ISW/CTP, Iran Update, December 23, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-23-2026"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Hezbollah",
+     "says": "Suspends protests on Dec 24 and 25 out of consideration for fellow citizens; they resume after Christmas; denies burning the tree.",
+     "source": "am_1224_hezbollah"
+    },
+    {
+     "who": "Maronite Patriarch Bechara al-Rai",
+     "says": "Backs the state arms monopoly and calls the protests 'subversive actions'.",
+     "source": "am_1224_hezbollah"
+    },
+    {
+     "who": "Lebanese government (Aoun, Salam)",
+     "says": "Defends its decisions to enforce a state monopoly on arms.",
+     "source": "am_1224_hezbollah"
+    }
+   ]
+  },
+  {
+   "id": "damascus-1224",
+   "date": "2026-12-24",
+   "region": "syria",
+   "oblast": "Rural Damascus",
+   "front": "Lebanon & Syria",
+   "type": "unrest",
+   "status": "UNVERIFIED",
+   "title": "Greek Orthodox church in Jdeidet Artouz vandalised with sectarian slogans and its Christmas tree set on fire, Al Jazeera reports",
+   "caption": "Al Jazeera reports sectarian slogans threatening Syria's Christians were sprayed inside the Church of Saint George in Jdeidet Artouz, Rural Damascus, the nativity scene was vandalised and the Christmas tree burned. Perpetrators are unknown; only a short video item was read. Marker is at Damascus, about 15 km from the church. No party claim found.",
+   "lat": 33.5102,
+   "lon": 36.2913,
+   "coordPrecision": "approx",
+   "place": "Damascus",
+   "read": "snippet",
+   "sources": [
+    {
+     "id": "aj_1224_church",
+     "title": "Al Jazeera, Church vandalised ahead of Christmas in Syria (Dec 24)",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/church-vandalised-ahead-of-christmas-in-syria"
+    }
+   ]
   }
  ],
  "lanes": [
@@ -12662,8 +13098,28 @@
    "id": "hormuz-lane",
    "name": "Strait of Hormuz",
    "status": "DISPUTED",
-   "text": "Dec 23: Iran's navy and IRGC say three more tankers hit mines in or near the strait (not independently confirmed); AFP says Hormuz attacks now average one a day, and CENTCOM says it disabled the M/V Ken G in the Gulf of Oman on Dec 22. Dec 21-22: Iran also reported two to four earlier tanker fires; unclaimed drone attacks hit tankers off Iraq.",
+   "text": "Dec 24: Iran's Army says four more tankers hit mines overnight (11 in two days) and the IRGC Navy says three more burned; the IRGC also says it destroyed a fourth US unmanned boat and shot down a 60th MQ-9, none independently confirmed. UKMTO, via Middle East Eye, reports a projectile hit an anchored tanker 22 nm north of Sohar with several casualties.",
    "sources": [
+    {
+     "id": "tg_irna_43514",
+     "title": "IRNA English Telegram, four more tankers catch fire after mines (Iranian Army), Dec 24",
+     "url": "https://t.me/Irna_en/43514"
+    },
+    {
+     "id": "tg_irna_43521",
+     "title": "IRNA English Telegram, three tankers hit mines in Hormuz (IRGC Navy), Dec 24",
+     "url": "https://t.me/Irna_en/43521"
+    },
+    {
+     "id": "tg_irna_43520",
+     "title": "IRNA English Telegram, fourth US unmanned surface vessel destroyed in Hormuz (IRGC Navy), Dec 24",
+     "url": "https://t.me/Irna_en/43520"
+    },
+    {
+     "id": "mee_1224_sohar",
+     "title": "Middle East Eye live blog, Projectile hits tanker off Oman, causing several casualties (Dec 24)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/projectile-hits-tanker-oman-causing-several-casualties"
+    },
     {
      "id": "tg_irna_43502",
      "title": "IRNA English Telegram, two more tankers catch fire in Hormuz after mines (IRGC Navy), Dec 23",
@@ -12688,34 +13144,24 @@
      "id": "bbc_1221_hormuz",
      "title": "BBC Verify, Hormuz ship attacks reach new weekly record (Dec 21)",
      "url": "https://www.bbc.co.uk/news/articles/cmn002vzxyg9o"
-    },
-    {
-     "id": "mee_1222_hormuz",
-     "title": "Middle East Eye live blog, Two tankers explode in Hormuz, Iran says (Dec 22)",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-tankers-explode-hormuz-iran-says"
-    },
-    {
-     "id": "tg_irna_43468",
-     "title": "IRNA English Telegram, three tankers catch fire in Hormuz after hitting sea mines (Navy/IRGC Navy), Dec 22",
-     "url": "https://t.me/Irna_en/43468"
-    },
-    {
-     "id": "aj_1221_hormuz",
-     "title": "Al Jazeera, Two more ships attacked in Hormuz as Iran remains defiant (Dec 21)",
-     "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant"
-    },
-    {
-     "id": "tg_tasnim_54485",
-     "title": "Tasnim English Telegram, Iranian Navy: errant tanker hit a naval mine east of Hormuz, Dec 20",
-     "url": "https://t.me/Tasnimnews_en/54485"
-    },
-    {
-     "id": "tg_tasnim_54490",
-     "title": "Tasnim English Telegram, container ship in Hormuz Southern Corridor hit and on fire, Dec 20",
-     "url": "https://t.me/Tasnimnews_en/54490"
     }
    ],
    "claims": [
+    {
+     "who": "Iranian Army",
+     "says": "Four more tankers hit sea mines east of Hormuz overnight; 11 in two days.",
+     "source": "tg_irna_43514"
+    },
+    {
+     "who": "IRGC Navy",
+     "says": "Three tankers hit mines Dec 24; a fourth US unmanned boat destroyed.",
+     "source": "tg_irna_43521"
+    },
+    {
+     "who": "UKMTO (via Middle East Eye)",
+     "says": "Unidentified projectile hit an anchored tanker 22 nm north of Sohar, causing several casualties.",
+     "source": "mee_1224_sohar"
+    },
     {
      "who": "IRGC Navy",
      "says": "Two tankers hit mines north of Khasab and east of Musandam on Dec 23.",
@@ -12725,21 +13171,6 @@
      "who": "CENTCOM",
      "says": "Disabled the M/V Ken G in the Gulf of Oman on Dec 22 for violating the blockade.",
      "source": "dvids_1222_kenG"
-    },
-    {
-     "who": "Iranian Navy / IRGC Navy",
-     "says": "Tankers that ignored its rules hit mines and caught fire in the eastern and western strait on Dec 21-22.",
-     "source": "tg_irna_43468"
-    },
-    {
-     "who": "UKMTO (via Al Jazeera)",
-     "says": "Tanker and bulk carrier hit by projectiles on Dec 20 and caught fire; no casualties.",
-     "source": "aj_1221_hormuz"
-    },
-    {
-     "who": "Iran (Navy)",
-     "says": "An errant tanker entered a restricted zone east of the strait and caught fire after hitting a naval mine.",
-     "source": "tg_tasnim_54485"
     }
    ],
    "points": [
@@ -12777,9 +13208,24 @@
   {
    "id": "red-sea-lane",
    "name": "Red Sea / Bab el-Mandeb",
-   "status": "ONE_PARTY",
-   "text": "Dec 22: the Houthis say they struck Saudi Aramco's Riyadh HQ, the Uthmaniyah gas plant, Jizan port and a base in Samtah after a strike on a Sanaa camp that the Houthi ministry says killed at least 17; Saudi Arabia says it intercepted drones and a missile (claims, not independently verified). Dec 20-21: reports of strikes on Jeddah, Jazan and Ras Isa.",
+   "status": "DISPUTED",
+   "text": "Dec 24: the Houthis say they struck Riyadh's power station and refinery, the Yanbu refinery and the Shedgum gas plant, while Saudi Arabia says it intercepted a missile and drones (claims, not independently verified). Fighting for Taiz continues; the Houthis say Saudi jets flew 156 raids on Dec 23.",
    "sources": [
+    {
+     "id": "tg_army21ye_4290",
+     "title": "Houthi military spokesman Telegram (Arabic), three operations on Riyadh power station 10, Yanbu refinery and Riyadh refinery, Dec 24",
+     "url": "https://t.me/army21ye/4290"
+    },
+    {
+     "id": "aj_1224_saudi",
+     "title": "Al Jazeera, Saudi forces down missile, drones as Houthis claim hits on energy sites (Dec 24)",
+     "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites"
+    },
+    {
+     "id": "tg_army21ye_4289",
+     "title": "Houthi military spokesman Telegram (Arabic), 156 Saudi air strikes in 24 hours, Dec 23",
+     "url": "https://t.me/army21ye/4289"
+    },
     {
      "id": "ct_1222",
      "title": "ISW/CTP, Iran Update, December 22, 2026",
@@ -12804,19 +13250,19 @@
      "id": "tg_army21ye_4282",
      "title": "Houthi military spokesman Telegram (Arabic), three operations on Jeddah, Jazan port and Riyadh pumping station 5, Dec 20",
      "url": "https://t.me/army21ye/4282"
-    },
-    {
-     "id": "aj_1220_jeddah",
-     "title": "Al Jazeera (AFP), Saudi-led coalition says Houthi drone hits Jeddah gas facility (Dec 20)",
-     "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility"
-    },
-    {
-     "id": "tg_army21ye_4277",
-     "title": "Houthi military spokesman Telegram (Arabic), Jeddah port and all Saudi Red Sea ports will be targets, Dec 19",
-     "url": "https://t.me/army21ye/4277"
     }
    ],
    "claims": [
+    {
+     "who": "Houthi military spokesman",
+     "says": "Struck Riyadh power station and refinery, the Yanbu refinery and Shedgum gas plant on Dec 24.",
+     "source": "tg_army21ye_4290"
+    },
+    {
+     "who": "Saudi-led coalition (via Al Jazeera)",
+     "says": "Intercepted a ballistic missile and four drones; no injuries.",
+     "source": "aj_1224_saudi"
+    },
     {
      "who": "Houthi military spokesman",
      "says": "Struck Aramco HQ, Uthmaniyah gas plant, Jizan port and a Samtah base on Dec 22.",
@@ -12826,16 +13272,6 @@
      "who": "Saudi Joint Forces Command (via ISW/CTP)",
      "says": "Intercepted two drones over Riyadh and a drone and missile elsewhere.",
      "source": "ct_1222"
-    },
-    {
-     "who": "Saudi energy ministry (via Middle East Eye)",
-     "says": "A strike on Jazan port killed a Filipino worker and injured two.",
-     "source": "mee_1221_recap"
-    },
-    {
-     "who": "Houthi military spokesman",
-     "says": "Three operations on Dec 20 hit Jeddah, Jazan port and a Riyadh pumping station.",
-     "source": "tg_army21ye_4282"
     }
    ],
    "points": [
@@ -12909,22 +13345,23 @@
   {
    "label": "Gaza: killed since Oct 2023",
    "category": "casualties",
-   "asOf": "2026-12-23",
-   "asOfNote": "Dec 23, 2026",
+   "asOf": "2026-12-24",
+   "asOfNote": "Dec 24, 2026",
    "status": "DISPUTED",
    "rows": [
     {
-     "who": "Gaza health ministry (Telegram, Dec 23)",
-     "value": "74,962 killed, 176,732 injured (does not separate fighters)",
-     "source": "tg_mohgaza_7853"
+     "who": "Gaza health ministry (Telegram, Dec 24)",
+     "value": "74,968 killed, 176,750 injured (does not separate fighters)",
+     "source": "tg_mohgaza_7858"
     },
     {
      "who": "Israeli military",
      "value": "No comparable total; says many killed were fighters"
     }
    ],
-   "note": "Figure was 74,956 on Dec 22, 74,947 on Dec 21, 74,944 on Dec 20 and 74,933 on Dec 19. Cumulative total as posted by the ministry on Dec 23.",
+   "note": "Figure was 74,962 on Dec 23, 74,956 on Dec 22, 74,947 on Dec 21 and 74,944 on Dec 20. Cumulative total as posted by the ministry on Dec 24.",
    "sources": [
+    "tg_mohgaza_7858",
     "tg_mohgaza_7853",
     "tg_mohgaza_7843",
     "tg_mohgaza_7841",
@@ -12934,17 +13371,21 @@
     "tg_mohgaza_7817",
     "tg_mohgaza_7812",
     "tg_mohgaza_7810",
-    "tg_mohgaza_7808",
-    "tg_mohgaza_7807"
+    "tg_mohgaza_7808"
    ]
   },
   {
    "label": "Gaza: killed since the Oct 10, 2025 ceasefire",
    "category": "casualties",
-   "asOf": "2026-12-23",
-   "asOfNote": "Dec 23, 2026 (Gaza health ministry Telegram; OCHA to Dec 14)",
+   "asOf": "2026-12-24",
+   "asOfNote": "Dec 24, 2026 (Gaza health ministry Telegram; OCHA to Dec 14)",
    "status": "DISPUTED",
    "rows": [
+    {
+     "who": "Gaza health ministry (Telegram, Dec 24)",
+     "value": "1,829 killed, 6,601 injured since the ceasefire; 860 bodies recovered; six deaths and 18 injuries reached hospitals in the 24 hours to Dec 24; 74,968 killed overall. (Al Jazeera cites 1,833 killed and 6,583 wounded.)",
+     "source": "tg_mohgaza_7858"
+    },
     {
      "who": "Gaza health ministry (Telegram, Dec 23)",
      "value": "1,823 killed, 6,583 injured since the ceasefire; 860 bodies recovered; six deaths (five new, one from earlier injuries) and 23 injuries reached hospitals in the 24 hours to Dec 23; 74,962 killed overall",
@@ -12992,6 +13433,7 @@
    ],
    "note": "UN verification lags; counts cover different periods. The MoH post dates the ceasefire to Oct 11; the map keeps the Oct 10 label. The Israeli military row dates from Nov 11 (Reuters).",
    "sources": [
+    "tg_mohgaza_7858",
     "tg_mohgaza_7853",
     "tg_mohgaza_7845",
     "tg_mohgaza_7843",
@@ -13001,9 +13443,7 @@
     "tg_mohgaza_7833",
     "tg_mohgaza_7831",
     "tg_mohgaza_7817",
-    "tg_mohgaza_7812",
-    "tg_mohgaza_7810",
-    "ocha_1210"
+    "tg_mohgaza_7812"
    ]
   },
   {
@@ -16784,6 +17224,106 @@
    "id": "aj_1223_trump",
    "title": "Al Jazeera, US backs Israel on Hamas: Key takeaways from Trump-Eisenkot meeting (Dec 23)",
    "url": "https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting"
+  },
+  {
+   "id": "tg_mohgaza_7858",
+   "title": "Gaza Ministry of Health Telegram, daily statistical report, Dec 24",
+   "url": "https://t.me/MOHMediaGaza/7858"
+  },
+  {
+   "id": "tg_army21ye_4290",
+   "title": "Houthi military spokesman Telegram (Arabic), three operations on Riyadh power station 10, Yanbu refinery and Riyadh refinery, Dec 24",
+   "url": "https://t.me/army21ye/4290"
+  },
+  {
+   "id": "tg_army21ye_4291",
+   "title": "Houthi military spokesman Telegram (Arabic), strike on Shedgum gas plant, Dec 24",
+   "url": "https://t.me/army21ye/4291"
+  },
+  {
+   "id": "aj_1224_saudi",
+   "title": "Al Jazeera, Saudi forces down missile, drones as Houthis claim hits on energy sites (Dec 24)",
+   "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites"
+  },
+  {
+   "id": "mee_1224_yemen",
+   "title": "Middle East Eye, Attacks by Yemen's Houthis injure civilians in Taiz as clashes continue (Dec 24)",
+   "url": "https://www.middleeasteye.net/news/attacks-yemen-houthis-injure-civilians-taiz-clashes-continue-saudi-led-coalition"
+  },
+  {
+   "id": "tg_army21ye_4289",
+   "title": "Houthi military spokesman Telegram (Arabic), 156 Saudi air strikes in 24 hours, Dec 23",
+   "url": "https://t.me/army21ye/4289"
+  },
+  {
+   "id": "ct_1223",
+   "title": "ISW/CTP, Iran Update, December 23, 2026",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-december-23-2026"
+  },
+  {
+   "id": "mee_1224_sohar",
+   "title": "Middle East Eye live blog, Projectile hits tanker off Oman, causing several casualties (Dec 24)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/projectile-hits-tanker-oman-causing-several-casualties"
+  },
+  {
+   "id": "tg_irna_43514",
+   "title": "IRNA English Telegram, four more tankers catch fire after mines (Iranian Army), Dec 24",
+   "url": "https://t.me/Irna_en/43514"
+  },
+  {
+   "id": "tg_irna_43521",
+   "title": "IRNA English Telegram, three tankers hit mines in Hormuz (IRGC Navy), Dec 24",
+   "url": "https://t.me/Irna_en/43521"
+  },
+  {
+   "id": "tg_irna_43516",
+   "title": "IRNA English Telegram, IRGC downs 60th US MQ-9 near Jask, Dec 24",
+   "url": "https://t.me/Irna_en/43516"
+  },
+  {
+   "id": "tg_irna_43520",
+   "title": "IRNA English Telegram, fourth US unmanned surface vessel destroyed in Hormuz (IRGC Navy), Dec 24",
+   "url": "https://t.me/Irna_en/43520"
+  },
+  {
+   "id": "mee_1224_reaper",
+   "title": "Middle East Eye live blog, Iran says it has shot down 60 US Reaper drones (Dec 24)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-it-has-shot-down-60-us-reaper-drones"
+  },
+  {
+   "id": "tg_idf_19651",
+   "title": "IDF Telegram, IDF and ISA eliminate Islamic Jihad naval chief in Gaza City, Dec 23",
+   "url": "https://t.me/idfofficial/19651"
+  },
+  {
+   "id": "tg_idf_19654",
+   "title": "IDF Telegram, IDF eliminated a Hamas naval company commander, Dec 24",
+   "url": "https://t.me/idfofficial/19654"
+  },
+  {
+   "id": "aj_1224_gaza",
+   "title": "Al Jazeera, Israeli strike kills two in Gaza as children's hospital generator fails (Dec 24)",
+   "url": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails"
+  },
+  {
+   "id": "tg_mohgaza_7856",
+   "title": "Gaza Ministry of Health Telegram (Arabic), second main generator at al-Rantisi children's hospital stopped, Dec 23",
+   "url": "https://t.me/MOHMediaGaza/7856"
+  },
+  {
+   "id": "mee_1224_rantisi",
+   "title": "Middle East Eye live blog, Gaza's last specialist children's hospital faces closure within 24 hours (Dec 24)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/gazas-last-specialist-childrens-hospital-faces-closure-within-24-hours"
+  },
+  {
+   "id": "am_1224_hezbollah",
+   "title": "Al-Monitor (Reuters), Hezbollah suspends Lebanon protests for Christmas holiday (Dec 24)",
+   "url": "https://www.al-monitor.com/originals/2026/12/hezbollah-suspends-lebanon-protests-christmas-holiday"
+  },
+  {
+   "id": "aj_1224_church",
+   "title": "Al Jazeera, Church vandalised ahead of Christmas in Syria (Dec 24)",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/church-vandalised-ahead-of-christmas-in-syria"
   }
  ]
 }
