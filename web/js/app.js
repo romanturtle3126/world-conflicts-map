@@ -58,7 +58,7 @@
   }
 
   function boot() {
-    initTabs(); initPanZoom(); initSheet(); initReplay(); initRefresh(); initLinks(); initBack(); initModal(); initSearch();
+    initTabs(); initPanZoom(); initSheet(); initStatPage(); initReplay(); initRefresh(); initLinks(); initBack(); initModal(); initSearch();
     fetchJSON("maps.json").then(function (m) {
       S.maps = m.maps;
       var want = params.get("map") || store("map") || S.maps[0].id;
@@ -626,6 +626,22 @@
     var fallback = function () { var t = document.createElement("textarea"); t.value = url; document.body.appendChild(t); t.select(); try { document.execCommand("copy"); done(); } catch (e) { prompt("Copy this link:", url); } t.remove(); };
     if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(done, fallback); else fallback();
   }
+  // Render a "what happened" text as bullets whenever it has real structure:
+  // explicit line breaks win; otherwise 3+ sentences become one bullet each.
+  // Short texts (1-2 sentences) stay prose. Abbreviations and decimals are
+  // protected so the sentence split does not break on "Dec. 22" or "1.5".
+  function bulletsHTML(text) {
+    if (!text) return "";
+    var lines = String(text).split(/\n+/).map(function (x) { return x.replace(/^\s*[\u2022\-\*]\s*/, "").trim(); }).filter(Boolean);
+    if (lines.length < 2) {
+      var t = String(text).replace(/(\d)\.(\d)/g, "$1\u0001$2")
+        .replace(/\b(U\.S|U\.K|U\.N|e\.g|i\.e|Mr|Mrs|Dr|St|vs|approx|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)\./g, "$1\u0001");
+      var parts = t.match(/[^.!?]+[.!?]+["')\]]*|[^.!?]+$/g) || [t];
+      lines = parts.map(function (x) { return x.replace(/\u0001/g, ".").trim(); }).filter(Boolean);
+    }
+    if (lines.length < 3) return "<p>" + esc(text) + "</p>";
+    return '<ul class="blts">' + lines.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>";
+  }
   function showIncident(id, fly) {
     var i = S.doc.events.filter(function (x) { return x.id === id; })[0];
     if (!i) { var ln = laneById(id); return ln ? showLane(ln) : hideSheet(); }
@@ -641,7 +657,7 @@
     }
     var h = '<div class="shead"><span class="d" style="background:' + esc(g.color) + '"></span>' + esc(g.label) + " · " + esc(TYPE_NAME[i.type] || i.type) + " " + badge(i.status) + tags(i) + '<button class="share" aria-label="Share a link to this event">Share</button><button class="close" aria-label="Close">×</button></div>' +
       "<h2>" + esc(i.title) + '</h2><div class="smeta">' + esc(dateText(i)) + " · " + esc(i.oblast) + " · " + esc(i.front) + (i.place && i.title.indexOf(i.place) < 0 ? " · " + esc(i.place) : "") + " · position: " + esc(PREC[i.coordPrecision] || i.coordPrecision) + "</div>" +
-      '<div class="slab">WHAT HAPPENED</div><p>' + esc(i.caption) + "</p>";
+      '<div class="slab">WHAT HAPPENED</div>' + bulletsHTML(i.caption);
     if (i.claims) h += '<div class="slab">WHO SAYS WHAT</div>' + partyBlock(i.claims);
     if (i.numbers) h += '<div class="slab">' + esc(i.numbers.label).toUpperCase() + "</div>" + claimsBlock(i.numbers, i.numbers.independent ? [i.numbers.independent] : []);
     var cov = mapRoomCoverage(i.id);
@@ -873,6 +889,14 @@
   }
 
   /* ---------- Stats ---------- */
+  function statFigure(f) {
+    if (f.headline) return f.headline;
+    if (f.sub) return f.sub;
+    var v = (f.ukraine && f.ukraine.value) || (f.russia && f.russia.value) || (f.rows && f.rows[0] && f.rows[0].text) || "";
+    v = String(v).split(";")[0].trim();
+    if (v.length > 56) v = v.slice(0, 56).replace(/\s+\S*$/, "") + "\u2026";
+    return v;
+  }
   function renderStats() {
     var counts = {}, total = 0;
     S.doc.events.forEach(function (e) { counts[e.status] = (counts[e.status] || 0) + 1; total++; });
@@ -881,28 +905,54 @@
     var h = '<div class="scard"><h3>Events on the map by label</h3><div class="bars">' + Object.keys(STATUS).map(function (k) {
       return '<div class="row">' + badge(k) + '<div class="track"><div class="fill" data-w="' + (100 * (counts[k] || 0) / max).toFixed(1) + '" style="background:' + colors[k] + '"></div></div><span class="n">' + (counts[k] || 0) + "</span></div>";
     }).join("") + "</div></div>";
+    // Summary: the latest statistic in each category, as compact tiles that fit
+    // on one screen; the button (and each tile) opens the full details page.
     var byCat = {};
-    S.doc.stats.forEach(function (f) { (byCat[f.category] = byCat[f.category] || []).push(f); });
+    S.doc.stats.forEach(function (f, ix) { (byCat[f.category] = byCat[f.category] || []).push({ f: f, ix: ix }); });
+    Object.keys(byCat).forEach(function (c) { byCat[c].sort(function (a, b) { return (a.f.asOf || "") < (b.f.asOf || "") ? -1 : 1; }); });
+    var cats = Object.keys(CATS).filter(function (c) { return byCat[c]; });
+    if (cats.length) {
+      h += '<div class="sect">MAJOR STATISTICS</div><div class="sgrid">' + cats.map(function (c) {
+        var e = byCat[c][byCat[c].length - 1], f = e.f;
+        return '<button class="stile" data-stat="' + e.ix + '"><span class="sl">' + esc(f.label) + '</span><span class="sf">' + esc(statFigure(f)) + '</span><span class="sa">as of ' + esc(f.asOfNote || fmtDate(f.asOf)) + "</span></button>";
+      }).join("") + "</div>";
+    }
+    h += '<button class="bigbtn" id="statopen">Full details \u00b7 all ' + S.doc.stats.length + ' statistics</button>';
+    $("#stats").innerHTML = h;
+    // Details page: everything the Stats tab used to show, scrollable.
+    var d = "";
     var dip = S.doc.events.filter(function (e) { return e.type === "diplomacy"; }).sort(function (a, b) { return a.date < b.date ? 1 : -1; });
-    if (dip.length) h += '<div class="sect">DIPLOMACY TIMELINE</div><div class="scard tline">' + dip.map(function (e) {
+    if (dip.length) d += '<div class="sect">DIPLOMACY TIMELINE</div><div class="scard tline">' + dip.map(function (e) {
       return '<a class="tl" href="#/map/' + encodeURIComponent(e.id) + '" data-go="' + esc(e.id) + '"><span class="td">' + esc(dateText(e)) + "</span><span>" + esc(e.caption) + " " + badge(e.status) + "</span></a>";
     }).join("") + "</div>";
-    Object.keys(CATS).forEach(function (c) {
-      if (!byCat[c]) return;
-      h += '<div class="sect">' + CATS[c] + "</div>" + byCat[c].map(statCard).join("");
+    cats.forEach(function (c) {
+      d += '<div class="sect">' + CATS[c] + "</div>" + byCat[c].map(function (e) { return statCard(e.f, e.ix); }).join("");
     });
-    $("#stats").innerHTML = h;
-    $$("#stats a[data-go]").forEach(function (a) { a.onclick = function (e) { e.preventDefault(); nav("map", a.dataset.go, false, true); }; });
+    $("#statpagebody").innerHTML = d;
+    $$("#statpage a[data-go]").forEach(function (a) { a.onclick = function (e) { e.preventDefault(); closeStatPage(); nav("map", a.dataset.go, false, true); }; });
+    var open = $("#statopen");
+    if (open) open.onclick = function () { openStatPage(); };
+    $$("#stats .stile").forEach(function (b) { b.onclick = function () { openStatPage(+b.dataset.stat); }; });
     if (route().tab === "stats") animateBars();
   }
-  function statCard(f) {
-    var h = '<div class="scard"><div class="sthead"><h3>' + esc(f.label) + "</h3>" + (f.status ? badge(f.status) : "") + '</div><div class="asof">as of ' + esc(f.asOfNote || fmtDate(f.asOf)) + "</div>";
+  function openStatPage(ix) {
+    var pg = $("#statpage"); pg.hidden = false;
+    if (ix != null) { var t = $("#st-" + ix); if (t) { $("#statpagescroll").scrollTop = Math.max(0, t.offsetTop - 70); return; } }
+    $("#statpagescroll").scrollTop = 0;
+  }
+  function closeStatPage() { $("#statpage").hidden = true; }
+  function initStatPage() {
+    $("#spback").onclick = closeStatPage;
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !$("#statpage").hidden) closeStatPage(); });
+  }
+  function statCard(f, ix) {
+    var h = '<div class="scard"' + (ix != null ? ' id="st-' + ix + '"' : "") + '><div class="sthead"><h3>' + esc(f.label) + "</h3>" + (f.status ? badge(f.status) : "") + '</div><div class="asof">as of ' + esc(f.asOfNote || fmtDate(f.asOf)) + "</div>";
     if (f.headline) h += '<div class="big"' + (f.tone ? ' style="color:' + esc(f.tone) + '"' : "") + ">" + esc(f.headline) + "</div>";
     if (f.sub) h += '<div class="ssub">' + esc(f.sub) + "</div>";
     if (f.series && f.series.length > 1) h += spark(f.series);
     if (f.rows) h += partyBlock(f.rows);
     else if (f.ukraine || f.russia) h += claimsBlock(f, f.independent);
-    if (f.text) h += '<p class="stext">' + esc(f.text) + "</p>";
+    if (f.text) h += bulletsHTML(f.text);
     if (f.note) h += '<p class="note">' + esc(f.note) + "</p>";
     if (f.sources && f.sources.length) h += srcList(f.sources.map(function (id) { return S.srcById[id] || { id: id, title: id, url: "#" }; }));
     return h + "</div>";

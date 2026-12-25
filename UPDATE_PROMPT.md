@@ -56,6 +56,7 @@ Also refresh `stats` whose figures have new numbers (General Staff daily loss ta
 - `DISPUTED`: the sides' claims conflict. Add a `claims` list with each side's version (and a `numbers` block if it's a count).
 - **Who says what:** whenever Ukraine and Russia (or a side and an independent assessor) describe the same event differently, add `claims`: `[{"who": "Ukraine's Air Force", "says": "...", "source": "<source id>"}, {"who": "Russia's MoD", "says": "...", "source": "<source id>"}]`. Only include a side that actually said something.
 - `UNVERIFIED`: reported but not confirmed, or it is only an analyst's assessment.
+- **Caption format (Dec 24, 2026):** write `caption` as short bullet lines separated by `\n` \u2014 one fact per line (what was hit, the toll as reported, who says what, consequences), not a prose paragraph. The app renders the lines as a bullet list in the event sheet. Keep each line to one plain factual sentence with claims attributed, as before.
 - When unsure, pick the weaker label. Attribute claims in the caption ("Ukraine's Air Force says…", "Russia's MoD claims…").
 
 ## 3. Positions: never invent coordinates
