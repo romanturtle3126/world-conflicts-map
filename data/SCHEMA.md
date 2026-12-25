@@ -51,7 +51,7 @@ The map's settings (region list, allowed coordinate box, default view) live in `
 | `region` | yes | One of the ids in `web/maps.json` → `regions` (Ukraine: `north`, `donbas`, `south`, `crimea-sea`, `rear`, `russia`; Middle East: `gaza`, `westbank`, `lebanon`, `syria`, `israel`, `iran-war`, `gulf`, `yemen`, `iraq`, `iran-internal`). Drives the filter chips. |
 | `oblast` | yes | Province/area name, e.g. `Kharkiv`, `Crimea (occupied)`, `Belgorod Oblast, Russia`. |
 | `front` | yes | Finer grouping, e.g. `Pokrovsk / Dobropillia`, `Rear (Kyiv)`. Reuse existing names. |
-| `type` | yes | `missile`, `drone`, `airstrike`, `artillery`, `energy`, `deep-strike`, `frontline`, `claim`, `ceasefire`, `naval`, `ground`, `diplomacy`, `unrest`, `other`. `diplomacy` events also appear in the Stats tab's diplomacy timeline. |
+| `type` | yes | `missile`, `drone`, `airstrike`, `artillery`, `energy`, `deep-strike`, `frontline`, `claim`, `ceasefire`, `naval`, `ground`, `diplomacy`, `unrest`, `strike`, `territorial`, `combined`, `other`. `strike` = a strike not otherwise typed missile/drone/airstrike/deep-strike; `territorial` = territorial claim or control change; `combined` = combined / multi-domain attack involving several types. `diplomacy` events also appear in the Stats tab's diplomacy timeline. |
 | `status` | yes | See below. |
 | `title` | yes | Short headline, max 140 chars. |
 | `caption` | yes | "What happened", max 1500 chars. |

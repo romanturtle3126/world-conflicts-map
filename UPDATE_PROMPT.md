@@ -98,6 +98,7 @@ Rules:
 - New ids follow `place-MMDD` (lowercase, dashes), e.g. `odesa-1109`; add `-2` if taken. Check existing ids first.
 - Source ids follow `<outlet>_<MMDD>` or similar (e.g. `ki_1109`, `isw_1108`, `reuters_kharkiv_1109`). A new id must not already exist with a different URL.
 - Each new event needs: id, date, region, oblast, front, type, status, title, caption, lat, lon, coordPrecision, place, sources and `read` (`"full"` if you read at least one cited article in full, `"snippet"` if you only saw headlines or previews). Optional: claims, numbers. No other fields.
+- `type` must be exactly one of: missile, drone, airstrike, artillery, energy, deep-strike, frontline, claim, ceasefire, naval, ground, diplomacy, unrest, strike, territorial, combined, other. Do not invent other types — an unlisted type is quarantined.
 - `region` values: `north` (Sumy, Chernihiv, Kharkiv incl. Kupiansk), `donbas` (Donetsk, Luhansk), `south` (Zaporizhzhia, Dnipropetrovsk, Kherson, Mykolaiv, Odesa), `crimea-sea` (Crimea, Black Sea, Sea of Azov), `rear` (Kyiv and all other Ukrainian regions), `russia` (anywhere in Russia incl. border oblasts).
 - `date` is the day the event happened (Kyiv time), not the publication day.
 - If you found nothing new, write the file with `"events": []` and an honest note. That is a valid result.

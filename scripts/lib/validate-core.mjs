@@ -1,7 +1,7 @@
 // Shared data checks for data/<map>.json. Used by validate.mjs (CLI, CI) and merge-update.mjs (daily job).
 // See data/SCHEMA.md for the format these rules enforce.
 
-export const TYPES = ["missile", "drone", "airstrike", "artillery", "energy", "deep-strike", "frontline", "claim", "ceasefire", "naval", "ground", "diplomacy", "unrest", "other"];
+export const TYPES = ["missile", "drone", "airstrike", "artillery", "energy", "deep-strike", "frontline", "claim", "ceasefire", "naval", "ground", "diplomacy", "unrest", "strike", "territorial", "combined", "other"];
 export const STATUSES = ["CONFIRMED", "ONE_PARTY", "DISPUTED", "UNVERIFIED"];
 export const PRECISIONS = ["city", "approx", "oblast"];
 export const STAT_CATEGORIES = ["casualties", "humanitarian", "equipment", "shootdowns", "territory", "diplomacy", "economy", "other"];
