@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastUpdated": "2026-12-25T17:18:07+00:00",
+  "lastUpdated": "2026-12-25T21:25:56+00:00",
   "note": "Auto-pulled headlines. Unverified until reviewed.",
   "feeds": [
    {
@@ -21,7 +21,7 @@
    {
     "source": "DW News",
     "ok": true,
-    "count": 12
+    "count": 13
    },
    {
     "source": "BBC News Europe",
@@ -36,7 +36,7 @@
    {
     "source": "Al Jazeera",
     "ok": true,
-    "count": 4
+    "count": 5
    },
    {
     "source": "UK Ministry of Defence (GOV.UK)",
@@ -56,6 +56,118 @@
   ]
  },
  "items": [
+  {
+   "headline": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+   "source": "BBC News Europe",
+   "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-25T21:14:34.000Z"
+  },
+  {
+   "headline": "Russian attacks damage over 200 apartment buildings in Zaporizhzhia in one week – PM Koretsky",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-vidbudova/4198987-russian-attacks-damage-over-200-apartment-buildings-in-zaporizhzhia-in-one-week-pm-koretsky.html",
+   "date": "2026-12-25T20:32:00.000Z"
+  },
+  {
+   "headline": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+   "source": "Al Jazeera",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
+   "date": "2026-12-25T20:18:38.000Z"
+  },
+  {
+   "headline": "PM Koretsky visits underground school, hospitals during Christmas trip to Zaporizhzhia",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-society/4198985-pm-koretsky-visits-underground-school-hospitals-during-christmas-trip-to-zaporizhzhia.html",
+   "date": "2026-12-25T20:05:00.000Z"
+  },
+  {
+   "headline": "Оперативна інформація станом на 22:00 25.12.2026 щодо відбиття російського вторгнення Попри оголошений режим припинення вогню, противник продовжує наступальні дії та удари по позиціях наших військ і населених пунктах. Загалом від початку цієї доби противник 38 разів атакував…",
+   "source": "General Staff of Ukraine (Telegram)",
+   "official": "Ukraine",
+   "link": "https://t.me/GeneralStaffZSU/43280",
+   "date": "2026-12-25T20:00:17.000Z"
+  },
+  {
+   "headline": "Christmas in Antarctica: Ukrainian polar researchers keep home traditions alive",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-society/4198983-christmas-in-antarctica-ukrainian-polar-researchers-keep-home-traditions-alive.html",
+   "date": "2026-12-25T19:40:00.000Z"
+  },
+  {
+   "headline": "Russian forces attack civilian car in Zaporizhzhia region on Christmas, one killed, two injured",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-ato/4198975-russian-forces-attack-civilian-car-in-zaporizhzhia-region-on-christmas-one-killed-two-injured.html",
+   "date": "2026-12-25T19:15:00.000Z"
+  },
+  {
+   "headline": "Вайб фронтовых дорог ✨ 🛞 Колеса крутятся, резина трется. Пусть тот, кто ждет, обязательно дождется ❤️ ▫️ Канал Минобороны России в MAКС – только для своих!",
+   "source": "Russian Defence Ministry (Telegram)",
+   "official": "Russia",
+   "link": "https://t.me/mod_russia/70288",
+   "date": "2026-12-25T19:07:38.000Z"
+  },
+  {
+   "headline": "Ukraine receives over $1.4 bln from World Bank",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-economy/4198971-ukraine-receives-over-14-bln-from-world-bank.html",
+   "date": "2026-12-25T18:51:00.000Z"
+  },
+  {
+   "headline": "📆 Главное за день ❗️ В течение суток украинской стороной 3210 раз нарушался режим прекращения огня. На все нарушения ВСУ режима прекращения огня Вооруженными Силами Российской Федерации дан адекватный ответ. 🤝 Награды героям и тем, кто возвращает их в строй: замминистра…",
+   "source": "Russian Defence Ministry (Telegram)",
+   "official": "Russia",
+   "link": "https://t.me/mod_russia/70287",
+   "date": "2026-12-25T18:34:20.000Z"
+  },
+  {
+   "headline": "Falling birth rates: Russia's controversial anti-abortion drive",
+   "source": "DW News",
+   "link": "https://www.dw.com/en/falling-birth-rates-russia-s-controversial-anti-abortion-drive/a-80111404?maca=en-rss-en-all-1573-rdf",
+   "date": "2026-12-25T18:28:00.000Z"
+  },
+  {
+   "headline": "Finnish Border Guard releases aerial photos of crash site of Russian missile",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-emergencies/4198967-finnish-border-guard-releases-aerial-photos-of-crash-site-of-russian-missile.html",
+   "date": "2026-12-25T18:27:00.000Z"
+  },
+  {
+   "headline": "Russians attack civilians as they attempt to flee Orikhiv during ceasefire, killing woman",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/25/8069459/",
+   "date": "2026-12-25T18:23:00.000Z"
+  },
+  {
+   "headline": "UK preparing new program to support Ukraine’s recovery",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-vidbudova/4198963-uk-preparing-new-program-to-support-ukraines-recovery.html",
+   "date": "2026-12-25T18:03:00.000Z"
+  },
+  {
+   "headline": "Достаем шары и гирлянды, готовимся к Новому году ✨ Разведчики группировки «Центр», вышедшие с выполнения боевых задач на Днепропетровском направлении, начали подготовку ко встрече Нового года. 🎄Военнослужащие уже нарядили ёлку шарами, мишурой и гирляндами, водрузив на…",
+   "source": "Russian Defence Ministry (Telegram)",
+   "official": "Russia",
+   "link": "https://t.me/mod_russia/70286",
+   "date": "2026-12-25T17:49:05.000Z"
+  },
+  {
+   "headline": "EUCOM says Ukraine-Russia ceasefire holding over last 24 hrs",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-ato/4198960-eucom-says-ukrainerussia-ceasefire-holding-over-last-24-hrs.html",
+   "date": "2026-12-25T17:41:00.000Z"
+  },
+  {
+   "headline": "US European Command says no major strikes recorded between Russia and Ukraine over past day",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/25/8069456/",
+   "date": "2026-12-25T17:23:00.000Z"
+  },
+  {
+   "headline": "Russian forces continue attacks on Kherson region on Christmas, five civilians injured",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-ato/4198959-russian-forces-continue-attacks-on-kherson-region-on-christmas-five-civilians-injured.html",
+   "date": "2026-12-25T17:20:00.000Z"
+  },
   {
    "headline": "НАТО SHAPE вітає українських воїнів і воїнок із Різдвяними святами Штаб Верховного головнокомандувача Об’єднаних збройних сил НАТО в Європі (SHAPE) та Командування Об’єднаних збройних сил НАТО з операцій (ACO) вітають українських військовослужбовців та військовослужбовиць зі…",
    "source": "General Staff of Ukraine (Telegram)",
@@ -82,7 +194,7 @@
    "date": "2026-12-25T16:15:00.000Z"
   },
   {
-   "headline": "Finnish border guards show photos of crash site of downed Russian missile",
+   "headline": "Finnish border guards post photos of site where downed Russian missile crashed",
    "source": "Ukrainska Pravda",
    "link": "https://www.pravda.com.ua/eng/news/2026/12/25/8069449/",
    "date": "2026-12-25T16:14:00.000Z"
@@ -95,13 +207,19 @@
    "date": "2026-12-25T16:11:43.000Z"
   },
   {
-   "headline": "Russian drone attack injures at least 3 in Kherson Oblast despite ceasefire, officials say",
+   "headline": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+   "source": "BBC News Europe",
+   "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-25T16:09:00.000Z"
+  },
+  {
+   "headline": "Russian drone attacks kill 1, injure at least 5 despite ceasefire, officials say",
    "source": "Kyiv Independent",
    "link": "https://kyivindependent.com/russian-drone-attack-injures-at-least-3-in-kherson-oblast-despite-ceasefire-officials-say/",
    "date": "2026-12-25T16:06:41.000Z"
   },
   {
-   "headline": "Former Russian president Medvedev calls for Kallas and von der Leyen to be burned as \"rabid witches\"",
+   "headline": "Former Russian president Medvedev calls Kallas and von der Leyen \"rabid witches\" who should be burned",
    "source": "Ukrainska Pravda",
    "link": "https://www.pravda.com.ua/eng/news/2026/12/25/8069446/",
    "date": "2026-12-25T15:45:00.000Z"
@@ -397,52 +515,16 @@
    "date": "2026-12-25T10:45:00.000Z"
   },
   {
-   "headline": "\"The city will die if this plant shuts down.\" A report from Zelenskyy's hometown – Kryvyi Rih",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/25/8069418/",
-   "date": "2026-12-25T10:40:00.000Z"
-  },
-  {
-   "headline": "Russia using Christmas ceasefire to transport weapons, military equipment to Crimea – social media",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-ato/4198818-russia-using-christmas-ceasefire-to-transport-weapons-military-equipment-to-crimea-social-media.html",
-   "date": "2026-12-25T10:30:00.000Z"
-  },
-  {
-   "headline": "\"The city will die if this plant shuts down.\" A report from Zelenskyy's hometown – Kryvyi Rih",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/articles/2026/12/25/8069417/",
-   "date": "2026-12-25T10:23:00.000Z"
-  },
-  {
    "headline": "For a Ukrainian family that lost their home in December, the holiday spirit feels out of reach",
    "source": "Kyiv Independent",
    "link": "https://kyivindependent.com/for-a-ukrainian-family-that-lost-their-home-in-december-the-holiday-spirit-feels-out-of-reach/",
    "date": "2026-12-25T10:18:32.000Z"
   },
   {
-   "headline": "Power supply remains difficult in Kyiv and Kyiv region – Ukrenergo",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-economy/4198810-power-supply-remains-difficult-in-kyiv-and-kyiv-region-ukrenergo.html",
-   "date": "2026-12-25T10:16:00.000Z"
-  },
-  {
-   "headline": "Ukraine: Christmas ceasefire largely holding despite minor violations",
+   "headline": "Ukraine: 48-hour Christmas ceasefire with Russia comes to an end",
    "source": "DW News",
-   "link": "https://www.dw.com/en/ukraine-christmas-ceasefire-largely-holding-despite-minor-violations/live-80289926?maca=en-rss-en-all-1573-rdf",
+   "link": "https://www.dw.com/en/ukraine-48-hour-christmas-ceasefire-with-russia-comes-to-an-end/live-80289926?maca=en-rss-en-all-1573-rdf",
    "date": "2026-12-25T10:03:00.000Z"
-  },
-  {
-   "headline": "Ukraine to secure $13.53 mln in grant funding for hazardous waste management",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-economy/4198803-ukraine-to-secure-1353-mln-in-grant-funding-for-hazardous-waste-management.html",
-   "date": "2026-12-25T10:00:00.000Z"
-  },
-  {
-   "headline": "SSU identifies three groups vulnerable to Russian influence at home and abroad",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-society/4198805-ssu-identifies-three-groups-vulnerable-to-russian-influence-at-home-and-abroad.html",
-   "date": "2026-12-25T09:40:00.000Z"
   },
   {
    "headline": "До начала действия перемирия с 19 по 23 декабря Вооруженными Силами Российской Федерации нанесено два массированных и 12 групповых ударов, в результате которых поражены предприятия военной промышленности Украины, места производства и хранения крылатых ракет…",
@@ -466,34 +548,10 @@
    "date": "2026-12-25T09:29:44.000Z"
   },
   {
-   "headline": "Mick Jagger wishes Ukrainians Merry Christmas: “We are all thinking of you”",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-society/4198794-mick-jagger-wishes-ukrainians-merry-christmas-we-are-all-thinking-of-you.html",
-   "date": "2026-12-25T09:20:00.000Z"
-  },
-  {
    "headline": "Russia launches 101 attacks on Ukrainian forces despite Christmas ceasefire, General Staff says",
    "source": "Kyiv Independent",
    "link": "https://kyivindependent.com/russia-launches-101-attacks-on-ukrainian-forces-despite-christmas-ceasefire-general-staff-says/",
    "date": "2026-12-25T09:10:58.000Z"
-  },
-  {
-   "headline": "Russian attacks kill two and injure six residents of Donetsk region in 24 hours",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-ato/4198770-russian-attacks-kill-two-and-injure-six-residents-of-donetsk-region-in-24-hours.html",
-   "date": "2026-12-25T08:59:00.000Z"
-  },
-  {
-   "headline": "101 clashes reported on front line despite ceasefire, with heaviest fighting in Pokrovsk and Kostiantynivka sectors",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-ato/4198768-101-clashes-reported-on-front-line-despite-ceasefire-with-heaviest-fighting-in-pokrovsk-and-kostiantynivka-sectors.html",
-   "date": "2026-12-25T08:28:00.000Z"
-  },
-  {
-   "headline": "Russian drone attack on Kherson high-rise injures two overnight",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-ato/4198764-russian-drone-attack-on-kherson-highrise-injures-two-overnight.html",
-   "date": "2026-12-25T07:58:00.000Z"
   },
   {
    "headline": "General Staff: Russia has lost 1,704,626 troops in Ukraine since Feb. 24, 2022",
@@ -507,12 +565,6 @@
    "official": "Russia",
    "link": "https://t.me/mod_russia/70274",
    "date": "2026-12-25T07:37:32.000Z"
-  },
-  {
-   "headline": "Ukraine celebrates Christmas today",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-society/4198753-ukraine-celebrates-christmas-today.html",
-   "date": "2026-12-25T07:32:00.000Z"
   },
   {
    "headline": "Ничто так не поддержит бойцов на передовой, как весточка из дома или собранная с любовью посылка. «Радуются конечно, что о них не забывают», — так описывает реакцию солдат начальник 3 отделения почтовой связи 2 бригады управления 51 общевойсковой армии группировки «Центр»…",
@@ -612,12 +664,6 @@
    "date": "2026-12-24T17:14:43.000Z"
   },
   {
-   "headline": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-   "source": "BBC News Europe",
-   "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-24T17:14:35.000Z"
-  },
-  {
    "headline": "О проявлениях неонацизма на Украине Это реальная политика, которая заключается в отмене культуры, в запрете языка, в сжигании книг – так, как это делали нацисты в 30-х годах в Германии. Но если кто-то не хочет этого замечать, то это не значит, что этого нет. Подробнее – на…",
    "source": "Russian Defence Ministry (Telegram)",
    "official": "Russia",
@@ -683,12 +729,6 @@
    "official": "Russia",
    "link": "https://t.me/mod_russia/70254",
    "date": "2026-12-24T13:24:00.000Z"
-  },
-  {
-   "headline": "Kremlin dismisses calls to extend 48-hour Ukraine truce",
-   "source": "BBC News Europe",
-   "link": "https://www.bbc.co.uk/news/videos/c6800l3d0jxeo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-24T13:22:27.000Z"
   },
   {
    "headline": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
@@ -1098,55 +1138,6 @@
    "source": "BBC News Europe",
    "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-22T20:04:03.000Z"
-  },
-  {
-   "headline": "Оперативна інформація станом на 22:00 22.12.2026 щодо відбиття російського вторгнення Загалом від початку цієї доби відбулося 88 бойових зіткнень. Противник завдав 41 авіаційний удар, скинув 145 керованих авіабомб. Крім того, залучив для ураження 6104 дрони-камікадзе та…",
-   "source": "General Staff of Ukraine (Telegram)",
-   "official": "Ukraine",
-   "link": "https://t.me/GeneralStaffZSU/43258",
-   "date": "2026-12-22T20:01:03.000Z"
-  },
-  {
-   "headline": "❗️❗️❗️ Нам докладывают, что на передний край успешно переброшены первые расчёты Дедов Морозов. ▫️ На местах подтверждают: прибытие прошло штатно, груз с подарками и мандаринами доставлен в полном объёме. 📸 Публикуем первые кадры объективного контроля с…",
-   "source": "Russian Defence Ministry (Telegram)",
-   "official": "Russia",
-   "link": "https://t.me/mod_russia/70203",
-   "date": "2026-12-22T19:09:39.000Z"
-  },
-  {
-   "headline": "❗️❗️❗️ Нам докладывают, что на передний край успешно переброшены первые расчёты Дедов Морозов. ▫️ На местах подтверждают: прибытие прошло штатно, груз с подарками и мандаринами доставлен в полном объёме. 📸 Публикуем первые кадры объективного контроля с позиций. 🔹 MAКС –…",
-   "source": "Russian Defence Ministry (Telegram)",
-   "official": "Russia",
-   "link": "https://t.me/mod_russia/70202",
-   "date": "2026-12-22T19:01:20.000Z"
-  },
-  {
-   "headline": "📆 Главное за день 🤝 Сегодня мы снова в едином строю: Министр обороны РФ Андрей Белоусов открыл скульптурную композицию в городе Курске, посвященную боевому братству российских и корейских военнослужащих. 👊 Бьем в глубину: ударили по объектам энергетики, транспортной и…",
-   "source": "Russian Defence Ministry (Telegram)",
-   "official": "Russia",
-   "link": "https://t.me/mod_russia/70201",
-   "date": "2026-12-22T18:33:43.000Z"
-  },
-  {
-   "headline": "Врагу не устоять – продолжаем накатывать! Сегодня +2 💪 #СобытиеДня 🔹 MAКС – территория СВОих",
-   "source": "Russian Defence Ministry (Telegram)",
-   "official": "Russia",
-   "link": "https://t.me/mod_russia/70200",
-   "date": "2026-12-22T18:00:56.000Z"
-  },
-  {
-   "headline": "Ангелы-хранители в «чёрных беретах» Военные медики 61-й отдельной бригады морской пехоты группировки «Центр» продолжают выполнять задачи по медицинскому обеспечению военнослужащих. 🩸 На переднем крае специалисты оперативно останавливают кровотечения, проводят реанимацию и…",
-   "source": "Russian Defence Ministry (Telegram)",
-   "official": "Russia",
-   "link": "https://t.me/mod_russia/70199",
-   "date": "2026-12-22T17:32:35.000Z"
-  },
-  {
-   "headline": "⚡️ В течение дня с 8.00 мск до 20.00 мск дежурными силами ПВО уничтожены 94 украинских беспилотных летательных аппарата самолетного типа над территориями Белгородской, Владимирской, Калужской, Курской, Орловской, Рязанской, Тульской областей и Московского региона. 🔹 Курс на…",
-   "source": "Russian Defence Ministry (Telegram)",
-   "official": "Russia",
-   "link": "https://t.me/mod_russia/70198",
-   "date": "2026-12-22T17:23:17.000Z"
   },
   {
    "headline": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
