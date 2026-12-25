@@ -2,10 +2,11 @@
  "schemaVersion": 1,
  "map": "sudan",
  "meta": {
-  "lastUpdated": "2026-12-24T07:21:41-05:00",
-  "coverage": "2026-10-19 to 2026-12-20",
+  "lastUpdated": "2026-12-25T07:24:09-05:00",
+  "coverage": "2026-10-19 to 2026-12-25",
   "notes": [
-   "Refreshed Dec 24, 2026 (07:20 Toronto) from UN News (read in full). No new battlefield events in the Dec 22-24 window: the Sudan War Monitor Dec 23 roundup covers the already-mapped Nyala, Zalingei, Ghabish, Abu Karinka and Basunda strikes; the UNSC Sudan-Chad exchange was statements only; the polio vaccine drive is a health campaign, not a map event."
+   "Refreshed Dec 25 (07:20 Toronto) from Reuters wire copy, Al Jazeera, and the Sudan Truth Dec 24 evening bulletin (reporting Radio Dabanga, Darfur 24, SUNA and Al Jazeera Net).",
+   "Unmapped leads: reported RSF drone attack on Damazin (Dec 22, single brief mention via Al Jazeera) and a reported drone strike on Roseires youth centre (Dec 25, single draft-source) — neither had a second source."
   ]
  },
  "events": [
@@ -1767,6 +1768,177 @@
     }
    ],
    "read": "full"
+  },
+  {
+   "id": "basunda-1222",
+   "date": "2026-12-22",
+   "region": "east",
+   "oblast": "Gedaref",
+   "front": "East & Port Sudan",
+   "type": "drone",
+   "status": "ONE_PARTY",
+   "title": "Army says drones from Ethiopia fired four missiles at Basunda",
+   "caption": "Sudan's army said a drone that crossed from Ethiopia fired four missiles at military and civilian sites in Basunda on the evening of Dec 22.\nMilitary sources told Al Jazeera Net the strike killed three civilians and three soldiers and wounded others.\nThe foreign ministry said a CH-97 drone flying from the direction of Bahir Dar also hit Taya, east of Doka, the same evening.\nThe army did not say who operated the drones; Ethiopia had not commented on the strike.",
+   "lat": 12.9667,
+   "lon": 35.8333,
+   "coordPrecision": "city",
+   "place": "Basunda",
+   "sources": [
+    {
+     "id": "sudantruth_1224",
+     "title": "Evening Bulletin — December 24, 2026 (Sudan Truth)",
+     "url": "https://sudan-truth.com/en/news/evening-2026-12-24-en/"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "zalingei-1222",
+   "date": "2026-12-22",
+   "region": "darfur",
+   "oblast": "Central Darfur",
+   "front": "Kordofan & Darfur",
+   "type": "drone",
+   "status": "UNVERIFIED",
+   "title": "Attack on Zalingei kills three; goods vehicles reported damaged",
+   "caption": "An attack on Zalingei on Dec 22 killed three people and injured others, Radio Dabanga reported.\nResidents told Dabanga the shelling damaged vehicles loaded with goods travelling from West Darfur toward the south of the state.",
+   "lat": 12.9092,
+   "lon": 23.4706,
+   "coordPrecision": "city",
+   "place": "Zalinjay",
+   "sources": [
+    {
+     "id": "sudantruth_1224",
+     "title": "Evening Bulletin — December 24, 2026 (Sudan Truth)",
+     "url": "https://sudan-truth.com/en/news/evening-2026-12-24-en/"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "doka-1223",
+   "date": "2026-12-23",
+   "region": "east",
+   "oblast": "Gedaref",
+   "front": "East & Port Sudan",
+   "type": "drone",
+   "status": "ONE_PARTY",
+   "title": "Army says drones from Ethiopia struck Doka and Taya again",
+   "caption": "Sudan's army said three missiles hit civilian sites in Doka on Dec 23, a second day of drone attacks it blamed on launches from Ethiopia.\nThe foreign ministry said Taya, east of Doka, was attacked again at dawn on Dec 23 and that a further incursion that evening was engaged inside Sudanese territory.\nNo casualty toll was given for the Dec 23 strikes.",
+   "lat": 13.5167,
+   "lon": 35.7667,
+   "coordPrecision": "city",
+   "place": "Doka",
+   "sources": [
+    {
+     "id": "sudantruth_1224",
+     "title": "Evening Bulletin — December 24, 2026 (Sudan Truth)",
+     "url": "https://sudan-truth.com/en/news/evening-2026-12-24-en/"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "al-naeem-1223",
+   "date": "2026-12-23",
+   "region": "north-darfur",
+   "oblast": "North Darfur",
+   "front": "Kordofan & Darfur",
+   "type": "drone",
+   "status": "UNVERIFIED",
+   "title": "Drone strike on civilian vehicles near Al-Na'eem kills at least 18",
+   "caption": "A strike on two civilian transport vehicles near Al-Na'eem village, in Umm Kaddada locality, killed at least 18 people on the morning of Dec 23.\nRadio Dabanga reported 18 killed and 10 injured; the Darfur Victims Advocacy Organisation put the toll at 19 killed and about 10 injured.\nEyewitnesses quoted by Ultra Sudan said the drone belonged to the Sudanese army; the army has not commented.",
+   "lat": 13.6017,
+   "lon": 26.6876,
+   "coordPrecision": "approx",
+   "place": "Umm Kaddadah",
+   "sources": [
+    {
+     "id": "sudantruth_1224",
+     "title": "Evening Bulletin — December 24, 2026 (Sudan Truth)",
+     "url": "https://sudan-truth.com/en/news/evening-2026-12-24-en/"
+    },
+    {
+     "id": "negarit_1224",
+     "title": "At least 30 killed in four drone attacks in Darfur (Negarit Intel, from Radio Dabanga, Darfur 24 and Ultra Sudan reporting)",
+     "url": "https://negaritintel.com/article/1029"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "sisbaan-1223",
+   "date": "2026-12-23",
+   "region": "darfur",
+   "oblast": "South Darfur",
+   "front": "Kordofan & Darfur",
+   "type": "artillery",
+   "status": "UNVERIFIED",
+   "title": "Shelling hits Sisbaan in Katayla locality; toll reports differ",
+   "caption": "Shelling hit the Sisbaan area of Katayla locality in South Darfur on Dec 23.\nRadio Dabanga said the shelling struck the Sisbaan police station and killed nine people.\nDarfur 24, citing a medical source, said four civilians were killed and others injured in shelling on Wednesday evening.",
+   "lat": 12.0489,
+   "lon": 24.8807,
+   "coordPrecision": "oblast",
+   "place": "Nyala",
+   "sources": [
+    {
+     "id": "sudantruth_1224",
+     "title": "Evening Bulletin — December 24, 2026 (Sudan Truth)",
+     "url": "https://sudan-truth.com/en/news/evening-2026-12-24-en/"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "mistereiha-1223",
+   "date": "2026-12-23",
+   "region": "north-darfur",
+   "oblast": "North Darfur",
+   "front": "Kordofan & Darfur",
+   "type": "airstrike",
+   "status": "UNVERIFIED",
+   "title": "Awakening Council says army aircraft bombed Mistereiha, killing dozens",
+   "caption": "The Sudanese Revolutionary Awakening Council said an army aircraft fired six missiles at Mistereiha on the evening of Dec 23.\nThe council said dozens of residents, including women and children, were killed; the toll could not be independently verified.",
+   "lat": 14.2,
+   "lon": 24.6667,
+   "coordPrecision": "oblast",
+   "place": "Kutum",
+   "sources": [
+    {
+     "id": "sudantruth_1224",
+     "title": "Evening Bulletin — December 24, 2026 (Sudan Truth)",
+     "url": "https://sudan-truth.com/en/news/evening-2026-12-24-en/"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "gallabat-1225",
+   "date": "2026-12-25",
+   "region": "east",
+   "oblast": "Gedaref",
+   "front": "East & Port Sudan",
+   "type": "ground",
+   "status": "ONE_PARTY",
+   "title": "Army says it repelled RSF cross-border attack from Ethiopia near Gallabat",
+   "caption": "Sudan's army said RSF fighters crossed the border from Ethiopia at dawn and attacked its positions near Gallabat in Gedaref state.\nMilitary sources told Al Jazeera the attack was repelled and the attackers withdrew into Ethiopia; the Gallabat border crossing was closed and civilians began leaving the area.\nThe army claimed, via Anadolu, that dozens of RSF fighters were killed or wounded and two air defence systems destroyed — figures no independent source has confirmed.\nA resident on the Ethiopian side of the border told Reuters heavy gunfire was heard in the morning.\nEthiopia's prime minister said a day earlier that no attacks on Sudan would be launched from Ethiopian territory; Sudan's foreign ministry held Ethiopia responsible.",
+   "lat": 12.9667,
+   "lon": 36.15,
+   "coordPrecision": "city",
+   "place": "Qallābāt",
+   "sources": [
+    {
+     "id": "reuters_1225",
+     "title": "Sudan's military says RSF crossed border from Ethiopia and fighting continues (Reuters)",
+     "url": "https://wtbx.com/2026/12/25/sudans-military-says-rsf-crossed-border-from-ethiopia-and-fighting-continues/"
+    },
+    {
+     "id": "aljazeera_1225_gallabat",
+     "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
+     "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia"
+    }
+   ],
+   "read": "full"
   }
  ],
  "lanes": [],
@@ -2286,6 +2458,26 @@
    "id": "unnews_1223_bluenile",
    "title": "UN News: 380,000 people now displaced by the escalation amid 'colossal' needs, Dec 23",
    "url": "https://news.un.org/feed/view/en/story/2026/12/1169061"
+  },
+  {
+   "id": "reuters_1225",
+   "title": "Sudan's military says RSF crossed border from Ethiopia and fighting continues (Reuters)",
+   "url": "https://wtbx.com/2026/12/25/sudans-military-says-rsf-crossed-border-from-ethiopia-and-fighting-continues/"
+  },
+  {
+   "id": "aljazeera_1225_gallabat",
+   "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
+   "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia"
+  },
+  {
+   "id": "sudantruth_1224",
+   "title": "Evening Bulletin — December 24, 2026 (Sudan Truth)",
+   "url": "https://sudan-truth.com/en/news/evening-2026-12-24-en/"
+  },
+  {
+   "id": "negarit_1224",
+   "title": "At least 30 killed in four drone attacks in Darfur (Negarit Intel, from Radio Dabanga, Darfur 24 and Ultra Sudan reporting)",
+   "url": "https://negaritintel.com/article/1029"
   }
  ]
 }
