@@ -1,6 +1,66 @@
 {
   "episodes": [
     {
+      "map": "sudan",
+      "date": "2026-12-25",
+      "window": [
+        "2026-12-18",
+        "2026-12-24"
+      ],
+      "title": "The Map Room — Sudan: Nyala's Camp Market, Drones Across Darfur, and the Siege of Zamzam",
+      "spotifyEpisodeId": "7xfpUTP4zKhvfjKOBagf8U",
+      "durationSec": 1604,
+      "chapters": [
+        {
+          "title": "Nyala: the camp market and the football field",
+          "startSec": 105,
+          "eventIds": [
+            "domaya-1218",
+            "nyala-1219"
+          ]
+        },
+        {
+          "title": "The drone pattern across Darfur and Kordofan",
+          "startSec": 322,
+          "eventIds": [
+            "zalingei-1219",
+            "abu-karinka-1220",
+            "ghabish-1220",
+            "zalingei-1222",
+            "al-naeem-1223",
+            "sisbaan-1223",
+            "mistereiha-1223"
+          ]
+        },
+        {
+          "title": "The eastern border: Basunda, Doka and Taya",
+          "startSec": 517,
+          "eventIds": [
+            "basunda-1219",
+            "basunda-1222",
+            "doka-1223"
+          ]
+        },
+        {
+          "title": "Claims check: the Basunda strike (one party)",
+          "startSec": 652,
+          "eventIds": [
+            "basunda-1222"
+          ]
+        },
+        {
+          "title": "Case file: the Zamzam camp assault, April 2025",
+          "startSec": 928,
+          "eventIds": []
+        },
+        {
+          "title": "The concept: intelligence and the transparent battlefield",
+          "startSec": 1257,
+          "eventIds": []
+        }
+      ]
+    },
+    {
       "map": "middle-east",
       "date": "2026-12-23",
       "window": [
