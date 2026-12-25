@@ -35,7 +35,7 @@ The map's settings (region list, allowed coordinate box, default view) live in `
   "type": "drone",
   "status": "CONFIRMED",
   "title": "Drone strike on Kharkiv apartment block",
-  "caption": "What happened, in one to three plain sentences, with numbers as reported and claims attributed.",
+  "caption": "What happened, as short bullet lines separated by newlines \u2014 one fact per line, numbers as reported, claims attributed. The app renders the lines as a bullet list.",
   "lat": 49.99, "lon": 36.23,
   "coordPrecision": "city",
   "place": "Kharkiv",
@@ -54,7 +54,7 @@ The map's settings (region list, allowed coordinate box, default view) live in `
 | `type` | yes | `missile`, `drone`, `airstrike`, `artillery`, `energy`, `deep-strike`, `frontline`, `claim`, `ceasefire`, `naval`, `ground`, `diplomacy`, `unrest`, `strike`, `territorial`, `combined`, `other`. `strike` = a strike not otherwise typed missile/drone/airstrike/deep-strike; `territorial` = territorial claim or control change; `combined` = combined / multi-domain attack involving several types. `diplomacy` events also appear in the Stats tab's diplomacy timeline. |
 | `status` | yes | See below. |
 | `title` | yes | Short headline, max 140 chars. |
-| `caption` | yes | "What happened", max 1500 chars. |
+| `caption` | yes | "What happened", max 1500 chars. Prefer short bullet lines separated by `\n` (one fact per line); the app renders 3+ sentences or lines as bullets and short texts as prose. |
 | `lat`, `lon` | yes | Numbers inside the map's `bounds` (Ukraine: lat 40–62, lon 18–62; Middle East: lat 5–44, lon 22–68). Never invented: use the named place's coordinates and set `coordPrecision`. |
 | `place` | new events | The town/village the position is based on, as found by `node scripts/place.mjs "<name>"` (GeoNames list in `scripts/geo-data/places.json`). The marker must be within 15 km (`city`), 40 km (`approx`) or 200 km (`oblast`) of it. Required for events added by the daily update; older events may lack it. |
 | `coordPrecision` | yes | `city` (the named town/city), `approx` (somewhere near the named place), `oblast` (only the province is known; marker sits at its centre). |

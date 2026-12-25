@@ -75,6 +75,7 @@ Also correct any event from the last 7 days whose facts changed (reuse its `id`)
 - `ONE_PARTY`: only one party or its officials/state media say it.
 - `DISPUTED`: parties give conflicting accounts. **Must** include `claims`, one entry per party.
 - `UNVERIFIED`: a single report you could not confirm, or one you could only read as a snippet.
+- **Caption format (Dec 24, 2026):** write `caption` as short bullet lines separated by `\n` \u2014 one fact per line (what was hit, the toll as reported, who says what, consequences), not a prose paragraph. The app renders the lines as a bullet list in the event sheet. Keep each line to one plain factual sentence with claims attributed, as before.
 - When unsure, pick the weaker label. Attribute claims in the caption ("Israel says…", "the Houthis claim…"). No adjectives that take a side.
 
 ## 3. Positions: never invent coordinates
