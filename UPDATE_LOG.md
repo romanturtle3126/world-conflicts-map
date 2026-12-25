@@ -2,6 +2,13 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-25 06:04 Toronto — Ukraine — OK
+- Added 1 event(s):
+  - `kyiv-1225` 2026-12-25 [DISPUTED] Both sides accuse each other of ceasefire violations on Christmas Day; Russia's MoD claims 3,210 in a day
+- Stats: 2 updated, 1 added
+- 5 new source link(s)
+- Totals: 338 events, 118 stats, 621 sources; coverage 2026-10-10 to 2026-12-25
+
 ## 2026-12-24 07:21 Toronto — Sudan — OK
 - Stats: 1 updated, 0 added
 - 1 new source link(s)

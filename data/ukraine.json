@@ -2,11 +2,11 @@
  "schemaVersion": 1,
  "map": "ukraine",
  "meta": {
-  "lastUpdated": "2026-12-24T06:05:05-05:00",
-  "coverage": "2026-10-10 to 2026-12-24",
+  "lastUpdated": "2026-12-25T06:04:00-05:00",
+  "coverage": "2026-10-10 to 2026-12-25",
   "notes": [
-   "Refreshed Dec 24, 2026 (about 6am Eastern Time) from the headline leads, Telegram previews (kpszsu, GeneralStaffZSU, mod_russia) and articles from Kyiv Independent, Al Jazeera and Ukrinform.",
-   "Not read: X posts (no searches possible in this run), ISW assessment. The Dec 23-24 Air Force figure covers only 18:00-23:00 on Dec 23; the full overnight count was not yet posted.",
+   "Refreshed Dec 25, 2026 (about 6am Eastern Time) from the headline leads, Telegram previews (kpszsu, GeneralStaffZSU, mod_russia) and the Kyiv Independent Dec 24 ceasefire article.",
+   "Not read: X posts (searches returned nothing usable), ISW assessments for Dec 23-24 (not yet found; latest located was Dec 22). The headline leads file was pulled at 02:42 UTC, so Dec 25 daytime news is not covered.",
    "Coordinates are city-level or approximate (see coordPrecision); markers flagged 'oblast' are not geolocated.",
    "Casualty figures are as reported by the cited outlet at time of writing and may have been revised."
   ]
@@ -9992,17 +9992,62 @@
     }
    ],
    "read": "full"
+  },
+  {
+   "id": "kyiv-1225",
+   "date": "2026-12-25",
+   "region": "rear",
+   "oblast": "Kyiv",
+   "front": "Rear (Kyiv)",
+   "type": "claim",
+   "status": "DISPUTED",
+   "title": "Both sides accuse each other of ceasefire violations on Christmas Day; Russia's MoD claims 3,210 in a day",
+   "caption": "Russia's MoD says Ukraine violated the truce 3,210 times in the past day (3,023 drones incl. 2,419 FPV, 316 munition drops, 180 shellings) and 3,556 times since it began.\nThe MoD also says Ukrainian troops made one attack and six attempted advances on Russian positions, and that its forces 'responded adequately'.\nUkraine's General Staff says Russia kept up assaults, 4,033 kamikaze drones and 665 shellings over the day, with 101 combat clashes, despite the truce.\nThe General Staff reports Russian losses of 1,167 over the day and attacks in the Pokrovsk, Kostiantynivka, Lyman and Huliaipole directions.\nOn Dec 24 Zelensky said most of the front was calm with no mass missile, bomb or large-scale drone attacks, but violations continued (Kyiv Independent).\nThe Kyiv Independent could not verify Russia's MoD claims. No independent monitoring result was found. The marker is placed in Kyiv as a nationwide item.",
+   "lat": 50.4547,
+   "lon": 30.5238,
+   "coordPrecision": "city",
+   "place": "Kyiv",
+   "sources": [
+    {
+     "id": "mod_truce_1225",
+     "title": "Russian MoD (Telegram): summary Dec 19-25, 3,210 alleged Ukrainian ceasefire violations in a day",
+     "url": "https://t.me/mod_russia/70275"
+    },
+    {
+     "id": "gs_truce_1225",
+     "title": "General Staff of Ukraine (Telegram): operational information as of 08:00 Dec 25",
+     "url": "https://t.me/GeneralStaffZSU/43275"
+    },
+    {
+     "id": "ki_ceasefire_1224",
+     "title": "Kyiv Independent: Trump's Christmas ceasefire faces 1st-day violations as Ukraine reports Russian attacks (Dec 24)",
+     "url": "https://kyivindependent.com/trumps-christmas-ceasefire-faces-1st-day-violations-as-ukraine-reports-russian-attacks/"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Russia's MoD",
+     "says": "Ukraine broke the ceasefire 3,210 times in a day, including 3,023 drones; Russian forces observe the truce and respond to violations.",
+     "source": "mod_truce_1225"
+    },
+    {
+     "who": "Ukraine's General Staff",
+     "says": "Russia used 4,033 kamikaze drones and made 665 shellings and 101 assaults over the day despite the truce; Ukrainian forces repelled the attacks.",
+     "source": "gs_truce_1225"
+    }
+   ],
+   "read": "full"
   }
  ],
  "stats": [
   {
    "label": "Russian military personnel losses (cumulative, since Feb 24, 2022)",
    "category": "casualties",
-   "asOf": "2026-12-24",
+   "asOf": "2026-12-25",
    "status": "ONE_PARTY",
    "ukraine": {
-    "value": "About 1,703,459 killed and wounded as of Dec 24, including +1,448 over the past day (General Staff)",
-    "source": "gs_loss_1224"
+    "value": "About 1,704,626 killed and wounded as of Dec 25, including +1,167 over the past day (General Staff)",
+    "source": "gs_loss_1225"
    },
    "russia": {
     "value": "No official cumulative figure published",
@@ -10032,11 +10077,11 @@
   {
    "label": "Russian equipment losses (cumulative)",
    "category": "equipment",
-   "asOf": "2026-12-23",
+   "asOf": "2026-12-25",
    "status": "ONE_PARTY",
    "ukraine": {
-    "value": "12,577 tanks; 26,474 AFVs; 53,885 artillery; 2,363 MLRS; 1,822 air defence; 457 aircraft; 356 helicopters; 652,980 operational-tactical UAVs (General Staff, Dec 23)",
-    "source": "gs_loss_1223"
+    "value": "12,614 tanks; 26,535 AFVs; 53,906 artillery; 2,363 MLRS; 1,824 air defence; 457 aircraft; 356 helicopters; 654,422 operational-tactical UAVs (General Staff, Dec 25)",
+    "source": "gs_loss_1225"
    },
    "russia": {
     "value": "No official figure published",
@@ -11888,6 +11933,21 @@
    "russia": {
     "value": "MoD says forces have observed a ceasefire since 00:01 Moscow time on Dec 24",
     "source": "mod_truce_1224"
+   },
+   "independent": []
+  },
+  {
+   "label": "Russian drones and missiles launched at Ukraine (night of Dec 24-25)",
+   "category": "shootdowns",
+   "asOf": "2026-12-25",
+   "status": "ONE_PARTY",
+   "ukraine": {
+    "value": "No overnight launch or interception tally posted by the Air Force during the truce; it flagged single drones over Zaporizhzhia (04:22 UTC) and towards Synelnykove (10:42 UTC)",
+    "source": "kpszsu_1225"
+   },
+   "russia": {
+    "value": "MoD says its forces observe the ceasefire and accuses Ukraine of 3,210 violations in the past day",
+    "source": "mod_truce_1225"
    },
    "independent": []
   }
@@ -14972,6 +15032,31 @@
    "id": "ukrinform_truce_zap_1224",
    "title": "Ukrinform: Russian forces launch drone towards Zaporizhzhia during Christmas truce (Dec 24)",
    "url": "https://www.ukrinform.net/rubric-ato/4198551-russian-forces-launch-drone-towards-zaporizhzhia-during-christmas-truce.html"
+  },
+  {
+   "id": "gs_loss_1225",
+   "title": "General Staff of Ukraine (Telegram): Russian combat losses as of Dec 25",
+   "url": "https://t.me/GeneralStaffZSU/43274"
+  },
+  {
+   "id": "kpszsu_1225",
+   "title": "Ukraine Air Force (Telegram): drone over Zaporizhzhia, Dec 25",
+   "url": "https://t.me/kpszsu/107443"
+  },
+  {
+   "id": "mod_truce_1225",
+   "title": "Russian MoD (Telegram): summary Dec 19-25, 3,210 alleged Ukrainian ceasefire violations in a day",
+   "url": "https://t.me/mod_russia/70275"
+  },
+  {
+   "id": "gs_truce_1225",
+   "title": "General Staff of Ukraine (Telegram): operational information as of 08:00 Dec 25",
+   "url": "https://t.me/GeneralStaffZSU/43275"
+  },
+  {
+   "id": "ki_ceasefire_1224",
+   "title": "Kyiv Independent: Trump's Christmas ceasefire faces 1st-day violations as Ukraine reports Russian attacks (Dec 24)",
+   "url": "https://kyivindependent.com/trumps-christmas-ceasefire-faces-1st-day-violations-as-ukraine-reports-russian-attacks/"
   }
  ]
 }
