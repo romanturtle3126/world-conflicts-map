@@ -210,6 +210,11 @@
       e.stopPropagation();
       if (!NATIVE) { a.target = "_blank"; a.rel = "noopener"; return; }
       e.preventDefault();
+      // Spotify links go to the system (Android hands them to the Spotify app, keeping the
+      // timestamp): the Map Room show is library-only on Aaron's account, so Spotify's web
+      // player cannot serve it in an in-app browser.
+      var W = window.WarUpdate;
+      if (W && W.openExternal && /^https:\/\/open\.spotify\.com\//i.test(a.href)) { try { W.openExternal(a.href); return; } catch (err) { /* fall through to the in-app browser */ } }
       var B = CAP.Plugins && CAP.Plugins.Browser;
       if (B && B.open) B.open({ url: a.href, toolbarColor: "#0c0e12" }).catch(function () { location.href = a.href; });
       else location.href = a.href;

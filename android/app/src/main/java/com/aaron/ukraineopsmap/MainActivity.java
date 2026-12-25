@@ -35,6 +35,19 @@ public class MainActivity extends BridgeActivity {
     }
 
     public class WarUpdate {
+        // Open a link with the system handler (ACTION_VIEW): used for Spotify
+        // episode links, which Android routes to the Spotify app when installed
+        // (open.spotify.com is a verified App Link domain for Spotify), keeping
+        // the ?t= timestamp. Other links keep using the in-app browser.
+        @JavascriptInterface
+        public void openExternal(String url) {
+            try {
+                Intent i = new Intent(Intent.ACTION_VIEW, Uri.parse(url));
+                i.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+                startActivity(i);
+            } catch (Exception ignored) {}
+        }
+
         @JavascriptInterface
         public void installFromUrl(String url) {
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O
