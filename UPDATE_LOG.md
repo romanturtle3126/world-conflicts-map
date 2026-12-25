@@ -2,6 +2,27 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-25 07:24 Toronto — Sudan — OK
+- Added 7 event(s):
+  - `gallabat-1225` 2026-12-25 [ONE_PARTY] Army says it repelled RSF cross-border attack from Ethiopia near Gallabat
+  - `basunda-1222` 2026-12-22 [ONE_PARTY] Army says drones from Ethiopia fired four missiles at Basunda
+  - `doka-1223` 2026-12-23 [ONE_PARTY] Army says drones from Ethiopia struck Doka and Taya again
+  - `al-naeem-1223` 2026-12-23 [UNVERIFIED] Drone strike on civilian vehicles near Al-Na'eem kills at least 18
+  - `sisbaan-1223` 2026-12-23 [UNVERIFIED] Shelling hits Sisbaan in Katayla locality; toll reports differ
+  - `zalingei-1222` 2026-12-22 [UNVERIFIED] Attack on Zalingei kills three; goods vehicles reported damaged
+  - `mistereiha-1223` 2026-12-23 [UNVERIFIED] Awakening Council says army aircraft bombed Mistereiha, killing dozens
+- 4 new source link(s)
+- Totals: 65 events, 4 stats, 82 sources; coverage 2026-10-19 to 2026-12-25
+
+## 2026-12-25 07:23 Toronto — Sudan — FAILED (data not changed)
+- event "gallabat-1225": source #1 needs id, title and an http(s) url; event "gallabat-1225": source #2 needs id, title and an http(s) url
+- event "basunda-1222": source #1 needs id, title and an http(s) url
+- event "doka-1223": source #1 needs id, title and an http(s) url
+- event "al-naeem-1223": source #1 needs id, title and an http(s) url; event "al-naeem-1223": source #2 needs id, title and an http(s) url
+- event "sisbaan-1223": source #1 needs id, title and an http(s) url
+- event "zalingei-1222": source #1 needs id, title and an http(s) url
+- event "mistereiha-1223": source #1 needs id, title and an http(s) url
+
 ## 2026-12-25 06:35 Toronto — Middle East — OK
 - Added 6 event(s):
   - `khasab-1225` 2026-12-25 [ONE_PARTY] Iran's Army and IRGC Navy say five more tankers hit mines east of Hormuz; Navy counts 12 vessels in two days
