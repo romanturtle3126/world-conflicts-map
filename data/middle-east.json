@@ -2,11 +2,11 @@
  "schemaVersion": 1,
  "map": "middle-east",
  "meta": {
-  "lastUpdated": "2026-12-24T06:37:29-05:00",
-  "coverage": "2026-10-06 to 2026-12-24",
+  "lastUpdated": "2026-12-25T06:35:47-05:00",
+  "coverage": "2026-10-06 to 2026-12-25",
   "notes": [
-   "Refreshed Dec 24 2026 (about 7:00 am Eastern Time) from the headline leads file, IDF, Gaza MoH, Houthi military spokesman and IRNA Telegram posts (read via t.me), Al Jazeera, Middle East Eye, Al-Monitor (Reuters) and ISW/CTP Iran Update of Dec 23.",
-   "Not read: UKMTO (site blocked by Cloudflare; Sohar incident read only via Middle East Eye), OCHA oPt (latest situation report is still Dec 17, not re-read), X (searches returned no usable Dec 24 posts; CENTCOM and IDF read via DVIDS leads and Telegram). Tasnim's report of Israeli strikes on Nabatieh al-Fawqa and the Qatari LNG tanker Al Shamal attack were seen only as one-line items and not added. Brent and Hormuz traffic stats not refreshed this run.",
+   "Refreshed Dec 25 2026 (about 7:45 am Eastern Time) from the headline leads file, IRNA, Tasnim, IDF, Gaza MoH and Houthi military spokesman Telegram channels (read via t.me), Middle East Eye, Al Jazeera, Al-Monitor and the CENTCOM DVIDS release.",
+   "Not read: UKMTO (site blocked by Cloudflare), ISW/CTP Iran Update and UN OCHA oPt (no new report found this run), X (no usable posts found; CENTCOM and IDF read via DVIDS and Telegram). Stats and lanes not refreshed: no new Gaza MoH figures after the Dec 24 post, and no new Brent or Hormuz traffic data read.",
    "Marker positions are approximate (see coordPrecision)."
   ]
  },
@@ -13091,6 +13091,256 @@
      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/church-vandalised-ahead-of-christmas-in-syria"
     }
    ]
+  },
+  {
+   "id": "iskandariyah-1224",
+   "date": "2026-12-24",
+   "region": "iraq",
+   "oblast": "Iraq",
+   "front": "Iraq & Iran internal",
+   "type": "drone",
+   "status": "DISPUTED",
+   "title": "Sources say drones hit two Kataib Hezbollah vehicles at Jurf al-Sakhr, five reported dead; Iraqi security source denies a strike",
+   "caption": "- Sources close to Kataib Hezbollah say a drone attack hit two cars in Jurf al-Sakhr, central Iraq; Reuters, via Middle East Eye, reports at least five people killed.\n- Iran-linked media circulated footage of burning vehicles and blamed \"US aggression\"; Tasnim published images of what it calls a US drone attack.\n- An Iraqi security source told Middle East Eye there was no strike: two vehicles caught fire near an oil pipeline, and the Americans said they did not carry out a strike.\n- Marker is placed near Iskandariyah, the nearest listed town to Jurf al-Sakhr.",
+   "lat": 32.8873,
+   "lon": 44.3462,
+   "coordPrecision": "approx",
+   "place": "Nāḩiyat al Iskandarīyah",
+   "read": "full",
+   "sources": [
+    {
+     "id": "mee_1224_kh5",
+     "title": "Middle East Eye, At least five killed in attack on Kataeb Hezbollah vehicles in Iraq, sources say (Dec 24)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/least-five-killed-attack-kataib-hezbollah-vehicles-iraq-sources-say"
+    },
+    {
+     "id": "mee_1224_khdeny",
+     "title": "Middle East Eye, Iraqi security source denies reported strike on Kataeb Hezbollah stronghold (Dec 24)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iraq-security-source-denies-reported-strike-kataeb-hezbollah-groups-stronghold"
+    },
+    {
+     "id": "tg_tasnim_55240",
+     "title": "Tasnim English Telegram, images of a drone attack on two Kataib Hezbollah vehicles in Jarf al-Nasr, Dec 24",
+     "url": "https://t.me/Tasnimnews_en/55240"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Kataib Hezbollah-linked sources / Iran-linked media",
+     "says": "A US drone attack hit two vehicles in Jurf al-Sakhr; at least five killed (Reuters-sourced).",
+     "source": "mee_1224_kh5"
+    },
+    {
+     "who": "Iraqi security source",
+     "says": "No strike took place; two vehicles caught fire near an oil pipeline, and the Americans said they did not carry out a strike.",
+     "source": "mee_1224_khdeny"
+    },
+    {
+     "who": "Tasnim (Iranian state-linked media)",
+     "says": "Published images of a US drone attack on two Kataib Hezbollah vehicles.",
+     "source": "tg_tasnim_55240"
+    }
+   ]
+  },
+  {
+   "id": "damascus-1224-2",
+   "date": "2026-12-24",
+   "region": "syria",
+   "oblast": "Damascus",
+   "front": "Lebanon & Syria",
+   "type": "other",
+   "status": "ONE_PARTY",
+   "title": "Explosion in a taxi in Damascus's Mazzeh district kills three; cause not officially given",
+   "caption": "- Syria's health ministry, via state news agency SANA, reports three deaths and seven injuries from an explosion in a car in Mazzeh.\n- Syrian state TV called it an explosion in a taxi with the cause yet unknown; Middle East Eye reports two others seriously injured.\n- A security source told AFP an explosive device was planted in the taxi's boot.\n- Saudi Arabia condemned the blast. No group has claimed it in the sources read.\n- No party claim of responsibility found.",
+   "lat": 33.5102,
+   "lon": 36.2913,
+   "coordPrecision": "city",
+   "place": "Damascus",
+   "read": "full",
+   "sources": [
+    {
+     "id": "mee_1224_damascus",
+     "title": "Middle East Eye, Three people killed after vehicle explodes in Syrian capital Damascus (Dec 24)",
+     "url": "https://www.middleeasteye.net/news/three-people-killed-vehicle-explodes-syria-damascus"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Syrian health ministry (via SANA)",
+     "says": "Three deaths and seven injuries from an explosion in a car in Mazzeh.",
+     "source": "mee_1224_damascus"
+    },
+    {
+     "who": "Security source (to AFP)",
+     "says": "An explosive device planted in the taxi's boot exploded.",
+     "source": "mee_1224_damascus"
+    }
+   ]
+  },
+  {
+   "id": "taiz-1224",
+   "date": "2026-12-24",
+   "region": "yemen",
+   "oblast": "Taiz",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "frontline",
+   "status": "CONFIRMED",
+   "title": "Houthis capture Jabal al-Arous, the highest peak in Taiz governorate, overlooking the besieged city",
+   "caption": "- Houthi-run Saba cited a military source saying the group secured the summit of Mount al-Arous and its surroundings; the Houthi military spokesman posted that forces secured the mountain and nearby villages and offered a general amnesty to remaining fighters.\n- Four officials of Yemen's Saudi-backed government told AFP the Houthis took al-Arous, calling it a heavy loss, and said fighting will now move toward the city centre.\n- Residents said explosions were still confined to the outskirts.",
+   "lat": 13.5795,
+   "lon": 44.0209,
+   "coordPrecision": "approx",
+   "place": "Taiz",
+   "read": "full",
+   "sources": [
+    {
+     "id": "am_1224_arous",
+     "title": "Al-Monitor (AFP), Yemen's Houthis seize key peak overlooking besieged city (Dec 24)",
+     "url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-seize-key-peak-overlooking-besieged-city"
+    },
+    {
+     "id": "tg_houthi_4292",
+     "title": "Houthi military spokesman Telegram, forces secure Jabal al-Arous and surroundings, Dec 24",
+     "url": "https://t.me/army21ye/4292"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Houthis",
+     "says": "Forces secured Jabal al-Arous, Wateer and nearby villages in Jabal Sabr and called on Saudi-backed fighters to take a general amnesty.",
+     "source": "tg_houthi_4292"
+    },
+    {
+     "who": "Yemen's Saudi-backed government (officials to AFP)",
+     "says": "The Houthis took al-Arous, a heavy loss; fighting will move toward the city centre.",
+     "source": "am_1224_arous"
+    }
+   ]
+  },
+  {
+   "id": "khasab-1225",
+   "date": "2026-12-25",
+   "region": "gulf",
+   "oblast": "Strait of Hormuz",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "naval",
+   "status": "ONE_PARTY",
+   "title": "Iran's Army and IRGC Navy say five more tankers hit mines east of Hormuz; Navy counts 12 vessels in two days",
+   "caption": "- Iran's Army says two tankers hit naval mines and caught fire on Thursday night while hiding their positions, after another vessel hit a mine earlier.\n- The Iranian Navy says the count of vessels that struck mines and burned east of Hormuz and west of the Sea of Oman has reached 12 in two days.\n- The IRGC Navy says two tankers caught fire on Friday in separate explosions north of Ghannam Island, and that both had been involved in ship-to-ship oil transfers.\n- None of these statements was independently confirmed; no ship names or casualty figures were given. No US statement on these incidents was found.",
+   "lat": 26.1799,
+   "lon": 56.2477,
+   "coordPrecision": "oblast",
+   "place": "Khasab",
+   "read": "full",
+   "sources": [
+    {
+     "id": "tg_irna_43537",
+     "title": "IRNA English Telegram, three oil tankers catch fire in eastern Hormuz (Iranian Army), Dec 25",
+     "url": "https://t.me/Irna_en/43537"
+    },
+    {
+     "id": "tg_irna_43541",
+     "title": "IRNA English Telegram, two tankers catch fire north of Ghannam Island (IRGC Navy), Dec 25",
+     "url": "https://t.me/Irna_en/43541"
+    },
+    {
+     "id": "tg_irna_43534",
+     "title": "IRNA English Telegram, Iranian Navy says another tanker ablaze after striking a mine, Dec 24",
+     "url": "https://t.me/Irna_en/43534"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Iranian Army",
+     "says": "Two tankers hit naval mines on Thursday night while concealing their positions; a third struck a mine in a prohibited zone earlier; unauthorised passage risks mines.",
+     "source": "tg_irna_43537"
+    },
+    {
+     "who": "Iranian Navy",
+     "says": "A further tanker ignored warnings and hit a mine in a restricted zone; the two-day total is 12 vessels.",
+     "source": "tg_irna_43534"
+    },
+    {
+     "who": "IRGC Navy",
+     "says": "Two tankers burned north of Ghannam Island after hitting mines; both were smuggling oil via STS transfers; action will not be limited to Hormuz.",
+     "source": "tg_irna_43541"
+    }
+   ]
+  },
+  {
+   "id": "gaza-1225",
+   "date": "2026-12-25",
+   "region": "gaza",
+   "oblast": "Gaza Strip",
+   "front": "Gaza & West Bank",
+   "type": "airstrike",
+   "status": "ONE_PARTY",
+   "title": "IDF says it killed three Hamas militants in central Gaza and destroyed two weapons sites in Daraj Tuffah",
+   "caption": "- The IDF and Shin Bet say strikes over several days in central Gaza killed three Hamas military-wing members, two of whom they say took part in the Oct 7 infiltration, one at Kibbutz Be'eri.\n- They say strikes on Thursday evening in the Daraj Tuffah area destroyed two sites producing anti-tank rocket components and a weapons store.\n- Middle East Eye, citing Al Jazeera, reported an Israeli strike on an industrial facility in Zeitoun and shelling of a residential building in Daraj on Dec 24; Wafa reported six Palestinians wounded in air strikes across Gaza.\n- Hamas statements on these incidents were not found.\n- No party claim from the Palestinian side found.",
+   "lat": 31.5016,
+   "lon": 34.4667,
+   "coordPrecision": "approx",
+   "place": "Gaza",
+   "read": "full",
+   "sources": [
+    {
+     "id": "tg_idf_19658",
+     "title": "IDF Telegram, IDF and ISA eliminated three Hamas terrorists in central Gaza, Dec 25",
+     "url": "https://t.me/idfofficial/19658"
+    },
+    {
+     "id": "tg_idf_19660",
+     "title": "IDF Telegram, IDF and ISA dismantled rocket and explosive production sites in Gaza, Dec 25",
+     "url": "https://t.me/idfofficial/19660"
+    },
+    {
+     "id": "mee_1224_gazaind",
+     "title": "Middle East Eye, Israel attacks industrial facility and residential building in Gaza City (Dec 24)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-attacks-target-industrial-facility-and-residential-building-gaza"
+    }
+   ],
+   "claims": [
+    {
+     "who": "IDF / Shin Bet",
+     "says": "Eliminated three Hamas military-wing members in central Gaza and dismantled two weapons production sites and a storage facility in Daraj Tuffah.",
+     "source": "tg_idf_19660"
+    }
+   ]
+  },
+  {
+   "id": "gaza-1225-2",
+   "date": "2026-12-25",
+   "region": "gaza",
+   "oblast": "Gaza Strip",
+   "front": "Gaza & West Bank",
+   "type": "claim",
+   "status": "ONE_PARTY",
+   "title": "IDF says probe finds captive soldier Tamir Nimrodi was most likely killed by an Israeli air strike on Oct 9, 2023",
+   "caption": "- The Israeli military says an investigation concluded this week found a high probability that Sgt. First Class Tamir Nimrodi, 18, was killed by an Israeli Air Force strike on Oct 9, 2023 while held in a building in northern Gaza.\n- The army says the assessment rests on analysis of the strike, intelligence findings and proximity of events; it presented the findings to his family.\n- Al Jazeera reports the finding; no Hamas statement was found.\n- No party claim from the Palestinian side found.",
+   "lat": 31.5016,
+   "lon": 34.4667,
+   "coordPrecision": "oblast",
+   "place": "Gaza",
+   "read": "full",
+   "sources": [
+    {
+     "id": "aj_1225_nimrodi",
+     "title": "Al Jazeera, Israel finds its military most likely killed captive soldier in Gaza (Dec 25)",
+     "url": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza"
+    },
+    {
+     "id": "tg_idf_19657",
+     "title": "IDF Telegram, announcement on the investigation into the death of Tamir Nimrodi, Dec 25",
+     "url": "https://t.me/idfofficial/19657"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Israeli military",
+     "says": "High probability Nimrodi was killed by an IAF strike on Oct 9, 2023 while held in a building in northern Gaza.",
+     "source": "aj_1225_nimrodi"
+    }
+   ]
   }
  ],
  "lanes": [
@@ -17324,6 +17574,76 @@
    "id": "aj_1224_church",
    "title": "Al Jazeera, Church vandalised ahead of Christmas in Syria (Dec 24)",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/church-vandalised-ahead-of-christmas-in-syria"
+  },
+  {
+   "id": "tg_irna_43537",
+   "title": "IRNA English Telegram, three oil tankers catch fire in eastern Hormuz (Iranian Army), Dec 25",
+   "url": "https://t.me/Irna_en/43537"
+  },
+  {
+   "id": "tg_irna_43541",
+   "title": "IRNA English Telegram, two tankers catch fire north of Ghannam Island (IRGC Navy), Dec 25",
+   "url": "https://t.me/Irna_en/43541"
+  },
+  {
+   "id": "tg_irna_43534",
+   "title": "IRNA English Telegram, Iranian Navy says another tanker ablaze after striking a mine, Dec 24",
+   "url": "https://t.me/Irna_en/43534"
+  },
+  {
+   "id": "mee_1224_kh5",
+   "title": "Middle East Eye, At least five killed in attack on Kataeb Hezbollah vehicles in Iraq, sources say (Dec 24)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/least-five-killed-attack-kataib-hezbollah-vehicles-iraq-sources-say"
+  },
+  {
+   "id": "mee_1224_khdeny",
+   "title": "Middle East Eye, Iraqi security source denies reported strike on Kataeb Hezbollah stronghold (Dec 24)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iraq-security-source-denies-reported-strike-kataeb-hezbollah-groups-stronghold"
+  },
+  {
+   "id": "tg_tasnim_55240",
+   "title": "Tasnim English Telegram, images of a drone attack on two Kataib Hezbollah vehicles in Jarf al-Nasr, Dec 24",
+   "url": "https://t.me/Tasnimnews_en/55240"
+  },
+  {
+   "id": "mee_1224_damascus",
+   "title": "Middle East Eye, Three people killed after vehicle explodes in Syrian capital Damascus (Dec 24)",
+   "url": "https://www.middleeasteye.net/news/three-people-killed-vehicle-explodes-syria-damascus"
+  },
+  {
+   "id": "tg_idf_19658",
+   "title": "IDF Telegram, IDF and ISA eliminated three Hamas terrorists in central Gaza, Dec 25",
+   "url": "https://t.me/idfofficial/19658"
+  },
+  {
+   "id": "tg_idf_19660",
+   "title": "IDF Telegram, IDF and ISA dismantled rocket and explosive production sites in Gaza, Dec 25",
+   "url": "https://t.me/idfofficial/19660"
+  },
+  {
+   "id": "mee_1224_gazaind",
+   "title": "Middle East Eye, Israel attacks industrial facility and residential building in Gaza City (Dec 24)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-attacks-target-industrial-facility-and-residential-building-gaza"
+  },
+  {
+   "id": "aj_1225_nimrodi",
+   "title": "Al Jazeera, Israel finds its military most likely killed captive soldier in Gaza (Dec 25)",
+   "url": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza"
+  },
+  {
+   "id": "tg_idf_19657",
+   "title": "IDF Telegram, announcement on the investigation into the death of Tamir Nimrodi, Dec 25",
+   "url": "https://t.me/idfofficial/19657"
+  },
+  {
+   "id": "am_1224_arous",
+   "title": "Al-Monitor (AFP), Yemen's Houthis seize key peak overlooking besieged city (Dec 24)",
+   "url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-seize-key-peak-overlooking-besieged-city"
+  },
+  {
+   "id": "tg_houthi_4292",
+   "title": "Houthi military spokesman Telegram, forces secure Jabal al-Arous and surroundings, Dec 24",
+   "url": "https://t.me/army21ye/4292"
   }
  ]
 }

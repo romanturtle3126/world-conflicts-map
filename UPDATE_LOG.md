@@ -2,6 +2,17 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-25 06:35 Toronto — Middle East — OK
+- Added 6 event(s):
+  - `khasab-1225` 2026-12-25 [ONE_PARTY] Iran's Army and IRGC Navy say five more tankers hit mines east of Hormuz; Navy counts 12 vessels in two days
+  - `iskandariyah-1224` 2026-12-24 [DISPUTED] Sources say drones hit two Kataib Hezbollah vehicles at Jurf al-Sakhr, five reported dead; Iraqi security source denies a strike
+  - `damascus-1224-2` 2026-12-24 [ONE_PARTY] Explosion in a taxi in Damascus's Mazzeh district kills three; cause not officially given
+  - `gaza-1225` 2026-12-25 [ONE_PARTY] IDF says it killed three Hamas militants in central Gaza and destroyed two weapons sites in Daraj Tuffah
+  - `gaza-1225-2` 2026-12-25 [ONE_PARTY] IDF says probe finds captive soldier Tamir Nimrodi was most likely killed by an Israeli air strike on Oct 9, 2023
+  - `taiz-1224` 2026-12-24 [CONFIRMED] Houthis capture Jabal al-Arous, the highest peak in Taiz governorate, overlooking the besieged city
+- 14 new source link(s)
+- Totals: 394 events, 18 stats, 718 sources; coverage 2026-10-06 to 2026-12-25
+
 ## 2026-12-25 06:04 Toronto — Ukraine — OK
 - Added 1 event(s):
   - `kyiv-1225` 2026-12-25 [DISPUTED] Both sides accuse each other of ceasefire violations on Christmas Day; Russia's MoD claims 3,210 in a day
