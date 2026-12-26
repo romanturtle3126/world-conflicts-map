@@ -2,11 +2,11 @@
  "schemaVersion": 1,
  "map": "ukraine",
  "meta": {
-  "lastUpdated": "2026-12-25T06:04:00-05:00",
-  "coverage": "2026-10-10 to 2026-12-25",
+  "lastUpdated": "2026-12-26T06:04:06-05:00",
+  "coverage": "2026-10-10 to 2026-12-26",
   "notes": [
-   "Refreshed Dec 25, 2026 (about 6am Eastern Time) from the headline leads, Telegram previews (kpszsu, GeneralStaffZSU, mod_russia) and the Kyiv Independent Dec 24 ceasefire article.",
-   "Not read: X posts (searches returned nothing usable), ISW assessments for Dec 23-24 (not yet found; latest located was Dec 22). The headline leads file was pulled at 02:42 UTC, so Dec 25 daytime news is not covered.",
+   "Refreshed Dec 26, 2026 (about 6am Eastern Time) from the headline leads, Telegram previews (kpszsu, GeneralStaffZSU, mod_russia) and the BBC, Al Jazeera and Kyiv Independent articles on the post-ceasefire attack.",
+   "Not read: X posts (a site:x.com search returned only older news pages), ISW assessments for Dec 24-25 (latest found was Dec 23). Strikes on Vinnytsia and Odesa reported by the BBC are not added as separate markers (no details beyond one line each).",
    "Coordinates are city-level or approximate (see coordPrecision); markers flagged 'oblast' are not geolocated.",
    "Casualty figures are as reported by the cited outlet at time of writing and may have been revised."
   ]
@@ -10037,17 +10037,95 @@
     }
    ],
    "read": "full"
+  },
+  {
+   "id": "kyiv-1226",
+   "date": "2026-12-26",
+   "region": "rear",
+   "oblast": "Kyiv",
+   "front": "Rear (Kyiv)",
+   "type": "missile",
+   "status": "CONFIRMED",
+   "title": "Ballistic missiles hit Kyiv within an hour of the Christmas ceasefire ending; 1 killed, 13 injured, water and power cut",
+   "caption": "The 48-hour ceasefire expired at 23:01 Kyiv time on Dec 25; the first explosions in Kyiv came around 00:05, with a second wave at about 02:15 (Kyiv Independent).\nUkraine's Air Force says Russia used Iskander-M, S-400 and KN-23 ballistic missiles plus 73 Shahed-type and decoy drones, and that 56 drones were downed; it gave no missile count and no missile interceptions were reported.\nKyiv's mayor and emergency services say 1 person was killed and 13 injured; the BBC cited 14 injured, 7 of them seriously.\nA missile hit a road in the Dniprovskyi district, damaging a nearby high-rise and an educational institution; a five-storey residential building in Desnianskyi district was also damaged.\nAn infrastructure facility was hit, cutting water to the whole east bank of the Dnipro and parts of the west bank; the grid operator reported power cuts in parts of Kyiv, Volyn, Zhytomyr and Zaporizhzhia regions.\nRussia's MoD says it struck the Darnytska CHP plant (TETs-4) in Kyiv, claiming it supplies Ukraine's defence industry, and a cargo ship bound for Odesa. Ukraine has not confirmed which facility was hit.",
+   "lat": 50.4547,
+   "lon": 30.5238,
+   "coordPrecision": "city",
+   "place": "Kyiv",
+   "sources": [
+    {
+     "id": "ki_1226",
+     "title": "Kyiv Independent: 1 killed, 13 injured in Kyiv after Russia attacks energy infrastructure shortly after Christmas ceasefire ends (Dec 26)",
+     "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+    },
+    {
+     "id": "bbc_1226",
+     "title": "BBC: Russia resumes strikes across Ukraine after ceasefire ends (Dec 26)",
+     "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"
+    },
+    {
+     "id": "aj_1226",
+     "title": "Al Jazeera: Russian missile attack kills one in Ukraine after Christmas truce ends (Dec 26)",
+     "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"
+    },
+    {
+     "id": "kpszsu_1226",
+     "title": "Ukraine Air Force (Telegram): overnight attack summary, Dec 26",
+     "url": "https://t.me/kpszsu/107587"
+    },
+    {
+     "id": "mod_kyiv_1226",
+     "title": "Russian MoD (Telegram): group strike on Kyiv CHP TETs-4 and a cargo ship, Dec 26",
+     "url": "https://t.me/mod_russia/70291"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Ukraine's Air Force",
+     "says": "Iskander-M, S-400 and KN-23 ballistic missiles and 73 Shahed-type and decoy drones launched since 23:00; 56 drones downed or suppressed.",
+     "source": "kpszsu_1226"
+    },
+    {
+     "who": "Russia's MoD",
+     "says": "A group strike with ground-launched precision weapons hit the Darnytska CHP (TETs-4) in Kyiv, which it says supports Ukraine's defence industry.",
+     "source": "mod_kyiv_1226"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "zaporizhzhia-1226",
+   "date": "2026-12-26",
+   "region": "south",
+   "oblast": "Zaporizhzhia",
+   "front": "Zaporizhzhia",
+   "type": "drone",
+   "status": "ONE_PARTY",
+   "title": "Russian strike hits nine-storey apartment block in Zaporizhzhia, 5 injured, after ceasefire ends",
+   "caption": "The BBC reports a Russian strike hit a nine-storey apartment block in Zaporizhzhia overnight, causing a fire on three upper floors.\nRegional head Mykhailo Semikin says five people were injured.\nThe attack came within hours of the Christmas ceasefire ending at 23:01 on Dec 25.\nThe type of weapon was not stated in the source; the marker is a placeholder category and the result rests on the regional governor's account.",
+   "lat": 47.8517,
+   "lon": 35.1171,
+   "coordPrecision": "city",
+   "place": "Zaporizhzhya",
+   "sources": [
+    {
+     "id": "bbc_1226",
+     "title": "BBC: Russia resumes strikes across Ukraine after ceasefire ends (Dec 26)",
+     "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"
+    }
+   ],
+   "read": "full"
   }
  ],
  "stats": [
   {
    "label": "Russian military personnel losses (cumulative, since Feb 24, 2022)",
    "category": "casualties",
-   "asOf": "2026-12-25",
+   "asOf": "2026-12-26",
    "status": "ONE_PARTY",
    "ukraine": {
-    "value": "About 1,704,626 killed and wounded as of Dec 25, including +1,167 over the past day (General Staff)",
-    "source": "gs_loss_1225"
+    "value": "About 1,705,641 killed and wounded as of Dec 26, including +1,015 over the past day (General Staff)",
+    "source": "gs_loss_1226"
    },
    "russia": {
     "value": "No official cumulative figure published",
@@ -10077,11 +10155,11 @@
   {
    "label": "Russian equipment losses (cumulative)",
    "category": "equipment",
-   "asOf": "2026-12-25",
+   "asOf": "2026-12-26",
    "status": "ONE_PARTY",
    "ukraine": {
-    "value": "12,614 tanks; 26,535 AFVs; 53,906 artillery; 2,363 MLRS; 1,824 air defence; 457 aircraft; 356 helicopters; 654,422 operational-tactical UAVs (General Staff, Dec 25)",
-    "source": "gs_loss_1225"
+    "value": "12,617 tanks; 26,542 AFVs; 53,912 artillery; 2,363 MLRS; 1,825 air defence; 457 aircraft; 356 helicopters; 655,012 operational-tactical UAVs (General Staff, Dec 26)",
+    "source": "gs_loss_1226"
    },
    "russia": {
     "value": "No official figure published",
@@ -11948,6 +12026,21 @@
    "russia": {
     "value": "MoD says its forces observe the ceasefire and accuses Ukraine of 3,210 violations in the past day",
     "source": "mod_truce_1225"
+   },
+   "independent": []
+  },
+  {
+   "label": "Russian drones and missiles launched at Ukraine (night of Dec 25-26)",
+   "category": "shootdowns",
+   "asOf": "2026-12-26",
+   "status": "DISPUTED",
+   "ukraine": {
+    "value": "Air Force (23:00-08:30): Iskander-M/S-400/KN-23 ballistic missiles (number not given) and 73 Shahed-type (57 jet-powered), Gerbera and Parodiya decoy drones; 56 downed or suppressed; hits at 8 locations; about 15 drones still airborne at 08:30",
+    "source": "kpszsu_1226"
+   },
+   "russia": {
+    "value": "MoD says it fired a group strike with ground-launched precision weapons (Kyiv CHP TETs-4, a cargo ship near Odesa) and intercepted 87 Ukrainian drones overnight over Russian regions and Crimea",
+    "source": "mod_kyiv_1226"
    },
    "independent": []
   }
@@ -15057,6 +15150,36 @@
    "id": "ki_ceasefire_1224",
    "title": "Kyiv Independent: Trump's Christmas ceasefire faces 1st-day violations as Ukraine reports Russian attacks (Dec 24)",
    "url": "https://kyivindependent.com/trumps-christmas-ceasefire-faces-1st-day-violations-as-ukraine-reports-russian-attacks/"
+  },
+  {
+   "id": "kpszsu_1226",
+   "title": "Ukraine Air Force (Telegram): overnight attack summary, Dec 26",
+   "url": "https://t.me/kpszsu/107587"
+  },
+  {
+   "id": "mod_kyiv_1226",
+   "title": "Russian MoD (Telegram): group strike on Kyiv CHP TETs-4 and a cargo ship, Dec 26",
+   "url": "https://t.me/mod_russia/70291"
+  },
+  {
+   "id": "gs_loss_1226",
+   "title": "General Staff of Ukraine (Telegram): Russian combat losses as of Dec 26",
+   "url": "https://t.me/GeneralStaffZSU/43282"
+  },
+  {
+   "id": "ki_1226",
+   "title": "Kyiv Independent: 1 killed, 13 injured in Kyiv after Russia attacks energy infrastructure shortly after Christmas ceasefire ends (Dec 26)",
+   "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+  },
+  {
+   "id": "bbc_1226",
+   "title": "BBC: Russia resumes strikes across Ukraine after ceasefire ends (Dec 26)",
+   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"
+  },
+  {
+   "id": "aj_1226",
+   "title": "Al Jazeera: Russian missile attack kills one in Ukraine after Christmas truce ends (Dec 26)",
+   "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"
   }
  ]
 }

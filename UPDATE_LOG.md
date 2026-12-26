@@ -2,6 +2,15 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-26 06:04 Toronto — Ukraine — OK
+- Added 2 event(s):
+  - `kyiv-1226` 2026-12-26 [CONFIRMED] Ballistic missiles hit Kyiv within an hour of the Christmas ceasefire ending; 1 killed, 13 injured, water and power cut
+  - `zaporizhzhia-1226` 2026-12-26 [ONE_PARTY] Russian strike hits nine-storey apartment block in Zaporizhzhia, 5 injured, after ceasefire ends
+- Stats: 2 updated, 1 added
+- 6 new source link(s)
+- Totals: 340 events, 119 stats, 627 sources; coverage 2026-10-10 to 2026-12-26
+- warning: link https://www.bbc.co.uk/news/articles/cqlyyvv34eydo returned 403 (site may block bots)
+
 ## 2026-12-25 07:24 Toronto — Sudan — OK
 - Added 7 event(s):
   - `gallabat-1225` 2026-12-25 [ONE_PARTY] Army says it repelled RSF cross-border attack from Ethiopia near Gallabat
