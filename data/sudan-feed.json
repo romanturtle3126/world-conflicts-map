@@ -1,12 +1,12 @@
 {
  "meta": {
-  "lastUpdated": "2026-12-25T21:26:21+00:00",
+  "lastUpdated": "2026-12-26T02:30:26+00:00",
   "note": "Auto-pulled headlines. Unverified until reviewed.",
   "feeds": [
    {
     "source": "Radio Dabanga",
-    "ok": false,
-    "error": "HTTP 522"
+    "ok": true,
+    "count": 12
    },
    {
     "source": "Sudan War Monitor",
@@ -36,7 +36,7 @@
    {
     "source": "Al Jazeera",
     "ok": true,
-    "count": 2
+    "count": 0
    }
   ]
  },
@@ -48,16 +48,34 @@
    "date": "2026-12-25T20:54:00.000Z"
   },
   {
-   "headline": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
-   "source": "Al Jazeera",
-   "link": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
-   "date": "2026-12-25T14:29:32.000Z"
+   "headline": "Sudan Armed Forces claim RSF ground attack repelled as drones hit El Gedaref",
+   "source": "Radio Dabanga",
+   "link": "https://www.dabangasudan.org/en/all-news/article/sudan-armed-forces-claim-rsf-ground-attack-repelled-as-drones-hit-el-gedaref",
+   "date": "2026-12-25T13:17:00.000Z"
   },
   {
-   "headline": "Sudan accuses RSF of launching attacks from Ethiopia",
-   "source": "Al Jazeera",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia?traffic_source=rss",
-   "date": "2026-12-25T12:05:27.000Z"
+   "headline": "Sudan war: Drone strikes damage Blue Nile youth centre and historic sports club",
+   "source": "Radio Dabanga",
+   "link": "https://www.dabangasudan.org/en/all-news/article/sudan-war-drone-strikes-damage-blue-nile-youth-centre-and-historic-sports-club",
+   "date": "2026-12-25T12:40:00.000Z"
+  },
+  {
+   "headline": "Sudan’s town-country disparities revealed as annual food inflation tops 100%",
+   "source": "Radio Dabanga",
+   "link": "https://www.dabangasudan.org/en/all-news/article/households-hit-hard-as-sudans-annual-food-inflation-hits-102",
+   "date": "2026-12-25T10:31:00.000Z"
+  },
+  {
+   "headline": "Sudan govt to face UN Human Rights Council review",
+   "source": "Radio Dabanga",
+   "link": "https://www.dabangasudan.org/en/all-news/article/sudan-govt-to-face-un-human-rights-council-review",
+   "date": "2026-12-25T09:58:00.000Z"
+  },
+  {
+   "headline": "Sudan famine: Starvation claims 650+ lives in Nuba Mountains",
+   "source": "Radio Dabanga",
+   "link": "https://www.dabangasudan.org/en/all-news/article/starvation-claims-650-lives-in-sudans-nuba-mountains",
+   "date": "2026-12-25T09:47:00.000Z"
   },
   {
    "headline": "Sudan Humanitarian Fund (SHF): 2026 Eighth Reserve Allocation Strategy",
@@ -70,6 +88,12 @@
    "source": "UN News Africa",
    "link": "https://news.un.org/feed/view/en/story/2026/12/1169070",
    "date": "2026-12-24T12:00:00.000Z"
+  },
+  {
+   "headline": "Sudan: Emergency rooms and resistance committees hail Radio Dabanga as a voice for revolution, freedom, and public services",
+   "source": "Radio Dabanga",
+   "link": "https://www.dabangasudan.org/en/all-news/article/sudan-emergency-rooms-and-resistance-committees-hail-radio-dabanga-as-a-voice-for-revolution-freedom-and-public-services",
+   "date": "2026-12-24T11:01:00.000Z"
   },
   {
    "headline": "Sudan advances nationwide polio outbreak response in 12 states",
@@ -90,6 +114,12 @@
    "date": "2026-12-23T21:03:08.000Z"
   },
   {
+   "headline": "Sudan: Radio Dabanga brings news to Kordofan’s towns and villages, carrying the voices and concerns of rural communities",
+   "source": "Radio Dabanga",
+   "link": "https://www.dabangasudan.org/en/all-news/article/sudan-radio-dabanga-brings-news-to-kordofans-towns-and-villages-carrying-the-voices-and-concerns-of-rural-communities",
+   "date": "2026-12-23T16:18:39.000Z"
+  },
+  {
    "headline": "Sudan Cash Working Group: Multipurpose Cash and Cash & Voucher Assistance Overview – 2027",
    "source": "ReliefWeb Sudan",
    "link": "https://reliefweb.int/report/sudan/sudan-cash-working-group-multipurpose-cash-and-cash-voucher-assistance-overview-2027",
@@ -100,6 +130,12 @@
    "source": "UN News Africa",
    "link": "https://news.un.org/feed/view/en/story/2026/12/1169061",
    "date": "2026-12-23T12:00:00.000Z"
+  },
+  {
+   "headline": "Sudan: Radio Dabanga marks 18 years of broadcasting and connecting with listeners",
+   "source": "Radio Dabanga",
+   "link": "https://www.dabangasudan.org/en/all-news/article/sudan-radio-dabanga-marks-18-years-of-broadcasting-and-connecting-with-listeners",
+   "date": "2026-12-23T09:32:00.000Z"
   },
   {
    "headline": "Gender Alert: Registration, Access, Funding and Related Operational Constraints Affecting Women-led and Women-Rights Organisations in Sudan",
@@ -138,6 +174,12 @@
    "date": "2026-12-22T16:10:47.000Z"
   },
   {
+   "headline": "Sharp Sudan-Chad exchange as UNSC warns of regional escalation",
+   "source": "Radio Dabanga",
+   "link": "https://www.dabangasudan.org/en/all-news/article/sharp-sudan-chad-exchange-as-unsc-warns-of-regional-escalation",
+   "date": "2026-12-22T16:02:44.000Z"
+  },
+  {
    "headline": "Sudan Shelter and NFI Cluster Cash and Voucher Assistance Guidelines (Revision 1, November 2026. First published May 2025.)",
    "source": "ReliefWeb Sudan",
    "link": "https://reliefweb.int/report/sudan/sudan-shelter-and-nfi-cluster-cash-and-voucher-assistance-guidelines-revision-1-november-2026-first-published-may-2025",
@@ -160,6 +202,24 @@
    "source": "ReliefWeb Sudan",
    "link": "https://reliefweb.int/report/sudan/sudan-site-management-and-shelternfi-cluster-emergency-shelter-kit-standardization-guidelines-november-2026",
    "date": "2026-12-22T14:01:18.000Z"
+  },
+  {
+   "headline": "IOM Sudan displacement: November marks third-highest monthly toll since war began",
+   "source": "Radio Dabanga",
+   "link": "https://www.dabangasudan.org/en/all-news/article/iom-sudan-displacement-november-marks-third-highest-monthly-toll-since-war-began",
+   "date": "2026-12-22T13:40:00.000Z"
+  },
+  {
+   "headline": "Former oil minister: Sudan petrol price cut ‘a political bubble’",
+   "source": "Radio Dabanga",
+   "link": "https://www.dabangasudan.org/en/all-news/article/former-oil-minister-sudan-petrol-price-cut-a-political-bubble",
+   "date": "2026-12-22T11:29:00.000Z"
+  },
+  {
+   "headline": "Dabanga 18: ‘Radio connecting Sudan’s youth and peacebuilding communities’",
+   "source": "Radio Dabanga",
+   "link": "https://www.dabangasudan.org/en/all-news/article/dabanga-18-radio-connecting-sudans-youth-and-peacebuilding-communities",
+   "date": "2026-12-22T11:00:00.000Z"
   },
   {
    "headline": "Productive Economic Pathways for Micro, Small, and Medium Enterprises (MSMEs) - December 2026 | Sudan",
