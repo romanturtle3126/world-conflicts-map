@@ -2,6 +2,20 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-26 06:36 Toronto — Middle East — OK
+- Added 7 event(s):
+  - `khasab-1226` 2026-12-26 [ONE_PARTY] IRGC Navy says two more tankers hit mines west of Hormuz; Iranian Navy says a third burned east of the strait
+  - `sanaa-1226` 2026-12-26 [ONE_PARTY] Houthi-affiliated media report air strikes on Sanaa's Hamdan and Qaa al-Munqab districts; attacker and casualties not stated
+  - `beit-lahia-1226` 2026-12-26 [ONE_PARTY] Medical sources say Israeli artillery killed two in Beit Lahia; IDF says it killed two who crossed the Yellow Line in northern Gaza
+  - `beirut-1226` 2026-12-26 [UNVERIFIED] Hezbollah supporters clash with security forces near Beirut government HQ after two-day Christmas pause; airport road blocked, Tasnim says
+  - `nablus-1225` 2026-12-25 [UNVERIFIED] Video shared by Israeli rights group shows settlers burning a car outside a Palestinian home in Majdal Bani Fadil, Nablus area
+  - `tehran-1226` 2026-12-26 [ONE_PARTY] Araghchi tells TASS Iran is not in any serious ceasefire talks with the US
+  - `marjayoun-1225` 2026-12-25 [ONE_PARTY] IDF says troops found five Hezbollah underground routes in Wadi Zibqin, southern Lebanon
+- Stats: 2 updated, 0 added
+- Lanes: 1 updated
+- 15 new source link(s)
+- Totals: 401 events, 18 stats, 733 sources; coverage 2026-10-06 to 2026-12-26
+
 ## 2026-12-26 06:04 Toronto — Ukraine — OK
 - Added 2 event(s):
   - `kyiv-1226` 2026-12-26 [CONFIRMED] Ballistic missiles hit Kyiv within an hour of the Christmas ceasefire ending; 1 killed, 13 injured, water and power cut
