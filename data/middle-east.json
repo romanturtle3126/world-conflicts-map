@@ -2,11 +2,11 @@
  "schemaVersion": 1,
  "map": "middle-east",
  "meta": {
-  "lastUpdated": "2026-12-25T06:35:47-05:00",
-  "coverage": "2026-10-06 to 2026-12-25",
+  "lastUpdated": "2026-12-26T06:36:33-05:00",
+  "coverage": "2026-10-06 to 2026-12-26",
   "notes": [
-   "Refreshed Dec 25 2026 (about 7:45 am Eastern Time) from the headline leads file, IRNA, Tasnim, IDF, Gaza MoH and Houthi military spokesman Telegram channels (read via t.me), Middle East Eye, Al Jazeera, Al-Monitor and the CENTCOM DVIDS release.",
-   "Not read: UKMTO (site blocked by Cloudflare), ISW/CTP Iran Update and UN OCHA oPt (no new report found this run), X (no usable posts found; CENTCOM and IDF read via DVIDS and Telegram). Stats and lanes not refreshed: no new Gaza MoH figures after the Dec 24 post, and no new Brent or Hormuz traffic data read.",
+   "Refreshed Dec 26 2026 (about 7:40 am Eastern Time) from the headline leads file, IDF, Tasnim, IRNA, Gaza MoH and Houthi military spokesman Telegram channels (read via t.me), Middle East Eye, Al Jazeera and OCHA's updates page.",
+   "Not read: UKMTO and ISW/CTP (sites blocked, 403); UN OCHA oPt has no report after Dec 17; X (no usable posts found, CENTCOM has no new release since Dec 22). Brent, Hormuz traffic, Red Sea and Suez lanes not refreshed: no new data read.",
    "Marker positions are approximate (see coordPrecision)."
   ]
  },
@@ -13341,6 +13341,266 @@
      "source": "aj_1225_nimrodi"
     }
    ]
+  },
+  {
+   "id": "nablus-1225",
+   "date": "2026-12-25",
+   "region": "westbank",
+   "oblast": "Nablus governorate",
+   "front": "Gaza & West Bank",
+   "type": "unrest",
+   "status": "UNVERIFIED",
+   "title": "Video shared by Israeli rights group shows settlers burning a car outside a Palestinian home in Majdal Bani Fadil, Nablus area",
+   "caption": "- Middle East Eye reports footage shared by the Israeli citizens' group Mistaclim shows settlers setting fire to a car parked outside a Palestinian home on Thursday night in Majdal Bani Fadil, Nablus governorate.\n- The group criticised the army for not acting; the footage was not independently verified. No Israeli army or settler statement was found.\n- Marker is at Nablus, the nearest listed town.",
+   "lat": 32.2211,
+   "lon": 35.2544,
+   "coordPrecision": "approx",
+   "place": "Nablus",
+   "read": "snippet",
+   "sources": [
+    {
+     "id": "mee_1225_nablus",
+     "title": "Middle East Eye live blog, Video shows settlers setting car ablaze in West Bank (Dec 26)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/video-shared-israeli-group-shows-settlers-setting-car-ablaze-west-bank"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Mistaclim (Israeli citizens' group)",
+     "says": "Settlers invaded and burned a car in Majdal Bani Fadil; the army does not stop it.",
+     "source": "mee_1225_nablus"
+    }
+   ]
+  },
+  {
+   "id": "marjayoun-1225",
+   "date": "2026-12-25",
+   "region": "lebanon",
+   "oblast": "Southern Lebanon",
+   "front": "Lebanon & Syria",
+   "type": "ground",
+   "status": "ONE_PARTY",
+   "title": "IDF says troops found five Hezbollah underground routes in Wadi Zibqin, southern Lebanon",
+   "caption": "- The IDF says soldiers over several days located and began dismantling five underground routes, hundreds of metres long, in the Wadi Zibqin area inside its 'Security Zone' in southern Lebanon.\n- It says they held living quarters, guard posts, supplies and dozens of weapons including mines, grenades and RPG launchers.\n- The claim was not independently verified. No Hezbollah statement was found.\n- Marker is at Marjayoun, the nearest listed town; the wadi lies roughly 25 km away.",
+   "lat": 33.3603,
+   "lon": 35.5911,
+   "coordPrecision": "approx",
+   "place": "Marjayoun",
+   "read": "full",
+   "sources": [
+    {
+     "id": "tg_idf_19661",
+     "title": "IDF Telegram, five Hezbollah underground routes in Wadi Zibqin, Dec 25",
+     "url": "https://t.me/idfofficial/19661"
+    }
+   ],
+   "claims": [
+    {
+     "who": "IDF",
+     "says": "Found and dismantled five Hezbollah underground routes with living quarters and weapons in Wadi Zibqin.",
+     "source": "tg_idf_19661"
+    }
+   ]
+  },
+  {
+   "id": "khasab-1226",
+   "date": "2026-12-26",
+   "region": "gulf",
+   "oblast": "Strait of Hormuz",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "naval",
+   "status": "ONE_PARTY",
+   "title": "IRGC Navy says two more tankers hit mines west of Hormuz; Iranian Navy says a third burned east of the strait",
+   "caption": "- The IRGC Navy's public relations office says two oil tankers exploded and caught fire on Saturday morning in waters west of the Strait of Hormuz after hitting naval mines.\n- It says both were trying to smuggle oil through the strait under cover of US fighter jets; Middle East Eye, citing Mehr, says this brings the IRGC's count to four tankers in 24 hours.\n- Separately, the Iranian Navy says a third tanker caught fire after hitting a mine in a restricted area east of the strait since Friday.\n- None of these statements was independently confirmed; no ship names or casualties were given. No US statement on these incidents was found.",
+   "lat": 26.1799,
+   "lon": 56.2477,
+   "coordPrecision": "oblast",
+   "place": "Khasab",
+   "read": "full",
+   "sources": [
+    {
+     "id": "tg_tasnim_55591",
+     "title": "Tasnim English Telegram, two tankers explode west of Hormuz after mines (IRGC PR), Dec 26",
+     "url": "https://t.me/Tasnimnews_en/55591"
+    },
+    {
+     "id": "tg_irna_43599",
+     "title": "IRNA English Telegram, third tanker catches fire in Hormuz (Iranian Navy), Dec 26",
+     "url": "https://t.me/Irna_en/43599"
+    },
+    {
+     "id": "mee_1226_mines",
+     "title": "Middle East Eye live blog, Two tankers hit naval mines in western Hormuz, IRGC says (Dec 26)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-tankers-hit-naval-mines-western-part-hormuz-irgc-says"
+    }
+   ],
+   "claims": [
+    {
+     "who": "IRGC Navy",
+     "says": "Two tankers exploded west of Hormuz after hitting mines while trying to smuggle oil under US fighter cover.",
+     "source": "tg_tasnim_55591"
+    },
+    {
+     "who": "Iranian Navy",
+     "says": "A third violating tanker caught fire after striking a mine east of the strait since Friday.",
+     "source": "tg_irna_43599"
+    }
+   ]
+  },
+  {
+   "id": "sanaa-1226",
+   "date": "2026-12-26",
+   "region": "yemen",
+   "oblast": "Sanaa",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "airstrike",
+   "status": "ONE_PARTY",
+   "title": "Houthi-affiliated media report air strikes on Sanaa's Hamdan and Qaa al-Munqab districts; attacker and casualties not stated",
+   "caption": "- Middle East Eye, citing Houthi-affiliated media, reports air strikes on the Hamdan and Qaa al-Munqab districts of Sanaa on Dec 26.\n- It says it is not clear whether there were casualties or who carried out the strikes; Tasnim also relayed reports of explosions in Sanaa.\n- The Houthi military spokesman said on Dec 25 that Saudi aircraft and missiles carried out 135 strikes in 24 hours on Sanaa, Taiz, Lahij, Saada, Hajjah, Hodeidah, Dhale and Ibb, causing civilian casualties; that count is the Houthis' own and was not independently verified.\n- No Saudi statement on these strikes was found.",
+   "lat": 15.3545,
+   "lon": 44.2065,
+   "coordPrecision": "city",
+   "place": "Sanaa",
+   "read": "snippet",
+   "sources": [
+    {
+     "id": "mee_1226_sanaa",
+     "title": "Middle East Eye live blog, Air strikes hit Yemeni capital of Sanaa (Dec 26)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/air-strikes-hit-yemeni-capital-sanaa"
+    },
+    {
+     "id": "tg_tasnim_55577",
+     "title": "Tasnim English Telegram, explosion in Sanaa (Dec 26)",
+     "url": "https://t.me/Tasnimnews_en/55577"
+    },
+    {
+     "id": "tg_army21ye_4294",
+     "title": "Houthi military spokesman Telegram (Arabic), 135 Saudi air strikes in 24 hours, Dec 25",
+     "url": "https://t.me/army21ye/4294"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Houthi-affiliated media",
+     "says": "Air strikes hit Hamdan and Qaa al-Munqab districts of Sanaa.",
+     "source": "mee_1226_sanaa"
+    },
+    {
+     "who": "Houthi military spokesman",
+     "says": "Saudi aircraft and missiles carried out 135 strikes in the 24 hours to Dec 25, with civilian casualties.",
+     "source": "tg_army21ye_4294"
+    }
+   ]
+  },
+  {
+   "id": "beit-lahia-1226",
+   "date": "2026-12-26",
+   "region": "gaza",
+   "oblast": "Gaza Strip (north)",
+   "front": "Gaza & West Bank",
+   "type": "artillery",
+   "status": "ONE_PARTY",
+   "title": "Medical sources say Israeli artillery killed two in Beit Lahia; IDF says it killed two who crossed the Yellow Line in northern Gaza",
+   "caption": "- Al Jazeera, cited by Middle East Eye, reports an Israeli artillery attack on Beit Lahia killed two Palestinians and wounded several, citing local medical sources.\n- The IDF says troops in northern Gaza on Saturday identified two people who crossed the Yellow Line and approached them in a way that posed an immediate threat, and killed both; it names one as an Islamic Jihad rocket-unit operative.\n- It is not established that these are the same incident.\n- No Hamas or Islamic Jihad statement was found.",
+   "lat": 31.5464,
+   "lon": 34.4951,
+   "coordPrecision": "approx",
+   "place": "Beit Lahia",
+   "read": "full",
+   "sources": [
+    {
+     "id": "mee_1226_beitlahia",
+     "title": "Middle East Eye live blog, Israeli artillery attack kills two Palestinians in northern Gaza (Dec 26)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-artillery-attack-kills-two-palestinians-northern-gaza"
+    },
+    {
+     "id": "tg_idf_19662",
+     "title": "IDF Telegram, troops eliminate two who crossed the Yellow Line in northern Gaza, Dec 26",
+     "url": "https://t.me/idfofficial/19662"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Local medical sources (via Al Jazeera)",
+     "says": "Israeli artillery fire on Beit Lahia killed two Palestinians and wounded several.",
+     "source": "mee_1226_beitlahia"
+    },
+    {
+     "who": "IDF",
+     "says": "Troops killed two people who crossed the Yellow Line and posed an immediate threat; one was an Islamic Jihad operative.",
+     "source": "tg_idf_19662"
+    }
+   ]
+  },
+  {
+   "id": "beirut-1226",
+   "date": "2026-12-26",
+   "region": "lebanon",
+   "oblast": "Beirut",
+   "front": "Lebanon & Syria",
+   "type": "unrest",
+   "status": "UNVERIFIED",
+   "title": "Hezbollah supporters clash with security forces near Beirut government HQ after two-day Christmas pause; airport road blocked, Tasnim says",
+   "caption": "- Al Jazeera reports Hezbollah supporters clashed with Lebanese security forces near government headquarters in Beirut after the group suspended protests for two days over Christmas; only a short video item was read.\n- Tasnim says protesters are again blocking the road to Beirut airport over the government's decision to refer the Zahrani cargo case to the Supreme Judicial Council.\n- No injury figures for Dec 26 were found. No Lebanese government statement on today's clashes was found.",
+   "lat": 33.8933,
+   "lon": 35.5016,
+   "coordPrecision": "city",
+   "place": "Beirut",
+   "read": "snippet",
+   "sources": [
+    {
+     "id": "aj_1226_beirut",
+     "title": "Al Jazeera, Hezbollah supporters clash with security forces in Beirut after Christmas (Dec 26)",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-clash-with-security-forces-in-beirut-after-christmas"
+    },
+    {
+     "id": "tg_tasnim_55590",
+     "title": "Tasnim English Telegram, protests resume in Lebanon, airport road blocked (Dec 26)",
+     "url": "https://t.me/Tasnimnews_en/55590"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Tasnim (Iranian media)",
+     "says": "Lebanese citizens are blocking the Beirut airport road over the Zahrani cargo case referral.",
+     "source": "tg_tasnim_55590"
+    }
+   ]
+  },
+  {
+   "id": "tehran-1226",
+   "date": "2026-12-26",
+   "region": "iran-war",
+   "oblast": "Iran",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "diplomacy",
+   "status": "ONE_PARTY",
+   "title": "Araghchi tells TASS Iran is not in any serious ceasefire talks with the US",
+   "caption": "- Foreign Minister Abbas Araghchi told Russia's TASS in Tashkent that there are currently no serious negotiations with Washington and that Iran has seen no meaningful move since the US midterm elections.\n- He said the US had returned to economic pressure and sanctions; IRNA and Middle East Eye carried the remarks.\n- No US statement in response was found.",
+   "lat": 35.6944,
+   "lon": 51.4215,
+   "coordPrecision": "city",
+   "place": "Tehran",
+   "read": "full",
+   "sources": [
+    {
+     "id": "tg_irna_43596",
+     "title": "IRNA English Telegram, Araghchi hopes common sense will prevail in White House (Dec 26)",
+     "url": "https://t.me/Irna_en/43596"
+    },
+    {
+     "id": "mee_1226_araghchi",
+     "title": "Middle East Eye live blog, Araghchi says Iran not engaging in any serious ceasefire talks with US (Dec 26)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/araghchi-says-iran-not-engaging-any-serious-ceasefire-talks-us"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Iranian foreign minister Araghchi",
+     "says": "No serious negotiations with the US; Washington has shown no meaningful initiative since the midterms.",
+     "source": "tg_irna_43596"
+    }
+   ]
   }
  ],
  "lanes": [
@@ -13348,79 +13608,34 @@
    "id": "hormuz-lane",
    "name": "Strait of Hormuz",
    "status": "DISPUTED",
-   "text": "Dec 24: Iran's Army says four more tankers hit mines overnight (11 in two days) and the IRGC Navy says three more burned; the IRGC also says it destroyed a fourth US unmanned boat and shot down a 60th MQ-9, none independently confirmed. UKMTO, via Middle East Eye, reports a projectile hit an anchored tanker 22 nm north of Sohar with several casualties.",
+   "text": "Dec 26: the IRGC Navy says two more tankers hit mines west of the strait and the Iranian Navy says a third burned east of it, four in 24 hours by the IRGC's count; none was independently confirmed and no US statement was found. Earlier counts (Dec 24-25) are in the events.",
    "sources": [
     {
-     "id": "tg_irna_43514",
-     "title": "IRNA English Telegram, four more tankers catch fire after mines (Iranian Army), Dec 24",
-     "url": "https://t.me/Irna_en/43514"
+     "id": "tg_tasnim_55591",
+     "title": "Tasnim English Telegram, two tankers explode west of Hormuz after mines (IRGC PR), Dec 26",
+     "url": "https://t.me/Tasnimnews_en/55591"
     },
     {
-     "id": "tg_irna_43521",
-     "title": "IRNA English Telegram, three tankers hit mines in Hormuz (IRGC Navy), Dec 24",
-     "url": "https://t.me/Irna_en/43521"
+     "id": "tg_irna_43599",
+     "title": "IRNA English Telegram, third tanker catches fire in Hormuz (Iranian Navy), Dec 26",
+     "url": "https://t.me/Irna_en/43599"
     },
     {
-     "id": "tg_irna_43520",
-     "title": "IRNA English Telegram, fourth US unmanned surface vessel destroyed in Hormuz (IRGC Navy), Dec 24",
-     "url": "https://t.me/Irna_en/43520"
-    },
-    {
-     "id": "mee_1224_sohar",
-     "title": "Middle East Eye live blog, Projectile hits tanker off Oman, causing several casualties (Dec 24)",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/projectile-hits-tanker-oman-causing-several-casualties"
-    },
-    {
-     "id": "tg_irna_43502",
-     "title": "IRNA English Telegram, two more tankers catch fire in Hormuz after mines (IRGC Navy), Dec 23",
-     "url": "https://t.me/Irna_en/43502"
-    },
-    {
-     "id": "tg_irna_43498",
-     "title": "IRNA English Telegram, third tanker catches fire in Hormuz (Iranian Navy), Dec 23",
-     "url": "https://t.me/Irna_en/43498"
-    },
-    {
-     "id": "dvids_1222_kenG",
-     "title": "CENTCOM via DVIDS, U.S. Forces Disable Non-Compliant Merchant Vessel in Gulf of Oman (Dec 22)",
-     "url": "https://www.dvidshub.net/news/582066/us-forces-disable-non-compliant-merchant-vessel-gulf-oman"
-    },
-    {
-     "id": "mee_1222_iraqexperts",
-     "title": "Middle East Eye (AFP), Iran likely behind ship attacks off Iraq: maritime experts (Dec 22)",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-likely-behind-ship-attacks-iraq-maritime-experts"
-    },
-    {
-     "id": "bbc_1221_hormuz",
-     "title": "BBC Verify, Hormuz ship attacks reach new weekly record (Dec 21)",
-     "url": "https://www.bbc.co.uk/news/articles/cmn002vzxyg9o"
+     "id": "mee_1226_mines",
+     "title": "Middle East Eye live blog, Two tankers hit naval mines in western Hormuz, IRGC says (Dec 26)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-tankers-hit-naval-mines-western-part-hormuz-irgc-says"
     }
    ],
    "claims": [
     {
-     "who": "Iranian Army",
-     "says": "Four more tankers hit sea mines east of Hormuz overnight; 11 in two days.",
-     "source": "tg_irna_43514"
-    },
-    {
      "who": "IRGC Navy",
-     "says": "Three tankers hit mines Dec 24; a fourth US unmanned boat destroyed.",
-     "source": "tg_irna_43521"
+     "says": "Two tankers exploded west of Hormuz after hitting mines while trying to pass under US fighter cover.",
+     "source": "tg_tasnim_55591"
     },
     {
-     "who": "UKMTO (via Middle East Eye)",
-     "says": "Unidentified projectile hit an anchored tanker 22 nm north of Sohar, causing several casualties.",
-     "source": "mee_1224_sohar"
-    },
-    {
-     "who": "IRGC Navy",
-     "says": "Two tankers hit mines north of Khasab and east of Musandam on Dec 23.",
-     "source": "tg_irna_43502"
-    },
-    {
-     "who": "CENTCOM",
-     "says": "Disabled the M/V Ken G in the Gulf of Oman on Dec 22 for violating the blockade.",
-     "source": "dvids_1222_kenG"
+     "who": "Iranian Navy",
+     "says": "A third tanker caught fire after hitting a mine east of the strait since Friday.",
+     "source": "tg_irna_43599"
     }
    ],
    "points": [
@@ -13595,22 +13810,23 @@
   {
    "label": "Gaza: killed since Oct 2023",
    "category": "casualties",
-   "asOf": "2026-12-24",
-   "asOfNote": "Dec 24, 2026",
+   "asOf": "2026-12-26",
+   "asOfNote": "Dec 26, 2026",
    "status": "DISPUTED",
    "rows": [
     {
-     "who": "Gaza health ministry (Telegram, Dec 24)",
-     "value": "74,968 killed, 176,750 injured (does not separate fighters)",
-     "source": "tg_mohgaza_7858"
+     "who": "Gaza health ministry (Telegram, Dec 26)",
+     "value": "74,982 killed, 176,786 injured; includes 10 added after the ministry's committee approved their records (does not separate fighters)",
+     "source": "tg_mohgaza_7860"
     },
     {
      "who": "Israeli military",
      "value": "No comparable total; says many killed were fighters"
     }
    ],
-   "note": "Figure was 74,962 on Dec 23, 74,956 on Dec 22, 74,947 on Dec 21 and 74,944 on Dec 20. Cumulative total as posted by the ministry on Dec 24.",
+   "note": "Figure was 74,968 on Dec 24, 74,962 on Dec 23 and 74,956 on Dec 22. Cumulative total as posted by the ministry on Dec 26.",
    "sources": [
+    "tg_mohgaza_7860",
     "tg_mohgaza_7858",
     "tg_mohgaza_7853",
     "tg_mohgaza_7843",
@@ -13620,17 +13836,21 @@
     "tg_mohgaza_7831",
     "tg_mohgaza_7817",
     "tg_mohgaza_7812",
-    "tg_mohgaza_7810",
-    "tg_mohgaza_7808"
+    "tg_mohgaza_7810"
    ]
   },
   {
    "label": "Gaza: killed since the Oct 10, 2025 ceasefire",
    "category": "casualties",
-   "asOf": "2026-12-24",
-   "asOfNote": "Dec 24, 2026 (Gaza health ministry Telegram; OCHA to Dec 14)",
+   "asOf": "2026-12-26",
+   "asOfNote": "Dec 26, 2026 (Gaza health ministry Telegram; OCHA to Dec 14)",
    "status": "DISPUTED",
    "rows": [
+    {
+     "who": "Gaza health ministry (Telegram, Dec 26)",
+     "value": "1,833 killed, 6,637 injured since the ceasefire; 860 bodies recovered; four deaths (three new, one from earlier injuries) and 36 injuries reached hospitals in the 48 hours to Dec 26; 74,982 killed overall",
+     "source": "tg_mohgaza_7860"
+    },
     {
      "who": "Gaza health ministry (Telegram, Dec 24)",
      "value": "1,829 killed, 6,601 injured since the ceasefire; 860 bodies recovered; six deaths and 18 injuries reached hospitals in the 24 hours to Dec 24; 74,968 killed overall. (Al Jazeera cites 1,833 killed and 6,583 wounded.)",
@@ -13683,6 +13903,7 @@
    ],
    "note": "UN verification lags; counts cover different periods. The MoH post dates the ceasefire to Oct 11; the map keeps the Oct 10 label. The Israeli military row dates from Nov 11 (Reuters).",
    "sources": [
+    "tg_mohgaza_7860",
     "tg_mohgaza_7858",
     "tg_mohgaza_7853",
     "tg_mohgaza_7845",
@@ -13692,8 +13913,7 @@
     "ocha_1217",
     "tg_mohgaza_7833",
     "tg_mohgaza_7831",
-    "tg_mohgaza_7817",
-    "tg_mohgaza_7812"
+    "tg_mohgaza_7817"
    ]
   },
   {
@@ -17644,6 +17864,81 @@
    "id": "tg_houthi_4292",
    "title": "Houthi military spokesman Telegram, forces secure Jabal al-Arous and surroundings, Dec 24",
    "url": "https://t.me/army21ye/4292"
+  },
+  {
+   "id": "tg_tasnim_55591",
+   "title": "Tasnim English Telegram, two tankers explode west of Hormuz after mines (IRGC PR), Dec 26",
+   "url": "https://t.me/Tasnimnews_en/55591"
+  },
+  {
+   "id": "tg_irna_43599",
+   "title": "IRNA English Telegram, third tanker catches fire in Hormuz (Iranian Navy), Dec 26",
+   "url": "https://t.me/Irna_en/43599"
+  },
+  {
+   "id": "mee_1226_mines",
+   "title": "Middle East Eye live blog, Two tankers hit naval mines in western Hormuz, IRGC says (Dec 26)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-tankers-hit-naval-mines-western-part-hormuz-irgc-says"
+  },
+  {
+   "id": "mee_1226_sanaa",
+   "title": "Middle East Eye live blog, Air strikes hit Yemeni capital of Sanaa (Dec 26)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/air-strikes-hit-yemeni-capital-sanaa"
+  },
+  {
+   "id": "tg_tasnim_55577",
+   "title": "Tasnim English Telegram, explosion in Sanaa (Dec 26)",
+   "url": "https://t.me/Tasnimnews_en/55577"
+  },
+  {
+   "id": "tg_army21ye_4294",
+   "title": "Houthi military spokesman Telegram (Arabic), 135 Saudi air strikes in 24 hours, Dec 25",
+   "url": "https://t.me/army21ye/4294"
+  },
+  {
+   "id": "tg_idf_19662",
+   "title": "IDF Telegram, troops eliminate two who crossed the Yellow Line in northern Gaza, Dec 26",
+   "url": "https://t.me/idfofficial/19662"
+  },
+  {
+   "id": "mee_1226_beitlahia",
+   "title": "Middle East Eye live blog, Israeli artillery attack kills two Palestinians in northern Gaza (Dec 26)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-artillery-attack-kills-two-palestinians-northern-gaza"
+  },
+  {
+   "id": "aj_1226_beirut",
+   "title": "Al Jazeera, Hezbollah supporters clash with security forces in Beirut after Christmas (Dec 26)",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-clash-with-security-forces-in-beirut-after-christmas"
+  },
+  {
+   "id": "tg_tasnim_55590",
+   "title": "Tasnim English Telegram, protests resume in Lebanon, airport road blocked (Dec 26)",
+   "url": "https://t.me/Tasnimnews_en/55590"
+  },
+  {
+   "id": "mee_1225_nablus",
+   "title": "Middle East Eye live blog, Video shows settlers setting car ablaze in West Bank (Dec 26)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/video-shared-israeli-group-shows-settlers-setting-car-ablaze-west-bank"
+  },
+  {
+   "id": "tg_irna_43596",
+   "title": "IRNA English Telegram, Araghchi hopes common sense will prevail in White House (Dec 26)",
+   "url": "https://t.me/Irna_en/43596"
+  },
+  {
+   "id": "mee_1226_araghchi",
+   "title": "Middle East Eye live blog, Araghchi says Iran not engaging in any serious ceasefire talks with US (Dec 26)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/araghchi-says-iran-not-engaging-any-serious-ceasefire-talks-us"
+  },
+  {
+   "id": "tg_idf_19661",
+   "title": "IDF Telegram, five Hezbollah underground routes in Wadi Zibqin, Dec 25",
+   "url": "https://t.me/idfofficial/19661"
+  },
+  {
+   "id": "tg_mohgaza_7860",
+   "title": "Gaza Ministry of Health Telegram (Arabic), daily statistical report, Dec 26",
+   "url": "https://t.me/MOHMediaGaza/7860"
   }
  ]
 }
