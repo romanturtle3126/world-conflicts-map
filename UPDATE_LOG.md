@@ -2,6 +2,21 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-26 07:25 Toronto — Sudan — OK
+- Updated 1 event(s):
+  - `gallabat-1225` changed status, title, caption, sources, claims (status ONE_PARTY → DISPUTED)
+- Totals: 68 events, 4 stats, 86 sources; coverage 2026-10-19 to 2026-12-26
+
+## 2026-12-26 07:25 Toronto — Sudan — OK (partial — 1 quarantined)
+- Added 3 event(s):
+  - `gedaref-1225` 2026-12-25 [UNVERIFIED] Drone strikes on Gedaref city kill three, medical source says
+  - `roseires-1225` 2026-12-25 [UNVERIFIED] Drones damage Roseires youth centre and historic sports club
+  - `kauda-1226` 2026-12-26 [UNVERIFIED] SPLM-N says 650+ have starved in the Nuba Mountains since May
+- Quarantined 1 item(s) — NOT merged:
+  - event "gallabat-1225": claim #1 needs "who" and "says"; event "gallabat-1225": claim #1 unknown field(s) party, text
+- 4 new source link(s)
+- Totals: 68 events, 4 stats, 86 sources; coverage 2026-10-19 to 2026-12-26
+
 ## 2026-12-26 06:36 Toronto — Middle East — OK
 - Added 7 event(s):
   - `khasab-1226` 2026-12-26 [ONE_PARTY] IRGC Navy says two more tankers hit mines west of Hormuz; Iranian Navy says a third burned east of the strait

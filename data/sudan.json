@@ -2,11 +2,10 @@
  "schemaVersion": 1,
  "map": "sudan",
  "meta": {
-  "lastUpdated": "2026-12-25T07:24:09-05:00",
-  "coverage": "2026-10-19 to 2026-12-25",
+  "lastUpdated": "2026-12-26T07:25:37-05:00",
+  "coverage": "2026-10-19 to 2026-12-26",
   "notes": [
-   "Refreshed Dec 25 (07:20 Toronto) from Reuters wire copy, Al Jazeera, and the Sudan Truth Dec 24 evening bulletin (reporting Radio Dabanga, Darfur 24, SUNA and Al Jazeera Net).",
-   "Unmapped leads: reported RSF drone attack on Damazin (Dec 22, single brief mention via Al Jazeera) and a reported drone strike on Roseires youth centre (Dec 25, single draft-source) — neither had a second source."
+   "Gallabat DISPUTED upgrade, retry with who/says claim fields (first attempt quarantined on claim field names)."
   ]
  },
  "events": [
@@ -1919,9 +1918,21 @@
    "oblast": "Gedaref",
    "front": "East & Port Sudan",
    "type": "ground",
-   "status": "ONE_PARTY",
-   "title": "Army says it repelled RSF cross-border attack from Ethiopia near Gallabat",
-   "caption": "Sudan's army said RSF fighters crossed the border from Ethiopia at dawn and attacked its positions near Gallabat in Gedaref state.\nMilitary sources told Al Jazeera the attack was repelled and the attackers withdrew into Ethiopia; the Gallabat border crossing was closed and civilians began leaving the area.\nThe army claimed, via Anadolu, that dozens of RSF fighters were killed or wounded and two air defence systems destroyed — figures no independent source has confirmed.\nA resident on the Ethiopian side of the border told Reuters heavy gunfire was heard in the morning.\nEthiopia's prime minister said a day earlier that no attacks on Sudan would be launched from Ethiopian territory; Sudan's foreign ministry held Ethiopia responsible.",
+   "status": "DISPUTED",
+   "title": "Army and RSF both claim victory in cross-border battle at Gallabat",
+   "caption": "RSF fighters crossed from Ethiopia at dawn on Dec 25 and attacked army positions near Gallabat in Gedaref state; both sides claimed victory.\nThe army said the attack was repelled and the attackers forced back into Ethiopia; the RSF-led alliance said the army suffered a humiliating defeat and its forces are advancing.\nSudan Shield Forces announced they had taken control of the Gallabat crossing, while the RSF circulated a video said to show its fighters there; the crossing was closed and civilians fled the area.\nArtillery struck homes and fuel stations inside Ethiopia; a resident told Reuters about 50 wounded civilians were seen at a hospital in Genda Wuha.\nSudan's foreign ministry accused Ethiopia of backing the RSF, called the attacks a 'declaration of war' and demanded emergency AU and Arab League meetings; Ethiopia's prime minister had said a day earlier that no attacks would be launched from Ethiopian territory.",
+   "claims": [
+    {
+     "who": "Sudanese Armed Forces",
+     "says": "The attack was repelled; dozens of RSF fighters were killed or wounded, a large number of RSF vehicles destroyed and two RSF air-defence systems destroyed at El Galabat.",
+     "source": "dabanga_1225_gallabat"
+    },
+    {
+     "who": "RSF-led Sudan Founding Alliance Forces",
+     "says": "They inflicted a humiliating defeat on the army and their forces are advancing toward the army's remaining positions in eastern Sudan.",
+     "source": "dw_1226_border"
+    }
+   ],
    "lat": 12.9667,
    "lon": 36.15,
    "coordPrecision": "city",
@@ -1936,6 +1947,90 @@
      "id": "aljazeera_1225_gallabat",
      "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
      "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia"
+    },
+    {
+     "id": "dabanga_1225_gallabat",
+     "title": "Sudan Armed Forces claim RSF ground attack repelled as drones hit El Gedaref",
+     "url": "https://www.dabangasudan.org/en/all-news/article/sudan-armed-forces-claim-rsf-ground-attack-repelled-as-drones-hit-el-gedaref"
+    },
+    {
+     "id": "dw_1226_border",
+     "title": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
+     "url": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "gedaref-1225",
+   "date": "2026-12-25",
+   "region": "east",
+   "oblast": "Gedaref",
+   "front": "East & Port Sudan",
+   "type": "drone",
+   "status": "UNVERIFIED",
+   "title": "Drone strikes on Gedaref city kill three, medical source says",
+   "caption": "Drone strikes hit Gedaref city on Dec 25 as fighting flared along the Ethiopian border.\nA medical source told AFP three people were killed in the strikes on the city; no side claimed them.\nThe army said its air defences repelled drones targeting Showak airport, south of the city.",
+   "lat": 14.0349,
+   "lon": 35.3834,
+   "coordPrecision": "city",
+   "place": "Al Qadarif",
+   "sources": [
+    {
+     "id": "dw_1226_border",
+     "title": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
+     "url": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295"
+    },
+    {
+     "id": "dabanga_1225_gallabat",
+     "title": "Sudan Armed Forces claim RSF ground attack repelled as drones hit El Gedaref",
+     "url": "https://www.dabangasudan.org/en/all-news/article/sudan-armed-forces-claim-rsf-ground-attack-repelled-as-drones-hit-el-gedaref"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "roseires-1225",
+   "date": "2026-12-25",
+   "region": "blue-nile",
+   "oblast": "Blue Nile",
+   "front": "Blue Nile & the south",
+   "type": "drone",
+   "status": "UNVERIFIED",
+   "title": "Drones damage Roseires youth centre and historic sports club",
+   "caption": "Drones struck Ed Damazin and El Roseires in Blue Nile state early on Dec 25.\nIn El Roseires the youth centre was hit: its kindergarten was destroyed and the main hall and theatre badly damaged; the historic Heart of the Lion sports club, founded in 1946, was also hit.\nState officials said there were no casualties; the report did not name who launched the drones.",
+   "lat": 11.8659,
+   "lon": 34.3869,
+   "coordPrecision": "city",
+   "place": "Er Roseires",
+   "sources": [
+    {
+     "id": "dabanga_1225_roseires",
+     "title": "Sudan war: Drone strikes damage Blue Nile youth centre and historic sports club",
+     "url": "https://www.dabangasudan.org/en/all-news/article/sudan-war-drone-strikes-damage-blue-nile-youth-centre-and-historic-sports-club"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "kauda-1226",
+   "date": "2026-12-26",
+   "region": "kordofan",
+   "oblast": "South Kordofan",
+   "front": "Kordofan & Darfur",
+   "type": "other",
+   "status": "UNVERIFIED",
+   "title": "SPLM-N says 650+ have starved in the Nuba Mountains since May",
+   "caption": "The SPLM-N, which controls parts of the Nuba Mountains, said more than 654 people have died of starvation in its areas since May, including 93 children and 60 elderly people.\nIt put the toll in Kauda alone at 497; the report's area figures add up to more than its stated total and could not be reconciled.\nThe SPLM-N blamed siege conditions and blocked aid, and accused both the army and the RSF of using starvation as a weapon; neither side responded in the report.",
+   "lat": 11.1,
+   "lon": 30.5167,
+   "coordPrecision": "city",
+   "place": "Kauda",
+   "sources": [
+    {
+     "id": "dabanga_1226_nuba",
+     "title": "Sudan famine: Starvation claims 650+ lives in Nuba Mountains",
+     "url": "https://www.dabangasudan.org/en/all-news/article/starvation-claims-650-lives-in-sudans-nuba-mountains"
     }
    ],
    "read": "full"
@@ -2478,6 +2573,26 @@
    "id": "negarit_1224",
    "title": "At least 30 killed in four drone attacks in Darfur (Negarit Intel, from Radio Dabanga, Darfur 24 and Ultra Sudan reporting)",
    "url": "https://negaritintel.com/article/1029"
+  },
+  {
+   "id": "dabanga_1225_gallabat",
+   "title": "Sudan Armed Forces claim RSF ground attack repelled as drones hit El Gedaref",
+   "url": "https://www.dabangasudan.org/en/all-news/article/sudan-armed-forces-claim-rsf-ground-attack-repelled-as-drones-hit-el-gedaref"
+  },
+  {
+   "id": "dabanga_1225_roseires",
+   "title": "Sudan war: Drone strikes damage Blue Nile youth centre and historic sports club",
+   "url": "https://www.dabangasudan.org/en/all-news/article/sudan-war-drone-strikes-damage-blue-nile-youth-centre-and-historic-sports-club"
+  },
+  {
+   "id": "dabanga_1226_nuba",
+   "title": "Sudan famine: Starvation claims 650+ lives in Nuba Mountains",
+   "url": "https://www.dabangasudan.org/en/all-news/article/starvation-claims-650-lives-in-sudans-nuba-mountains"
+  },
+  {
+   "id": "dw_1226_border",
+   "title": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
+   "url": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295"
   }
  ]
 }
