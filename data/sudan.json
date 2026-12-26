@@ -1,0 +1,2598 @@
+{
+ "schemaVersion": 1,
+ "map": "sudan",
+ "meta": {
+  "lastUpdated": "2026-12-26T07:25:37-05:00",
+  "coverage": "2026-10-19 to 2026-12-26",
+  "notes": [
+   "Gallabat DISPUTED upgrade, retry with who/says claim fields (first attempt quarantined on claim field names)."
+  ]
+ },
+ "events": [
+  {
+   "id": "abyei-drone-strikes-1019",
+   "date": "2026-10-19",
+   "region": "kordofan",
+   "oblast": "Abyei",
+   "front": "Kordofan & Darfur",
+   "type": "drone",
+   "status": "CONFIRMED",
+   "title": "First drone strikes on Abyei kill at least 30",
+   "caption": "The UN peacekeeping chief told the Security Council on Nov 5 that the Oct 19 strikes were the first of their kind in the disputed Abyei area: at least 30 people killed, about 59 injured, major fires set off and dozens of civilians forced from their homes. Peacekeepers were still checking whether the toll was an underestimate. Neither Sudan nor South Sudan has claimed them.",
+   "lat": 9.5953,
+   "lon": 28.4349,
+   "coordPrecision": "city",
+   "place": "Abyei",
+   "sources": [
+    {
+     "id": "unnews_1105_abyei",
+     "title": "UN News, Abyei drone strikes briefing, Nov 5",
+     "url": "https://news.un.org/feed/view/en/story/2026/11/1168749"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "damazin-power-strikes-1103",
+   "date": "2026-11-03",
+   "dateNote": "Tue Nov 3",
+   "region": "blue-nile",
+   "oblast": "Blue Nile",
+   "front": "Blue Nile & the south",
+   "type": "energy",
+   "status": "CONFIRMED",
+   "title": "Drones hit Damazin power facilities and Roseires Dam",
+   "caption": "UN News reported on Nov 5 that drones struck an electricity transmission station and the Roseires Dam at Damazin on the Tuesday, causing widespread blackouts, and that a separate strike on a residential area killed two civilians. The UN humanitarian coordinator warned that drone strikes are increasingly hitting power stations and fuel facilities, badly affecting aid work where fuel is scarce.",
+   "lat": 11.7891,
+   "lon": 34.3592,
+   "coordPrecision": "city",
+   "place": "Ad-Damazin",
+   "sources": [
+    {
+     "id": "unnews_1105_abyei",
+     "title": "UN News, Abyei drone strikes briefing, Nov 5",
+     "url": "https://news.un.org/feed/view/en/story/2026/11/1168749"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "umm-badr-airstrikes-1103",
+   "date": "2026-11-03",
+   "dateNote": "Tue Nov 3",
+   "region": "kordofan",
+   "oblast": "North Kordofan",
+   "front": "Kordofan & Darfur",
+   "type": "airstrike",
+   "status": "CONFIRMED",
+   "title": "Airstrikes in Umm Badr kill two women, damage water stations",
+   "caption": "UN News reported on Nov 5 that airstrikes in Umm Badr, North Kordofan, on the Tuesday killed two women, injured 10 people and badly damaged two water stations.",
+   "lat": 14.2333,
+   "lon": 27.95,
+   "coordPrecision": "approx",
+   "place": "Umm Badr",
+   "sources": [
+    {
+     "id": "unnews_1105_abyei",
+     "title": "UN News, Abyei drone strikes briefing, Nov 5",
+     "url": "https://news.un.org/feed/view/en/story/2026/11/1168749"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "wfp-scaleback-1112",
+   "date": "2026-11-12",
+   "region": "jazira",
+   "oblast": "White Nile",
+   "front": "Khartoum & central Sudan",
+   "type": "other",
+   "status": "CONFIRMED",
+   "title": "WFP cuts Sudan reach to about 3 million people as funding falls",
+   "caption": "After his first field mission to Sudan, including Goz El Salam camp in Kosti, the World Food Programme's new executive director said funding cuts have cut the agency's reach from more than four million people in August to just over three million, with an estimated 900,000 vulnerable people losing food assistance. WFP says it needs $520 million to assist 5.4 million people through April 2027.",
+   "lat": 13.1629,
+   "lon": 32.6635,
+   "coordPrecision": "city",
+   "place": "Kosti",
+   "sources": [
+    {
+     "id": "unnews_1112_wfp",
+     "title": "UN News, WFP chief's Sudan warning, Nov 12",
+     "url": "https://news.un.org/feed/view/en/story/2026/11/1168793"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "damazin-roseires-drones-1124",
+   "date": "2026-11-24",
+   "region": "blue-nile",
+   "oblast": "Blue Nile",
+   "front": "Blue Nile & the south",
+   "type": "drone",
+   "status": "DISPUTED",
+   "title": "Drone attacks on Damazin and Roseires kill at least 16 civilians",
+   "caption": "More than 40 suicide drones hit Damazin and Roseires on the evening of Nov 24: homes in El Saliha, west of Damazin, where three families were killed; the Okasha Club viewing hall and nearby homes in Roseires; and the Roseires Dam and power facilities. A curfew was imposed in Damazin. Reported death tolls have ranged from 15 to 19; the HUDO Centre, in a statement reported by Radio Dabanga on Dec 2, put the toll at at least 18 civilians killed and 33 injured. Local groups blame the RSF and its SPLM-N allies, who had been advancing in Blue Nile. The UN condemned the strikes.",
+   "lat": 11.7891,
+   "lon": 34.3592,
+   "coordPrecision": "city",
+   "place": "Ad-Damazin",
+   "sources": [
+    {
+     "id": "dabanga_1125_drones",
+     "title": "Radio Dabanga, drone attacks kill at least 15 across Blue Nile, Nov 25",
+     "url": "https://www.dabangasudan.org/en/all-news/article/drone-attacks-kill-at-least-15-across-blue-nile"
+    },
+    {
+     "id": "dabanga_1126_uncondemns",
+     "title": "Radio Dabanga, UN condemns drone strikes in Blue Nile, Nov 26",
+     "url": "https://www.dabangasudan.org/en/all-news/article/un-condemns-drone-strikes-that-killed-17-civilians-in-blue-nile"
+    },
+    {
+     "id": "swm_1125_damazin",
+     "title": "Sudan War Monitor, drone attacks on Damazin and Roseires, Nov 25",
+     "url": "https://sudanwarmonitor.com/p/0b2"
+    },
+    {
+     "id": "dabanga_1202_bluenile",
+     "title": "Radio Dabanga: Sudan war escalates in Blue Nile — at least 18 civilians killed in latest drone strikes (Dec 2)",
+     "url": "https://www.dabangasudan.org/en/all-news/article/sudan-war-escalates-in-blue-nile-at-least-18-civilians-killed-in-latest-drone-strikes"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Blue Nile government spokesman",
+     "says": "16 civilians killed, including seven women and two children, and 22 injured; the RSF and SPLM-N forces led by Joseph Tuka carried out a deliberate war crime to empty the two cities.",
+     "source": "swm_1125_damazin"
+    },
+    {
+     "who": "Emergency Lawyers group",
+     "says": "19 civilians killed and 15 injured; the attacks also struck the Roseires Dam and electricity generation facilities.",
+     "source": "swm_1125_damazin"
+    },
+    {
+     "who": "Blue Nile Civil Society Initiative",
+     "says": "Revised toll of 17 dead and 20 injured; the RSF and SPLM-N carried out the attacks and must be investigated.",
+     "source": "dabanga_1126_uncondemns"
+    },
+    {
+     "who": "UN (Secretary-General's spokesman)",
+     "says": "Strongly condemns the strikes; civilians and civilian infrastructure must never be targeted.",
+     "source": "dabanga_1126_uncondemns"
+    },
+    {
+     "says": "At least 18 civilians killed and 33 injured in the Nov 24 drone attacks on residential areas in Damazin and Roseires, attributed to Tasees; three families were killed in Damazin's El Salha neighbourhood, and three children died when a drone hit a house in the Rayeeh Balaak area.",
+     "source": "dabanga_1202_bluenile",
+     "who": "HUDO Centre (human rights organisation)"
+    }
+   ]
+  },
+  {
+   "id": "maqanza-tasees-claim-1125",
+   "date": "2026-11-25",
+   "region": "blue-nile",
+   "oblast": "Blue Nile",
+   "front": "Blue Nile & the south",
+   "type": "claim",
+   "status": "ONE_PARTY",
+   "title": "Tasees says it has taken Maqanza and its military camp",
+   "caption": "The Tasees alliance (the RSF's political coalition) announced on Nov 25 that its forces had taken control of Maqanza and its military camp in south-eastern Blue Nile and deployed specialised reinforcements to secure the area. It also said it had shot down six Turkish-made drones the previous day. No SAF counter-claim was reported at the time; five days later both sides were claiming Maqanza (see Nov 30).",
+   "lat": 11.5911,
+   "lon": 34.3627,
+   "coordPrecision": "city",
+   "place": "Maqanza",
+   "sources": [
+    {
+     "id": "dabanga_1126_maqanza",
+     "title": "Radio Dabanga, Tasees forces announce control of Maqanza, Nov 26",
+     "url": "https://www.dabangasudan.org/en/all-news/article/tasees-forces-announce-control-of-maqanza-area-in-sudans-blue-nile-state"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Tasees alliance",
+     "says": "Its forces control Maqanza and its military camp, with reinforcements deployed; six Turkish-made drones shot down on Nov 24.",
+     "source": "dabanga_1126_maqanza"
+    }
+   ]
+  },
+  {
+   "caption": "The Kordofan Observatory reported two drone strikes on Nov 29: eight people killed in a vehicle travelling from Fakouki towards Ghabish, and six, including members of one family, killed when a restaurant at El Khuweirat market (El Idia locality) was hit; others were injured. A similar strike on a vehicle west of El Nahud on Nov 25 also caused civilian casualties. The Observatory accused the army (SAF) of carrying out the strikes; an SAF military source later denied responsibility for the vehicle strike to AFP, and the TASIS-backed Transitional Peace Government demanded an independent international investigation. The victims' identities were not yet fully established. Sudan War Monitor, reporting on Dec 1, independently gave the same toll for Nov 29 - eight killed in a civilian transport vehicle at Umm Fakuki and six in a restaurant at Umm Khuwayrab - and attributed both strikes to SAF drones; it also reported that a Nov 25 SAF drone strike on a civilian vehicle at Abu Rida, West Kordofan, killed at least 12 people.",
+   "claims": [
+    {
+     "says": "The SAF carried out the strikes; civilians must be kept out of military confrontations and the attacks independently investigated.",
+     "source": "dabanga_1129_kordofan",
+     "who": "Kordofan Observatory"
+    },
+    {
+     "says": "Denied responsibility for the Nov 29 vehicle strike near Fakouki.",
+     "source": "sudantimes_1201_kordofan",
+     "who": "SAF military source (to AFP)"
+    }
+   ],
+   "coordPrecision": "oblast",
+   "date": "2026-11-29",
+   "front": "Kordofan & Darfur",
+   "id": "west-kordofan-drones-1129",
+   "lat": 12.2167,
+   "lon": 27.75,
+   "oblast": "West Kordofan",
+   "place": "Ghabish",
+   "read": "full",
+   "region": "kordofan",
+   "sources": [
+    {
+     "id": "dabanga_1129_kordofan",
+     "title": "Radio Dabanga, 14 civilians killed in West Kordofan drone strikes, Nov 29",
+     "url": "https://www.dabangasudan.org/en/all-news/article/14-sudanese-civilians-killed-in-west-kordofan-drone-strikes"
+    },
+    {
+     "id": "sudantimes_1201_kordofan",
+     "title": "The Sudan Times, SAF accused of killing six children in latest West Kordofan drone strike, Dec 1",
+     "url": "https://thesudantimes.com/sudan/saf-accused-of-killing-six-children-in-latest-west-kordofan-drone-strike/"
+    },
+    {
+     "id": "swm_1201",
+     "title": "Sudan War Monitor, SAF drone targets transport vehicle near Umm Badr, five citizens killed, Dec 1",
+     "url": "https://sudanwarmonitor.com/p/917"
+    }
+   ],
+   "status": "DISPUTED",
+   "title": "Drone strikes kill 14 civilians in West Kordofan",
+   "type": "drone"
+  },
+  {
+   "id": "yasin-clashes-displacement-1129",
+   "date": "2026-11-29",
+   "dateNote": "Nov 26-29",
+   "region": "darfur",
+   "oblast": "East Darfur",
+   "front": "Kordofan & Darfur",
+   "type": "unrest",
+   "status": "CONFIRMED",
+   "title": "Tribal clashes in Yasin locality displace 18,670 people",
+   "caption": "The IOM's Displacement Tracking Matrix recorded about 18,670 people displaced between Nov 26 and 29 from villages in Yasin locality, East Darfur — including Muhajiriya, Bajo and Kasib — after fighting between Birgid and Rizeigat communities. Most fled to other sites within Yasin and Ed Daein localities. Sudan War Monitor reported on Dec 2 that the underlying farmer-herder clashes began east of Kasib on Nov 21 and left more than 20 people killed or wounded by Nov 26 - including six Birgid brothers killed west of Kasib on Nov 23 and four people killed at Muhajiriya on Nov 26 - and burned several villages; residents accused RSF personnel of backing the herders with combat vehicles and heavy weapons.",
+   "lat": 11.95,
+   "lon": 26.75,
+   "coordPrecision": "oblast",
+   "place": "El Daein",
+   "sources": [
+    {
+     "id": "swm_1129_yasin",
+     "title": "Sudan War Monitor, Yasin clashes displace 18,000 (IOM DTM), Nov 29",
+     "url": "https://sudanwarmonitor.com/p/18-370"
+    },
+    {
+     "id": "swm_1202",
+     "title": "Sudan War Monitor, renewed farmer-herder conflict in Yasin locality leaves dead and wounded, Dec 2",
+     "url": "https://sudanwarmonitor.com/p/a57"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "blue-nile-displacement-1129",
+   "date": "2026-11-29",
+   "region": "blue-nile",
+   "oblast": "Blue Nile",
+   "front": "Blue Nile & the south",
+   "type": "other",
+   "status": "CONFIRMED",
+   "title": "Blue Nile displaced more than double to 257,020, IOM says",
+   "caption": "The IOM said on Nov 29 that an estimated 257,020 people (52,141 households) were displaced across Blue Nile state between Jan 11 and Nov 25, 2026 — more than double the 119,782 recorded on Oct 15. Displacement is now recorded from 10 localities, up from four in October; the largest numbers fled Geissan (119,242) and Bau (73,453), and Roseires alone hosts 83,670 displaced people.",
+   "lat": 11.7891,
+   "lon": 34.3592,
+   "coordPrecision": "oblast",
+   "place": "Ad-Damazin",
+   "sources": [
+    {
+     "id": "swm_1129_bluenile",
+     "title": "Sudan War Monitor, IOM: Blue Nile displaced reach 257,000, Nov 29",
+     "url": "https://sudanwarmonitor.com/p/257-aa7"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "abu-zabad-displacement-1129",
+   "date": "2026-11-29",
+   "dateNote": "Late Nov 2026",
+   "region": "kordofan",
+   "oblast": "West Kordofan",
+   "front": "Kordofan & Darfur",
+   "type": "ground",
+   "status": "CONFIRMED",
+   "title": "Families keep fleeing villages in Abu Zabad locality",
+   "caption": "IOM-tracked displacement from Abu Qalb and Sa'ata villages in Abu Zabad locality, West Kordofan, continued through late November as security deteriorated: 185 more people fled Abu Qalb on Nov 25 alone, following an incident reported on Nov 24 and earlier waves the same week that monitoring roundups put in the hundreds.",
+   "lat": 12.35,
+   "lon": 29.25,
+   "coordPrecision": "approx",
+   "place": "Abu Zabad",
+   "sources": [
+    {
+     "id": "swm_1130_abuqalb",
+     "title": "Sudan War Monitor, renewed displacement from Abu Qalb (IOM), Nov 30",
+     "url": "https://sudanwarmonitor.com/p/584"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "blue-nile-competing-claims-1130",
+   "date": "2026-11-30",
+   "region": "blue-nile",
+   "oblast": "Blue Nile",
+   "front": "Blue Nile & the south",
+   "type": "claim",
+   "status": "DISPUTED",
+   "title": "SAF and Tasees trade claims over Blue Nile towns",
+   "caption": "As fighting intensified in Blue Nile, both sides issued sweeping, unverified claims: Tasees said it took 'City 10', about 40 km from Damazin, on Nov 30 and retook Maqanza a day after the SAF said it had regained it; the SAF-aligned Sudan Shield Forces said they captured 'City 11' on Nov 28, which Tasees said it repelled. Radio Dabanga said it could not independently verify any of the competing claims.",
+   "lat": 11.7891,
+   "lon": 34.3592,
+   "coordPrecision": "oblast",
+   "place": "Ad-Damazin",
+   "sources": [
+    {
+     "id": "dabanga_1130_claims",
+     "title": "Radio Dabanga, warring parties both claim Blue Nile territory, Nov 30",
+     "url": "https://www.dabangasudan.org/en/all-news/article/fighting-intensifies-as-sudans-warring-parties-both-claim-control-of-blue-nile-territories"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Tasees alliance",
+     "says": "Took control of 'City 10' after clashes, killing dozens of SAF and allied soldiers and seizing equipped vehicles; retook Maqanza; repelled the attack on 'City 11'.",
+     "source": "dabanga_1130_claims"
+    },
+    {
+     "who": "Sudan Shield Forces (SAF-aligned)",
+     "says": "Captured 'City 11' on Nov 28.",
+     "source": "dabanga_1130_claims"
+    },
+    {
+     "who": "Sudanese Armed Forces",
+     "says": "Over the past week it destroyed 10 combat vehicles in Darfur, 90 in Kordofan and 50 in Blue Nile, downed an FH-95 drone in Kordofan, captured several Blue Nile areas, and destroyed an FB-10 air-defence system north of Dering.",
+     "source": "dabanga_1130_claims"
+    }
+   ]
+  },
+  {
+   "id": "port-sudan-protests-1130",
+   "date": "2026-11-30",
+   "region": "east",
+   "oblast": "Red Sea",
+   "front": "East & Port Sudan",
+   "type": "unrest",
+   "status": "CONFIRMED",
+   "title": "Protests in Port Sudan over living costs and fuel shortages",
+   "caption": "Residents blocked roads around Port Sudan's popular market for several hours on the morning of Nov 30, burning tyres and chanting against rising fuel, bread and flour prices and recurring power cuts. Security forces dispersed the protesters and arrested several people; no casualties were reported. Similar cost-of-living protests were reported in Gedaref in September.",
+   "lat": 19.6175,
+   "lon": 37.2164,
+   "coordPrecision": "city",
+   "place": "Port Sudan",
+   "sources": [
+    {
+     "id": "dabanga_1130_portsudan",
+     "title": "Radio Dabanga, protests erupt in Port Sudan, Nov 30",
+     "url": "https://www.dabangasudan.org/en/all-news/article/protests-erupt-in-port-sudan-over-rising-living-costs-and-fuel-shortages"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "city-11-samsur-claims-1130",
+   "date": "2026-11-30",
+   "region": "blue-nile",
+   "oblast": "Blue Nile",
+   "front": "Blue Nile & the south",
+   "type": "claim",
+   "status": "DISPUTED",
+   "title": "SAF claims about 150 RSF vehicles destroyed as its forces retake City 11 and Samsur",
+   "caption": "The Sudanese Armed Forces said it destroyed about 150 RSF combat vehicles over the past week — 90 in Kordofan, 50 in Blue Nile and 10 in Darfur by its own breakdown — and local and military sources said the army and allied Sudan Shield Forces had retaken City 11 (Madinat 11) and the village of Samsur in Qaysan locality, south-east of Damazin, which the RSF and SPLM-N had earlier claimed. TASIS gave no response to the SAF figures and issued its own competing claims for the same fighting (see Village 10, Nov 30). None of the figures or territorial claims has been independently verified, and nothing here is recorded as a settled gain.",
+   "lat": 11.7891,
+   "lon": 34.3592,
+   "coordPrecision": "oblast",
+   "place": "Ad-Damazin",
+   "sources": [
+    {
+     "id": "sudantimes_1130_saf",
+     "title": "The Sudan Times, SAF claims Blue Nile gains and 150 RSF vehicles destroyed, Nov 30",
+     "url": "http://thesudantimes.com/sudan/saf-claims-blue-nile-gains-150-rsf-vehicles/"
+    },
+    {
+     "id": "dabanga_1130_claims",
+     "title": "Radio Dabanga, warring parties both claim Blue Nile territory, Nov 30",
+     "url": "https://www.dabangasudan.org/en/all-news/article/fighting-intensifies-as-sudans-warring-parties-both-claim-control-of-blue-nile-territories"
+    }
+   ],
+   "read": "snippet",
+   "claims": [
+    {
+     "who": "Sudanese Armed Forces",
+     "says": "Destroyed about 150 RSF combat vehicles in the past week (90 in Kordofan, 50 in Blue Nile, 10 in Darfur) and killed or wounded dozens of RSF fighters.",
+     "source": "sudantimes_1130_saf"
+    },
+    {
+     "who": "Local and military sources (via Darfur24)",
+     "says": "The army and allied forces retook City 11 and the village of Samsur in Qaysan locality, with Sudan Shield Forces reinforcements joining the push.",
+     "source": "sudantimes_1130_saf"
+    },
+    {
+     "who": "TASIS alliance (RSF / SPLM-N)",
+     "says": "Earlier claimed control of City 11 and nearby areas; gave no response to the SAF's vehicle figures and issued its own competing claims for the same fighting.",
+     "source": "dabanga_1130_claims"
+    }
+   ]
+  },
+  {
+   "id": "village-10-damazin-claims-1130",
+   "date": "2026-11-30",
+   "region": "blue-nile",
+   "oblast": "Blue Nile",
+   "front": "Blue Nile & the south",
+   "type": "claim",
+   "status": "DISPUTED",
+   "title": "TASIS claims Village 10 south of Damazin and 53 vehicles captured",
+   "caption": "The TASIS alliance (the RSF and SPLM-N coalition) said on Nov 30 that its fighters had taken Village 10, about 30 km south of Damazin, and in a second statement the same day claimed to have captured 53 combat vehicles, killed hundreds of opposing fighters and taken a significant number of prisoners. A SAF source confirmed to Al Jazeera that TASIS attacked the village and that heavy fighting followed, but who held Village 10 afterwards could not be independently verified, and none of TASIS's figures has been confirmed. The UN Protection Cluster says the November fighting in Blue Nile has displaced 47,000 or more people (about 47,460 since early November).",
+   "lat": 11.7891,
+   "lon": 34.3592,
+   "coordPrecision": "oblast",
+   "place": "Ad-Damazin",
+   "sources": [
+    {
+     "id": "sudantimes_1130_tasis",
+     "title": "The Sudan Times, TASIS claims fresh defeat of SAF and Sudan Shield Forces, Nov 30",
+     "url": "http://thesudantimes.com/sudan/tasis-claims-fresh-defeat-of-saf-and-sudan-shield-forces/"
+    },
+    {
+     "id": "sudantimes_1130_village10",
+     "title": "The Sudan Times, TASIS claims Village 10 as SAF confirms fighting near Ed Damazin, Nov 30",
+     "url": "http://thesudantimes.com/sudan/tasis-claims-village-10-as-saf-confirms-fighting-near-ed-damazin/"
+    }
+   ],
+   "read": "snippet",
+   "claims": [
+    {
+     "who": "TASIS alliance",
+     "says": "Its fighters took Village 10, south of Ed Damazin, killing dozens of opposing troops and seizing combat vehicles, weapons and ammunition.",
+     "source": "sudantimes_1130_village10"
+    },
+    {
+     "who": "TASIS alliance",
+     "says": "In a second statement on Nov 30: 53 combat vehicles captured, hundreds of opposing fighters killed and a significant number of prisoners taken during the day's fighting.",
+     "source": "sudantimes_1130_tasis"
+    },
+    {
+     "who": "SAF source (to Al Jazeera)",
+     "says": "Confirmed TASIS attacked Village 10 and heavy fighting followed; did not confirm who held the village afterwards.",
+     "source": "sudantimes_1130_village10"
+    }
+   ]
+  },
+  {
+   "caption": "The Kordofan Observatory said on Nov 30 that a drone strike hit a civilian vehicle at Al-Sudeirat, in the Fuja area of West Kordofan, killing six children, including two brothers. All six were under 18 and came from Hamari Indarab in Al-Lait locality, North Darfur; they were travelling to artisanal gold-mining sites. The Observatory, which said it had verified their identities, attributed the strike to the SAF and warned that three weeks of drone activity have increasingly restricted civilian movement in the state. No SAF response to this incident was reported. The report, carried by Radio Dabanga, follows the Observatory's Nov 29 reports of 14 civilians killed in two strikes in the same state.",
+   "claims": [
+    {
+     "says": "The SAF carried out the strike on the civilian vehicle at Al-Sudeirat; the six child victims' identities were verified.",
+     "source": "sudantimes_1201_kordofan",
+     "who": "Kordofan Observatory"
+    },
+    {
+     "says": "Army drones conducted intensive strikes across El Nahud, El Fula and Ghubaish over more than a week, destroying more than 25 RSF combat vehicles and forcing RSF withdrawals from parts of El Nahud; the account did not address the reported killing of the children.",
+     "source": "sudantimes_1201_kordofan",
+     "who": "SAF military source (to Ultra Sudan)"
+    }
+   ],
+   "coordPrecision": "oblast",
+   "date": "2026-11-30",
+   "dateNote": "Reported Nov 30",
+   "front": "Kordofan & Darfur",
+   "id": "west-kordofan-drones-1130",
+   "lat": 12.2167,
+   "lon": 27.75,
+   "oblast": "West Kordofan",
+   "place": "Ghabish",
+   "read": "full",
+   "region": "kordofan",
+   "sources": [
+    {
+     "id": "sudantimes_1201_kordofan",
+     "title": "The Sudan Times, SAF accused of killing six children in latest West Kordofan drone strike, Dec 1",
+     "url": "https://thesudantimes.com/sudan/saf-accused-of-killing-six-children-in-latest-west-kordofan-drone-strike/"
+    }
+   ],
+   "status": "UNVERIFIED",
+   "title": "Drone strike kills six children in West Kordofan, monitor says",
+   "type": "drone"
+  },
+  {
+   "id": "umm-badr-1130",
+   "date": "2026-11-30",
+   "region": "kordofan",
+   "oblast": "North Kordofan",
+   "front": "Kordofan & Darfur",
+   "type": "drone",
+   "status": "UNVERIFIED",
+   "title": "SAF drone strike on civilian vehicle near Umm Badr kills five, monitor reports",
+   "caption": "Sudan War Monitor reported that a Sudanese army (SAF) drone struck a civilian transport vehicle on the morning of Nov 30 near Umm Badr, in Sodari locality, North Kordofan, killing at least five citizens and burning the vehicle completely. The passengers were travelling from Hamari Andrab, in Al-Lait locality, towards artisanal gold-mining areas near Umm Badr, and the Monitor published an initial list of the five dead. The report resembles the Kordofan Observatory's account of a Nov 30 strike at Al-Sudeirat in West Kordofan - both describe travellers from Hamari Andrab heading to mining sites - but names a different location and victims, and it is not yet confirmed whether the two reports describe distinct incidents.",
+   "lat": 14.2333,
+   "lon": 27.95,
+   "coordPrecision": "approx",
+   "place": "Umm Badr",
+   "sources": [
+    {
+     "id": "swm_1201",
+     "title": "Sudan War Monitor, SAF drone targets transport vehicle near Umm Badr, five citizens killed, Dec 1",
+     "url": "https://sudanwarmonitor.com/p/917"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "caption": "The IOM said an estimated 3,500 to 4,000 households were displaced on Nov 30 from Bau, Maqanza, Maqja, Jam, Deireng and other nearby villages in Bau locality, Blue Nile, because of rising insecurity, moving to other sites within the locality. The flight followed days of fighting around Maqanza, which changed hands between the SAF and Tasees forces in late November.",
+   "coordPrecision": "approx",
+   "date": "2026-11-30",
+   "front": "Blue Nile & the south",
+   "id": "bau-displacement-1130",
+   "lat": 11.3833,
+   "lon": 34.0833,
+   "oblast": "Blue Nile",
+   "place": "Bau",
+   "read": "full",
+   "region": "blue-nile",
+   "sources": [
+    {
+     "id": "swm_1204_bau",
+     "title": "Sudan War Monitor: nearly 4,000 households displaced from villages in Bau locality (IOM), Dec 4",
+     "url": "https://sudanwarmonitor.com/p/4000-0f8"
+    }
+   ],
+   "status": "CONFIRMED",
+   "title": "Up to 4,000 households flee villages in Bau locality, IOM says",
+   "type": "other"
+  },
+  {
+   "caption": "IOM DTM recorded 3,000 people (600 households) displaced on Nov 30 from the Residential Complexes 8 and 9 village in Geissan locality, Blue Nile, fleeing to Damazin as security deteriorated amid the fighting in the state. The marker sits at Qaysan, the gazetteer spelling for the locality's main town.",
+   "coordPrecision": "approx",
+   "date": "2026-11-30",
+   "front": "Blue Nile & the south",
+   "id": "geissan-displacement-1130",
+   "lat": 11.0667,
+   "lon": 34.6667,
+   "oblast": "Blue Nile",
+   "place": "Qaysan",
+   "read": "full",
+   "region": "blue-nile",
+   "sources": [
+    {
+     "id": "swm_1203_geissan",
+     "title": "Sudan War Monitor: 3,000 displaced from Residential Complexes 8 and 9, Geissan locality (IOM DTM), Dec 3",
+     "url": "https://sudanwarmonitor.com/p/3000-8-9"
+    }
+   ],
+   "status": "CONFIRMED",
+   "title": "3,000 people flee Geissan residential complexes to Damazin",
+   "type": "other"
+  },
+  {
+   "id": "khartoum-1202",
+   "date": "2026-12-02",
+   "region": "khartoum",
+   "oblast": "Khartoum",
+   "front": "Khartoum & central Sudan",
+   "type": "diplomacy",
+   "status": "CONFIRMED",
+   "title": "UAE withdraws from the Quad group mediating Sudan's war",
+   "caption": "The United Arab Emirates announced on Dec 2 that it was withdrawing with immediate effect from the Quad - the four-country group with the United States, Saudi Arabia and Egypt that has led diplomatic efforts to end Sudan's war - saying its vision for peace had not won consensus in the group. A UAE foreign ministry spokesperson said the members had not fully agreed on Abu Dhabi's priorities, including an immediate, unconditional ceasefire and a transition to an independent, civilian-led government, and that the UAE would support peace efforts from outside the group while its engagement in Sudan remained solely humanitarian. The SAF's commander had rejected the Quad's ceasefire plan in November, accusing the UAE of bias and of backing the RSF, which Abu Dhabi denies. No reaction from the US, Egypt, Saudi Arabia or the RSF was reported. The marker is placed at Khartoum as the Sudanese capital; the announcement was made by the UAE foreign ministry in Abu Dhabi.",
+   "lat": 15.5518,
+   "lon": 32.5324,
+   "coordPrecision": "oblast",
+   "place": "Khartoum",
+   "sources": [
+    {
+     "id": "aljazeera_1202_quad",
+     "title": "Al Jazeera (with AFP and Reuters), UAE withdraws from Quad group set up to end war in Sudan, Dec 2",
+     "url": "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "caption": "Radio Dabanga reported that a drone strike on the evening of Dec 2 killed seven displaced civilians at Diwana, in Danden El Sheikh village, Geisan locality, Blue Nile. The Blue Nile Civil Society Initiative, which reported the deaths, attributed the strike to the SAF; the victims belonged to three displaced families who had fled City 11 and were eating dinner when the drone struck, local sources said. The same evening, the Ed Damazin Resistance Committees said three RSF drones fell unexploded on a residential neighbourhood south of Blue Nile University in Damazin, causing no casualties. Both reports rest on local groups, with no independent confirmation.",
+   "coordPrecision": "approx",
+   "date": "2026-12-02",
+   "front": "Blue Nile & the south",
+   "id": "geisan-drone-1202",
+   "lat": 11.0667,
+   "lon": 34.6667,
+   "oblast": "Blue Nile",
+   "place": "Qaysan",
+   "read": "full",
+   "region": "blue-nile",
+   "sources": [
+    {
+     "id": "dabanga_1204",
+     "title": "Radio Dabanga: Drone strikes kill seven displaced civilians in Blue Nile and damage UN aid workers' guest house in South Darfur, Dec 4",
+     "url": "https://www.dabangasudan.org/en/all-news/article/drone-strikes-kill-seven-displaced-civilians-in-blue-nile-and-damage-un-aid-workers-guest-house-in-south-darfur"
+    }
+   ],
+   "status": "UNVERIFIED",
+   "title": "Drone strike kills seven displaced civilians in Geisan locality, civil society group says",
+   "type": "drone"
+  },
+  {
+   "caption": "The IOM's Displacement Tracking Matrix reported on Dec 2 that about 780 people had been displaced from Tarba and Jaktora villages in Um Baru locality, North Darfur, as security deteriorated, and that most of the affected families crossed the border into neighbouring Chad.",
+   "coordPrecision": "approx",
+   "date": "2026-12-02",
+   "front": "Kordofan & Darfur",
+   "id": "um-baru-displacement-1202",
+   "lat": 15.02,
+   "lon": 23.705,
+   "oblast": "North Darfur",
+   "place": "Um Baru",
+   "read": "full",
+   "region": "north-darfur",
+   "sources": [
+    {
+     "id": "swm_1207_umbaru",
+     "title": "Sudan War Monitor: hundreds displaced from Tarba and Jaktora villages, Um Baru locality, North Darfur (IOM DTM) (Arabic), Dec 7",
+     "url": "https://sudanwarmonitor.com/p/033"
+    }
+   ],
+   "status": "CONFIRMED",
+   "title": "About 780 people flee Um Baru villages to Chad, IOM says",
+   "type": "other"
+  },
+  {
+   "caption": "A drone struck humanitarian premises in Nyala, South Darfur, at about 2 AM on Dec 3, directly hitting CARE's office and guesthouse and a guesthouse where UN and NGO personnel, including Sudan's Deputy Humanitarian Coordinator, were staying. CARE and the UN said nobody was physically harmed, though the buildings were severely damaged. Secretary-General António Guterres strongly condemned the strike and called for accountability; the UN did not attribute it to either side. Nyala is held by the RSF.",
+   "coordPrecision": "city",
+   "date": "2026-12-03",
+   "front": "Kordofan & Darfur",
+   "id": "nyala-1203",
+   "lat": 12.0489,
+   "lon": 24.8807,
+   "oblast": "South Darfur",
+   "place": "Nyala",
+   "read": "full",
+   "region": "darfur",
+   "sources": [
+    {
+     "id": "unnews_1203",
+     "title": "UN News: UN condemns drone strike on humanitarian guesthouse in Sudan, Dec 3",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1168923"
+    },
+    {
+     "id": "care_1203",
+     "title": "CARE (via ReliefWeb): Direct drone strike on CARE Sudan office in Nyala, South Darfur, Dec 3",
+     "url": "https://reliefweb.int/report/sudan/direct-drone-strike-care-sudan-office-nyala-south-darfur"
+    }
+   ],
+   "status": "CONFIRMED",
+   "title": "Drone strike hits humanitarian premises in Nyala",
+   "type": "drone"
+  },
+  {
+   "caption": "Sudan War Monitor reported that a Sudanese army (SAF) drone bombed a civilian truck at dawn on Dec 4 at the Kilo 50 area of Ad Dibab locality, West Kordofan, killing 25 civilians and wounding 27. The truck was carrying members of one family back towards Ad Dibab town from a social gathering at Al Shurrab; lawyer Mohammed Ibrahim told the Monitor that six of the dead were women and seven were children, and that some of the wounded were taken to Ad Dibab hospital in critical condition. Ad Dibab's chamber of commerce condemned the strike on Dec 5 and demanded a transparent investigation. The report rests on local sources relayed by the Monitor, with no independent confirmation.",
+   "coordPrecision": "oblast",
+   "date": "2026-12-04",
+   "front": "Kordofan & Darfur",
+   "id": "ad-dibab-1204",
+   "lat": 11.7329,
+   "lon": 28.3579,
+   "oblast": "West Kordofan",
+   "place": "Al Fula",
+   "read": "full",
+   "region": "kordofan",
+   "sources": [
+    {
+     "id": "swm_1205_kilo50",
+     "title": "Sudan War Monitor: SAF drone bombs civilian truck at Kilo 50, Ad Dibab locality — 25 killed, 27 wounded (Arabic), Dec 5",
+     "url": "https://sudanwarmonitor.com/p/50-d4a"
+    }
+   ],
+   "status": "UNVERIFIED",
+   "title": "SAF drone strike on family truck at Kilo 50 kills 25, monitor reports",
+   "type": "drone"
+  },
+  {
+   "caption": "The IOM said a further 8,300 households were displaced between Nov 30 and Dec 4 from Jao, Bau, Maqia, Dirang, Maqanza and other nearby villages in Bau locality, Blue Nile, because of deteriorating security, moving to scattered sites within the locality. The new displacement follows the Nov 30 flight of 3,500 to 4,000 households from the same villages.",
+   "coordPrecision": "approx",
+   "date": "2026-12-04",
+   "dateNote": "Nov 30 – Dec 4, 2026",
+   "front": "Blue Nile & the south",
+   "id": "bau-displacement-1204",
+   "lat": 11.3833,
+   "lon": 34.0833,
+   "oblast": "Blue Nile",
+   "place": "Bau",
+   "read": "full",
+   "region": "blue-nile",
+   "sources": [
+    {
+     "id": "swm_1207_bau",
+     "title": "Sudan War Monitor: 8,300 households displaced from villages in Bau locality, Blue Nile (IOM) (Arabic), Dec 7",
+     "url": "https://sudanwarmonitor.com/p/8300"
+    }
+   ],
+   "status": "CONFIRMED",
+   "title": "8,300 more households flee Bau locality villages, IOM says",
+   "type": "other"
+  },
+  {
+   "caption": "The Emergency Lawyers group said its field assessment of 22 displacement sites between Nov 27 and Dec 4 documented more than 50,000 displaced families across Damazin, Roseires, Wad El Mahi and El Tadamon localities in Blue Nile, including 21,474 families in Damazin locality and 14,900 in Roseires locality's Nusaiba and El Azaza camps, and described severe shortages of food, drinking water, shelter and healthcare at the sites. The count is the group's own documentation and has not been independently verified; the IOM's state total stood at 257,020 people (52,141 households) as of Nov 25.",
+   "coordPrecision": "oblast",
+   "date": "2026-12-04",
+   "front": "Blue Nile & the south",
+   "id": "ad-damazin-1204",
+   "lat": 11.7891,
+   "lon": 34.3592,
+   "oblast": "Blue Nile",
+   "place": "Ad-Damazin",
+   "read": "full",
+   "region": "blue-nile",
+   "sources": [
+    {
+     "id": "dabanga_1206",
+     "title": "Radio Dabanga: Emergency Lawyers — 50,000 families displaced in Sudan's Blue Nile state, Dec 6",
+     "url": "https://www.dabangasudan.org/en/all-news/article/emergency-lawyers-50000-families-displaced-in-sudans-blue-nile-state"
+    }
+   ],
+   "status": "UNVERIFIED",
+   "title": "Emergency Lawyers document over 50,000 displaced families in Blue Nile",
+   "type": "other"
+  },
+  {
+   "caption": "IOM Displacement Tracking Matrix field teams estimated that an additional 965 people were displaced between Dec 2 and 5 from Maraya village in Um Dukhun locality, Central Darfur, against the background of a conflict between Misseriya nomadic herders and Masalit farming communities. The displaced moved to other locations within Um Dukhun locality, according to the IOM report issued Dec 10.",
+   "coordPrecision": "approx",
+   "date": "2026-12-05",
+   "dateNote": "Dec 2-5, 2026",
+   "front": "Kordofan & Darfur",
+   "id": "umm-dukhn-1205",
+   "lat": 13.4833,
+   "lon": 22.9833,
+   "oblast": "Central Darfur",
+   "place": "Umm Dukhn",
+   "read": "full",
+   "region": "darfur",
+   "sources": [
+    {
+     "id": "swm_1213_maraya",
+     "title": "Sudan War Monitor: 965 people displaced from Maraya village after Misseriya-Masalit conflict (IOM) (Arabic), Dec 13",
+     "url": "https://sudanwarmonitor.com/p/965"
+    }
+   ],
+   "status": "CONFIRMED",
+   "title": "965 people flee Maraya after Misseriya-Masalit conflict, IOM says",
+   "type": "other"
+  },
+  {
+   "id": "er-rahad-1206",
+   "date": "2026-12-06",
+   "region": "kordofan",
+   "oblast": "North Kordofan",
+   "front": "Kordofan & Darfur",
+   "type": "other",
+   "status": "CONFIRMED",
+   "title": "1,075 people flee three villages in Er Rahad locality, IOM says",
+   "caption": "The IOM Displacement Tracking Matrix confirmed that 1,075 people were displaced on Dec 6 from Qardud Abu Zaida, Zarni and Qardud For villages in Er Rahad locality, North Kordofan, because of deteriorating security, moving to other locations within the locality. No attacker or specific clash was identified.",
+   "lat": 12.7167,
+   "lon": 30.65,
+   "coordPrecision": "approx",
+   "place": "Ar Rahad",
+   "sources": [
+    {
+     "id": "swm_1208_rahad",
+     "title": "Sudan War Monitor: 1,075 people displaced from villages in Er Rahad locality, North Kordofan (IOM) (Arabic), Dec 8",
+     "url": "https://sudanwarmonitor.com/p/1075"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "abbassiya-1207",
+   "date": "2026-12-07",
+   "region": "kordofan",
+   "oblast": "South Kordofan",
+   "front": "Kordofan & Darfur",
+   "type": "ground",
+   "status": "UNVERIFIED",
+   "title": "Armed attacks on at least 10 Abbassiya villages kill more than 20, UN relays",
+   "caption": "The UN said on Dec 9 that, according to local sources, armed attacks on at least 10 villages in Abbassiya locality, South Kordofan, on Dec 7 reportedly killed more than 20 civilians and hundreds of livestock were looted. The UN text does not name the attacker, and the toll rests on unnamed local sources, so it is not independently confirmed. IOM estimated some 1,400 people were displaced within Abbassiya the same day.",
+   "lat": 12.1648,
+   "lon": 31.303,
+   "coordPrecision": "approx",
+   "place": "Al Abbassiya",
+   "sources": [
+    {
+     "id": "un_1209_abbassiya",
+     "title": "UN briefing update: Abbassiya village attacks and displacement, Dec 9",
+     "url": "https://media.un.org/unifeed/en/asset/d370/d3701378"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "kutum-1207",
+   "date": "2026-12-07",
+   "region": "north-darfur",
+   "oblast": "North Darfur",
+   "front": "Kordofan & Darfur",
+   "type": "drone",
+   "status": "UNVERIFIED",
+   "title": "Drone strike on Kutum-Mellit commercial vehicles kills at least 10, monitors report",
+   "caption": "Sudan War Monitor reported that a drone its field sources attributed to the Sudanese army struck three commercial vehicles loaded with goods on the evening of Dec 7 in the Ab Sakin area southeast of Kutum, on the Kutum-Mellit road, killing at least 10 citizens, mostly traders; it said it had obtained videos of burned vehicles and goods. Radio Dabanga, citing the Darfur Victims Advocacy Organisation, put the dead at 20, including women and children, and blamed no party. The tolls differ and neither account is independently confirmed.",
+   "lat": 14.2,
+   "lon": 24.6667,
+   "coordPrecision": "approx",
+   "place": "Kutum",
+   "sources": [
+    {
+     "id": "swm_1208_darfur",
+     "title": "Sudan War Monitor: SAF drone casualties in Darfur, including Kutum-Mellit convoy (Arabic), Dec 8",
+     "url": "https://sudanwarmonitor.com/p/618"
+    },
+    {
+     "id": "dabanga_1209",
+     "title": "Radio Dabanga: Darfur families face famine and displacement as drone strikes kill civilians, Dec 9",
+     "url": "https://www.dabangasudan.org/en/all-news/article/darfur-families-face-famine-and-displacement-as-drone-strikes-kill-civilians"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "abbassiya-1208",
+   "date": "2026-12-08",
+   "dateNote": "Dec 6-8, 2026",
+   "region": "kordofan",
+   "oblast": "South Kordofan",
+   "front": "Kordofan & Darfur",
+   "type": "other",
+   "status": "CONFIRMED",
+   "title": "Three IOM-recorded flights from Abbassiya villages total 3,025 people",
+   "caption": "IOM recorded three separate displacement incidents from Qardud Niama and al-Labana villages and nearby villages in El Abbassiya locality, South Kordofan, because of deteriorating security: 440 people on Dec 6, who went to Umm Rawaba locality in North Kordofan; 1,400 on Dec 7, who moved elsewhere within El Abbassiya; and 1,185 more on Dec 8, who moved within El Abbassiya and to Umm Rawaba. The 3,025 total is the sum of the three separate IOM reports, not a single IOM figure.",
+   "lat": 12.1648,
+   "lon": 31.303,
+   "coordPrecision": "approx",
+   "place": "Al Abbassiya",
+   "sources": [
+    {
+     "id": "swm_1208_abbassiya",
+     "title": "Sudan War Monitor: hundreds displaced from Qardud Niama and Laban, El Abbassiya (IOM) (Arabic), Dec 8",
+     "url": "https://sudanwarmonitor.com/p/86c"
+    },
+    {
+     "id": "swm_1209_abbassiya",
+     "title": "Sudan War Monitor: 1,400 displaced from Qardud Niama and al-Labana, South Kordofan (IOM) (Arabic), Dec 9",
+     "url": "https://sudanwarmonitor.com/p/1400-818"
+    },
+    {
+     "id": "swm_1210_abbassiya",
+     "title": "Sudan War Monitor: 1,185 more displaced from Qardud Niama and al-Labana, El Abbassiya (IOM) (Arabic), Dec 10",
+     "url": "https://sudanwarmonitor.com/p/1185"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "abu-zueima-1208",
+   "date": "2026-12-08",
+   "region": "kordofan",
+   "oblast": "North Kordofan",
+   "front": "Kordofan & Darfur",
+   "type": "claim",
+   "status": "DISPUTED",
+   "title": "Army-aligned sources claim Abu Zueima; RSF-affiliated media deny it",
+   "caption": "Sudan War Monitor reported competing claims over Abu Zueima in Sodri locality, northwest of El Obeid, on Dec 8. Close military sources and Mohamed Didan, spokesperson for the army-allied Special Operations Forces, said the army and its allies had taken complete control after expelling the RSF. Some RSF-affiliated media platforms denied the takeover and claimed RSF fighters repelled a Joint Forces attack and drove the attackers back as far as Sodri. The Monitor said neither warring party had issued an official statement, and there is no independent confirmation.",
+   "lat": 14.4167,
+   "lon": 29.0833,
+   "coordPrecision": "approx",
+   "place": "Sodari",
+   "sources": [
+    {
+     "id": "swm_1209_abu_zueima",
+     "title": "Sudan War Monitor: army and allies said to control Abu Zueima, North Kordofan; RSF media deny it (Arabic), Dec 9",
+     "url": "https://sudanwarmonitor.com/p/a50"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Army-aligned military sources and the Special Operations Forces spokesperson",
+     "says": "The army and its allies secured complete control of Abu Zueima after expelling the RSF.",
+     "source": "swm_1209_abu_zueima"
+    },
+    {
+     "who": "RSF-affiliated media platforms",
+     "says": "The army and allies do not control Abu Zueima; RSF fighters repelled the attack and drove the attackers back as far as Sodri.",
+     "source": "swm_1209_abu_zueima"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "caption": "The IOM reported that an additional 2,535 people were displaced between Dec 7 and 8 from Qardud Zaida, ad-Dabkar and Jabruna villages in Er Rahad locality, North Kordofan, because of deteriorating security, moving to other locations in Er Rahad and Umm Rawaba localities. The IOM said the flight followed another incident recorded in the locality on Dec 6. No attacker or specific clash was identified.",
+   "coordPrecision": "approx",
+   "date": "2026-12-08",
+   "dateNote": "Dec 7-8, 2026",
+   "front": "Kordofan & Darfur",
+   "id": "er-rahad-1208",
+   "lat": 12.7167,
+   "lon": 30.65,
+   "oblast": "North Kordofan",
+   "place": "Ar Rahad",
+   "read": "full",
+   "region": "kordofan",
+   "sources": [
+    {
+     "id": "swm_1210_rahad",
+     "title": "Sudan War Monitor: 2,535 people displaced from villages in Er Rahad locality, North Kordofan (IOM) (Arabic), Dec 10",
+     "url": "https://sudanwarmonitor.com/p/2535"
+    }
+   ],
+   "status": "CONFIRMED",
+   "title": "2,535 more people flee Er Rahad locality villages, IOM says",
+   "type": "other"
+  },
+  {
+   "caption": "The IOM confirmed that 1,405 people were displaced between Dec 7 and 8 from Maqshasha village in Kereneik locality, West Darfur, following a conflict between Arab and Tama communities. The displaced moved to other locations within Kereneik locality.",
+   "coordPrecision": "approx",
+   "date": "2026-12-08",
+   "dateNote": "Dec 7-8, 2026",
+   "front": "Kordofan & Darfur",
+   "id": "kereneik-1208",
+   "lat": 13.3667,
+   "lon": 22.8833,
+   "oblast": "West Darfur",
+   "place": "Al Kuraynik",
+   "read": "full",
+   "region": "darfur",
+   "sources": [
+    {
+     "id": "swm_1212_kereneik",
+     "title": "Sudan War Monitor: 1,405 displaced from Maqshasha village, Kereneik locality, after tribal conflict (IOM) (Arabic), Dec 12",
+     "url": "https://sudanwarmonitor.com/p/1405"
+    }
+   ],
+   "status": "CONFIRMED",
+   "title": "1,405 people flee Maqshasha after Arab-Tama conflict, IOM says",
+   "type": "other"
+  },
+  {
+   "caption": "TASIS accused the SAF of a drone attack in Al-Radoum locality, South Darfur, on Dec 10 that killed at least 14 civilians and injured six others. The Sudan Times said local sources corroborated the figures, reporting 14 people killed in a strike on a commercial vehicle. Sudan War Monitor, reporting on Dec 14, gave the same toll of 14 killed and six injured on the Thursday evening and said, citing its sources, that an SAF drone targeted a civilian transport vehicle in Al-Radoum locality as it travelled from the Kafia Kingi border area towards Buram. Responsibility has not been independently verified.",
+   "claims": [
+    {
+     "says": "An SAF drone attack in Al-Radoum on Dec 10 killed at least 14 civilians and injured six others.",
+     "source": "sudantimes_1212_darfur",
+     "who": "TASIS / Transitional Peace Government"
+    }
+   ],
+   "coordPrecision": "approx",
+   "date": "2026-12-10",
+   "front": "Kordofan & Darfur",
+   "id": "radom-1210",
+   "lat": 9.8238,
+   "lon": 24.8454,
+   "oblast": "South Darfur",
+   "place": "Radom",
+   "read": "full",
+   "region": "darfur",
+   "sources": [
+    {
+     "id": "sudantimes_1212_darfur",
+     "title": "The Sudan Times: suspected SAF drone strike kills 14 in South Darfur, Dec 12",
+     "url": "https://thesudantimes.com/sudan/suspected-saf-drone-strike-kills-14-civilians-in-south-darfur/"
+    },
+    {
+     "id": "swm_1214_darfur",
+     "title": "Sudan War Monitor: Sudanese army aviation bombs Rehaid al-Birdi and Al-Radoum (Arabic), Dec 14",
+     "url": "https://sudanwarmonitor.com/p/4f1"
+    }
+   ],
+   "status": "UNVERIFIED",
+   "title": "Drone strike on commercial vehicle in Al-Radoum kills 14, TASIS and local sources say",
+   "type": "drone"
+  },
+  {
+   "caption": "The Emergency Lawyers group said two drone strikes attributed to the Sudanese Armed Forces in El-Nahud, West Kordofan, on Dec 10 killed at least eight civilians. It said a military vehicle was among the targets at Al-Gardaya market, while an attack in the vicinity of El-Nahud Referral Hospital accounted for six of the eight civilian deaths. The Sudan Times found no public SAF response to the allegations at publication. The report rests on the group's statement, with no independent confirmation.",
+   "claims": [
+    {
+     "says": "Two SAF drone strikes on Dec 10, at Al-Gardaya market and near El-Nahud Referral Hospital, killed at least eight civilians, six of them in the hospital-vicinity attack.",
+     "source": "sudantimes_1214_nahud",
+     "who": "Emergency Lawyers group"
+    }
+   ],
+   "coordPrecision": "city",
+   "date": "2026-12-10",
+   "front": "Kordofan & Darfur",
+   "id": "an-nuhud-1210",
+   "lat": 12.7,
+   "lon": 28.4333,
+   "oblast": "West Kordofan",
+   "place": "An Nuhūd",
+   "read": "full",
+   "region": "kordofan",
+   "sources": [
+    {
+     "id": "sudantimes_1214_nahud",
+     "title": "The Sudan Times: SAF drone strikes kill eight civilians in Sudan's El-Nahud, Dec 14",
+     "url": "https://thesudantimes.com/sudan/saf-drone-strikes-kill-eight-civilians-in-sudans-el-nahud/"
+    }
+   ],
+   "status": "UNVERIFIED",
+   "title": "Drone strikes in El-Nahud kill at least eight civilians, rights group says",
+   "type": "drone"
+  },
+  {
+   "caption": "Sudan War Monitor, citing its sources, reported that a dispute on the evening of Dec 10 in the Ardiba area of Nertiti, Central Darfur, between a Sudan Liberation Army force led by Abdel Wahid Mohamed Ahmed al-Nur and nomadic herders killed one herder, after which the force set up a checkpoint. On the morning of Dec 11 an armed group of the dead man's relatives attacked the checkpoint, killing four SLA members and another herder, for six dead in total and a number of injuries. The monitor said the SLA had issued no statement on the incident in its area of control.",
+   "coordPrecision": "approx",
+   "date": "2026-12-11",
+   "dateNote": "Dec 10-11, 2026",
+   "front": "Kordofan & Darfur",
+   "id": "nertiti-1211",
+   "lat": 12.9651,
+   "lon": 24.0432,
+   "oblast": "Central Darfur",
+   "place": "Nertiti",
+   "read": "full",
+   "region": "darfur",
+   "sources": [
+    {
+     "id": "swm_1212_nertiti",
+     "title": "Sudan War Monitor: gunmen kill a citizen in Kutum and six die in an armed attack in Nertiti (Arabic), Dec 12",
+     "url": "https://sudanwarmonitor.com/p/319"
+    }
+   ],
+   "status": "UNVERIFIED",
+   "title": "Six killed in Nertiti clashes between SLA-Abdel Wahid force and herders, monitor reports",
+   "type": "ground"
+  },
+  {
+   "caption": "Sudan War Monitor, citing field sources in Rehaid al-Birdi, reported that SAF drones bombed the town on the evening of Friday Dec 11 with three missiles targeting a house, killing four people, three of them civilians, and injuring five others, who were taken to hospital. TASIS said in a statement that 10 citizens were killed and six others injured, most of them women, children and elderly people, accusing the SAF. The Sudan Times had earlier said no specific SAF response was immediately available. The tolls differ and neither is independently verified.",
+   "claims": [
+    {
+     "who": "Sudan War Monitor field sources in Rehaid al-Birdi",
+     "says": "Three missiles targeting a house on Dec 11 killed four people, three of them civilians, and injured five others.",
+     "source": "swm_1214_darfur"
+    },
+    {
+     "who": "TASIS / Transitional Peace Government",
+     "says": "An SAF drone attack on Rehaid al-Birdi on Dec 11 killed 10 citizens and injured six others, most of them women, children and elderly people.",
+     "source": "swm_1214_darfur"
+    }
+   ],
+   "coordPrecision": "approx",
+   "date": "2026-12-11",
+   "front": "Kordofan & Darfur",
+   "id": "rehaid-al-birdi-1211",
+   "lat": 11.0904,
+   "lon": 24.5302,
+   "oblast": "South Darfur",
+   "place": "Tullus",
+   "read": "full",
+   "region": "darfur",
+   "sources": [
+    {
+     "id": "sudantimes_1212_darfur",
+     "title": "The Sudan Times: suspected SAF drone strike kills 14 in South Darfur, Dec 12",
+     "url": "https://thesudantimes.com/sudan/suspected-saf-drone-strike-kills-14-civilians-in-south-darfur/"
+    },
+    {
+     "id": "swm_1214_darfur",
+     "title": "Sudan War Monitor: Sudanese army aviation bombs Rehaid al-Birdi and Al-Radoum (Arabic), Dec 14",
+     "url": "https://sudanwarmonitor.com/p/4f1"
+    }
+   ],
+   "status": "UNVERIFIED",
+   "title": "Drone strike on Rehaid al-Birdi; field sources put dead at four, TASIS at 10",
+   "type": "drone"
+  },
+  {
+   "id": "songo-1211",
+   "date": "2026-12-11",
+   "region": "darfur",
+   "oblast": "South Darfur",
+   "front": "Kordofan & Darfur",
+   "type": "drone",
+   "status": "UNVERIFIED",
+   "title": "Drone strike on Aghbash gold mine in Songo kills three miners, miners say",
+   "caption": "The Sudan Times reported on Dec 13 that three gold miners were killed and several others wounded in a suspected SAF drone strike on the Aghbash mining complex in Songo, South Darfur, on Friday Dec 11. Miners who spoke to local Sudanese media said the attack struck the mining area, including facilities belonging to the RSF-linked Al-Junaid mining company, and that a vehicle carrying miners was hit. Workers said the complex had come under aerial attack twice during the past week. Separate strikes reportedly targeted RSF vehicles in the wider Songo area, with no confirmed casualty figures. The Sudan Times could locate no SAF or RSF statement on Friday's mining casualties, and responsibility could not be independently established.",
+   "lat": 9.8051,
+   "lon": 24.3543,
+   "coordPrecision": "approx",
+   "place": "Songo",
+   "sources": [
+    {
+     "id": "sudantimes_1213_songo",
+     "title": "The Sudan Times: suspected SAF drone strike kills three miners in South Darfur, Dec 13",
+     "url": "https://thesudantimes.com/sudan/suspected-saf-drone-strike-kills-three-miners-in-south-darfur/"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "caption": "The International Organization for Migration reported that 260 people were displaced on Dec 11 from the Doka and Al Hamra areas of East Gallabat locality, Gedaref state, because of increased insecurity. Sudan War Monitor, reporting the IOM figures on Dec 15, said those displaced went to locations in Gedaref city locality, the state capital, and to other locations in New Halfa locality in Kassala state. The marker sits at Doka.",
+   "coordPrecision": "approx",
+   "date": "2026-12-11",
+   "front": "East & Port Sudan",
+   "id": "doka-1211",
+   "lat": 13.5167,
+   "lon": 35.7667,
+   "oblast": "Gedaref",
+   "place": "Doka",
+   "read": "full",
+   "region": "east",
+   "sources": [
+    {
+     "id": "swm_1215_doka",
+     "title": "Sudan War Monitor: 260 people displaced from Doka and Al Hamra in East Gallabat locality (IOM) (Arabic), Dec 15",
+     "url": "https://sudanwarmonitor.com/p/260-779"
+    }
+   ],
+   "status": "CONFIRMED",
+   "title": "260 people flee Doka and Al Hamra in East Gallabat, IOM says",
+   "type": "other"
+  },
+  {
+   "caption": "Radio Dabanga reported, citing local accounts, that a landmine on Madim Street in Geisan, Blue Nile, killed 16 people, including 15 women, on Sunday Dec 13 and injured four others, who were taken to Ed Damazin Hospital. They were travelling in a three-wheeled vehicle to agricultural land. Ali Hajo, secretary-general of the Civil Society Initiative, told Dabanga most of the victims were displaced people who had taken refuge in City 9 after tribal clashes in 2022, and called for demining and an investigation. The article did not identify who laid the mine and carried no official or armed-party response.",
+   "coordPrecision": "approx",
+   "date": "2026-12-13",
+   "front": "Blue Nile & the south",
+   "id": "geisan-1213",
+   "lat": 11.0667,
+   "lon": 34.6667,
+   "oblast": "Blue Nile",
+   "place": "Qaysan",
+   "read": "full",
+   "region": "blue-nile",
+   "sources": [
+    {
+     "id": "dabanga_1215_civilians",
+     "title": "Radio Dabanga: At least 33 civilians killed in drone attacks and landmine explosions across West Kordofan and Blue Nile, Dec 15",
+     "url": "https://www.dabangasudan.org/en/all-news/article/at-least-33-civilians-killed-in-drone-attacks-and-landmine-explosions-across-west-kordofan-and-blue-nile"
+    }
+   ],
+   "status": "UNVERIFIED",
+   "title": "Landmine in Geisan kills 16 people, 15 of them women, local accounts say",
+   "type": "other"
+  },
+  {
+   "caption": "Drones struck sites in Khartoum state early on Monday Dec 14. The SAF General Command said air defences intercepted a number of suicide drones targeting Khartoum, causing damage and civilian injuries, and said the RSF had launched them from inside Ethiopian territory. The Emergency Lawyers group, in a statement reported by Sudan War Monitor, said RSF drones hit several sites including the Arkawit neighbourhood, the East Nile area and a Sudanese Football Association building, damaging buildings and civilian property and injuring dozens; Amna Abdullah Sayed Ahmed was injured in Arkawit and later died in hospital. Al Jazeera, citing a medical group, also reported one woman killed and several other civilians injured. Injured counts differ between accounts, and the launch origin is the SAF's claim.",
+   "claims": [
+    {
+     "says": "Air defences intercepted a number of suicide drones targeting Khartoum early on Dec 14, causing damage and civilian injuries; the RSF launched them from inside Ethiopian territory.",
+     "source": "suna_1214_khartoum",
+     "who": "SAF General Command"
+    },
+    {
+     "says": "RSF drones struck several sites in Khartoum state, including Arkawit, East Nile and a Sudanese Football Association building, injuring dozens; a woman injured in Arkawit later died in hospital.",
+     "source": "swm_1214_khartoum",
+     "who": "Emergency Lawyers group"
+    }
+   ],
+   "coordPrecision": "city",
+   "date": "2026-12-14",
+   "front": "Khartoum & central Sudan",
+   "id": "khartoum-1214",
+   "lat": 15.5518,
+   "lon": 32.5324,
+   "oblast": "Khartoum",
+   "place": "Khartoum",
+   "read": "full",
+   "region": "khartoum",
+   "sources": [
+    {
+     "id": "suna_1214_khartoum",
+     "title": "SUNA via Fana News: SAF air defences repel suicide drone attack targeting Khartoum early Monday, Dec 14",
+     "url": "https://www.fananews.com/language/en/saf-air-defences-repel-suicide-drone-attack-targeting-khartoum-early-monday/"
+    },
+    {
+     "id": "swm_1214_khartoum",
+     "title": "Sudan War Monitor: RSF drone attacks on civilian sites in Khartoum state (Emergency Lawyers) (Arabic), Dec 14",
+     "url": "https://sudanwarmonitor.com/p/4c8"
+    },
+    {
+     "id": "aljazeera_1215_nyala",
+     "title": "Al Jazeera: Sudan's army bombs RSF military headquarters in Nyala, Dec 15",
+     "url": "https://www.aljazeera.com/news/2026/12/15/sudans-army-bombs-rsf-military-headquarters-in-nyala?traffic_source=rss"
+    }
+   ],
+   "status": "CONFIRMED",
+   "title": "Drone attacks on Khartoum kill one woman and injure civilians",
+   "type": "drone"
+  },
+  {
+   "caption": "A senior Sudanese army source told Al Jazeera the army bombed the RSF headquarters in Nyala late on Monday Dec 14, at a site where RSF personnel were training ahead of a planned deployment to Kordofan and Blue Nile, killing at least 150 fighters. The Associated Press, describing the attack as taking place over the weekend, reported on Dec 15 that military drone strikes on an RSF training camp outside Nyala killed at least 160 fighters and wounded about 200 people, according to officials including a Sudanese military commander and a government official allied with the RSF, both speaking anonymously. The military official said the strike hit while fighters were gathering in the camp courtyard for a roll call; the RSF-allied official said the wounded were taken to a hospital in Nyala and that those killed included some civilians close to the camp. Sudan War Monitor said an army-aligned group claimed the Moraya Jangi camp southwest of Nyala was targeted and that neither the army nor the RSF had issued a statement. Timing accounts differ and the toll is not independently verified.",
+   "claims": [
+    {
+     "says": "The army bombed the RSF headquarters in Nyala late on Dec 14, killing at least 150 RSF fighters who were training for deployment to Kordofan and Blue Nile.",
+     "source": "aljazeera_1215_nyala",
+     "who": "Senior Sudanese army source (to Al Jazeera)"
+    },
+    {
+     "says": "Military drone strikes on an RSF training camp outside Nyala killed at least 160 fighters and wounded about 200 people; some civilians close to the camp were among those killed.",
+     "source": "ap_1215_nyala",
+     "who": "Sudanese military commander and RSF-allied government official (to AP)"
+    }
+   ],
+   "coordPrecision": "approx",
+   "date": "2026-12-14",
+   "front": "Kordofan & Darfur",
+   "id": "nyala-1214",
+   "lat": 12.0489,
+   "lon": 24.8807,
+   "oblast": "South Darfur",
+   "place": "Nyala",
+   "read": "full",
+   "region": "darfur",
+   "sources": [
+    {
+     "id": "aljazeera_1215_nyala",
+     "title": "Al Jazeera: Sudan's army bombs RSF military headquarters in Nyala, Dec 15",
+     "url": "https://www.aljazeera.com/news/2026/12/15/sudans-army-bombs-rsf-military-headquarters-in-nyala?traffic_source=rss"
+    },
+    {
+     "id": "ap_1215_nyala",
+     "title": "Associated Press via Netscape News: Sudanese army drone strikes kill at least 160 fighters at Darfur camp, officials say, Dec 15",
+     "url": "https://member.compuserve.com/news/world/story/0001/20261215/c1a1013a6eb0f48e6e70d7c9fe85d3e2"
+    },
+    {
+     "id": "swm_1215_ghubaish",
+     "title": "Sudan War Monitor: drone aviation kills 10 and injures two women in the Ghubaish area (Arabic), Dec 15",
+     "url": "https://sudanwarmonitor.com/p/10-cc4"
+    }
+   ],
+   "status": "UNVERIFIED",
+   "title": "Officials say army drone strikes on RSF camp outside Nyala killed at least 160",
+   "type": "drone"
+  },
+  {
+   "caption": "Sudan's foreign ministry said on Dec 14 that RSF military movements and buildups on Sudan's eastern border, particularly in areas adjoining Gedaref state, threatened regional security, and accused the Ethiopian government of providing the RSF military and logistical support, facilitating its movements and opening Ethiopian territory for hostile operations in Blue Nile and continued suicide-drone launches on Sudanese cities. It said Sudan was filing complaints with the African Union Peace and Security Council and the UN Security Council and reserved its rights to take lawful protective measures. Addis Standard reported that Ethiopia has rejected Sudanese allegations of facilitating RSF concentrations and cross-border operations, and that eight countries expressed deep concern over the Blue Nile fighting and eastern-border buildups. On Dec 16 Reuters reported that three local residents on the Ethiopian side of the border said RSF fighters were present there, and the G7 nations, joined by the EU and Sweden, expressed deep concern at reports of a build-up of fighters, military equipment and weaponry along the border and urged maximum restraint, without saying which reports they were responding to; Ethiopian and RSF spokespeople did not immediately respond to Reuters. The scale of any buildup is not independently confirmed in these accounts.",
+   "claims": [
+    {
+     "says": "The RSF is building up on the eastern border, particularly near Gedaref state, with Ethiopian military and logistical support; Sudan is complaining to the African Union Peace and Security Council and the UN Security Council.",
+     "source": "swm_1215_ethiopia",
+     "who": "Sudanese foreign ministry"
+    },
+    {
+     "says": "Has rejected Sudanese allegations of facilitating RSF military concentrations, training, logistical support and cross-border operations.",
+     "source": "addis_1215_border",
+     "who": "Ethiopian government (as reported by Addis Standard)"
+    },
+    {
+     "who": "G7 nations, EU and Sweden (Dec 16 statement, via Reuters)",
+     "says": "Deeply concerned at reports of a build-up of fighters, military equipment and weaponry along the Ethiopia-Sudan border; all parties should exercise maximum restraint and pursue dialogue.",
+     "source": "reuters_1216_gedaref"
+    }
+   ],
+   "coordPrecision": "oblast",
+   "date": "2026-12-14",
+   "front": "East & Port Sudan",
+   "id": "al-qadarif-1214",
+   "lat": 14.0349,
+   "lon": 35.3834,
+   "oblast": "Gedaref",
+   "place": "Al Qadarif",
+   "read": "full",
+   "region": "east",
+   "sources": [
+    {
+     "id": "swm_1215_ethiopia",
+     "title": "Sudan War Monitor: Sudanese foreign ministry says Ethiopian government provides military and logistical support to the RSF (Arabic), Dec 15",
+     "url": "https://sudanwarmonitor.com/p/e4a"
+    },
+    {
+     "id": "addis_1215_border",
+     "title": "Addis Standard: Eight countries warn Sudan's Blue Nile fighting, eastern border buildup near Ethiopia risk regional instability, Dec 15",
+     "url": "https://addisstandard.com/eight-countries-warn-sudans-blue-nile-fighting-eastern-border-buildup-near-ethiopia-risk-regional-instability/"
+    },
+    {
+     "id": "reuters_1216_gedaref",
+     "title": "Reuters via WTBX: G7 nations concerned by reported military build-up along Sudan-Ethiopia border, Dec 16",
+     "url": "https://wtbx.com/2026/12/16/g7-countries-concerned-by-reported-military-build-up-along-sudan-ethiopia-border/"
+    }
+   ],
+   "status": "DISPUTED",
+   "title": "Sudan accuses Ethiopia of backing RSF buildup near Gedaref, files complaints",
+   "type": "diplomacy"
+  },
+  {
+   "caption": "The Kordofan Observatory said an army drone struck a vehicle carrying passengers and goods from El Ghubeish locality toward Bilaila in West Kordofan on the evening of Monday Dec 14, near Umm Hajlija, about 50 kilometres east of El Ghubeish, killing nine civilians and injuring an unspecified number of others; residents reportedly had difficulty evacuating the wounded for fear of further drone attacks. Sudan War Monitor, citing local sources, listed 10 people killed in a Sudanese army drone strike on a commercial vehicle in El Ghubeish locality, with two women seriously injured; the names it gave include the eight victims named in the Observatory account. No SAF response was reported, and responsibility and the exact toll are not independently verified. The marker sits at Ghubaysh.",
+   "claims": [
+    {
+     "says": "An army drone strike near Umm Hajlija on Dec 14 killed nine civilians and injured an unspecified number of others.",
+     "source": "dabanga_1215_civilians",
+     "who": "Kordofan Observatory"
+    },
+    {
+     "says": "A Sudanese army drone strike on a commercial vehicle in El Ghubeish locality killed 10 people and seriously injured two women.",
+     "source": "swm_1215_ghubaish",
+     "who": "Local sources cited by Sudan War Monitor"
+    }
+   ],
+   "coordPrecision": "approx",
+   "date": "2026-12-14",
+   "front": "Kordofan & Darfur",
+   "id": "ghubaysh-1214",
+   "lat": 12.15,
+   "lon": 27.35,
+   "oblast": "West Kordofan",
+   "place": "Ghubaysh",
+   "read": "full",
+   "region": "kordofan",
+   "sources": [
+    {
+     "id": "dabanga_1215_civilians",
+     "title": "Radio Dabanga: At least 33 civilians killed in drone attacks and landmine explosions across West Kordofan and Blue Nile, Dec 15",
+     "url": "https://www.dabangasudan.org/en/all-news/article/at-least-33-civilians-killed-in-drone-attacks-and-landmine-explosions-across-west-kordofan-and-blue-nile"
+    },
+    {
+     "id": "swm_1215_ghubaish",
+     "title": "Sudan War Monitor: drone aviation kills 10 and injures two women in the Ghubaish area (Arabic), Dec 15",
+     "url": "https://sudanwarmonitor.com/p/10-cc4"
+    }
+   ],
+   "status": "UNVERIFIED",
+   "title": "Drone strike on vehicle near El Ghubeish kills nine or 10 civilians, monitors report",
+   "type": "drone"
+  },
+  {
+   "id": "basunda-1214",
+   "date": "2026-12-14",
+   "region": "east",
+   "oblast": "Gedaref",
+   "front": "East & Port Sudan",
+   "type": "other",
+   "status": "CONFIRMED",
+   "title": "50 more people flee Alam village in Basunda locality, IOM says",
+   "caption": "The IOM's Displacement Tracking Matrix confirmed that an additional 50 people were displaced on Monday Dec 14 from Alam village in Basunda locality, Gedaref state, because of increased insecurity, moving to locations inside Gedaref city, the state capital. Sudan War Monitor, reporting the IOM statement of Dec 15, said the flight followed an earlier incident recorded on Dec 7. The Emergency Lawyers group said separately on Dec 16 that displacement waves had begun on Dec 2 from border areas of Basunda, East Gallabat and Al Gureisha localities after RSF vehicles crossed a border crossing into East Gallabat locality amid military buildups; that account of the cause is the group's. The marker sits at Basunda.",
+   "lat": 12.9667,
+   "lon": 35.8333,
+   "coordPrecision": "approx",
+   "place": "Basunda",
+   "sources": [
+    {
+     "id": "swm_1216_basunda",
+     "title": "Sudan War Monitor: 50 people displaced from Alam village, Basunda locality (IOM) (Arabic), Dec 16",
+     "url": "https://sudanwarmonitor.com/p/50-077"
+    },
+    {
+     "id": "swm_1217_gedaref",
+     "title": "Sudan War Monitor: displacement waves from Gedaref border areas and reported targeting of the 2nd Infantry Division (Emergency Lawyers) (Arabic), Dec 17",
+     "url": "https://sudanwarmonitor.com/p/46e"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "taya-1215",
+   "date": "2026-12-15",
+   "region": "east",
+   "oblast": "Gedaref",
+   "front": "East & Port Sudan",
+   "type": "drone",
+   "status": "UNVERIFIED",
+   "title": "Drones target army brigade and hill positions in Basanda near Ethiopian border",
+   "caption": "Sources told Radio Dabanga that two suicide drones targeted the SAF's 6th Infantry Brigade in Basanda locality, Gedaref state, on Tuesday Dec 15, with residents reporting powerful explosions and fleeing their homes in panic; the sources said the army repelled the attack without casualties. That evening, the sources said, five missiles fired by a strategic drone struck Jabal El Amin in the Tayeh area of the locality, near the Ethiopian border, with no casualty or damage figure given. Addis Standard likewise reported a drone strike that day on the 6th Brigade headquarters in Taya and defensive positions in Basundah locality. Neither account explicitly named the attacker, and the incidents are not independently verified. The marker sits at Taya.",
+   "lat": 12.9351,
+   "lon": 35.9829,
+   "coordPrecision": "approx",
+   "place": "Tāya",
+   "sources": [
+    {
+     "id": "dabanga_1216_gedaref",
+     "title": "Radio Dabanga: Drone attacks on El Gedaref target SAF HQ and kill intelligence officer, Dec 16",
+     "url": "https://www.dabangasudan.org/en/all-news/article/drone-attacks-on-el-gedaref-target-saf-hq-and-kills-intelligence-officer"
+    },
+    {
+     "id": "addis_1217_gedaref",
+     "title": "Addis Standard: Sudanese army repels drone attack it says originated in Ethiopia, targeting Gedaref military and civilian sites, Dec 17",
+     "url": "https://addisstandard.com/brief/n-62181/"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "wad-banda-1215",
+   "date": "2026-12-15",
+   "region": "kordofan",
+   "oblast": "West Kordofan",
+   "front": "Kordofan & Darfur",
+   "type": "drone",
+   "status": "UNVERIFIED",
+   "title": "Drone strike on vehicle near Umm Khairin kills seven, local sources say",
+   "caption": "Radio Dabanga reported on Dec 17 that a drone strike attributed to the Sudanese Armed Forces hit a commercial transport vehicle near the entrance to Umm Khairin in Wad Banda locality, West Kordofan, on Tuesday Dec 15, killing seven people and injuring eight, according to local sources; the injured were taken to hospital. Those named among the dead were the vehicle's owner Khalil Ibrahim Ahmed, Abdul Shafi'a Adam, Zaker Kamel, Youssef Abdullah, Riad Ibrahim Youssef and Halima Issa. No SAF response was reported, and the account rests on local sources relayed by Dabanga. The marker sits at Wad Banda, the locality centre; Umm Khairin is not in the gazetteer.",
+   "lat": 13.1,
+   "lon": 27.95,
+   "coordPrecision": "approx",
+   "place": "Wad Banda",
+   "sources": [
+    {
+     "id": "dabanga_1217_wkordofan",
+     "title": "Radio Dabanga: SAF drone strikes kill 16 civilians in West Kordofan, Dec 17",
+     "url": "https://www.dabangasudan.org/en/all-news/article/saf-drone-strikes-kill-16-civilians-in-west-kordofan"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "al-qadarif-1216",
+   "date": "2026-12-16",
+   "region": "east",
+   "oblast": "Gedaref",
+   "front": "East & Port Sudan",
+   "type": "drone",
+   "status": "DISPUTED",
+   "title": "Drones attack SAF Second Division HQ in Gedaref; casualties disputed",
+   "caption": "Drones attacked Gedaref city at midday on Wednesday Dec 16, targeting the SAF Second Division headquarters; witnesses told Reuters the army fired anti-aircraft weapons. Eyewitnesses told Radio Dabanga more than ten drones were involved and several were intercepted, and residents said military-intelligence officer Hamza Moatassim was killed by shrapnel at the division gate and others were injured. Gedaref governor Lt Gen Mohamed Ahmed Hassan said air defences had responded with no casualties and no material damage. Military sources cited by Addis Standard said six drones were intercepted, two falling inside the headquarters and four near the compound and main market, with no casualties reported, and alleged the drones were launched from the Gondar and Shahidi areas of Ethiopia's Amhara region. The Emergency Lawyers group said RSF drones targeted the headquarters with no civilian casualties. No RSF or Ethiopian response to the attack was reported in these accounts, and responsibility and the launch origin are not independently verified.",
+   "lat": 14.0349,
+   "lon": 35.3834,
+   "coordPrecision": "city",
+   "place": "Al Qadarif",
+   "sources": [
+    {
+     "id": "dabanga_1216_gedaref",
+     "title": "Radio Dabanga: Drone attacks on El Gedaref target SAF HQ and kill intelligence officer, Dec 16",
+     "url": "https://www.dabangasudan.org/en/all-news/article/drone-attacks-on-el-gedaref-target-saf-hq-and-kills-intelligence-officer"
+    },
+    {
+     "id": "reuters_1216_gedaref",
+     "title": "Reuters via WTBX: G7 nations concerned by reported military build-up along Sudan-Ethiopia border, Dec 16",
+     "url": "https://wtbx.com/2026/12/16/g7-countries-concerned-by-reported-military-build-up-along-sudan-ethiopia-border/"
+    },
+    {
+     "id": "addis_1217_gedaref",
+     "title": "Addis Standard: Sudanese army repels drone attack it says originated in Ethiopia, targeting Gedaref military and civilian sites, Dec 17",
+     "url": "https://addisstandard.com/brief/n-62181/"
+    },
+    {
+     "id": "swm_1217_gedaref",
+     "title": "Sudan War Monitor: displacement waves from Gedaref border areas and reported targeting of the 2nd Infantry Division (Emergency Lawyers) (Arabic), Dec 17",
+     "url": "https://sudanwarmonitor.com/p/46e"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Residents and eyewitnesses (to Radio Dabanga)",
+     "says": "More than ten drones attacked at midday on Dec 16; military-intelligence officer Hamza Moatassim was killed by shrapnel at the Second Division gate and others were injured.",
+     "source": "dabanga_1216_gedaref"
+    },
+    {
+     "who": "Gedaref governor Lt Gen Mohamed Ahmed Hassan",
+     "says": "Air defences responded to the attack on the Second Division; there were no casualties and no material damage.",
+     "source": "dabanga_1216_gedaref"
+    },
+    {
+     "who": "Sudanese military sources (via Addis Standard / Sudan Tribune)",
+     "says": "Six drones were intercepted, two inside the headquarters and four near the compound and main market, with no casualties reported; the drones were tracked from alleged launch locations in Gondar and Shahidi in Ethiopia's Amhara region.",
+     "source": "addis_1217_gedaref"
+    },
+    {
+     "who": "Emergency Lawyers group",
+     "says": "RSF drones targeted the Second Infantry Division headquarters in Gedaref on Dec 16, with no civilian casualties.",
+     "source": "swm_1217_gedaref"
+    },
+    {
+     "who": "Amgad Fareid, senior adviser to Sudan's military-led government (via Reuters)",
+     "says": "Drone attacks on Gedaref and Blue Nile on Dec 16 were launched from Ethiopian territory; Reuters noted he cited no evidence.",
+     "source": "reuters_1216_gedaref"
+    }
+   ]
+  },
+  {
+   "id": "er-roseires-1216",
+   "date": "2026-12-16",
+   "region": "blue-nile",
+   "oblast": "Blue Nile",
+   "front": "Blue Nile & the south",
+   "type": "unrest",
+   "status": "UNVERIFIED",
+   "title": "Dead and injured in Hausa-local clashes north of Roseires, local sources say",
+   "caption": "Sudan War Monitor reported, citing local sources, that tribal clashes between the Hausa and some local components took place on Wednesday Dec 16 in two areas north of Roseires city in Blue Nile. The Blue Nile Civil Society Initiative said the clashes left dead and injured on both sides, without giving figures, amid fears the confrontations would widen, and appealed to the security and military agencies and native-administration leaders to intervene urgently, separate the fighters and step up mediation. No toll or official response was given in the report, which rests on local sources and the initiative.",
+   "lat": 11.8659,
+   "lon": 34.3869,
+   "coordPrecision": "approx",
+   "place": "Er Roseires",
+   "sources": [
+    {
+     "id": "swm_1217_roseires",
+     "title": "Sudan War Monitor: dead and injured in tribal clashes between the Hausa and local components in Roseires (Arabic), Dec 17",
+     "url": "https://sudanwarmonitor.com/p/d23"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Blue Nile Civil Society Initiative",
+     "says": "The Dec 16 clashes north of Roseires left dead and injured on both sides; security agencies and native-administration leaders should intervene urgently to contain the crisis.",
+     "source": "swm_1217_roseires"
+    }
+   ]
+  },
+  {
+   "id": "al-qadarif-1216-2",
+   "date": "2026-12-16",
+   "region": "east",
+   "oblast": "Gedaref",
+   "front": "East & Port Sudan",
+   "type": "other",
+   "status": "CONFIRMED",
+   "title": "225 people flee Gedaref city as insecurity rises, IOM says",
+   "caption": "The International Organization for Migration reported that 225 people were displaced on Wednesday Dec 16, 2026 from Gedaref city, the capital of Gedaref state, because of increasing insecurity. According to the IOM, the displaced went to locations in Port Sudan locality in Red Sea state and New Halfa locality in Kassala state. Sudan War Monitor reported the IOM figures on Dec 19.",
+   "lat": 14.0349,
+   "lon": 35.3834,
+   "coordPrecision": "city",
+   "place": "Al Qadarif",
+   "sources": [
+    {
+     "id": "swm_1219_gedaref",
+     "title": "Sudan War Monitor: 225 people displaced from Gedaref city, East Sudan (IOM) (Arabic), Dec 19",
+     "url": "https://sudanwarmonitor.com/p/225-c30"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "abbassiya-1216",
+   "date": "2026-12-16",
+   "dateNote": "Dec 15-16, 2026",
+   "region": "kordofan",
+   "oblast": "South Kordofan",
+   "front": "Kordofan & Darfur",
+   "type": "other",
+   "status": "CONFIRMED",
+   "title": "485 more people flee Al-Abbassiya locality villages, IOM says",
+   "caption": "IOM's Displacement Tracking Matrix estimated that 485 people were displaced from villages in Al-Abbassiya locality, South Kordofan, between Dec 15 and 16 because of rising insecurity, Sudan War Monitor reported. The affected villages included Al-Labana, Maqtiyat and Tab Al-Samou'; those displaced moved to other locations within Al-Abbassiya locality and to Umm Ruwaba locality. The flight follows the earlier Abbassiya displacement incidents recorded from Dec 6 to 8.",
+   "lat": 12.1648,
+   "lon": 31.303,
+   "coordPrecision": "approx",
+   "place": "Al Abbassiya",
+   "sources": [
+    {
+     "id": "swm_1220_abbassiya",
+     "title": "Sudan War Monitor: 485 displaced from villages of Al-Abbassiya locality (IOM DTM) (Arabic), Dec 20",
+     "url": "https://sudanwarmonitor.com/p/485"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "adikong-1217",
+   "date": "2026-12-17",
+   "region": "darfur",
+   "oblast": "West Darfur",
+   "front": "Kordofan & Darfur",
+   "type": "drone",
+   "status": "UNVERIFIED",
+   "title": "Drone strike on Adikong border area kills 10, rights groups report",
+   "caption": "Sudan War Monitor reported that Sudanese army drones struck the Adikong area of West Darfur, near the Adre border crossing with Chad, on Thursday Dec 17. A rights group cited in the report said it was the fifth such attack on the area in 2026, after documented attacks on Feb 15, Mar 12, Mar 26 and Apr 14, despite Adikong's importance as a humanitarian and relief route into Darfur; another group said 10 people were killed and more than 30 civilians injured. The report noted UN OCHA's announcement that 4,000 trucks had crossed via the neighbouring Adre crossing, while relief trucks bound for East Darfur and West Kordofan have been held in El Obeid since the start of December. The casualty figures rest on the groups cited by Sudan War Monitor and are not independently confirmed. The marker sits at El Geneina, the nearest gazetteer town; Adikong is not in the gazetteer.",
+   "lat": 13.4526,
+   "lon": 22.4473,
+   "coordPrecision": "approx",
+   "place": "El Geneina",
+   "sources": [
+    {
+     "id": "swm_1218_adikong",
+     "title": "Sudan War Monitor: drone targeting of the Adikong area in West Darfur (Arabic), Dec 18",
+     "url": "https://sudanwarmonitor.com/p/0f5"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "domaya-1218",
+   "date": "2026-12-18",
+   "region": "darfur",
+   "oblast": "South Darfur",
+   "front": "Kordofan & Darfur",
+   "type": "drone",
+   "status": "CONFIRMED",
+   "title": "Drone strike hits food market in Nyala's Domaya neighbourhood, MSF says",
+   "caption": "MSF reported that a drone strike hit a food market in Nyala's Domaya neighbourhood on Friday Dec 18, a day before the larger Dec 19 attack on the Derig camp market and football field. MSF gave no separate toll for the Dec 18 strike. Nyala's markets have been hit at least four times since mid-October, including an earlier strike on the same Domaya market in late October that hospital teams said killed 36 people.",
+   "lat": 12.0489,
+   "lon": 24.8807,
+   "coordPrecision": "city",
+   "place": "Nyala",
+   "sources": [
+    {
+     "id": "msf_1221_nyala",
+     "title": "ReliefWeb / MSF: MSF condemns drone attack in Nyala that killed at least 43 people, Dec 21",
+     "url": "https://reliefweb.int/report/sudan/sudan-msf-condemns-drone-attack-nyala-killed-least-43-people"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "nyala-1219",
+   "date": "2026-12-19",
+   "region": "darfur",
+   "oblast": "South Darfur",
+   "front": "Kordofan & Darfur",
+   "type": "drone",
+   "status": "CONFIRMED",
+   "title": "Drone strikes hit Nyala camp market and football field; at least 43 killed, MSF says",
+   "caption": "MSF said the Dec 19 drone attack on a crowded market serving Derig displacement camp and a nearby football field in Nyala killed at least 43 people, including 10 children, and wounded more than 150, according to medical teams at Nyala Teaching Hospital. OCHA likewise reported dozens killed and hundreds injured and named no perpetrator. Sudan War Monitor's field sources said an SAF drone struck the sports ground beside the market at about 6:30 PM, killing at least 10 civilians there; the displaced people's coordination put the pitch toll at 10 killed and 17 injured, and Emergency Lawyers at 13 including four children. The Tasees-allied coalition blamed SAF drones. MSF dates a separate strike on a food market in Nyala's Domaya neighbourhood to Dec 18 (tracked separately); Sudan War Monitor also reported the Domaya night market hit on Dec 19. A strike on an RSF site in the city reportedly killed a brigadier, which the RSF had not confirmed.",
+   "lat": 12.0489,
+   "lon": 24.8807,
+   "coordPrecision": "city",
+   "place": "Nyala",
+   "sources": [
+    {
+     "id": "ocha_1220_nyala",
+     "title": "ReliefWeb: Statement by OCHA Sudan on deadly drone strikes in Nyala, Dec 20",
+     "url": "https://reliefweb.int/report/sudan/statement-ocha-sudan-deadly-drone-strikes-nyala"
+    },
+    {
+     "id": "swm_1219_nyala",
+     "title": "Sudan War Monitor: Army drone strikes on two Nyala markets and strikes in Zalingei leave dozens killed and injured (Arabic), Dec 19",
+     "url": "https://sudanwarmonitor.com/p/fc6"
+    },
+    {
+     "id": "dabanga_1221_darfur",
+     "title": "Radio Dabanga: More civilians die in Darfur drone strikes, UN raises alarm, Dec 20",
+     "url": "https://www.dabangasudan.org/en/all-news/article/sudan-war-more-civilians-die-in-darfur-drone-strikes-un-raises-alarm"
+    },
+    {
+     "id": "msf_1221_nyala",
+     "title": "ReliefWeb / MSF: MSF condemns drone attack in Nyala that killed at least 43 people, Dec 21",
+     "url": "https://reliefweb.int/report/sudan/sudan-msf-condemns-drone-attack-nyala-killed-least-43-people"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Tasees-allied coalition spokesman Ahmed Taqad Lisan",
+     "says": "The Derig camp market strike killed 80 civilians and injured at least 130, and a second strike on the Domaya market killed 40 civilians and injured dozens; he blamed SAF drones and called the attacks part of a campaign against civilian gatherings and markets.",
+     "source": "swm_1219_nyala"
+    },
+    {
+     "who": "OCHA Sudan",
+     "says": "Drone strikes on Dec 19 in Nyala reportedly killed dozens of civilians and injured hundreds more; a strike hit a market in Derig displacement camp and another killed several young people playing football. OCHA named no perpetrator.",
+     "source": "ocha_1220_nyala"
+    },
+    {
+     "who": "Emergency Lawyers (Sudanese rights group)",
+     "says": "A drone strike on a football pitch in the Dreij neighbourhood killed 13 civilians, including four children, in an initial toll; the group blamed the SAF, said the pitch was a clearly civilian site with no military objectives, and called for an independent investigation.",
+     "source": "dabanga_1221_darfur"
+    },
+    {
+     "who": "MSF (Nyala Teaching Hospital teams)",
+     "says": "The Dec 19 attack killed at least 43 people, including 10 children, and wounded more than 150; the market serves Dereig camp and children and young people were playing on the football field when it was hit.",
+     "source": "msf_1221_nyala"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "zalingei-1219",
+   "date": "2026-12-19",
+   "region": "darfur",
+   "oblast": "Central Darfur",
+   "front": "Kordofan & Darfur",
+   "type": "drone",
+   "status": "UNVERIFIED",
+   "title": "Drone reported over Zalingei ministries complex; vehicles also targeted",
+   "caption": "Local sources told Sudan War Monitor that an SAF drone struck the ministries complex in the Kilo 2 area of Zalingei, Central Darfur, at about 1 PM on Dec 19, with no confirmed information on casualties or damage. The sources said a civilian car at the city entrance and a goods vehicle travelling from Nyala toward Zalingei were also targeted, with no details on the occupants.",
+   "lat": 12.9092,
+   "lon": 23.4706,
+   "coordPrecision": "city",
+   "place": "Zalinjay",
+   "sources": [
+    {
+     "id": "swm_1219_nyala",
+     "title": "Sudan War Monitor: Army drone strikes on two Nyala markets and strikes in Zalingei leave dozens killed and injured (Arabic), Dec 19",
+     "url": "https://sudanwarmonitor.com/p/fc6"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "basunda-1219",
+   "date": "2026-12-19",
+   "region": "east",
+   "oblast": "Gedaref",
+   "front": "East & Port Sudan",
+   "type": "drone",
+   "status": "UNVERIFIED",
+   "title": "Suicide drones hit SAF position at Jabal Dollar near Basunda; two allied fighters reported killed",
+   "caption": "Sudan War Monitor reported that suicide drones struck an SAF defensive position at Jabal Dollar in Basunda locality, near Al-Qalabat on the Ethiopian border, on the evening of Dec 19. A spokesman for the Sudan Liberation Army - Tambour faction, which fights alongside the SAF, said two of its members were killed and six injured (other sources said seven) and attributed the attack to the RSF. Gedaref's governor then imposed a statewide 9 PM to 5 AM curfew and a motorcycle ban. The account rests on Sudan War Monitor's sourcing and the allied faction's statement.",
+   "lat": 12.9667,
+   "lon": 35.8333,
+   "coordPrecision": "approx",
+   "place": "Basunda",
+   "sources": [
+    {
+     "id": "swm_1223_east",
+     "title": "Sudan War Monitor: Weekly roundup - Basunda drone hit, Ghabish vehicle strike, Abu Karinka corroboration (Arabic), Dec 23",
+     "url": "https://sudanwarmonitor.com/p/384"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "abu-karinka-1220",
+   "date": "2026-12-20",
+   "region": "darfur",
+   "oblast": "East Darfur",
+   "front": "Kordofan & Darfur",
+   "type": "drone",
+   "status": "UNVERIFIED",
+   "title": "Drone strike on Abu Karinka sets homes ablaze; toll unknown",
+   "caption": "Sources told Radio Dabanga that Sudanese army drones attacked Abu Karinka locality in East Darfur on Dec 20, setting several houses on fire and causing casualties whose number Radio Dabanga could not establish. Sudan War Monitor corroborated that two children were injured and that a house in the eastern neighbourhood burned, with the fire spreading to neighbouring straw houses; it also reported a military vehicle burned in a strike the same day, coinciding with an RSF wedding nearby. Tasees said the bombardment injured two children, set the village ablaze and killed livestock, and called the attack a war crime. No independent casualty toll has been published.",
+   "lat": 11.5871,
+   "lon": 26.5436,
+   "coordPrecision": "city",
+   "place": "Abu Karinka",
+   "sources": [
+    {
+     "id": "dabanga_1221_darfur",
+     "title": "Radio Dabanga: More civilians die in Darfur drone strikes, UN raises alarm, Dec 20",
+     "url": "https://www.dabangasudan.org/en/all-news/article/sudan-war-more-civilians-die-in-darfur-drone-strikes-un-raises-alarm"
+    },
+    {
+     "id": "swm_1223_east",
+     "title": "Sudan War Monitor: Weekly roundup - Basunda drone hit, Ghabish vehicle strike, Abu Karinka corroboration (Arabic), Dec 23",
+     "url": "https://sudanwarmonitor.com/p/384"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Tasees (Sudan Founding Alliance)",
+     "says": "The bombardment of the Abu Karinka area injured two children, set the village on fire and killed livestock; Tasees called it a systematic attack and a war crime.",
+     "source": "dabanga_1221_darfur"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "ghabish-1220",
+   "date": "2026-12-20",
+   "region": "kordofan",
+   "oblast": "West Kordofan",
+   "front": "Kordofan & Darfur",
+   "type": "drone",
+   "status": "UNVERIFIED",
+   "title": "Drone strike on civilian goods vehicle at Ghabish entrance kills two, Sudan War Monitor says",
+   "caption": "Sudan War Monitor reported that an SAF drone struck a civilian goods vehicle near Ayal Naim, at the entrance to Ghabish town in West Kordofan, on Dec 20, killing two men and seriously injuring a third, who suffered burns; the vehicle burned. Sudan War Monitor said it obtained video of the aftermath. The report rests on its local sources and has not been independently confirmed.",
+   "lat": 12.2167,
+   "lon": 27.75,
+   "coordPrecision": "city",
+   "place": "Ghabish",
+   "sources": [
+    {
+     "id": "swm_1223_east",
+     "title": "Sudan War Monitor: Weekly roundup - Basunda drone hit, Ghabish vehicle strike, Abu Karinka corroboration (Arabic), Dec 23",
+     "url": "https://sudanwarmonitor.com/p/384"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "basunda-1222",
+   "date": "2026-12-22",
+   "region": "east",
+   "oblast": "Gedaref",
+   "front": "East & Port Sudan",
+   "type": "drone",
+   "status": "ONE_PARTY",
+   "title": "Army says drones from Ethiopia fired four missiles at Basunda",
+   "caption": "Sudan's army said a drone that crossed from Ethiopia fired four missiles at military and civilian sites in Basunda on the evening of Dec 22.\nMilitary sources told Al Jazeera Net the strike killed three civilians and three soldiers and wounded others.\nThe foreign ministry said a CH-97 drone flying from the direction of Bahir Dar also hit Taya, east of Doka, the same evening.\nThe army did not say who operated the drones; Ethiopia had not commented on the strike.",
+   "lat": 12.9667,
+   "lon": 35.8333,
+   "coordPrecision": "city",
+   "place": "Basunda",
+   "sources": [
+    {
+     "id": "sudantruth_1224",
+     "title": "Evening Bulletin — December 24, 2026 (Sudan Truth)",
+     "url": "https://sudan-truth.com/en/news/evening-2026-12-24-en/"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "zalingei-1222",
+   "date": "2026-12-22",
+   "region": "darfur",
+   "oblast": "Central Darfur",
+   "front": "Kordofan & Darfur",
+   "type": "drone",
+   "status": "UNVERIFIED",
+   "title": "Attack on Zalingei kills three; goods vehicles reported damaged",
+   "caption": "An attack on Zalingei on Dec 22 killed three people and injured others, Radio Dabanga reported.\nResidents told Dabanga the shelling damaged vehicles loaded with goods travelling from West Darfur toward the south of the state.",
+   "lat": 12.9092,
+   "lon": 23.4706,
+   "coordPrecision": "city",
+   "place": "Zalinjay",
+   "sources": [
+    {
+     "id": "sudantruth_1224",
+     "title": "Evening Bulletin — December 24, 2026 (Sudan Truth)",
+     "url": "https://sudan-truth.com/en/news/evening-2026-12-24-en/"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "doka-1223",
+   "date": "2026-12-23",
+   "region": "east",
+   "oblast": "Gedaref",
+   "front": "East & Port Sudan",
+   "type": "drone",
+   "status": "ONE_PARTY",
+   "title": "Army says drones from Ethiopia struck Doka and Taya again",
+   "caption": "Sudan's army said three missiles hit civilian sites in Doka on Dec 23, a second day of drone attacks it blamed on launches from Ethiopia.\nThe foreign ministry said Taya, east of Doka, was attacked again at dawn on Dec 23 and that a further incursion that evening was engaged inside Sudanese territory.\nNo casualty toll was given for the Dec 23 strikes.",
+   "lat": 13.5167,
+   "lon": 35.7667,
+   "coordPrecision": "city",
+   "place": "Doka",
+   "sources": [
+    {
+     "id": "sudantruth_1224",
+     "title": "Evening Bulletin — December 24, 2026 (Sudan Truth)",
+     "url": "https://sudan-truth.com/en/news/evening-2026-12-24-en/"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "al-naeem-1223",
+   "date": "2026-12-23",
+   "region": "north-darfur",
+   "oblast": "North Darfur",
+   "front": "Kordofan & Darfur",
+   "type": "drone",
+   "status": "UNVERIFIED",
+   "title": "Drone strike on civilian vehicles near Al-Na'eem kills at least 18",
+   "caption": "A strike on two civilian transport vehicles near Al-Na'eem village, in Umm Kaddada locality, killed at least 18 people on the morning of Dec 23.\nRadio Dabanga reported 18 killed and 10 injured; the Darfur Victims Advocacy Organisation put the toll at 19 killed and about 10 injured.\nEyewitnesses quoted by Ultra Sudan said the drone belonged to the Sudanese army; the army has not commented.",
+   "lat": 13.6017,
+   "lon": 26.6876,
+   "coordPrecision": "approx",
+   "place": "Umm Kaddadah",
+   "sources": [
+    {
+     "id": "sudantruth_1224",
+     "title": "Evening Bulletin — December 24, 2026 (Sudan Truth)",
+     "url": "https://sudan-truth.com/en/news/evening-2026-12-24-en/"
+    },
+    {
+     "id": "negarit_1224",
+     "title": "At least 30 killed in four drone attacks in Darfur (Negarit Intel, from Radio Dabanga, Darfur 24 and Ultra Sudan reporting)",
+     "url": "https://negaritintel.com/article/1029"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "sisbaan-1223",
+   "date": "2026-12-23",
+   "region": "darfur",
+   "oblast": "South Darfur",
+   "front": "Kordofan & Darfur",
+   "type": "artillery",
+   "status": "UNVERIFIED",
+   "title": "Shelling hits Sisbaan in Katayla locality; toll reports differ",
+   "caption": "Shelling hit the Sisbaan area of Katayla locality in South Darfur on Dec 23.\nRadio Dabanga said the shelling struck the Sisbaan police station and killed nine people.\nDarfur 24, citing a medical source, said four civilians were killed and others injured in shelling on Wednesday evening.",
+   "lat": 12.0489,
+   "lon": 24.8807,
+   "coordPrecision": "oblast",
+   "place": "Nyala",
+   "sources": [
+    {
+     "id": "sudantruth_1224",
+     "title": "Evening Bulletin — December 24, 2026 (Sudan Truth)",
+     "url": "https://sudan-truth.com/en/news/evening-2026-12-24-en/"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "mistereiha-1223",
+   "date": "2026-12-23",
+   "region": "north-darfur",
+   "oblast": "North Darfur",
+   "front": "Kordofan & Darfur",
+   "type": "airstrike",
+   "status": "UNVERIFIED",
+   "title": "Awakening Council says army aircraft bombed Mistereiha, killing dozens",
+   "caption": "The Sudanese Revolutionary Awakening Council said an army aircraft fired six missiles at Mistereiha on the evening of Dec 23.\nThe council said dozens of residents, including women and children, were killed; the toll could not be independently verified.",
+   "lat": 14.2,
+   "lon": 24.6667,
+   "coordPrecision": "oblast",
+   "place": "Kutum",
+   "sources": [
+    {
+     "id": "sudantruth_1224",
+     "title": "Evening Bulletin — December 24, 2026 (Sudan Truth)",
+     "url": "https://sudan-truth.com/en/news/evening-2026-12-24-en/"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "gallabat-1225",
+   "date": "2026-12-25",
+   "region": "east",
+   "oblast": "Gedaref",
+   "front": "East & Port Sudan",
+   "type": "ground",
+   "status": "DISPUTED",
+   "title": "Army and RSF both claim victory in cross-border battle at Gallabat",
+   "caption": "RSF fighters crossed from Ethiopia at dawn on Dec 25 and attacked army positions near Gallabat in Gedaref state; both sides claimed victory.\nThe army said the attack was repelled and the attackers forced back into Ethiopia; the RSF-led alliance said the army suffered a humiliating defeat and its forces are advancing.\nSudan Shield Forces announced they had taken control of the Gallabat crossing, while the RSF circulated a video said to show its fighters there; the crossing was closed and civilians fled the area.\nArtillery struck homes and fuel stations inside Ethiopia; a resident told Reuters about 50 wounded civilians were seen at a hospital in Genda Wuha.\nSudan's foreign ministry accused Ethiopia of backing the RSF, called the attacks a 'declaration of war' and demanded emergency AU and Arab League meetings; Ethiopia's prime minister had said a day earlier that no attacks would be launched from Ethiopian territory.",
+   "claims": [
+    {
+     "who": "Sudanese Armed Forces",
+     "says": "The attack was repelled; dozens of RSF fighters were killed or wounded, a large number of RSF vehicles destroyed and two RSF air-defence systems destroyed at El Galabat.",
+     "source": "dabanga_1225_gallabat"
+    },
+    {
+     "who": "RSF-led Sudan Founding Alliance Forces",
+     "says": "They inflicted a humiliating defeat on the army and their forces are advancing toward the army's remaining positions in eastern Sudan.",
+     "source": "dw_1226_border"
+    }
+   ],
+   "lat": 12.9667,
+   "lon": 36.15,
+   "coordPrecision": "city",
+   "place": "Qallābāt",
+   "sources": [
+    {
+     "id": "reuters_1225",
+     "title": "Sudan's military says RSF crossed border from Ethiopia and fighting continues (Reuters)",
+     "url": "https://wtbx.com/2026/12/25/sudans-military-says-rsf-crossed-border-from-ethiopia-and-fighting-continues/"
+    },
+    {
+     "id": "aljazeera_1225_gallabat",
+     "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
+     "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia"
+    },
+    {
+     "id": "dabanga_1225_gallabat",
+     "title": "Sudan Armed Forces claim RSF ground attack repelled as drones hit El Gedaref",
+     "url": "https://www.dabangasudan.org/en/all-news/article/sudan-armed-forces-claim-rsf-ground-attack-repelled-as-drones-hit-el-gedaref"
+    },
+    {
+     "id": "dw_1226_border",
+     "title": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
+     "url": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "gedaref-1225",
+   "date": "2026-12-25",
+   "region": "east",
+   "oblast": "Gedaref",
+   "front": "East & Port Sudan",
+   "type": "drone",
+   "status": "UNVERIFIED",
+   "title": "Drone strikes on Gedaref city kill three, medical source says",
+   "caption": "Drone strikes hit Gedaref city on Dec 25 as fighting flared along the Ethiopian border.\nA medical source told AFP three people were killed in the strikes on the city; no side claimed them.\nThe army said its air defences repelled drones targeting Showak airport, south of the city.",
+   "lat": 14.0349,
+   "lon": 35.3834,
+   "coordPrecision": "city",
+   "place": "Al Qadarif",
+   "sources": [
+    {
+     "id": "dw_1226_border",
+     "title": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
+     "url": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295"
+    },
+    {
+     "id": "dabanga_1225_gallabat",
+     "title": "Sudan Armed Forces claim RSF ground attack repelled as drones hit El Gedaref",
+     "url": "https://www.dabangasudan.org/en/all-news/article/sudan-armed-forces-claim-rsf-ground-attack-repelled-as-drones-hit-el-gedaref"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "roseires-1225",
+   "date": "2026-12-25",
+   "region": "blue-nile",
+   "oblast": "Blue Nile",
+   "front": "Blue Nile & the south",
+   "type": "drone",
+   "status": "UNVERIFIED",
+   "title": "Drones damage Roseires youth centre and historic sports club",
+   "caption": "Drones struck Ed Damazin and El Roseires in Blue Nile state early on Dec 25.\nIn El Roseires the youth centre was hit: its kindergarten was destroyed and the main hall and theatre badly damaged; the historic Heart of the Lion sports club, founded in 1946, was also hit.\nState officials said there were no casualties; the report did not name who launched the drones.",
+   "lat": 11.8659,
+   "lon": 34.3869,
+   "coordPrecision": "city",
+   "place": "Er Roseires",
+   "sources": [
+    {
+     "id": "dabanga_1225_roseires",
+     "title": "Sudan war: Drone strikes damage Blue Nile youth centre and historic sports club",
+     "url": "https://www.dabangasudan.org/en/all-news/article/sudan-war-drone-strikes-damage-blue-nile-youth-centre-and-historic-sports-club"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "kauda-1226",
+   "date": "2026-12-26",
+   "region": "kordofan",
+   "oblast": "South Kordofan",
+   "front": "Kordofan & Darfur",
+   "type": "other",
+   "status": "UNVERIFIED",
+   "title": "SPLM-N says 650+ have starved in the Nuba Mountains since May",
+   "caption": "The SPLM-N, which controls parts of the Nuba Mountains, said more than 654 people have died of starvation in its areas since May, including 93 children and 60 elderly people.\nIt put the toll in Kauda alone at 497; the report's area figures add up to more than its stated total and could not be reconciled.\nThe SPLM-N blamed siege conditions and blocked aid, and accused both the army and the RSF of using starvation as a weapon; neither side responded in the report.",
+   "lat": 11.1,
+   "lon": 30.5167,
+   "coordPrecision": "city",
+   "place": "Kauda",
+   "sources": [
+    {
+     "id": "dabanga_1226_nuba",
+     "title": "Sudan famine: Starvation claims 650+ lives in Nuba Mountains",
+     "url": "https://www.dabangasudan.org/en/all-news/article/starvation-claims-650-lives-in-sudans-nuba-mountains"
+    }
+   ],
+   "read": "full"
+  }
+ ],
+ "lanes": [],
+ "stats": [
+  {
+   "asOf": "2026-12-15",
+   "asOfNote": "Dec 15, 2026",
+   "category": "humanitarian",
+   "label": "Sudan: people in need of aid",
+   "note": "UN experts warned on Dec 15 that the risk of famine is rising faster than humanitarian assistance can reach people, with Greater Darfur and Greater Kordofan driving rising acute food insecurity; households headed by women are reportedly three times more likely to face extreme hunger than those headed by men. OCHA figures as reported by Sudan War Monitor on Nov 30. The appeal was also described by UN News on Nov 5 as less than half funded.",
+   "rows": [
+    {
+     "source": "ohchr_1215_famine",
+     "value": "Some 33.7 million people, around two-thirds of the population, need humanitarian assistance; predictions suggest famine risks will persist through January 2027",
+     "who": "UN experts (OHCHR statement, Dec 15)"
+    },
+    {
+     "source": "swm_1130_ocha",
+     "value": "33.7 million people need humanitarian assistance in 2026, an unprecedented level",
+     "who": "UN OCHA (statement, Nov 26)"
+    },
+    {
+     "source": "swm_1130_ocha",
+     "value": "$2.9 billion sought to assist 20.4 million people",
+     "who": "Humanitarian partners (appeal)"
+    },
+    {
+     "source": "swm_1130_ocha",
+     "value": "14.7 million people reached by October 2026, but only about 2.4 million received multi-sector assistance",
+     "who": "Aid organisations (reach)"
+    }
+   ],
+   "sources": [
+    "ohchr_1215_famine",
+    "swm_1130_ocha"
+   ],
+   "status": "CONFIRMED"
+  },
+  {
+   "label": "Sudan: acute food insecurity",
+   "category": "humanitarian",
+   "asOf": "2026-12-19",
+   "asOfNote": "Dec 19, 2026",
+   "status": "CONFIRMED",
+   "rows": [
+    {
+     "who": "EU, US, UK and 20+ countries (joint statement, Oct 26)",
+     "value": "19.5 million people (41% of the population) face acute food insecurity",
+     "source": "dabanga_1127_famine"
+    },
+    {
+     "who": "Same statement",
+     "value": "5 million people at emergency levels of hunger; more than 825,000 children could suffer severe acute malnutrition",
+     "source": "dabanga_1127_famine"
+    },
+    {
+     "who": "Senior Team of the Sudan Preparedness Plan (joint statement, Dec 19)",
+     "value": "Partners urgently call for $1.35 billion, prioritising 3.7 million people facing acute needs across Darfur and Kordofan regions and Blue Nile State; every warning threshold under the Preparedness Plan activated in November has been crossed, and child malnutrition has exceeded emergency thresholds in nearly half of areas surveyed",
+     "source": "reliefweb_1219_food"
+    }
+   ],
+   "note": "The Oct 26 statement named the war as the main driver. The Dec 19 joint statement said an El Nino-induced drought, soaring food prices and conflict have devastated livelihoods, and warned more families will face emergency and catastrophic hunger in 2027 without urgent action ahead of the lean season.",
+   "sources": [
+    "dabanga_1127_famine",
+    "reliefweb_1219_food"
+   ]
+  },
+  {
+   "asOf": "2026-12-23",
+   "asOfNote": "Dec 23, 2026",
+   "category": "humanitarian",
+   "label": "Blue Nile: displaced people",
+   "note": "Displacement spread from four localities in October to ten by late November as RSF and SPLM-N forces advanced in Blue Nile. Save the Children highlighted the pace of the crisis on Dec 1, noting 53% of those displaced are now sheltering in Damazin and Roseires localities. OCHA's Dec 2 flash update added that 10,000 people have crossed into South Sudan in the past two months. UNICEF's Dec 14 update added that since mid-October at least 10 children were reportedly killed in Blue Nile, drone strikes destroyed at least four health facilities, and at least eight health facilities in Baw locality suspended operations because of insecurity. The Emergency Room's 261,000 figure covers a different period, since May. UN News reported on Dec 23 that in just six weeks some 150,000 people have taken refuge at the Damazine displacement camp, and that 98 per cent of the state's displaced (about 370,000 people) remain inside Blue Nile.",
+   "rows": [
+    {
+     "source": "swm_1129_bluenile",
+     "value": "257,020 people displaced across Blue Nile between Jan 11 and Nov 25, 2026",
+     "who": "IOM Displacement Tracking Matrix"
+    },
+    {
+     "source": "swm_1129_bluenile",
+     "value": "119,782 displaced at Oct 15, 2026 — the total has more than doubled in six weeks",
+     "who": "IOM DTM (previous count)"
+    },
+    {
+     "source": "stc_1201",
+     "value": "137,238 people were displaced between Oct 15 and Nov 25 alone — more than half the year's total in six weeks; only one of seven Save the Children-supported health facilities in Geissan and Baw localities remains operational",
+     "who": "Save the Children (from IOM figures, Dec 1)"
+    },
+    {
+     "who": "UN OCHA flash update (Dec 2), citing IOM and UNHCR",
+     "value": "More than 257,000 displaced in Blue Nile as of Nov 25; more than 137,997 of them were displaced between mid-October and Nov 20 alone, and 10,000 people have crossed into South Sudan over the past two months",
+     "source": "ocha_1202"
+    },
+    {
+     "who": "UNICEF operational update (Dec 14)",
+     "value": "More than 137,000 people displaced between Oct 15 and Nov 25, bringing this year's Blue Nile total to more than 257,000, an estimated half of them children; Blue Nile Emergency Room reporting suggests more than 261,000 people displaced since May",
+     "source": "unicef_1214_bluenile"
+    },
+    {
+     "who": "IOM via UN News (Dec 23)",
+     "value": "Blue Nile hosted more than 553,000 displaced people at the end of November; violence in the state has displaced more than 378,000 people since the start of the year, and the displaced total jumped by more than 50 per cent from the roughly 251,000 recorded on Nov 25",
+     "source": "unnews_1223_bluenile"
+    }
+   ],
+   "sources": [
+    "swm_1129_bluenile",
+    "stc_1201",
+    "ocha_1202",
+    "unicef_1214_bluenile",
+    "unnews_1223_bluenile"
+   ],
+   "status": "CONFIRMED"
+  },
+  {
+   "label": "Blue Nile: displaced by the November 2026 fighting",
+   "category": "humanitarian",
+   "asOf": "2026-11-27",
+   "asOfNote": "Nov 27, 2026",
+   "status": "CONFIRMED",
+   "rows": [
+    {
+     "who": "Sudan Protection Cluster (UN agencies and aid partners), protection alert, Nov 27",
+     "value": "About 47,460 people displaced across Blue Nile since early November 2026 (47,000 or more); a further 22,467 reported displaced in preliminary reports, not yet verified",
+     "source": "sudantimes_1127_un"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "unnews_1105_abyei",
+   "title": "UN News, Abyei drone strikes briefing, Nov 5",
+   "url": "https://news.un.org/feed/view/en/story/2026/11/1168749"
+  },
+  {
+   "id": "unnews_1112_wfp",
+   "title": "UN News, WFP chief's Sudan warning, Nov 12",
+   "url": "https://news.un.org/feed/view/en/story/2026/11/1168793"
+  },
+  {
+   "id": "dabanga_1125_drones",
+   "title": "Radio Dabanga, drone attacks kill at least 15 across Blue Nile, Nov 25",
+   "url": "https://www.dabangasudan.org/en/all-news/article/drone-attacks-kill-at-least-15-across-blue-nile"
+  },
+  {
+   "id": "dabanga_1126_uncondemns",
+   "title": "Radio Dabanga, UN condemns drone strikes in Blue Nile, Nov 26",
+   "url": "https://www.dabangasudan.org/en/all-news/article/un-condemns-drone-strikes-that-killed-17-civilians-in-blue-nile"
+  },
+  {
+   "id": "dabanga_1126_maqanza",
+   "title": "Radio Dabanga, Tasees forces announce control of Maqanza, Nov 26",
+   "url": "https://www.dabangasudan.org/en/all-news/article/tasees-forces-announce-control-of-maqanza-area-in-sudans-blue-nile-state"
+  },
+  {
+   "id": "dabanga_1127_famine",
+   "title": "Radio Dabanga, int'l partners warn of rising famine risk, Nov 27",
+   "url": "https://www.dabangasudan.org/en/all-news/article/intl-partners-warn-of-rising-famine-risk-in-sudan"
+  },
+  {
+   "id": "dabanga_1129_kordofan",
+   "title": "Radio Dabanga, 14 civilians killed in West Kordofan drone strikes, Nov 29",
+   "url": "https://www.dabangasudan.org/en/all-news/article/14-sudanese-civilians-killed-in-west-kordofan-drone-strikes"
+  },
+  {
+   "id": "dabanga_1130_claims",
+   "title": "Radio Dabanga, warring parties both claim Blue Nile territory, Nov 30",
+   "url": "https://www.dabangasudan.org/en/all-news/article/fighting-intensifies-as-sudans-warring-parties-both-claim-control-of-blue-nile-territories"
+  },
+  {
+   "id": "dabanga_1130_portsudan",
+   "title": "Radio Dabanga, protests erupt in Port Sudan, Nov 30",
+   "url": "https://www.dabangasudan.org/en/all-news/article/protests-erupt-in-port-sudan-over-rising-living-costs-and-fuel-shortages"
+  },
+  {
+   "id": "swm_1125_damazin",
+   "title": "Sudan War Monitor, drone attacks on Damazin and Roseires, Nov 25",
+   "url": "https://sudanwarmonitor.com/p/0b2"
+  },
+  {
+   "id": "swm_1129_yasin",
+   "title": "Sudan War Monitor, Yasin clashes displace 18,000 (IOM DTM), Nov 29",
+   "url": "https://sudanwarmonitor.com/p/18-370"
+  },
+  {
+   "id": "swm_1129_bluenile",
+   "title": "Sudan War Monitor, IOM: Blue Nile displaced reach 257,000, Nov 29",
+   "url": "https://sudanwarmonitor.com/p/257-aa7"
+  },
+  {
+   "id": "swm_1130_abuqalb",
+   "title": "Sudan War Monitor, renewed displacement from Abu Qalb (IOM), Nov 30",
+   "url": "https://sudanwarmonitor.com/p/584"
+  },
+  {
+   "id": "swm_1130_ocha",
+   "title": "Sudan War Monitor, OCHA: 33.7 million need assistance, Nov 30",
+   "url": "https://sudanwarmonitor.com/p/33-63a"
+  },
+  {
+   "id": "sudantimes_1130_saf",
+   "title": "The Sudan Times, SAF claims Blue Nile gains and 150 RSF vehicles destroyed, Nov 30",
+   "url": "http://thesudantimes.com/sudan/saf-claims-blue-nile-gains-150-rsf-vehicles/"
+  },
+  {
+   "id": "sudantimes_1130_tasis",
+   "title": "The Sudan Times, TASIS claims fresh defeat of SAF and Sudan Shield Forces, Nov 30",
+   "url": "http://thesudantimes.com/sudan/tasis-claims-fresh-defeat-of-saf-and-sudan-shield-forces/"
+  },
+  {
+   "id": "sudantimes_1130_village10",
+   "title": "The Sudan Times, TASIS claims Village 10 as SAF confirms fighting near Ed Damazin, Nov 30",
+   "url": "http://thesudantimes.com/sudan/tasis-claims-village-10-as-saf-confirms-fighting-near-ed-damazin/"
+  },
+  {
+   "id": "sudantimes_1127_un",
+   "title": "The Sudan Times, UN says Blue Nile fighting has displaced over 47,000 this month, Nov 27",
+   "url": "https://thesudantimes.com/sudan/un-blue-nile-fighting-displaced-47000/"
+  },
+  {
+   "id": "sudantimes_1201_kordofan",
+   "title": "The Sudan Times, SAF accused of killing six children in latest West Kordofan drone strike, Dec 1",
+   "url": "https://thesudantimes.com/sudan/saf-accused-of-killing-six-children-in-latest-west-kordofan-drone-strike/"
+  },
+  {
+   "id": "stc_1201",
+   "title": "Save the Children, children caught in escalating Blue Nile crisis as 137,000 flee renewed violence, Dec 1",
+   "url": "https://www.savethechildren.net/news/sudan-children-caught-escalating-blue-nile-crisis-137000-flee-renewed-violence"
+  },
+  {
+   "id": "swm_1201",
+   "title": "Sudan War Monitor, SAF drone targets transport vehicle near Umm Badr, five citizens killed, Dec 1",
+   "url": "https://sudanwarmonitor.com/p/917"
+  },
+  {
+   "id": "swm_1202",
+   "title": "Sudan War Monitor, renewed farmer-herder conflict in Yasin locality leaves dead and wounded, Dec 2",
+   "url": "https://sudanwarmonitor.com/p/a57"
+  },
+  {
+   "id": "aljazeera_1202_quad",
+   "title": "Al Jazeera (with AFP and Reuters), UAE withdraws from Quad group set up to end war in Sudan, Dec 2",
+   "url": "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan"
+  },
+  {
+   "id": "ocha_1202",
+   "title": "UN OCHA, Sudan: Humanitarian Crisis in Blue Nile State - Flash Update No. 1, Dec 2",
+   "url": "https://reliefweb.int/report/sudan/sudan-humanitarian-crisis-blue-nile-state-flash-update-no-1-2-december-2026"
+  },
+  {
+   "id": "dabanga_1202_bluenile",
+   "title": "Radio Dabanga: Sudan war escalates in Blue Nile — at least 18 civilians killed in latest drone strikes (Dec 2)",
+   "url": "https://www.dabangasudan.org/en/all-news/article/sudan-war-escalates-in-blue-nile-at-least-18-civilians-killed-in-latest-drone-strikes"
+  },
+  {
+   "id": "swm_1204_bau",
+   "title": "Sudan War Monitor: nearly 4,000 households displaced from villages in Bau locality (IOM), Dec 4",
+   "url": "https://sudanwarmonitor.com/p/4000-0f8"
+  },
+  {
+   "id": "swm_1203_geissan",
+   "title": "Sudan War Monitor: 3,000 displaced from Residential Complexes 8 and 9, Geissan locality (IOM DTM), Dec 3",
+   "url": "https://sudanwarmonitor.com/p/3000-8-9"
+  },
+  {
+   "id": "unnews_1203",
+   "title": "UN News: UN condemns drone strike on humanitarian guesthouse in Sudan, Dec 3",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1168923"
+  },
+  {
+   "id": "care_1203",
+   "title": "CARE (via ReliefWeb): Direct drone strike on CARE Sudan office in Nyala, South Darfur, Dec 3",
+   "url": "https://reliefweb.int/report/sudan/direct-drone-strike-care-sudan-office-nyala-south-darfur"
+  },
+  {
+   "id": "swm_1205_kilo50",
+   "title": "Sudan War Monitor: SAF drone bombs civilian truck at Kilo 50, Ad Dibab locality — 25 killed, 27 wounded (Arabic), Dec 5",
+   "url": "https://sudanwarmonitor.com/p/50-d4a"
+  },
+  {
+   "id": "dabanga_1204",
+   "title": "Radio Dabanga: Drone strikes kill seven displaced civilians in Blue Nile and damage UN aid workers' guest house in South Darfur, Dec 4",
+   "url": "https://www.dabangasudan.org/en/all-news/article/drone-strikes-kill-seven-displaced-civilians-in-blue-nile-and-damage-un-aid-workers-guest-house-in-south-darfur"
+  },
+  {
+   "id": "swm_1207_bau",
+   "title": "Sudan War Monitor: 8,300 households displaced from villages in Bau locality, Blue Nile (IOM) (Arabic), Dec 7",
+   "url": "https://sudanwarmonitor.com/p/8300"
+  },
+  {
+   "id": "swm_1207_umbaru",
+   "title": "Sudan War Monitor: hundreds displaced from Tarba and Jaktora villages, Um Baru locality, North Darfur (IOM DTM) (Arabic), Dec 7",
+   "url": "https://sudanwarmonitor.com/p/033"
+  },
+  {
+   "id": "dabanga_1206",
+   "title": "Radio Dabanga: Emergency Lawyers — 50,000 families displaced in Sudan's Blue Nile state, Dec 6",
+   "url": "https://www.dabangasudan.org/en/all-news/article/emergency-lawyers-50000-families-displaced-in-sudans-blue-nile-state"
+  },
+  {
+   "id": "swm_1208_rahad",
+   "title": "Sudan War Monitor: 1,075 people displaced from villages in Er Rahad locality, North Kordofan (IOM) (Arabic), Dec 8",
+   "url": "https://sudanwarmonitor.com/p/1075"
+  },
+  {
+   "id": "un_1209_abbassiya",
+   "title": "UN briefing update: Abbassiya village attacks and displacement, Dec 9",
+   "url": "https://media.un.org/unifeed/en/asset/d370/d3701378"
+  },
+  {
+   "id": "swm_1208_darfur",
+   "title": "Sudan War Monitor: SAF drone casualties in Darfur, including Kutum-Mellit convoy (Arabic), Dec 8",
+   "url": "https://sudanwarmonitor.com/p/618"
+  },
+  {
+   "id": "dabanga_1209",
+   "title": "Radio Dabanga: Darfur families face famine and displacement as drone strikes kill civilians, Dec 9",
+   "url": "https://www.dabangasudan.org/en/all-news/article/darfur-families-face-famine-and-displacement-as-drone-strikes-kill-civilians"
+  },
+  {
+   "id": "swm_1208_abbassiya",
+   "title": "Sudan War Monitor: hundreds displaced from Qardud Niama and Laban, El Abbassiya (IOM) (Arabic), Dec 8",
+   "url": "https://sudanwarmonitor.com/p/86c"
+  },
+  {
+   "id": "swm_1209_abbassiya",
+   "title": "Sudan War Monitor: 1,400 displaced from Qardud Niama and al-Labana, South Kordofan (IOM) (Arabic), Dec 9",
+   "url": "https://sudanwarmonitor.com/p/1400-818"
+  },
+  {
+   "id": "swm_1210_abbassiya",
+   "title": "Sudan War Monitor: 1,185 more displaced from Qardud Niama and al-Labana, El Abbassiya (IOM) (Arabic), Dec 10",
+   "url": "https://sudanwarmonitor.com/p/1185"
+  },
+  {
+   "id": "swm_1209_abu_zueima",
+   "title": "Sudan War Monitor: army and allies said to control Abu Zueima, North Kordofan; RSF media deny it (Arabic), Dec 9",
+   "url": "https://sudanwarmonitor.com/p/a50"
+  },
+  {
+   "id": "swm_1210_rahad",
+   "title": "Sudan War Monitor: 2,535 people displaced from villages in Er Rahad locality, North Kordofan (IOM) (Arabic), Dec 10",
+   "url": "https://sudanwarmonitor.com/p/2535"
+  },
+  {
+   "id": "swm_1212_kereneik",
+   "title": "Sudan War Monitor: 1,405 displaced from Maqshasha village, Kereneik locality, after tribal conflict (IOM) (Arabic), Dec 12",
+   "url": "https://sudanwarmonitor.com/p/1405"
+  },
+  {
+   "id": "swm_1213_maraya",
+   "title": "Sudan War Monitor: 965 people displaced from Maraya village after Misseriya-Masalit conflict (IOM) (Arabic), Dec 13",
+   "url": "https://sudanwarmonitor.com/p/965"
+  },
+  {
+   "id": "sudantimes_1212_darfur",
+   "title": "The Sudan Times: suspected SAF drone strike kills 14 in South Darfur, Dec 12",
+   "url": "https://thesudantimes.com/sudan/suspected-saf-drone-strike-kills-14-civilians-in-south-darfur/"
+  },
+  {
+   "id": "swm_1212_nertiti",
+   "title": "Sudan War Monitor: gunmen kill a citizen in Kutum and six die in an armed attack in Nertiti (Arabic), Dec 12",
+   "url": "https://sudanwarmonitor.com/p/319"
+  },
+  {
+   "id": "swm_1214_darfur",
+   "title": "Sudan War Monitor: Sudanese army aviation bombs Rehaid al-Birdi and Al-Radoum (Arabic), Dec 14",
+   "url": "https://sudanwarmonitor.com/p/4f1"
+  },
+  {
+   "id": "sudantimes_1213_songo",
+   "title": "The Sudan Times: suspected SAF drone strike kills three miners in South Darfur, Dec 13",
+   "url": "https://thesudantimes.com/sudan/suspected-saf-drone-strike-kills-three-miners-in-south-darfur/"
+  },
+  {
+   "id": "suna_1214_khartoum",
+   "title": "SUNA via Fana News: SAF air defences repel suicide drone attack targeting Khartoum early Monday, Dec 14",
+   "url": "https://www.fananews.com/language/en/saf-air-defences-repel-suicide-drone-attack-targeting-khartoum-early-monday/"
+  },
+  {
+   "id": "unicef_1214_bluenile",
+   "title": "UNICEF: operational update on escalating conflict in Blue Nile State and its impact on children, Dec 14",
+   "url": "https://www.unicef.org/sudan/press-releases/operational-update-escalating-conflict-blue-nile-state-and-its-impact-children"
+  },
+  {
+   "id": "sudantimes_1214_nahud",
+   "title": "The Sudan Times: SAF drone strikes kill eight civilians in Sudan's El-Nahud, Dec 14",
+   "url": "https://thesudantimes.com/sudan/saf-drone-strikes-kill-eight-civilians-in-sudans-el-nahud/"
+  },
+  {
+   "id": "swm_1214_khartoum",
+   "title": "Sudan War Monitor: RSF drone attacks on civilian sites in Khartoum state (Emergency Lawyers) (Arabic), Dec 14",
+   "url": "https://sudanwarmonitor.com/p/4c8"
+  },
+  {
+   "id": "aljazeera_1215_nyala",
+   "title": "Al Jazeera: Sudan's army bombs RSF military headquarters in Nyala, Dec 15",
+   "url": "https://www.aljazeera.com/news/2026/12/15/sudans-army-bombs-rsf-military-headquarters-in-nyala?traffic_source=rss"
+  },
+  {
+   "id": "swm_1215_ethiopia",
+   "title": "Sudan War Monitor: Sudanese foreign ministry says Ethiopian government provides military and logistical support to the RSF (Arabic), Dec 15",
+   "url": "https://sudanwarmonitor.com/p/e4a"
+  },
+  {
+   "id": "addis_1215_border",
+   "title": "Addis Standard: Eight countries warn Sudan's Blue Nile fighting, eastern border buildup near Ethiopia risk regional instability, Dec 15",
+   "url": "https://addisstandard.com/eight-countries-warn-sudans-blue-nile-fighting-eastern-border-buildup-near-ethiopia-risk-regional-instability/"
+  },
+  {
+   "id": "swm_1215_doka",
+   "title": "Sudan War Monitor: 260 people displaced from Doka and Al Hamra in East Gallabat locality (IOM) (Arabic), Dec 15",
+   "url": "https://sudanwarmonitor.com/p/260-779"
+  },
+  {
+   "id": "dabanga_1215_civilians",
+   "title": "Radio Dabanga: At least 33 civilians killed in drone attacks and landmine explosions across West Kordofan and Blue Nile, Dec 15",
+   "url": "https://www.dabangasudan.org/en/all-news/article/at-least-33-civilians-killed-in-drone-attacks-and-landmine-explosions-across-west-kordofan-and-blue-nile"
+  },
+  {
+   "id": "swm_1215_ghubaish",
+   "title": "Sudan War Monitor: drone aviation kills 10 and injures two women in the Ghubaish area (Arabic), Dec 15",
+   "url": "https://sudanwarmonitor.com/p/10-cc4"
+  },
+  {
+   "id": "ap_1215_nyala",
+   "title": "Associated Press via Netscape News: Sudanese army drone strikes kill at least 160 fighters at Darfur camp, officials say, Dec 15",
+   "url": "https://member.compuserve.com/news/world/story/0001/20261215/c1a1013a6eb0f48e6e70d7c9fe85d3e2"
+  },
+  {
+   "id": "ohchr_1215_famine",
+   "title": "UN OHCHR: Sudan — women and children hardest hit by imminent risk of famine, warn UN experts, Dec 15",
+   "url": "https://www.ohchr.org/en/press-releases/2026/12/sudan-women-and-children-hardest-hit-imminent-risk-famine-warn-un-experts?sub-site=HRC"
+  },
+  {
+   "id": "dabanga_1216_gedaref",
+   "title": "Radio Dabanga: Drone attacks on El Gedaref target SAF HQ and kill intelligence officer, Dec 16",
+   "url": "https://www.dabangasudan.org/en/all-news/article/drone-attacks-on-el-gedaref-target-saf-hq-and-kills-intelligence-officer"
+  },
+  {
+   "id": "swm_1217_gedaref",
+   "title": "Sudan War Monitor: displacement waves from Gedaref border areas and reported targeting of the 2nd Infantry Division (Emergency Lawyers) (Arabic), Dec 17",
+   "url": "https://sudanwarmonitor.com/p/46e"
+  },
+  {
+   "id": "swm_1217_roseires",
+   "title": "Sudan War Monitor: dead and injured in tribal clashes between the Hausa and local components in Roseires (Arabic), Dec 17",
+   "url": "https://sudanwarmonitor.com/p/d23"
+  },
+  {
+   "id": "swm_1216_basunda",
+   "title": "Sudan War Monitor: 50 people displaced from Alam village, Basunda locality (IOM) (Arabic), Dec 16",
+   "url": "https://sudanwarmonitor.com/p/50-077"
+  },
+  {
+   "id": "addis_1217_gedaref",
+   "title": "Addis Standard: Sudanese army repels drone attack it says originated in Ethiopia, targeting Gedaref military and civilian sites, Dec 17",
+   "url": "https://addisstandard.com/brief/n-62181/"
+  },
+  {
+   "id": "reuters_1216_gedaref",
+   "title": "Reuters via WTBX: G7 nations concerned by reported military build-up along Sudan-Ethiopia border, Dec 16",
+   "url": "https://wtbx.com/2026/12/16/g7-countries-concerned-by-reported-military-build-up-along-sudan-ethiopia-border/"
+  },
+  {
+   "id": "dabanga_1217_wkordofan",
+   "title": "Radio Dabanga: SAF drone strikes kill 16 civilians in West Kordofan, Dec 17",
+   "url": "https://www.dabangasudan.org/en/all-news/article/saf-drone-strikes-kill-16-civilians-in-west-kordofan"
+  },
+  {
+   "id": "swm_1218_adikong",
+   "title": "Sudan War Monitor: drone targeting of the Adikong area in West Darfur (Arabic), Dec 18",
+   "url": "https://sudanwarmonitor.com/p/0f5"
+  },
+  {
+   "id": "swm_1219_gedaref",
+   "title": "Sudan War Monitor: 225 people displaced from Gedaref city, East Sudan (IOM) (Arabic), Dec 19",
+   "url": "https://sudanwarmonitor.com/p/225-c30"
+  },
+  {
+   "id": "reliefweb_1219_food",
+   "title": "ReliefWeb: Joint statement - Urgent action needed to avert a worsening food and nutrition catastrophe in Sudan, Dec 19",
+   "url": "https://reliefweb.int/report/sudan/joint-statement-urgent-action-needed-avert-worsening-food-and-nutrition-catastrophe-sudan"
+  },
+  {
+   "id": "ocha_1220_nyala",
+   "title": "ReliefWeb: Statement by OCHA Sudan on deadly drone strikes in Nyala, Dec 20",
+   "url": "https://reliefweb.int/report/sudan/statement-ocha-sudan-deadly-drone-strikes-nyala"
+  },
+  {
+   "id": "swm_1219_nyala",
+   "title": "Sudan War Monitor: Army drone strikes on two Nyala markets and strikes in Zalingei leave dozens killed and injured (Arabic), Dec 19",
+   "url": "https://sudanwarmonitor.com/p/fc6"
+  },
+  {
+   "id": "swm_1220_abbassiya",
+   "title": "Sudan War Monitor: 485 displaced from villages of Al-Abbassiya locality (IOM DTM) (Arabic), Dec 20",
+   "url": "https://sudanwarmonitor.com/p/485"
+  },
+  {
+   "id": "dabanga_1221_darfur",
+   "title": "Radio Dabanga: More civilians die in Darfur drone strikes, UN raises alarm, Dec 20",
+   "url": "https://www.dabangasudan.org/en/all-news/article/sudan-war-more-civilians-die-in-darfur-drone-strikes-un-raises-alarm"
+  },
+  {
+   "id": "msf_1221_nyala",
+   "title": "ReliefWeb / MSF: MSF condemns drone attack in Nyala that killed at least 43 people, Dec 21",
+   "url": "https://reliefweb.int/report/sudan/sudan-msf-condemns-drone-attack-nyala-killed-least-43-people"
+  },
+  {
+   "id": "swm_1223_east",
+   "title": "Sudan War Monitor: Weekly roundup - Basunda drone hit, Ghabish vehicle strike, Abu Karinka corroboration (Arabic), Dec 23",
+   "url": "https://sudanwarmonitor.com/p/384"
+  },
+  {
+   "id": "unnews_1223_bluenile",
+   "title": "UN News: 380,000 people now displaced by the escalation amid 'colossal' needs, Dec 23",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1169061"
+  },
+  {
+   "id": "reuters_1225",
+   "title": "Sudan's military says RSF crossed border from Ethiopia and fighting continues (Reuters)",
+   "url": "https://wtbx.com/2026/12/25/sudans-military-says-rsf-crossed-border-from-ethiopia-and-fighting-continues/"
+  },
+  {
+   "id": "aljazeera_1225_gallabat",
+   "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
+   "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia"
+  },
+  {
+   "id": "sudantruth_1224",
+   "title": "Evening Bulletin — December 24, 2026 (Sudan Truth)",
+   "url": "https://sudan-truth.com/en/news/evening-2026-12-24-en/"
+  },
+  {
+   "id": "negarit_1224",
+   "title": "At least 30 killed in four drone attacks in Darfur (Negarit Intel, from Radio Dabanga, Darfur 24 and Ultra Sudan reporting)",
+   "url": "https://negaritintel.com/article/1029"
+  },
+  {
+   "id": "dabanga_1225_gallabat",
+   "title": "Sudan Armed Forces claim RSF ground attack repelled as drones hit El Gedaref",
+   "url": "https://www.dabangasudan.org/en/all-news/article/sudan-armed-forces-claim-rsf-ground-attack-repelled-as-drones-hit-el-gedaref"
+  },
+  {
+   "id": "dabanga_1225_roseires",
+   "title": "Sudan war: Drone strikes damage Blue Nile youth centre and historic sports club",
+   "url": "https://www.dabangasudan.org/en/all-news/article/sudan-war-drone-strikes-damage-blue-nile-youth-centre-and-historic-sports-club"
+  },
+  {
+   "id": "dabanga_1226_nuba",
+   "title": "Sudan famine: Starvation claims 650+ lives in Nuba Mountains",
+   "url": "https://www.dabangasudan.org/en/all-news/article/starvation-claims-650-lives-in-sudans-nuba-mountains"
+  },
+  {
+   "id": "dw_1226_border",
+   "title": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
+   "url": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295"
+  }
+ ]
+}
