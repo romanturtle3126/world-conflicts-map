@@ -2,6 +2,19 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-27 07:23 Toronto — Sudan — OK
+- Added 1 event(s):
+  - `kunaynah-1225` 2026-12-25 [UNVERIFIED] RSF fighters entered Kunaynah near Gallabat, then were expelled; homes reported burned and looted
+- Totals: 69 events, 4 stats, 88 sources; coverage 2026-10-19 to 2026-12-26
+
+## 2026-12-27 07:23 Toronto — Sudan — OK (partial — 1 quarantined)
+- Updated 1 event(s):
+  - `gallabat-1225` changed caption, sources
+- Quarantined 1 item(s) — NOT merged:
+  - event "kunaynah-1225": title missing or longer than 140 characters
+- 2 new source link(s)
+- Totals: 68 events, 4 stats, 88 sources; coverage 2026-10-19 to 2026-12-26
+
 ## 2026-12-27 06:37 Toronto — Middle East — OK
 - Added 1 event(s):
   - `gaza-1226-2` 2026-12-26 [CONFIRMED] IDF says it killed Hamas West Bank chief Shakeeb Owewi in Gaza City, Hamas confirms; civil defence reports 11 killed in Gaza
