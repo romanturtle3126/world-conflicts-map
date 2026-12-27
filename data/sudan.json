@@ -2,10 +2,10 @@
  "schemaVersion": 1,
  "map": "sudan",
  "meta": {
-  "lastUpdated": "2026-12-26T07:25:37-05:00",
+  "lastUpdated": "2026-12-27T07:23:19-05:00",
   "coverage": "2026-10-19 to 2026-12-26",
   "notes": [
-   "Gallabat DISPUTED upgrade, retry with who/says claim fields (first attempt quarantined on claim field names)."
+   "Kunaynah item re-sent with its title field (first pass quarantined it for a missing title)."
   ]
  },
  "events": [
@@ -1920,7 +1920,7 @@
    "type": "ground",
    "status": "DISPUTED",
    "title": "Army and RSF both claim victory in cross-border battle at Gallabat",
-   "caption": "RSF fighters crossed from Ethiopia at dawn on Dec 25 and attacked army positions near Gallabat in Gedaref state; both sides claimed victory.\nThe army said the attack was repelled and the attackers forced back into Ethiopia; the RSF-led alliance said the army suffered a humiliating defeat and its forces are advancing.\nSudan Shield Forces announced they had taken control of the Gallabat crossing, while the RSF circulated a video said to show its fighters there; the crossing was closed and civilians fled the area.\nArtillery struck homes and fuel stations inside Ethiopia; a resident told Reuters about 50 wounded civilians were seen at a hospital in Genda Wuha.\nSudan's foreign ministry accused Ethiopia of backing the RSF, called the attacks a 'declaration of war' and demanded emergency AU and Arab League meetings; Ethiopia's prime minister had said a day earlier that no attacks would be launched from Ethiopian territory.",
+   "caption": "SAF said RSF forces crossed from Ethiopia at dawn on Dec 25 and attacked the Gallabat border crossing; SAF said the attack was repelled\nThe RSF-led Sudan Founding Alliance counter-claimed victory, saying its forces took border villages and were advancing\nSudan Shield Forces claimed the crossing itself, while the RSF circulated a video filmed there\nArtillery hit homes and fuel stations inside Ethiopia; about 50 wounded were seen at Genda Wuha hospital, per Reuters via a resident\nIOM: 4,975 people fled Gallabat on Dec 25 alone; 5,750 displaced in Basunda locality since Dec 5\nRadio Dabanga: another 500 people fled Douka; the border crossing was closed\nThe army reinforced positions at Um Kharayit and in Basunda and flew intensive airstrikes on RSF positions, per military sources via Al Jazeera\nUN humanitarian chief Denise Brown (Dec 27): thousands have fled in Gedaref, where 55,000 refugees and 150,000 displaced people already live\nForeign Minister Salem called Ethiopia's role a “declaration of war” (Dec 26); Ethiopia called for a ceasefire and said it bars launches from its territory",
    "claims": [
     {
      "who": "Sudanese Armed Forces",
@@ -1957,6 +1957,16 @@
      "id": "dw_1226_border",
      "title": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
      "url": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295"
+    },
+    {
+     "id": "aj_1227_gallabat",
+     "title": "Thousands flee Sudan's Gallabat as army, RSF battle near Ethiopia border",
+     "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border"
+    },
+    {
+     "id": "ocha_1227_gedaref",
+     "title": "Statement by the United Nations Resident and Humanitarian Coordinator in Sudan, Denise Brown, on escalation of conflict in Gedaref",
+     "url": "https://reliefweb.int/report/sudan/statement-united-nations-resident-and-humanitarian-coordinator-sudan-denise-brown-escalation-conflict-gedaref"
     }
    ],
    "read": "full"
@@ -2008,6 +2018,29 @@
      "id": "dabanga_1225_roseires",
      "title": "Sudan war: Drone strikes damage Blue Nile youth centre and historic sports club",
      "url": "https://www.dabangasudan.org/en/all-news/article/sudan-war-drone-strikes-damage-blue-nile-youth-centre-and-historic-sports-club"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "kunaynah-1225",
+   "title": "RSF fighters entered Kunaynah near Gallabat, then were expelled; homes reported burned and looted",
+   "date": "2026-12-25",
+   "place": "Gallabat",
+   "lat": 12.9667,
+   "lon": 36.15,
+   "coordPrecision": "approx",
+   "region": "east",
+   "front": "East & Port Sudan",
+   "oblast": "Gedaref",
+   "type": "ground",
+   "status": "UNVERIFIED",
+   "caption": "Local sources told Sudan Tribune that RSF fighters entered Kunaynah, near Gallabat, with combat vehicles and quad bikes\nThe sources said army soldiers then expelled the RSF from the village\nWitnesses said dozens of homes were set alight and RSF fighters looted houses, the market and farm equipment\nAn official in the RSF-linked Tasis administration said its forces had come to protect residents and would not loot\nSingle-source chain via Al Jazeera (Dec 27); the village's exact location could not be verified",
+   "sources": [
+    {
+     "id": "aj_1227_gallabat",
+     "title": "Thousands flee Sudan's Gallabat as army, RSF battle near Ethiopia border",
+     "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border"
     }
    ],
    "read": "full"
@@ -2593,6 +2626,16 @@
    "id": "dw_1226_border",
    "title": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
    "url": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295"
+  },
+  {
+   "id": "aj_1227_gallabat",
+   "title": "Thousands flee Sudan's Gallabat as army, RSF battle near Ethiopia border",
+   "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border"
+  },
+  {
+   "id": "ocha_1227_gedaref",
+   "title": "Statement by the United Nations Resident and Humanitarian Coordinator in Sudan, Denise Brown, on escalation of conflict in Gedaref",
+   "url": "https://reliefweb.int/report/sudan/statement-united-nations-resident-and-humanitarian-coordinator-sudan-denise-brown-escalation-conflict-gedaref"
   }
  ]
 }
