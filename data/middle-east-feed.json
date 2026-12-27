@@ -1,12 +1,12 @@
 {
  "meta": {
-  "lastUpdated": "2026-12-27T11:04:48+00:00",
+  "lastUpdated": "2026-12-27T11:21:51+00:00",
   "note": "Auto-pulled headlines. Unverified until reviewed.",
   "feeds": [
    {
     "source": "Al Jazeera",
     "ok": true,
-    "count": 10
+    "count": 12
    },
    {
     "source": "BBC News Middle East",
@@ -71,7 +71,7 @@
    {
     "source": "Tasnim English (Telegram)",
     "ok": true,
-    "count": 4
+    "count": 2
    },
    {
     "source": "IRNA English (Telegram)",
@@ -81,6 +81,24 @@
   ]
  },
  "items": [
+  {
+   "headline": "Israel launches wave of attacks on eastern Lebanon’s Bekaa Valley",
+   "source": "Al Jazeera",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-launches-wave-of-attacks-on-eastern-lebanons-bekaa-valley?traffic_source=rss",
+   "date": "2026-12-27T11:16:44.000Z"
+  },
+  {
+   "headline": "‘You think things can’t get worse’: Iran’s civilians endure tumultuous year",
+   "source": "Al Jazeera",
+   "link": "https://www.aljazeera.com/news/2026/12/27/you-think-things-cant-get-worse-irans-civilians-endure-tumultuous-year?traffic_source=rss",
+   "date": "2026-12-27T11:11:06.000Z"
+  },
+  {
+   "headline": "Gaza doctor Abu Safia completes two years in Israeli detention: All to know",
+   "source": "Al Jazeera",
+   "link": "https://www.aljazeera.com/news/2026/12/27/gaza-doctor-abu-safia-completes-two-years-in-israeli-detention-all-to-know?traffic_source=rss",
+   "date": "2026-12-27T11:09:07.000Z"
+  },
   {
    "headline": "💬 Inspections of bombed nuclear facilities require agreed arrangements: Nuclear chief 📌 Tehran, IRNA – Iranian nuclear chief Mohammad Eslami says any inspection of nuclear facilities bombed in US-Israeli military assaults must be conducted under specific, written…",
    "source": "IRNA English (Telegram)",
@@ -446,12 +464,6 @@
    "source": "Al Jazeera",
    "link": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
    "date": "2026-12-27T01:53:44.000Z"
-  },
-  {
-   "headline": "Clashes erupt at anti-government protests in Israel",
-   "source": "Al Jazeera",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss",
-   "date": "2026-12-27T01:37:04.000Z"
   },
   {
    "headline": "IDF: The IDF eliminated a terrorist who fired at an IDF post in southern Syria Following the initial report of gunfire heard near an IDF post in southern Syria, an Israeli Air Force aircraft eliminated the terrorist in order to remove the threat. IDF soldiers continue…",
