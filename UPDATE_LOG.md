@@ -2,6 +2,29 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-27 06:37 Toronto — Middle East — OK
+- Added 1 event(s):
+  - `gaza-1226-2` 2026-12-26 [CONFIRMED] IDF says it killed Hamas West Bank chief Shakeeb Owewi in Gaza City, Hamas confirms; civil defence reports 11 killed in Gaza
+- Totals: 408 events, 18 stats, 754 sources; coverage 2026-10-06 to 2026-12-27
+
+## 2026-12-27 06:37 Toronto — Middle East — OK (partial — 1 quarantined)
+- Added 6 event(s):
+  - `beirut-1226-2` 2026-12-26 [CONFIRMED] Israel kills Hezbollah chief of staff Bilal Abu Issa in air strike at Dawhat al-Hoss south of Beirut; Hezbollah confirms
+  - `riyadh-1226` 2026-12-26 [CONFIRMED] Two women killed, 24 wounded in Riyadh by debris from intercepted Houthi missile; Houthis claim hits on Riyadh power stations
+  - `khasab-1227` 2026-12-27 [ONE_PARTY] Iran's Army and Navy say two more tankers hit mines and caught fire east of Hormuz after entering a 'restricted area'
+  - `baalbek-1227` 2026-12-27 [UNVERIFIED] Israeli strikes hit Nabi Chit in Bekaa after displacement order, first since Eisenkot took office; two Lebanese rescue workers injured
+  - `quneitra-1227` 2026-12-27 [ONE_PARTY] IDF says an air strike killed a gunman who fired at an IDF post in southern Syria
+  - `taiz-1227` 2026-12-27 [DISPUTED] Yemeni government says it struck Houthi positions in Taiz and Lahij; Houthis say Saudi jets flew 197 raids and they secured Taiz districts
+- Stats: 2 updated, 0 added
+- Lanes: 2 updated
+- Quarantined 1 item(s) — NOT merged:
+  - event "gaza-1226-2": title missing or longer than 140 characters
+- 21 new source link(s)
+- Totals: 407 events, 18 stats, 754 sources; coverage 2026-10-06 to 2026-12-27
+- warning: link https://www.bbc.co.uk/news/articles/cw5yy4l24873o returned 403 (site may block bots)
+- warning: source "am_1226_gaza" is not used by any event or stat
+- warning: source "tg_idf_19668" is not used by any event or stat
+
 ## 2026-12-27 06:03 Toronto — Ukraine — OK
 - Added 2 event(s):
   - `karachev-1227` 2026-12-27 [UNVERIFIED] Reported Ukrainian missile strike, possibly with the new FP-7, hits Elektrodetal plant in Karachev, Bryansk Oblast
