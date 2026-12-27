@@ -2,6 +2,14 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-27 06:03 Toronto — Ukraine — OK
+- Added 2 event(s):
+  - `karachev-1227` 2026-12-27 [UNVERIFIED] Reported Ukrainian missile strike, possibly with the new FP-7, hits Elektrodetal plant in Karachev, Bryansk Oblast
+  - `lyman-1227` 2026-12-27 [ONE_PARTY] Russia's MoD claims capture of Sviatohirsk and Lyman in Donetsk Oblast, and Novokasianivka in Zaporizhzhia Oblast
+- Stats: 1 updated, 1 added
+- 4 new source link(s)
+- Totals: 342 events, 120 stats, 631 sources; coverage 2026-10-10 to 2026-12-27
+
 ## 2026-12-26 07:25 Toronto — Sudan — OK
 - Updated 1 event(s):
   - `gallabat-1225` changed status, title, caption, sources, claims (status ONE_PARTY → DISPUTED)
