@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastUpdated": "2026-12-27T01:46:29+00:00",
+  "lastUpdated": "2026-12-27T11:04:52+00:00",
   "note": "Auto-pulled headlines. Unverified until reviewed.",
   "feeds": [
    {
@@ -21,7 +21,7 @@
    {
     "source": "BBC News Africa",
     "ok": true,
-    "count": 2
+    "count": 1
    },
    {
     "source": "DW Africa",
@@ -36,11 +36,23 @@
    {
     "source": "Al Jazeera",
     "ok": true,
-    "count": 0
+    "count": 2
    }
   ]
  },
  "items": [
+  {
+   "headline": "Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border",
+   "source": "Al Jazeera",
+   "link": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border?traffic_source=rss",
+   "date": "2026-12-27T08:23:42.000Z"
+  },
+  {
+   "headline": "Could Sudan’s eastern front draw Ethiopia into a wider conflict?",
+   "source": "Al Jazeera",
+   "link": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",
+   "date": "2026-12-27T02:30:37.000Z"
+  },
   {
    "headline": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
    "source": "DW Africa",
@@ -424,12 +436,6 @@
    "source": "BBC News Africa",
    "link": "https://www.bbc.co.uk/news/videos/cm894wg251pzo?at_medium=RSS&at_campaign=rss",
    "date": "2026-11-11T09:28:36.000Z"
-  },
-  {
-   "headline": "Doctors tell the BBC about the targeting of Sudanese hospitals by paramilitary fighters",
-   "source": "BBC News Africa",
-   "link": "https://www.bbc.co.uk/news/videos/c8x23gegwz34o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-10-23T11:30:32.000Z"
   }
  ]
 }
