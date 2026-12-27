@@ -2,11 +2,11 @@
  "schemaVersion": 1,
  "map": "ukraine",
  "meta": {
-  "lastUpdated": "2026-12-26T06:04:06-05:00",
-  "coverage": "2026-10-10 to 2026-12-26",
+  "lastUpdated": "2026-12-27T06:03:59-05:00",
+  "coverage": "2026-10-10 to 2026-12-27",
   "notes": [
-   "Refreshed Dec 26, 2026 (about 6am Eastern Time) from the headline leads, Telegram previews (kpszsu, GeneralStaffZSU, mod_russia) and the BBC, Al Jazeera and Kyiv Independent articles on the post-ceasefire attack.",
-   "Not read: X posts (a site:x.com search returned only older news pages), ISW assessments for Dec 24-25 (latest found was Dec 23). Strikes on Vinnytsia and Odesa reported by the BBC are not added as separate markers (no details beyond one line each).",
+   "Refreshed Dec 27, 2026 (about 6am Eastern Time) from the headline leads, Telegram previews (kpszsu, GeneralStaffZSU, mod_russia) and the Kyiv Independent articles on the Bryansk strike and Zelensky's warning.",
+   "Not read: X posts (the embed service returned no post text), ISW assessment for Dec 26-27, and the Air Force's overnight launch tally for Dec 26-27 (not in the Telegram preview). Pravda articles were blocked by Cloudflare, so Rivne, Dnipro and Cherkasy attacks are not added.",
    "Coordinates are city-level or approximate (see coordPrecision); markers flagged 'oblast' are not geolocated.",
    "Casualty figures are as reported by the cited outlet at time of writing and may have been revised."
   ]
@@ -10115,17 +10115,70 @@
     }
    ],
    "read": "full"
+  },
+  {
+   "id": "karachev-1227",
+   "date": "2026-12-27",
+   "region": "russia",
+   "oblast": "Bryansk (Russia)",
+   "front": "Russia",
+   "type": "deep-strike",
+   "status": "UNVERIFIED",
+   "title": "Reported Ukrainian missile strike, possibly with the new FP-7, hits Elektrodetal plant in Karachev, Bryansk Oblast",
+   "caption": "Kyiv Independent reports preliminary claims of a strike on the Elektrodetal electronics plant in Karachev, using several missile types including possibly the domestic FP-7 ballistic missile.\nIf confirmed, it would be the second known FP-7 use against a military target, after Zelensky revealed the first on Dec 22.\nFire Point's chief engineer posted a video on X of what appears to be an FP-7 launch.\nThe plant makes electrical connectors used in military equipment, including Iskander-K and Kinzhal missiles; it was previously hit in September 2025.\nKyiv Independent could not verify the attack or the weapon used, Ukraine's military had not commented, and the extent of damage is unclear.",
+   "lat": 53.1226,
+   "lon": 34.9849,
+   "coordPrecision": "city",
+   "place": "Karachev",
+   "sources": [
+    {
+     "id": "ki_karachev_1227",
+     "title": "Kyiv Independent: Ukrainian FP-7 missile reportedly used in strike on Russian electronics plant in Bryansk Oblast (Dec 27)",
+     "url": "https://kyivindependent.com/ukrainian-fp-7-missile-reportedly-strikes-russian-electronics-manufacturing-plant-in-bryansk-oblast/"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "lyman-1227",
+   "date": "2026-12-27",
+   "region": "donbas",
+   "oblast": "Donetsk",
+   "front": "Donbas",
+   "type": "territorial",
+   "status": "ONE_PARTY",
+   "title": "Russia's MoD claims capture of Sviatohirsk and Lyman in Donetsk Oblast, and Novokasianivka in Zaporizhzhia Oblast",
+   "caption": "Russia's MoD says units of its Centre group 'liberated' Sviatohirsk and Lyman in Donetsk Oblast.\nRussia's MoD separately says its East group took Novokasianivka in Zaporizhzhia Oblast.\nThis is Russia's claim only; no Ukrainian response or independent assessment was found.\nThe marker is placed on Lyman; the other two settlements are not marked separately.",
+   "lat": 48.9901,
+   "lon": 37.8084,
+   "coordPrecision": "city",
+   "place": "Lyman",
+   "claims": [
+    {
+     "who": "Russia's MoD",
+     "says": "Centre group units took Sviatohirsk and Lyman; East group took Novokasianivka.",
+     "source": "mod_terr_1227"
+    }
+   ],
+   "sources": [
+    {
+     "id": "mod_terr_1227",
+     "title": "Russian MoD (Telegram): Centre group takes Sviatohirsk and Lyman, Dec 27",
+     "url": "https://t.me/mod_russia/70319"
+    }
+   ],
+   "read": "snippet"
   }
  ],
  "stats": [
   {
    "label": "Russian military personnel losses (cumulative, since Feb 24, 2022)",
    "category": "casualties",
-   "asOf": "2026-12-26",
+   "asOf": "2026-12-27",
    "status": "ONE_PARTY",
    "ukraine": {
-    "value": "About 1,705,641 killed and wounded as of Dec 26, including +1,015 over the past day (General Staff)",
-    "source": "gs_loss_1226"
+    "value": "About 1,707,751 killed and wounded as of Dec 27, including +2,110 over the past day (General Staff)",
+    "source": "gs_loss_1227"
    },
    "russia": {
     "value": "No official cumulative figure published",
@@ -12041,6 +12094,21 @@
    "russia": {
     "value": "MoD says it fired a group strike with ground-launched precision weapons (Kyiv CHP TETs-4, a cargo ship near Odesa) and intercepted 87 Ukrainian drones overnight over Russian regions and Crimea",
     "source": "mod_kyiv_1226"
+   },
+   "independent": []
+  },
+  {
+   "label": "Ukrainian drones shot down over Russia (night of Dec 26-27)",
+   "category": "shootdowns",
+   "asOf": "2026-12-27",
+   "status": "ONE_PARTY",
+   "ukraine": {
+    "value": "No count published",
+    "source": null
+   },
+   "russia": {
+    "value": "MoD claims 153 fixed-wing drones destroyed overnight over Belgorod, Bryansk, Voronezh, Kursk, Oryol, Rostov and Tambov oblasts, Krasnodar Krai, Crimea and the Black Sea",
+    "source": "mod_pvo_1227"
    },
    "independent": []
   }
@@ -15180,6 +15248,26 @@
    "id": "aj_1226",
    "title": "Al Jazeera: Russian missile attack kills one in Ukraine after Christmas truce ends (Dec 26)",
    "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"
+  },
+  {
+   "id": "gs_loss_1227",
+   "title": "General Staff of Ukraine (Telegram): Russian combat losses as of Dec 27",
+   "url": "https://t.me/GeneralStaffZSU/43294"
+  },
+  {
+   "id": "mod_pvo_1227",
+   "title": "Russian MoD (Telegram): overnight air-defence summary, Dec 27",
+   "url": "https://t.me/mod_russia/70314"
+  },
+  {
+   "id": "ki_karachev_1227",
+   "title": "Kyiv Independent: Ukrainian FP-7 missile reportedly used in strike on Russian electronics plant in Bryansk Oblast (Dec 27)",
+   "url": "https://kyivindependent.com/ukrainian-fp-7-missile-reportedly-strikes-russian-electronics-manufacturing-plant-in-bryansk-oblast/"
+  },
+  {
+   "id": "mod_terr_1227",
+   "title": "Russian MoD (Telegram): Centre group takes Sviatohirsk and Lyman, Dec 27",
+   "url": "https://t.me/mod_russia/70319"
   }
  ]
 }
