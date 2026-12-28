@@ -2,12 +2,10 @@
  "schemaVersion": 1,
  "map": "sudan",
  "meta": {
-  "lastUpdated": "2026-12-28T07:21:39-05:00",
+  "lastUpdated": "2026-12-28T07:22:36-05:00",
   "coverage": "2026-10-19 to 2026-12-26",
   "notes": [
-   "Refreshed Dec 28, 2026 (morning, Toronto) from Sudan War Monitor (Arabic, read in full and translated) and UN News.",
-   "Scheduled run was blocked at the clone step; landed by main-agent rescue under Aaron's Dec 12 standing approval.",
-   "Al Jazeera's ambassador-recall item was headline-only and the BBC/UNHCR pages could not be fetched, so neither was used. UN News' background line putting Blue Nile displacement at 378,000 was not used to refresh the stat: its basis is unstated and the stat already carries IOM DTM's 257,020 (to Nov 25)."
+   "Correction: fixed a wording error in gallabat-1225 (Libya (Tripoli) listed among the states backing Sudan; it is not 'Egypt-backed')."
   ]
  },
  "events": [
@@ -1922,7 +1920,7 @@
    "type": "ground",
    "status": "DISPUTED",
    "title": "Army and RSF both claim victory in cross-border battle at Gallabat",
-   "caption": "SAF said RSF forces crossed from Ethiopia at dawn on Dec 25 and attacked the Gallabat border crossing; SAF said the attack was repelled\nTasees spokesman Ahmed Taqad Lisan announced on Dec 28 that their forces control Gallabat, Um Kharayit and Kunaynah; pro-RSF media also claimed Basunda\nLocal sources told Sudan War Monitor the army withdrew to Jabal Dollar and the RSF holds Gallabat and Um Kharayit; RSF video showed its fighters at the border gate\nArtillery hit homes and fuel stations inside Ethiopia; about 50 wounded were seen at Genda Wuha hospital, per Reuters via a resident\nIOM: 4,975 people fled Gallabat on Dec 25 alone; 5,750 displaced in Basunda locality since Dec 5; residents also fled Gedaref city toward Wad Madani\nA Sukhoi jet struck the attacking forces along the border; RSF supporters claimed Turkish-made army drones were shot down at Gallabat on Dec 28\nOn Dec 27 Sudan's Security and Defence Council declared Ethiopia an “aggressor state”; Egypt, Saudi Arabia, Egypt-backed Libya (Tripoli), Pakistan and Kuwait backed Sudan; Ethiopia denies backing the RSF\nUN humanitarian chief Denise Brown: thousands have fled in Gedaref, where 55,000 refugees and 150,000 displaced people already live",
+   "caption": "SAF said RSF forces crossed from Ethiopia at dawn on Dec 25 and attacked the Gallabat border crossing; SAF said the attack was repelled\nTasees spokesman Ahmed Taqad Lisan announced on Dec 28 that their forces control Gallabat, Um Kharayit and Kunaynah; pro-RSF media also claimed Basunda\nLocal sources told Sudan War Monitor the army withdrew to Jabal Dollar and the RSF holds Gallabat and Um Kharayit; RSF video showed its fighters at the border gate\nArtillery hit homes and fuel stations inside Ethiopia; about 50 wounded were seen at Genda Wuha hospital, per Reuters via a resident\nIOM: 4,975 people fled Gallabat on Dec 25 alone; 5,750 displaced in Basunda locality since Dec 5; residents also fled Gedaref city toward Wad Madani\nA Sukhoi jet struck the attacking forces along the border; RSF supporters claimed Turkish-made army drones were shot down at Gallabat on Dec 28\nOn Dec 27 Sudan's Security and Defence Council declared Ethiopia an “aggressor state”; Egypt, Saudi Arabia, Libya (Tripoli), Pakistan and Kuwait backed Sudan; Ethiopia denies backing the RSF\nUN humanitarian chief Denise Brown: thousands have fled in Gedaref, where 55,000 refugees and 150,000 displaced people already live",
    "claims": [
     {
      "who": "Sudanese Armed Forces",
