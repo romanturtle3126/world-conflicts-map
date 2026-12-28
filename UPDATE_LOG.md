@@ -2,6 +2,13 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-28 07:21 Toronto — Sudan — OK
+- Updated 2 event(s):
+  - `gallabat-1225` changed caption, claims, sources
+  - `kunaynah-1225` changed status, caption, sources, claims (status UNVERIFIED → DISPUTED)
+- 1 new source link(s)
+- Totals: 69 events, 4 stats, 89 sources; coverage 2026-10-19 to 2026-12-26
+
 ## 2026-12-28 06:37 Toronto — Middle East — OK
 - Added 1 event(s):
   - `riyadh-1227` 2026-12-27 [ONE_PARTY] Houthis claim four operations on Riyadh power station, Jeddah port and a Jizan brigade; coalition says it downed three drones
