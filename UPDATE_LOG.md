@@ -2,6 +2,34 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-28 06:37 Toronto — Middle East — OK
+- Added 1 event(s):
+  - `riyadh-1227` 2026-12-27 [ONE_PARTY] Houthis claim four operations on Riyadh power station, Jeddah port and a Jizan brigade; coalition says it downed three drones
+- Lanes: 1 updated
+- 1 new source link(s)
+- Totals: 417 events, 18 stats, 774 sources; coverage 2026-10-06 to 2026-12-28
+
+## 2026-12-28 06:37 Toronto — Middle East — OK (partial — 2 quarantined)
+- Added 8 event(s):
+  - `beirut-1228` 2026-12-28 [UNVERIFIED] Three blasts and a fire hit Beirut's Madi district; Hezbollah says a shoe-factory chemical reaction, Israel says no strikes
+  - `taiz-1227-2` 2026-12-27 [DISPUTED] At least 18 killed at a Taiz market; Houthis blame a Saudi air strike, Yemeni government says a Houthi missile fell there
+  - `khasab-1227-2` 2026-12-27 [CONFIRMED] UKMTO: tanker struck by unknown projectile 18 nm northeast of Khasab; all crew safe
+  - `khasab-1228` 2026-12-28 [ONE_PARTY] Iran's Navy says three more tankers hit mines east of Hormuz; IRGC Navy says two tankers hit near Kharg Island
+  - `qeshm-1227` 2026-12-27 [ONE_PARTY] Iran's Army says its electronic warfare took down a US MQM-170 drone south of Qeshm Island
+  - `erbil-1227` 2026-12-27 [UNVERIFIED] Explosive drone hits camp of an Iranian Kurdish opposition group northwest of Erbil, Reuters sources say
+  - `tehran-1227` 2026-12-27 [ONE_PARTY] Senior Iranian official says Vance proposed direct US-Iran talks; Tehran says talks are meaningless without sanctions relief
+  - `jabalia-1227` 2026-12-27 [ONE_PARTY] Wafa: Israeli air strike on Jabalia camp's al-Faluja area kills one Palestinian, wounds several
+- Updated 1 event(s):
+  - `baalbek-1227` changed status, title, caption, read, sources, claims (status UNVERIFIED → DISPUTED)
+- Stats: 3 updated, 0 added
+- Lanes: 1 updated
+- Quarantined 2 item(s) — NOT merged:
+  - event "riyadh-1227": source "mee_1227_coalition" url differs from the sources list
+  - lane "red-sea-lane": source "mee_1227_coalition" url differs from the sources list
+- 19 new source link(s)
+- Totals: 416 events, 18 stats, 773 sources; coverage 2026-10-06 to 2026-12-28
+- warning: source "tg_army21ye_4303" is not used by any event or stat
+
 ## 2026-12-28 06:04 Toronto — Ukraine — OK
 - Added 5 event(s):
   - `kremenchuk-1227` 2026-12-27 [CONFIRMED] Russian drones hit apartment building in Kremenchuk; 1 killed, 26 injured
