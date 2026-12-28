@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastUpdated": "2026-12-28T13:34:27+00:00",
+  "lastUpdated": "2026-12-28T16:09:54+00:00",
   "note": "Auto-pulled headlines. Unverified until reviewed.",
   "feeds": [
    {
@@ -36,7 +36,7 @@
    {
     "source": "Al Jazeera",
     "ok": true,
-    "count": 1
+    "count": 2
    },
    {
     "source": "UK Ministry of Defence (GOV.UK)",
@@ -46,7 +46,7 @@
    {
     "source": "General Staff of Ukraine (Telegram)",
     "ok": true,
-    "count": 13
+    "count": 14
    },
    {
     "source": "Russian Defence Ministry (Telegram)",
@@ -57,11 +57,160 @@
  },
  "items": [
   {
+   "headline": "Russian attack on Kropyvnytskyi injures one person",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-ato/4199664-russian-attack-on-kropyvnytskyi-injures-one-person.html",
+   "date": "2026-12-28T15:59:00.000Z"
+  },
+  {
+   "headline": "Le Pen, Meloni, Tusk — Key European elections to watch in 2027",
+   "source": "Kyiv Independent",
+   "link": "https://kyivindependent.com/le-pen-meloni-tusk-key-european-elections-to-watch-in-2027/",
+   "date": "2026-12-28T15:48:00.000Z"
+  },
+  {
+   "headline": "General Staff confirms strike on Smolensk aircraft factory producing missiles used to attack Ukraine",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-ato/4199653-general-staff-confirms-strike-on-smolensk-aircraft-factory-producing-missiles-used-to-attack-ukraine.html",
+   "date": "2026-12-28T15:32:00.000Z"
+  },
+  {
+   "headline": "Устроили противнику бесполетную зону 👊 Расчеты FPV-истребителей 25-й общевойсковой армии группировки «Запад» уничтожили вражеские разведывательные и ударные дроны. 📍 Краснолиманское направление #ВойскаБПС Мы на французском 🗣",
+   "source": "Russian Defence Ministry (Telegram)",
+   "official": "Russia",
+   "link": "https://t.me/mod_russia/70358",
+   "date": "2026-12-28T15:24:53.000Z"
+  },
+  {
+   "headline": "Ukraine reports Starshield disruptions on Zaporizhzhia front, Russian electronic warfare suspected",
+   "source": "Kyiv Independent",
+   "link": "https://kyivindependent.com/ukraine-reports-starshield-disruptions-on-zaporizhzhia-front-russian-electronic-warfare-suspected/",
+   "date": "2026-12-28T15:23:05.000Z"
+  },
+  {
+   "headline": "Ukraine announces 30 December prisoner swap: \"Another 700 heroes will see in the New Year at home\"",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/28/8069775/",
+   "date": "2026-12-28T15:23:00.000Z"
+  },
+  {
+   "headline": "Президент провёл итоговое в текущем году совещание с членами Совета Безопасности Совещание прошло с участием руководства Правительства, Центробанка, Генштаба Вооружённых Сил России. Уверен, что наше совещание сегодня именно в таком составе и своевременно, и полезно. В ходе…",
+   "source": "Russian Defence Ministry (Telegram)",
+   "official": "Russia",
+   "link": "https://t.me/mod_russia/70357",
+   "date": "2026-12-28T15:08:12.000Z"
+  },
+  {
+   "headline": "Cuba cuts diplomatic ties with US",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-polytics/4199649-cuba-cuts-diplomatic-ties-with-us.html",
+   "date": "2026-12-28T15:04:00.000Z"
+  },
+  {
+   "headline": "Slovak PM Fico meets Putin in Moscow, criticizes EU plans to ban Russian gas",
+   "source": "Kyiv Independent",
+   "link": "https://kyivindependent.com/slovak-pm-fico-meets-putin-in-moscow-criticizes-eu-plans-to-ban-russian-gas/",
+   "date": "2026-12-28T15:02:56.000Z"
+  },
+  {
+   "headline": "Cuba severs diplomatic ties with US following American strikes",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/28/8069771/",
+   "date": "2026-12-28T14:54:00.000Z"
+  },
+  {
+   "headline": "Ukrainian forces strike Russian plant assembling missiles used against Ukraine – General Staff, photo, video",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/28/8069767/",
+   "date": "2026-12-28T14:42:00.000Z"
+  },
+  {
+   "headline": "💥 Сили оборони вдарили по заводу, що збирає ракети для атак по Україні У ніч на 28 грудня вибухи й пожежа охопили територію Смоленського авіаційного заводу, розташованого приблизно за 280 км від українського кордону. Від його роботи залежить випуск Х-59 і Х-101, якими росія…",
+   "source": "General Staff of Ukraine (Telegram)",
+   "official": "Ukraine",
+   "link": "https://t.me/GeneralStaffZSU/43306",
+   "date": "2026-12-28T14:32:39.000Z"
+  },
+  {
+   "headline": "Ukraine officially warns partners that Russia is preparing new large-scale attack",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-polytics/4199628-ukraine-officially-warns-partners-that-russia-is-preparing-new-largescale-attack.html",
+   "date": "2026-12-28T14:31:00.000Z"
+  },
+  {
+   "headline": "Настоящие чудеса большого праздника 🎄 Бойцы 589-го мотострелкового полка группировки «Центр» поздравили детей села Мариновка с наступающим Новым годом. 🎁 Главным сюрпризом для ребят стал Дед Мороз, который приехал вместе с бойцы и вручил подарки. 🔹 MAКС – территория СВОих",
+   "source": "Russian Defence Ministry (Telegram)",
+   "official": "Russia",
+   "link": "https://t.me/mod_russia/70356",
+   "date": "2026-12-28T14:27:48.000Z"
+  },
+  {
+   "headline": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
+   "source": "Al Jazeera",
+   "link": "https://www.aljazeera.com/news/2026/12/28/no-joy-russia-steps-up-attacks-on-ukrainians-economy?traffic_source=rss",
+   "date": "2026-12-28T14:25:55.000Z"
+  },
+  {
+   "headline": "❗️ Вооруженные Силы Российской Федерации продолжают нанесение ударов беспилотными летательными аппаратами по объектам энергетической инфраструктуры Украины и морским судам, задействованным в интересах ВСУ. 📍 Сегодня в результате ударов поражена электроподстанция 110 кВ в…",
+   "source": "Russian Defence Ministry (Telegram)",
+   "official": "Russia",
+   "link": "https://t.me/mod_russia/70355",
+   "date": "2026-12-28T14:17:56.000Z"
+  },
+  {
+   "headline": "Russia preparing 'another massive strike,' Ukraine's military intelligence warns as New Year ceasefire approaches",
+   "source": "Kyiv Independent",
+   "link": "https://kyivindependent.com/russia-preparing-another-massive-strike-ukraines-military-intelligence-warns-as-new-year-ceasefire-approaches/",
+   "date": "2026-12-28T14:17:15.000Z"
+  },
+  {
+   "headline": "Senate Democratic leader says Trump struck Cuba without consulting Congress or explaining why to US public",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/28/8069762/",
+   "date": "2026-12-28T14:08:00.000Z"
+  },
+  {
+   "headline": "Ukraine’s MFA expresses solidarity with Cuban people after US strikes",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-polytics/4199625-ukraines-mfa-expresses-solidarity-with-cuban-people-after-us-strikes.html",
+   "date": "2026-12-28T13:59:00.000Z"
+  },
+  {
+   "headline": "Death toll from Russian drone strike on Kremenchuk rises to three",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/28/8069759/",
+   "date": "2026-12-28T13:51:00.000Z"
+  },
+  {
+   "headline": "Zelensky says Russian forces are intensifying assaults in Dobropillia sector",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-ato/4199624-zelensky-says-russian-forces-are-intensifying-assaults-in-dobropillia-sector.html",
+   "date": "2026-12-28T13:30:00.000Z"
+  },
+  {
    "headline": "Андрей Белоусов: «Самоотверженно и смело идут в бой, проявляя храбрость и отвагу» Глава российского военного ведомства поздравил командование и личный состав 5-й и 114-й отдельных гвардейских мотострелковых бригад, а также 61-й отдельной гвардейской бригады морской пехоты с…",
    "source": "Russian Defence Ministry (Telegram)",
    "official": "Russia",
    "link": "https://t.me/mod_russia/70354",
    "date": "2026-12-28T13:19:17.000Z"
+  },
+  {
+   "headline": "Macron accuses US of violating international law over operation against Cuba",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/28/8069751/",
+   "date": "2026-12-28T13:14:00.000Z"
+  },
+  {
+   "headline": "Around 300 Ukrainians in Cuba as Ukraine's Foreign Ministry monitors situation",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/28/8069748/",
+   "date": "2026-12-28T13:07:00.000Z"
+  },
+  {
+   "headline": "Ukraine's 7th Rapid Response Corps: Russians have begun using systems that jam Starshield",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/28/8069746/",
+   "date": "2026-12-28T13:05:00.000Z"
   },
   {
    "headline": "Но мы пройдем опасный путь через туман 💯 ▫️ Штурмовики группировки «Восток» рассказали, как освобождали Новокасьяновку в Запорожской области. 💬 По словам бойца с позывным «Маяк», капризы зимы сыграли нашим штурмовикам на руку. Под прикрытием тумана и снегопада передовые…",
@@ -106,6 +255,12 @@
    "source": "Kyiv Independent",
    "link": "https://kyivindependent.com/ex-ukrainian-lawmaker-sentenced-to-6-years-for-attempting-to-bribe-dnipro-mayor/",
    "date": "2026-12-28T12:05:36.000Z"
+  },
+  {
+   "headline": "Cuban president calls US attack unprovoked and its pretext false",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/28/8069732/",
+   "date": "2026-12-28T12:03:00.000Z"
   },
   {
    "headline": "Russian drone damages homes, power lines in Poltava region",
@@ -237,7 +392,7 @@
    "date": "2026-12-28T09:38:00.000Z"
   },
   {
-   "headline": "Kremlin called US strike on Cuba unprovoked aggression",
+   "headline": "Kremlin calls US strike on Cuba \"unprovoked aggression\"",
    "source": "Ukrainska Pravda",
    "link": "https://www.pravda.com.ua/eng/news/2026/12/28/8069707/",
    "date": "2026-12-28T09:36:00.000Z"
@@ -286,7 +441,7 @@
    "date": "2026-12-28T08:20:00.000Z"
   },
   {
-   "headline": "Trump shows \"very powerful weapons\" that US destroyed during strike on Cuba – photos",
+   "headline": "Trump posts images of \"very powerful weapons\" that US destroyed during strike on Cuba – photos",
    "source": "Ukrainska Pravda",
    "link": "https://www.pravda.com.ua/eng/news/2026/12/28/8069697/",
    "date": "2026-12-28T08:14:00.000Z"
@@ -296,12 +451,6 @@
    "source": "Ukrinform",
    "link": "https://www.ukrinform.net/rubric-ato/4199479-russia-reports-attack-on-smolensk-aviation-plant.html",
    "date": "2026-12-28T08:00:00.000Z"
-  },
-  {
-   "headline": "Cuban president ahead of US strike: We do not want war, but we are not afraid of it",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/28/8069696/",
-   "date": "2026-12-28T07:59:00.000Z"
   },
   {
    "headline": "War update: 143 clashes on front line over past day, Huliaipole and Kostiantynivka sectors see fiercest fighting",
@@ -316,23 +465,11 @@
    "date": "2026-12-28T07:34:52.000Z"
   },
   {
-   "headline": "Russians strike railway infrastructure in Zhytomyr Oblast overnight, killing one and injuring another",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/28/8069689/",
-   "date": "2026-12-28T07:20:00.000Z"
-  },
-  {
    "headline": "Это младший лейтенант Илья Храмов, заместитель командира группы специального назначения 83-й отдельной десантно-штурмовой бригады. Он удостоен звания Героя России за выполнение ряда задач в районе населённых пунктов Яблоновка и Варачино. Бойцов было всего четверо, и такой…",
    "source": "Russian Defence Ministry (Telegram)",
    "official": "Russia",
    "link": "https://t.me/mod_russia/70348",
    "date": "2026-12-28T07:19:40.000Z"
-  },
-  {
-   "headline": "Trump says US has carried out strike on Cuba",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/28/8069688/",
-   "date": "2026-12-28T07:19:00.000Z"
   },
   {
    "headline": "Ukraine shoots down 165 Russian drones in overnight attack",
@@ -353,29 +490,11 @@
    "date": "2026-12-28T06:58:00.000Z"
   },
   {
-   "headline": "Slovak PM believes war in Ukraine will continue as long as European business \"keeps winning\"",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/28/8069686/",
-   "date": "2026-12-28T06:46:00.000Z"
-  },
-  {
-   "headline": "Ukraine’s defence forces neutralise 6,500 Russian attack drones in week",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-ato/4199458-ukraines-defence-forces-neutralise-6500-russian-attack-drones-in-a-week.html",
-   "date": "2026-12-28T06:29:00.000Z"
-  },
-  {
    "headline": "Оперативна інформація станом на 08:00 28.12.2026 щодо відбиття російського вторгнення Слава Україні! Розпочалася 1769-та доба широкомасштабної збройної агресії рф проти України. Загалом минулої доби втрати російських загарбників становили 1635 осіб. Також знешкоджено п’ять…",
    "source": "General Staff of Ukraine (Telegram)",
    "official": "Ukraine",
    "link": "https://t.me/GeneralStaffZSU/43303",
    "date": "2026-12-28T06:21:50.000Z"
-  },
-  {
-   "headline": "Russia attacks Ukraine with almost 200 drones: air defences down 165 UAVs, strikes recorded",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/28/8069685/",
-   "date": "2026-12-28T06:21:00.000Z"
   },
   {
    "headline": "⚡️ В течение прошедшей ночи дежурными силами ПВО перехвачены и уничтожены 198 украинских беспилотных летательных аппаратов самолетного типа над территориями Белгородской, Брянской, Воронежской, Курской, Ростовской областей, Краснодарского края, Ставропольского края,…",
@@ -385,40 +504,10 @@
    "date": "2026-12-28T06:18:19.000Z"
   },
   {
-   "headline": "Polish foreign minister on Russian drone incident: This will not go unanswered",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/28/8069684/",
-   "date": "2026-12-28T06:12:00.000Z"
-  },
-  {
    "headline": "Russian drones attack Kyiv, setting fires during waves of air raid alerts",
    "source": "Kyiv Independent",
    "link": "https://kyivindependent.com/russian-drones-attack-kyiv-setting-fires-during-waves-of-air-raid-alerts/",
    "date": "2026-12-28T06:06:52.000Z"
-  },
-  {
-   "headline": "Death toll from Russian strike on Zaporizhzhia rises to three",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-ato/4199454-death-toll-from-russian-strike-on-zaporizhzhia-rises-to-three.html",
-   "date": "2026-12-28T06:06:00.000Z"
-  },
-  {
-   "headline": "Fires break out in Kyiv after overnight Russian attack: buildings and road hit, no casualties – photos",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/28/8069682/",
-   "date": "2026-12-28T05:39:00.000Z"
-  },
-  {
-   "headline": "Russian strike on Zaporizhzhia house kills woman; people may be trapped under rubble",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-ato/4199447-russian-strike-on-zaporizhzhia-house-kills-woman-people-may-be-trapped-under-rubble.html",
-   "date": "2026-12-28T05:36:00.000Z"
-  },
-  {
-   "headline": "Russians attacked Zaporizhzhia and Zaporizhzhia Oblast over 530 times: four people killed",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/28/8069677/",
-   "date": "2026-12-28T05:15:00.000Z"
   },
   {
    "headline": "❗️ Вооруженными Силами Российской Федерации нанесены удары беспилотными летательными аппаратами по объектам транспортной, энергетической и портовой инфраструктуры Украины, а также морским судам, задействованным в интересах ВСУ. 💥 В результате ударов поражены: ▪️ автодорожный…",
@@ -428,28 +517,10 @@
    "date": "2026-12-28T05:02:25.000Z"
   },
   {
-   "headline": "Drone attack damages buildings in Kyiv’s Dniprovskyi district",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-ato/4199446-drone-attack-damages-buildings-in-kyivs-dnipro-district.html",
-   "date": "2026-12-28T05:02:00.000Z"
-  },
-  {
    "headline": "Ukraine's military helped overthrow Syria's Assad, NYT reports",
    "source": "Kyiv Independent",
    "link": "https://kyivindependent.com/ukraines-military-helped-overthrow-syrias-assad-nyt-reports/",
    "date": "2026-12-28T04:56:31.000Z"
-  },
-  {
-   "headline": "Russia loses 1,635 soldiers and five tanks over past day",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/28/8069674/",
-   "date": "2026-12-28T04:42:00.000Z"
-  },
-  {
-   "headline": "Russian authorities replace science lessons with ‘spiritual culture’ classes in occupied Luhansk region schools",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-society/4199445-russian-authorities-replace-science-lessons-with-spiritual-culture-classes-in-occupied-luhansk-region-schools.html",
-   "date": "2026-12-28T04:39:00.000Z"
   },
   {
    "headline": "Загальні бойові втрати противника від початку повномасштабного вторгнення станом на 28 грудня 2026 року Противник не припиняє штурмів і намагається просуватися вперед. Сили оборони України відбивають ці атаки та завдають окупантам втрат, як і щодня від початку…",
@@ -457,12 +528,6 @@
    "official": "Ukraine",
    "link": "https://t.me/GeneralStaffZSU/43302",
    "date": "2026-12-28T04:20:28.000Z"
-  },
-  {
-   "headline": "UK Prime Minister vows to step up efforts to unlock frozen Russian assets for Ukraine",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-economy/4199404-uk-prime-minister-vows-to-step-up-efforts-to-unlock-frozen-russian-assets-for-ukraine.html",
-   "date": "2026-12-28T03:36:00.000Z"
   },
   {
    "headline": "Ukrainian forces strike Russian military post in Sochi, reports say",
@@ -478,7 +543,7 @@
    "date": "2026-12-28T02:03:02.000Z"
   },
   {
-   "headline": "Ukrainian missiles reportedly strike Russian aerospace plant in Smolensk",
+   "headline": "Ukraine strikes Russian aerospace plant in Smolensk, General Staff confirms",
    "source": "Kyiv Independent",
    "link": "https://kyivindependent.com/ukrainian-missiles-reportedly-strike-russian-aerospace-plant-in-smolensk/",
    "date": "2026-12-28T00:00:23.000Z"
@@ -503,12 +568,6 @@
    "date": "2026-12-27T21:00:16.000Z"
   },
   {
-   "headline": "Russia attacks Volyn Oblast in western Ukraine, killing 1, injuring 1",
-   "source": "Kyiv Independent",
-   "link": "https://kyivindependent.com/russia-attacks-volyn-oblast-in-western-ukraine-killing-1-injuring-1/",
-   "date": "2026-12-27T20:08:10.000Z"
-  },
-  {
    "headline": "Оперативна інформація станом на 22:00 27.12.2026 щодо відбиття російського вторгнення Загалом від початку цієї доби відбулося 131 бойове зіткнення. Противник завдав 35 авіаційних ударів, скинув 94 керовані авіабомби. Крім того, залучив для ураження 2891 дрон-камікадзе та…",
    "source": "General Staff of Ukraine (Telegram)",
    "official": "Ukraine",
@@ -523,23 +582,11 @@
    "date": "2026-12-27T19:16:09.000Z"
   },
   {
-   "headline": "Slovak government plane lands in Moscow amid reports of unannounced Fico-Putin meeting",
-   "source": "Kyiv Independent",
-   "link": "https://kyivindependent.com/slovak-government-plane-lands-in-moscow-amid-reports-that-pm-fico-planning-another-putin-visit/",
-   "date": "2026-12-27T18:45:11.000Z"
-  },
-  {
    "headline": "Огнем и характером берем рубежи 🔥 #СобытиеДня 🔹 MAКС – территория СВОих",
    "source": "Russian Defence Ministry (Telegram)",
    "official": "Russia",
    "link": "https://t.me/mod_russia/70338",
    "date": "2026-12-27T18:34:37.000Z"
-  },
-  {
-   "headline": "Russian daytime drone strikes on Kyiv kill 1, injure 8, including child, as city braces for mass attack",
-   "source": "Kyiv Independent",
-   "link": "https://kyivindependent.com/russian-daytime-drone-strikes-on-kyiv-kill-1-injure-4-including-child-as-city-braces-for-mass-attack/",
-   "date": "2026-12-27T17:51:16.000Z"
   },
   {
    "headline": "«Соколы» зачищают небо 💥 Дроноводы группировки «Центр» пачками сбивают беспилотники ВСУ на Днепропетровском направлении. 🎮 Модернизированные дроны-перехватчики «Сокол-В2» легко догоняют любые цели. Ни скорость, ни манёвры противнику не помогают. #ВойскаБПС Минобороны России",
@@ -560,12 +607,6 @@
    "official": "Russia",
    "link": "https://t.me/mod_russia/70336",
    "date": "2026-12-27T17:31:48.000Z"
-  },
-  {
-   "headline": "Serbia's Student List sweeps presidential election in landslide win",
-   "source": "Kyiv Independent",
-   "link": "https://kyivindependent.com/serbia-votes-in-presidential-election-after-opposition-ends-vucics-14-year-political-dominance/",
-   "date": "2026-12-27T16:23:40.000Z"
   },
   {
    "headline": "Точное попадание в новогоднее настроение! 🎅 Дед Мороз заглянул к зенитчикам из 28-й бригады, чтобы поздравить их с наступающим 2027-м годом. 🎁 Цели ребята сбивали на «отлично», за это получили подарки − угощения к праздничному столу и письма от школьников с Урала, Поволжья…",
@@ -980,20 +1021,6 @@
    "source": "BBC News Europe",
    "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-25T16:09:00.000Z"
-  },
-  {
-   "headline": "☦️ Заветы Суворова свято бережем Священный Синод РПЦ канонизировал полководца Александра Суворова. 📖 О Родине Крепость сильна, гарнизон – целая армия. Но ничто не устоит против русского оружия – мы сильны и уверенны в себе. Легкие победы не льстят сердцу русскому. В…",
-   "source": "Russian Defence Ministry (Telegram)",
-   "official": "Russia",
-   "link": "https://t.me/mod_russia/70284",
-   "date": "2026-12-25T15:31:10.000Z"
-  },
-  {
-   "headline": "Вдвойне ответственно: как идёт разминирование в Запорожской области ▫️ Инженеры группировки «Восток» обследуют ранее освобождённые населённые пункты и очищают местность от взрывоопасных предметов. Тот же вайб, en français ➡️",
-   "source": "Russian Defence Ministry (Telegram)",
-   "official": "Russia",
-   "link": "https://t.me/mod_russia/70283",
-   "date": "2026-12-25T14:35:02.000Z"
   },
   {
    "headline": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
