@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastUpdated": "2026-12-28T02:17:24+00:00",
+  "lastUpdated": "2026-12-28T11:05:34+00:00",
   "note": "Auto-pulled headlines. Unverified until reviewed.",
   "feeds": [
    {
@@ -21,7 +21,7 @@
    {
     "source": "BBC News Africa",
     "ok": true,
-    "count": 1
+    "count": 2
    },
    {
     "source": "DW Africa",
@@ -36,22 +36,28 @@
    {
     "source": "Al Jazeera",
     "ok": true,
-    "count": 2
+    "count": 1
    }
   ]
  },
  "items": [
   {
-   "headline": "Sudan declares Ethiopia an aggressor state over alleged attacks",
-   "source": "Al Jazeera",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss",
-   "date": "2026-12-27T19:27:35.000Z"
+   "headline": "إستمرار المعارك بشرق السودان وقوات تأسيس تسيطر على القلابات وعدد من المناطق",
+   "source": "Sudan War Monitor",
+   "link": "https://sudanwarmonitor.com/p/bc0",
+   "date": "2026-12-28T10:46:02.000Z"
   },
   {
-   "headline": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
+   "headline": "Sudan recalls ambassador to Ethiopia as border tensions escalate",
    "source": "Al Jazeera",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
-   "date": "2026-12-27T18:04:36.000Z"
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sudan-recalls-ambassador-to-ethiopia-as-border-tensions-escalate?traffic_source=rss",
+   "date": "2026-12-28T08:55:21.000Z"
+  },
+  {
+   "headline": "Sudan accuses Ethiopia of backing paramilitary RSF fighters in civil war",
+   "source": "BBC News Africa",
+   "link": "https://www.bbc.co.uk/news/articles/crwyywj9gn5lo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-28T06:34:34.000Z"
   },
   {
    "headline": "Escalating violence forces thousands to flee in Sudan",
@@ -412,12 +418,6 @@
    "source": "Sudan War Monitor",
    "link": "https://sudanwarmonitor.com/p/10-cc4",
    "date": "2026-12-15T21:22:11.000Z"
-  },
-  {
-   "headline": "نزوح 260 شخصا من منطقة منطقتي دوكة والحمراء بمحلية القلابات الشرقية",
-   "source": "Sudan War Monitor",
-   "link": "https://sudanwarmonitor.com/p/260-779",
-   "date": "2026-12-15T15:03:49.000Z"
   },
   {
    "headline": "Escalating violence in Sudan’s Blue Nile displaces thousands",
