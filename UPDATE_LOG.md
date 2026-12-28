@@ -2,6 +2,17 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-28 06:04 Toronto — Ukraine — OK
+- Added 5 event(s):
+  - `kremenchuk-1227` 2026-12-27 [CONFIRMED] Russian drones hit apartment building in Kremenchuk; 1 killed, 26 injured
+  - `kyiv-1227` 2026-12-27 [CONFIRMED] Daytime Russian drone strikes on Kyiv apartment buildings kill 1, injure 8 including a child
+  - `kovel-1227` 2026-12-27 [CONFIRMED] Russian drone strike on Kovel in Volyn Oblast kills 1, injures 1; trucks set ablaze
+  - `mykolaiv-1227` 2026-12-27 [ONE_PARTY] Russian attack on Mykolaiv kills a pregnant woman, damages a passenger tram and homes
+  - `smolensk-1228` 2026-12-28 [UNVERIFIED] Reported Ukrainian missile strike on the Smolensk Aviation Plant
+- Stats: 2 updated, 2 added
+- 12 new source link(s)
+- Totals: 347 events, 122 stats, 643 sources; coverage 2026-10-10 to 2026-12-28
+
 ## 2026-12-27 07:23 Toronto — Sudan — OK
 - Added 1 event(s):
   - `kunaynah-1225` 2026-12-25 [UNVERIFIED] RSF fighters entered Kunaynah near Gallabat, then were expelled; homes reported burned and looted

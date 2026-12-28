@@ -2,11 +2,11 @@
  "schemaVersion": 1,
  "map": "ukraine",
  "meta": {
-  "lastUpdated": "2026-12-27T06:03:59-05:00",
-  "coverage": "2026-10-10 to 2026-12-27",
+  "lastUpdated": "2026-12-28T06:04:37-05:00",
+  "coverage": "2026-10-10 to 2026-12-28",
   "notes": [
-   "Refreshed Dec 27, 2026 (about 6am Eastern Time) from the headline leads, Telegram previews (kpszsu, GeneralStaffZSU, mod_russia) and the Kyiv Independent articles on the Bryansk strike and Zelensky's warning.",
-   "Not read: X posts (the embed service returned no post text), ISW assessment for Dec 26-27, and the Air Force's overnight launch tally for Dec 26-27 (not in the Telegram preview). Pravda articles were blocked by Cloudflare, so Rivne, Dnipro and Cherkasy attacks are not added.",
+   "Refreshed Dec 28, 2026 (about 6am Eastern Time) from the headline leads, Telegram previews (kpszsu, GeneralStaffZSU, mod_russia), Kyiv Independent articles, Ukrinform and the ISW assessment for Dec 27.",
+   "Not read: X posts (the embed service returns no post text); the Air Force's overnight launch tally for Dec 27-28 (not yet in the Telegram preview); ISW's Dec 28 assessment (not yet published). Pravda articles are often blocked, so some leads (Kherson blackout, Zaporizhzhia, Kharkiv, Sloviansk casualties) are covered only in the daily stat or not added.",
    "Coordinates are city-level or approximate (see coordPrecision); markers flagged 'oblast' are not geolocated.",
    "Casualty figures are as reported by the cited outlet at time of writing and may have been revised."
   ]
@@ -10168,17 +10168,154 @@
     }
    ],
    "read": "snippet"
+  },
+  {
+   "id": "kremenchuk-1227",
+   "date": "2026-12-27",
+   "region": "rear",
+   "oblast": "Poltava",
+   "front": "Rear (Poltava)",
+   "type": "drone",
+   "status": "CONFIRMED",
+   "title": "Russian drones hit apartment building in Kremenchuk; 1 killed, 26 injured",
+   "caption": "A Russian drone struck a five-story apartment building in the morning, badly damaging the two top floors and starting a fire.\nPoltava Governor Vitalii Diakivnych says one woman was killed and 26 people were injured; a later strike destroyed a private house.\nUkrinform and Ukrainska Pravda later put the injured at 29.\nUkraine's Air Force says Russia launched 229 drones overnight, 144 of them jet-powered Shahed-type.",
+   "lat": 49.0625,
+   "lon": 33.4048,
+   "coordPrecision": "city",
+   "place": "Kremenchuk",
+   "sources": [
+    {
+     "id": "ki_kremenchuk_1227",
+     "title": "Kyiv Independent: Russian drone attacks on residential buildings in Kremenchuk kill 1, injure 26 (Dec 27)",
+     "url": "https://kyivindependent.com/russian-drone-attacks-on-residential-buildings-in-kremenchuk-kill-1-injure-26/"
+    },
+    {
+     "id": "ukrinform_kremenchuk_1227",
+     "title": "Ukrinform: Russian drone attack on Kremenchuk kills one, injures 29 (Dec 27)",
+     "url": "https://www.ukrinform.net/rubric-ato/4199416-russian-drone-attack-on-kremenchuk-kills-one-injures-29.html"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "kyiv-1227",
+   "date": "2026-12-27",
+   "region": "rear",
+   "oblast": "Kyiv City",
+   "front": "Rear (Kyiv)",
+   "type": "drone",
+   "status": "CONFIRMED",
+   "title": "Daytime Russian drone strikes on Kyiv apartment buildings kill 1, injure 8 including a child",
+   "caption": "Mayor Vitali Klitschko says drones and debris hit residential buildings in the Solomianskyi, Dniprovskyi and Desnianskyi districts.\nA five-story block in Dniprovskyi took a direct hit and one person died.\nAn 18-story building in Desnianskyi caught fire on the 10th and 11th floors.\nThe Kyiv City Military Administration says 8 civilians were injured, including a 13-year-old; one is in critical condition.\nAuthorities warn of an imminent mass Russian strike before the next truce begins Dec 30.",
+   "lat": 50.4547,
+   "lon": 30.5238,
+   "coordPrecision": "city",
+   "place": "Kyiv",
+   "sources": [
+    {
+     "id": "ki_kyiv_1227",
+     "title": "Kyiv Independent: Russian daytime drone strikes on Kyiv kill 1, injure 8, including child, as city braces for mass attack (Dec 27)",
+     "url": "https://kyivindependent.com/russian-daytime-drone-strikes-on-kyiv-kill-1-injure-4-including-child-as-city-braces-for-mass-attack/"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "kovel-1227",
+   "date": "2026-12-27",
+   "region": "rear",
+   "oblast": "Volyn",
+   "front": "Rear (west)",
+   "type": "drone",
+   "status": "CONFIRMED",
+   "title": "Russian drone strike on Kovel in Volyn Oblast kills 1, injures 1; trucks set ablaze",
+   "caption": "Volyn Governor Roman Romaniuk says a Russian drone attack on Kovel left one man dead and another wounded.\nUkraine's State Emergency Service says several parked trucks caught fire and the blaze spread along the roadside.\nRescue work was interrupted by repeated air raid alerts.\nKovel lies about 65 km from the Polish border; Kyiv Independent notes Russian jet-powered drones have increasingly hit western Ukraine since late October.",
+   "lat": 51.2155,
+   "lon": 24.7008,
+   "coordPrecision": "city",
+   "place": "Kovel",
+   "sources": [
+    {
+     "id": "ki_kovel_1227",
+     "title": "Kyiv Independent: Russia attacks Volyn Oblast in western Ukraine, killing 1, injuring 1 (Dec 27)",
+     "url": "https://kyivindependent.com/russia-attacks-volyn-oblast-in-western-ukraine-killing-1-injuring-1/"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "mykolaiv-1227",
+   "date": "2026-12-27",
+   "region": "south",
+   "oblast": "Mykolaiv",
+   "front": "South",
+   "type": "drone",
+   "status": "ONE_PARTY",
+   "title": "Russian attack on Mykolaiv kills a pregnant woman, damages a passenger tram and homes",
+   "caption": "Mayor Oleksandr Sienkevych says two districts were attacked: a drone started a fire in a multi-storey apartment, and a strike damaged a tram carrying passengers and a residential building.\nHe says a pregnant woman was killed and there were other casualties whose condition was still being checked.\nThis is the Ukrainian side's account via Ukrinform; no independent report was read.\nRussia's MoD said on Dec 28 its drones hit a 110 kV substation in Mykolaiv; it did not mention the tram.",
+   "lat": 46.9763,
+   "lon": 31.993,
+   "coordPrecision": "city",
+   "place": "Mykolayiv",
+   "claims": [
+    {
+     "who": "Mykolaiv Mayor Sienkevych",
+     "says": "A pregnant woman was killed, a passenger tram and homes were damaged.",
+     "source": "ukrinform_mykolaiv_1227"
+    },
+    {
+     "who": "Russia's MoD",
+     "says": "Drones struck a 110 kV electric substation in Mykolaiv on Dec 28.",
+     "source": "mod_energy_1228"
+    }
+   ],
+   "sources": [
+    {
+     "id": "ukrinform_mykolaiv_1227",
+     "title": "Ukrinform: Russian attack on Mykolaiv kills pregnant woman, damages tram and homes (Dec 27)",
+     "url": "https://www.ukrinform.net/rubric-ato/4199381-russian-attack-on-mykolaiv-kills-pregnant-woman-damages-tram-and-homes.html"
+    },
+    {
+     "id": "mod_energy_1228",
+     "title": "Russian MoD (Telegram): strikes on Ukrainian transport, energy and port infrastructure, Dec 28",
+     "url": "https://t.me/mod_russia/70346"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "smolensk-1228",
+   "date": "2026-12-28",
+   "region": "russia",
+   "oblast": "Smolensk Oblast, Russia",
+   "front": "Russia (rear)",
+   "type": "deep-strike",
+   "status": "UNVERIFIED",
+   "title": "Reported Ukrainian missile strike on the Smolensk Aviation Plant",
+   "caption": "Kyiv Independent cites the monitoring channel Exilenova Plus reporting a massive fire at the Smolensk aerospace plant after a missile hit overnight.\nThe plant is sanctioned and, per Ukrainian military intelligence (HUR), makes Kh-59 and Kh-101 cruise missiles.\nKyiv Independent says the report is still developing; neither Ukraine's military nor Russian officials had confirmed the strike or the damage when it was published.",
+   "lat": 54.7783,
+   "lon": 32.0509,
+   "coordPrecision": "city",
+   "place": "Smolensk",
+   "sources": [
+    {
+     "id": "ki_smolensk_1228",
+     "title": "Kyiv Independent: Ukrainian missiles reportedly strike Russian aerospace plant in Smolensk (Dec 28)",
+     "url": "https://kyivindependent.com/ukrainian-missiles-reportedly-strike-russian-aerospace-plant-in-smolensk/"
+    }
+   ],
+   "read": "full"
   }
  ],
  "stats": [
   {
    "label": "Russian military personnel losses (cumulative, since Feb 24, 2022)",
    "category": "casualties",
-   "asOf": "2026-12-27",
+   "asOf": "2026-12-28",
    "status": "ONE_PARTY",
    "ukraine": {
-    "value": "About 1,707,751 killed and wounded as of Dec 27, including +2,110 over the past day (General Staff)",
-    "source": "gs_loss_1227"
+    "value": "About 1,709,386 killed and wounded as of Dec 28, including +1,635 over the past day (General Staff)",
+    "source": "gs_loss_1228"
    },
    "russia": {
     "value": "No official cumulative figure published",
@@ -10208,11 +10345,11 @@
   {
    "label": "Russian equipment losses (cumulative)",
    "category": "equipment",
-   "asOf": "2026-12-26",
+   "asOf": "2026-12-28",
    "status": "ONE_PARTY",
    "ukraine": {
-    "value": "12,617 tanks; 26,542 AFVs; 53,912 artillery; 2,363 MLRS; 1,825 air defence; 457 aircraft; 356 helicopters; 655,012 operational-tactical UAVs (General Staff, Dec 26)",
-    "source": "gs_loss_1226"
+    "value": "12,624 tanks; 26,573 AFVs; 53,957 artillery; 2,363 MLRS; 1,826 air defence; 457 aircraft; 356 helicopters; 656,817 operational-tactical UAVs (General Staff, Dec 28)",
+    "source": "gs_loss_1228"
    },
    "russia": {
     "value": "No official figure published",
@@ -12109,6 +12246,41 @@
    "russia": {
     "value": "MoD claims 153 fixed-wing drones destroyed overnight over Belgorod, Bryansk, Voronezh, Kursk, Oryol, Rostov and Tambov oblasts, Krasnodar Krai, Crimea and the Black Sea",
     "source": "mod_pvo_1227"
+   },
+   "independent": []
+  },
+  {
+   "label": "Russian drones and missiles launched at Ukraine (night of Dec 26-27)",
+   "category": "shootdowns",
+   "asOf": "2026-12-28",
+   "status": "ONE_PARTY",
+   "ukraine": {
+    "value": "Air Force: 229 drones overnight (144 jet-powered Shahed-type, plus Gerbera and Parodiya decoys); 192 shot down or suppressed, 112 of them jet-powered. A further 161 drones were launched during the day on Dec 27, 127 downed per Ukrinform",
+    "source": "ki_summary_1227"
+   },
+   "russia": {
+    "value": "MoD says its drones struck Ukrainian energy infrastructure and ports on Dec 27; no launch numbers given",
+    "source": "mod_energy_1227"
+   },
+   "independent": [
+    {
+     "value": "ISW repeats the 229 overnight and 161 daytime drone figures (Ukrainian Air Force data)",
+     "source": "isw_1227"
+    }
+   ]
+  },
+  {
+   "label": "Ukrainian drones shot down over Russia (night of Dec 27-28)",
+   "category": "shootdowns",
+   "asOf": "2026-12-28",
+   "status": "ONE_PARTY",
+   "ukraine": {
+    "value": "No count published",
+    "source": null
+   },
+   "russia": {
+    "value": "MoD claims 198 fixed-wing drones destroyed overnight over Belgorod, Bryansk, Voronezh, Kursk, Rostov oblasts, Krasnodar and Stavropol krais, Adygea, Crimea and the Black and Azov seas",
+    "source": "mod_pvo_1228"
    },
    "independent": []
   }
@@ -15268,6 +15440,66 @@
    "id": "mod_terr_1227",
    "title": "Russian MoD (Telegram): Centre group takes Sviatohirsk and Lyman, Dec 27",
    "url": "https://t.me/mod_russia/70319"
+  },
+  {
+   "id": "ki_summary_1227",
+   "title": "Kyiv Independent: Russian attacks kill 10, injure 36 across Ukraine over past day (Dec 27)",
+   "url": "https://kyivindependent.com/russian-attacks-kill-10-injure-36-across-ukraine-over-past-day-leaving-six-regions-partially-without-power/"
+  },
+  {
+   "id": "mod_energy_1227",
+   "title": "Russian MoD (Telegram): strikes on Ukrainian energy and port infrastructure, Dec 27",
+   "url": "https://t.me/mod_russia/70334"
+  },
+  {
+   "id": "isw_1227",
+   "title": "ISW: Russian Offensive Campaign Assessment, December 27, 2026",
+   "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-27-2026"
+  },
+  {
+   "id": "mod_pvo_1228",
+   "title": "Russian MoD (Telegram): 198 Ukrainian drones destroyed overnight, Dec 28",
+   "url": "https://t.me/mod_russia/70347"
+  },
+  {
+   "id": "gs_loss_1228",
+   "title": "General Staff of Ukraine (Telegram): Russian combat losses as of Dec 28",
+   "url": "https://t.me/GeneralStaffZSU/43302"
+  },
+  {
+   "id": "ki_kremenchuk_1227",
+   "title": "Kyiv Independent: Russian drone attacks on residential buildings in Kremenchuk kill 1, injure 26 (Dec 27)",
+   "url": "https://kyivindependent.com/russian-drone-attacks-on-residential-buildings-in-kremenchuk-kill-1-injure-26/"
+  },
+  {
+   "id": "ukrinform_kremenchuk_1227",
+   "title": "Ukrinform: Russian drone attack on Kremenchuk kills one, injures 29 (Dec 27)",
+   "url": "https://www.ukrinform.net/rubric-ato/4199416-russian-drone-attack-on-kremenchuk-kills-one-injures-29.html"
+  },
+  {
+   "id": "ki_kyiv_1227",
+   "title": "Kyiv Independent: Russian daytime drone strikes on Kyiv kill 1, injure 8, including child, as city braces for mass attack (Dec 27)",
+   "url": "https://kyivindependent.com/russian-daytime-drone-strikes-on-kyiv-kill-1-injure-4-including-child-as-city-braces-for-mass-attack/"
+  },
+  {
+   "id": "ki_kovel_1227",
+   "title": "Kyiv Independent: Russia attacks Volyn Oblast in western Ukraine, killing 1, injuring 1 (Dec 27)",
+   "url": "https://kyivindependent.com/russia-attacks-volyn-oblast-in-western-ukraine-killing-1-injuring-1/"
+  },
+  {
+   "id": "ukrinform_mykolaiv_1227",
+   "title": "Ukrinform: Russian attack on Mykolaiv kills pregnant woman, damages tram and homes (Dec 27)",
+   "url": "https://www.ukrinform.net/rubric-ato/4199381-russian-attack-on-mykolaiv-kills-pregnant-woman-damages-tram-and-homes.html"
+  },
+  {
+   "id": "mod_energy_1228",
+   "title": "Russian MoD (Telegram): strikes on Ukrainian transport, energy and port infrastructure, Dec 28",
+   "url": "https://t.me/mod_russia/70346"
+  },
+  {
+   "id": "ki_smolensk_1228",
+   "title": "Kyiv Independent: Ukrainian missiles reportedly strike Russian aerospace plant in Smolensk (Dec 28)",
+   "url": "https://kyivindependent.com/ukrainian-missiles-reportedly-strike-russian-aerospace-plant-in-smolensk/"
   }
  ]
 }
