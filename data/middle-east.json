@@ -2,11 +2,12 @@
  "schemaVersion": 1,
  "map": "middle-east",
  "meta": {
-  "lastUpdated": "2026-12-27T06:37:29-05:00",
-  "coverage": "2026-10-06 to 2026-12-27",
+  "lastUpdated": "2026-12-28T06:37:53-05:00",
+  "coverage": "2026-10-06 to 2026-12-28",
   "notes": [
-   "Refreshed Dec 27 2026 (about 6:45 am Eastern Time) from the headline leads file, IDF, State of Israel/PMO, IRNA, Tasnim, Gaza MoH and Houthi military spokesman Telegram channels (read via t.me), BBC, Al Jazeera, Middle East Eye, Al-Monitor (AFP), the OCHA oPt updates page and ISW/CTP Iran Update of Dec 24.",
-   "Not read: UKMTO (site blocked, 403); ISW/CTP updates for Dec 25-26 (not published at the URLs tried); UN OCHA oPt has no report after Dec 24 (Humanitarian Situation Update listed, not opened); X (no usable posts via the embed service; CENTCOM has no new release since Dec 22). Brent, Suez lane and Lebanon figures not refreshed: no new data read. Bekaa strikes were read only as a short Al Jazeera video item and a Middle East Eye line.",
+   "Second pass: re-sends riyadh-1227 and red-sea-lane, quarantined in the first pass for a source id clash; the other items of this refresh merged in the first pass.",
+   "Refreshed Dec 28 2026 (about 7:45 am Eastern Time) from the headline leads file, IDF, State of Israel/PMO, IRNA, Tasnim, Gaza MoH and Houthi military spokesman Telegram posts (read via t.me embeds), Reuters and AFP copy via Al-Monitor, Middle East Eye live blog (incl. UKMTO and Reuters items), Al Jazeera, and the OCHA oPt updates page.",
+   "Not read: UKMTO site (403; the Dec 27 warning was read only as relayed by Middle East Eye); ISW/CTP site (403; its Dec 28 update not found, search shows none since Dec 24); CENTCOM site (403; no new CENTCOM release in the feed since Dec 22); X (search returned no usable posts, nothing read through the embed service). OCHA oPt lists no situation report after Dec 18, only the Dec 22 appeal and Dec 24 monitoring report, not opened. Tasnim's Dec 28 IRGC tanker post was readable only as an opening. IDF Dec 28 Gaza summary post readable only as a headline. Brent, Suez lane and Hormuz traffic not refreshed: no new data read.",
    "Marker positions are approximate (see coordPrecision)."
   ]
  },
@@ -13814,19 +13815,29 @@
    "oblast": "Bekaa Valley",
    "front": "Lebanon & Syria",
    "type": "airstrike",
-   "status": "UNVERIFIED",
-   "title": "Israeli strikes hit Nabi Chit in Bekaa after displacement order, first since Eisenkot took office; two Lebanese rescue workers injured",
-   "caption": "- Al Jazeera shows video of Israeli air strikes hitting a building in Nabi Chit in the Bekaa Valley soon after the Israeli military issued a forced-displacement order for residents, the first since Eisenkot became prime minister; only a short video item was read.\n- Lebanon’s civil defence says two of its rescue workers were injured when an Israeli strike hit their vehicle as they went to rescue a blind woman near an earlier attack in the Bekaa, per Middle East Eye.\n- The IDF’s own statement on the Bekaa strikes was not read; no casualty total was found.",
+   "status": "DISPUTED",
+   "title": "Israel strikes Nabi Chit and Shaara Heights in Bekaa after first evacuation warning since September; Lebanon's army disputes target",
+   "caption": "- Reuters, citing security officials and witnesses, reports two air strikes on a building in Nabi Chit after an Israeli evacuation warning, and 21 strikes by eight jets on the Shaara Heights.\n- The IDF says it hit a Hezbollah weapons storage facility with a ready-to-fire launcher and a former missile-production site in the Janta area, and says it warned civilians first.\n- Lebanon's army says the Nabi Chit buildings were homes of a serving soldier and his retired brother with no military use.\n- Lebanon's civil defence says two of its personnel were wounded in a strike on their vehicle as they went to rescue a woman.\n- President Joseph Aoun called the strikes a dangerous escalation; Israeli Defence Minister Avigdor Lieberman said Israel would act on all fronts. No death toll was reported.",
    "lat": 34.0058,
    "lon": 36.2181,
    "coordPrecision": "approx",
    "place": "Baalbek",
-   "read": "snippet",
+   "read": "full",
    "sources": [
     {
-     "id": "aj_1227_bekaa",
-     "title": "Al Jazeera, Israel launches wave of attacks on eastern Lebanon's Bekaa Valley (Dec 27)",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-launches-wave-of-attacks-on-eastern-lebanons-bekaa-valley"
+     "id": "am_1227_bekaa",
+     "title": "Al-Monitor (Reuters), Israel launches wave of strikes on eastern Lebanon (Dec 27)",
+     "url": "https://www.al-monitor.com/originals/2026/12/israel-launches-wave-strikes-eastern-lebanon-after-killing-hezbollah-military"
+    },
+    {
+     "id": "tg_idf_19673",
+     "title": "IDF Telegram, IDF dismantled Hezbollah weapons storage facility and missile-production site in Bekaa, Dec 27",
+     "url": "https://t.me/idfofficial/19673"
+    },
+    {
+     "id": "aj_1228_nabichit",
+     "title": "Al Jazeera, Israeli air strike interrupts live report in eastern Lebanon (Dec 28)",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/israeli-air-strike-interrupts-live-report-in-eastern-lebanon"
     },
     {
      "id": "mee_1227_rescue",
@@ -13836,9 +13847,19 @@
    ],
    "claims": [
     {
+     "who": "IDF",
+     "says": "Struck a Hezbollah weapons storage facility and a missile-production site in the Beqaa after warning civilians.",
+     "source": "tg_idf_19673"
+    },
+    {
+     "who": "Lebanese army",
+     "says": "The Nabi Chit buildings were civilian homes with no military use.",
+     "source": "am_1227_bekaa"
+    },
+    {
      "who": "Lebanese civil defence",
-     "says": "Two rescuers injured in an Israeli strike on their vehicle in the Bekaa.",
-     "source": "mee_1227_rescue"
+     "says": "Two personnel wounded when a strike hit their vehicle.",
+     "source": "am_1227_bekaa"
     }
    ]
   },
@@ -13931,6 +13952,327 @@
      "source": "mee_1227_coalition"
     }
    ]
+  },
+  {
+   "id": "taiz-1227-2",
+   "date": "2026-12-27",
+   "region": "yemen",
+   "oblast": "Taiz",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "airstrike",
+   "status": "DISPUTED",
+   "title": "At least 18 killed at a Taiz market; Houthis blame a Saudi air strike, Yemeni government says a Houthi missile fell there",
+   "caption": "- Houthi-run Al-Masirah TV says a Saudi air strike hit the Mafraq market in southeast Taiz, killing 18 and wounding 21, including children (preliminary).\n- Yemeni government forces say one of the Houthi ballistic missiles fired at Taiz fell on the market, and that they detected 14 missiles and several drones launched at Taiz in 24 hours.\n- Saudi Arabia did not respond to Reuters; the coalition posted images of what it called Houthi attacks. The toll and the cause were not independently verified.",
+   "lat": 13.5795,
+   "lon": 44.0209,
+   "coordPrecision": "approx",
+   "place": "Taiz",
+   "read": "full",
+   "sources": [
+    {
+     "id": "am_1227_taizmarket",
+     "title": "Al-Monitor (Reuters), Houthis, Yemeni government forces exchange blame over deadly Taiz market strike (Dec 27)",
+     "url": "https://www.al-monitor.com/originals/2026/12/houthis-yemeni-government-forces-exchange-blame-over-deadly-taiz-market-strike"
+    },
+    {
+     "id": "mee_1227_taiz18",
+     "title": "Middle East Eye live blog, Houthis say 18 killed in strike on Taiz, Yemen government denies blame (Dec 27)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-18-killed-strike-taiz-yemen-government-denies-blame"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Houthis (Al-Masirah)",
+     "says": "A Saudi air strike hit Mafraq market, killing 18 and wounding 21.",
+     "source": "mee_1227_taiz18"
+    },
+    {
+     "who": "Yemeni government forces",
+     "says": "A Houthi ballistic missile fell on the market.",
+     "source": "am_1227_taizmarket"
+    },
+    {
+     "who": "Saudi Arabia",
+     "says": "No response to Reuters' request for comment.",
+     "source": "am_1227_taizmarket"
+    }
+   ]
+  },
+  {
+   "id": "khasab-1227-2",
+   "date": "2026-12-27",
+   "region": "gulf",
+   "oblast": "Strait of Hormuz",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "naval",
+   "status": "CONFIRMED",
+   "title": "UKMTO: tanker struck by unknown projectile 18 nm northeast of Khasab; all crew safe",
+   "caption": "- UKMTO warning 273-26 says a tanker was struck by an unknown projectile 18 nautical miles northeast of Khasab, Oman, at the entrance to Hormuz, as relayed by Middle East Eye.\n- All crew were reported safe; the vessel and the attacker were not named.\n- Iran's military said separately on Dec 27 that tankers hit mines in a restricted area east of Hormuz; no Iranian or US statement tied to this ship was found.\nNo party claim found.",
+   "lat": 26.1799,
+   "lon": 56.2477,
+   "coordPrecision": "approx",
+   "place": "Khasab",
+   "read": "full",
+   "sources": [
+    {
+     "id": "mee_1227_ukmto",
+     "title": "Middle East Eye live blog, Tanker struck by unknown projectile off Oman's Khasab, UKMTO says (Dec 27)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-struck-unknown-projectile-omans-khasab-ukmto-says"
+    }
+   ]
+  },
+  {
+   "id": "qeshm-1227",
+   "date": "2026-12-27",
+   "region": "gulf",
+   "oblast": "Strait of Hormuz (Qeshm Island)",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "drone",
+   "status": "ONE_PARTY",
+   "title": "Iran's Army says its electronic warfare took down a US MQM-170 drone south of Qeshm Island",
+   "caption": "- Iran's Army says it took control of and shot down a US MQM-170 drone south of Qeshm Island, saying it sank in the Persian Gulf.\n- No US statement, debris or imagery was found.",
+   "lat": 26.9492,
+   "lon": 56.2691,
+   "coordPrecision": "approx",
+   "place": "Qeshm",
+   "read": "full",
+   "sources": [
+    {
+     "id": "tg_irna_43691",
+     "title": "IRNA English Telegram, Iranian Army downs US MQ-170 drone over Qeshm Island, Dec 27",
+     "url": "https://t.me/Irna_en/43691"
+    },
+    {
+     "id": "tg_tasnim_55941",
+     "title": "Tasnim English Telegram, Army's electronic warfare system shoots down US MQM-170 drone, Dec 27",
+     "url": "https://t.me/Tasnimnews_en/55941"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Iranian Army",
+     "says": "Downed a US MQM-170 drone using electronic warfare south of Qeshm.",
+     "source": "tg_irna_43691"
+    }
+   ]
+  },
+  {
+   "id": "erbil-1227",
+   "date": "2026-12-27",
+   "region": "iraq",
+   "oblast": "Erbil governorate (Kurdistan Region)",
+   "front": "Iraq & Iran internal",
+   "type": "drone",
+   "status": "UNVERIFIED",
+   "title": "Explosive drone hits camp of an Iranian Kurdish opposition group northwest of Erbil, Reuters sources say",
+   "caption": "- Two security sources told Reuters an explosive-laden drone hit the camp on Dec 27.\n- It was not clear who launched it or whether there were casualties; Iran has repeatedly struck such groups' bases in Kurdistan.\nNo party claim found.",
+   "lat": 36.1912,
+   "lon": 44.0094,
+   "coordPrecision": "approx",
+   "place": "Erbil",
+   "read": "full",
+   "sources": [
+    {
+     "id": "mee_1227_kurd",
+     "title": "Middle East Eye live blog (Reuters), Drone strike hits Iranian Kurdish opposition group camp in Iraq (Dec 27)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/explosive-laden-drone-hits-iranian-kurdish-opposition-group-camp-iraq"
+    }
+   ]
+  },
+  {
+   "id": "tehran-1227",
+   "date": "2026-12-27",
+   "region": "iran-war",
+   "oblast": "Iran (diplomacy)",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "diplomacy",
+   "status": "ONE_PARTY",
+   "title": "Senior Iranian official says Vance proposed direct US-Iran talks; Tehran says talks are meaningless without sanctions relief",
+   "caption": "- A senior Iranian official told Reuters that US Vice President JD Vance sent an invitation about three weeks ago for direct talks, and that Tehran has not replied; Axios says Treasury Secretary Scott Bessent also signed it.\n- Iran's foreign ministry spokesperson said on Dec 28 direct talks would be meaningless unless sanctions and the economic blockade are addressed.\n- Tehran says it will not resume talks or lift Hormuz restrictions until seven conditions are met. The White House did not respond to Reuters.",
+   "lat": 35.6944,
+   "lon": 51.4215,
+   "coordPrecision": "city",
+   "place": "Tehran",
+   "read": "full",
+   "sources": [
+    {
+     "id": "am_1227_talks",
+     "title": "Al-Monitor (Reuters), US asked Iran for direct talks, says senior Iranian official (Dec 27)",
+     "url": "https://www.al-monitor.com/originals/2026/12/us-asked-iran-direct-talks-says-senior-iranian-official"
+    },
+    {
+     "id": "tg_irna_43713",
+     "title": "IRNA English Telegram, Direct talks with US meaningless without addressing sanctions: Iran, Dec 28",
+     "url": "https://t.me/Irna_en/43713"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Senior Iranian official (to Reuters)",
+     "says": "Vance proposed direct talks; Tehran has not responded.",
+     "source": "am_1227_talks"
+    },
+    {
+     "who": "Iranian Foreign Ministry",
+     "says": "Direct talks are meaningless unless sanctions and the blockade are addressed.",
+     "source": "tg_irna_43713"
+    },
+    {
+     "who": "White House / Treasury",
+     "says": "Did not immediately respond to Reuters.",
+     "source": "am_1227_talks"
+    }
+   ]
+  },
+  {
+   "id": "jabalia-1227",
+   "date": "2026-12-27",
+   "region": "gaza",
+   "oblast": "Gaza Strip (north)",
+   "front": "Gaza & West Bank",
+   "type": "airstrike",
+   "status": "ONE_PARTY",
+   "title": "Wafa: Israeli air strike on Jabalia camp's al-Faluja area kills one Palestinian, wounds several",
+   "caption": "- Wafa, via Middle East Eye, reports an Israeli air strike on the western edge of Jabalia refugee camp killed one person; medical sources say several were wounded.\n- Reuters says Gaza's health ministry counted 10 Palestinians killed since Dec 26, including a child and a senior Hamas commander.\n- No IDF statement on this strike was found.",
+   "lat": 31.5272,
+   "lon": 34.4835,
+   "coordPrecision": "city",
+   "place": "Jabalia",
+   "read": "full",
+   "sources": [
+    {
+     "id": "mee_1227_jabalia",
+     "title": "Middle East Eye live blog, Israeli air strike kills one Palestinian in Gaza (Dec 27)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-air-strike-kills-one-palestinian-gaza"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Wafa / medical sources",
+     "says": "One killed and several wounded in an Israeli strike in al-Faluja, Jabalia.",
+     "source": "mee_1227_jabalia"
+    }
+   ]
+  },
+  {
+   "id": "riyadh-1227",
+   "date": "2026-12-27",
+   "region": "yemen",
+   "oblast": "Saudi Arabia (Riyadh, Jeddah, Jizan)",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "missile",
+   "status": "ONE_PARTY",
+   "title": "Houthis claim four operations on Riyadh power station, Jeddah port and a Jizan brigade; coalition says it downed three drones",
+   "caption": "- The Houthi armed forces say they hit Riyadh's eighth power station, four sites in Jeddah port, the 18th Brigade headquarters in Jizan and a second site in Riyadh, framing it as a response to Saudi strikes.\n- Saudi-led coalition spokesman Col. Turki al-Maliki says it intercepted three Houthi drones, two aimed at western Saudi Arabia and one at Riyadh.\n- No damage or casualty figures from Saudi authorities were found, and the Houthi claims were not independently verified.",
+   "lat": 24.6877,
+   "lon": 46.7219,
+   "coordPrecision": "oblast",
+   "place": "Riyadh",
+   "read": "full",
+   "sources": [
+    {
+     "id": "tg_army21ye_4303",
+     "title": "Houthi military spokesman Telegram (English), four operations in Riyadh, Jeddah and Jizan, Dec 27",
+     "url": "https://t.me/army21ye/4303"
+    },
+    {
+     "id": "mee_1227_coalition3",
+     "title": "Middle East Eye live blog, Saudi-led coalition says it intercepted three Houthi drones (Dec 27)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-three-houthi-drones-launched"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Houthi armed forces",
+     "says": "Four operations hit Riyadh's power station No. 8, Jeddah port, a Jizan brigade HQ and a Riyadh site.",
+     "source": "tg_army21ye_4303"
+    },
+    {
+     "who": "Saudi-led coalition",
+     "says": "Three Houthi drones were intercepted and destroyed.",
+     "source": "mee_1227_coalition3"
+    }
+   ]
+  },
+  {
+   "id": "beirut-1228",
+   "date": "2026-12-28",
+   "region": "lebanon",
+   "oblast": "Beirut",
+   "front": "Lebanon & Syria",
+   "type": "other",
+   "status": "UNVERIFIED",
+   "title": "Three blasts and a fire hit Beirut's Madi district; Hezbollah says a shoe-factory chemical reaction, Israel says no strikes",
+   "caption": "- AFP reports three blasts at about 1:20 am on Dec 28 and a smoke plume over a Hezbollah stronghold in south Beirut; initial reports cited Israeli air strikes.\n- Hezbollah MP Ibrahim al-Moussawi says a fire and chemical reaction involving thinner in a shoe factory caused the blasts, with no injuries, air strikes or assassinations.\n- An anonymous Israeli military official told AFP its forces conducted no new strikes overnight.\n- Hezbollah kept a security cordon around the site, so the cause could not be checked independently; this comes a day after Israel killed Hezbollah commander Mohammed Ali Sharaf (Abu Issa) south of Beirut.",
+   "lat": 33.8933,
+   "lon": 35.5016,
+   "coordPrecision": "city",
+   "place": "Beirut",
+   "read": "full",
+   "sources": [
+    {
+     "id": "am_1228_beirut",
+     "title": "Al-Monitor (AFP), Explosions in south Beirut caused by factory chemical reaction, Hezbollah says (Dec 27-28)",
+     "url": "https://www.al-monitor.com/originals/2026/12/explosions-south-beirut-caused-factory-chemical-reaction-hezbollah-says"
+    },
+    {
+     "id": "tg_tasnim_55965",
+     "title": "Tasnim English Telegram, Hezbollah: Beirut explosion not caused by Israeli attacks, Dec 28",
+     "url": "https://t.me/Tasnimnews_en/55965"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Hezbollah",
+     "says": "Blasts came from a chemical reaction in a shoe factory; no air strikes, assassinations or injuries.",
+     "source": "tg_tasnim_55965"
+    },
+    {
+     "who": "Israeli military official (anonymous, to AFP)",
+     "says": "No new Israeli strikes were carried out overnight.",
+     "source": "am_1228_beirut"
+    }
+   ]
+  },
+  {
+   "id": "khasab-1228",
+   "date": "2026-12-28",
+   "region": "gulf",
+   "oblast": "Strait of Hormuz",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "naval",
+   "status": "ONE_PARTY",
+   "title": "Iran's Navy says three more tankers hit mines east of Hormuz; IRGC Navy says two tankers hit near Kharg Island",
+   "caption": "- IRNA says the Iranian Navy announced three tankers caught fire after hitting mines overnight east of Hormuz, saying they entered a restricted area with their identification systems off.\n- Tasnim, citing the IRGC Navy, reports explosions on two tankers north of Kharg Island and west of Hormuz that it says were collaborating with the US Navy in ship-to-ship transfer; only the opening of that post was readable.\n- Names, flags and casualties were not given; no independent confirmation and no US statement was found.",
+   "lat": 26.1799,
+   "lon": 56.2477,
+   "coordPrecision": "oblast",
+   "place": "Khasab",
+   "read": "snippet",
+   "sources": [
+    {
+     "id": "tg_irna_43709",
+     "title": "IRNA English Telegram, Three oil tankers catch fire after striking naval mines east of Hormuz, Dec 28",
+     "url": "https://t.me/Irna_en/43709"
+    },
+    {
+     "id": "tg_tasnim_56070",
+     "title": "Tasnim English Telegram, IRGC Navy: explosions on two oil tankers north of Kharg Island and west of Hormuz, Dec 28",
+     "url": "https://t.me/Tasnimnews_en/56070"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Iranian Navy",
+     "says": "Three tankers hit mines and burned after entering a restricted area with transponders off.",
+     "source": "tg_irna_43709"
+    },
+    {
+     "who": "IRGC Navy",
+     "says": "Two tankers collaborating with the US Navy in ship-to-ship transfer exploded near Kharg Island.",
+     "source": "tg_tasnim_56070"
+    }
+   ]
   }
  ],
  "lanes": [
@@ -13938,34 +14280,34 @@
    "id": "hormuz-lane",
    "name": "Strait of Hormuz",
    "status": "DISPUTED",
-   "text": "Dec 27: the Iranian Army and Navy say two more tankers hit mines and burned east of the strait after entering a \"restricted area\", following two more claimed by the IRGC Navy on Dec 26; none was independently confirmed and no US statement was found.",
+   "text": "Dec 27-28: UKMTO reports a tanker struck by an unknown projectile 18 nm northeast of Khasab (crew safe); Iran's Navy says three more tankers hit mines east of the strait overnight and the IRGC Navy says two more burned near Kharg Island. Iran also says it downed a US drone near Qeshm; none of the mine claims was independently confirmed.",
    "sources": [
     {
-     "id": "tg_irna_43672",
-     "title": "IRNA English Telegram, two more tankers catch fire east of Hormuz (Iranian Navy), Dec 27",
-     "url": "https://t.me/Irna_en/43672"
+     "id": "mee_1227_ukmto",
+     "title": "Middle East Eye live blog, Tanker struck by unknown projectile off Oman's Khasab, UKMTO says (Dec 27)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-struck-unknown-projectile-omans-khasab-ukmto-says"
     },
     {
-     "id": "tg_irna_43669",
-     "title": "IRNA English Telegram, Iran's Army Navy says two tankers hit mines east of Hormuz, Dec 27",
-     "url": "https://t.me/Irna_en/43669"
+     "id": "tg_irna_43709",
+     "title": "IRNA English Telegram, Three oil tankers catch fire after striking naval mines east of Hormuz, Dec 28",
+     "url": "https://t.me/Irna_en/43709"
     },
     {
-     "id": "mee_1227_mines",
-     "title": "Middle East Eye live blog, Two tankers catch fire after hitting naval mines, Iran says (Dec 27)",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-tankers-catch-fire-after-hitting-naval-mines-iran-says"
+     "id": "tg_tasnim_56070",
+     "title": "Tasnim English Telegram, IRGC Navy: explosions on two oil tankers north of Kharg Island and west of Hormuz, Dec 28",
+     "url": "https://t.me/Tasnimnews_en/56070"
     }
    ],
    "claims": [
     {
-     "who": "Iranian Navy",
-     "says": "Two violating tankers hit naval mines and caught fire east of Hormuz.",
-     "source": "tg_irna_43672"
+     "who": "UKMTO",
+     "says": "A tanker was struck by an unknown projectile 18 nm northeast of Khasab; all crew safe.",
+     "source": "mee_1227_ukmto"
     },
     {
-     "who": "Iranian Army",
-     "says": "US support will not ensure the safety of vessels in the restricted area.",
-     "source": "mee_1227_mines"
+     "who": "Iranian Navy",
+     "says": "Three tankers hit mines east of Hormuz after entering a restricted area.",
+     "source": "tg_irna_43709"
     }
    ],
    "points": [
@@ -14004,34 +14346,34 @@
    "id": "red-sea-lane",
    "name": "Red Sea / Bab el-Mandeb",
    "status": "DISPUTED",
-   "text": "Dec 26-27: Saudi civil defence says debris from an intercepted missile killed two women in Riyadh, while the Houthis claim hits on Riyadh power stations and say Saudi jets flew 197 raids; the coalition says it downed two more Houthi drones on Dec 27 (claims, not independently verified). Fighting for Taiz continues.",
+   "text": "Dec 27: the Houthis claim four strikes on Riyadh, Jeddah port and Jizan and the coalition says it downed three Houthi drones; at least 18 died at a Taiz market, with Houthis and the Yemeni government blaming each other (claims, not independently verified).",
    "sources": [
     {
-     "id": "am_1226_riyadh",
-     "title": "Al-Monitor (AFP), Houthi missile debris kills 2 in Saudi capital (Dec 26)",
-     "url": "https://www.al-monitor.com/originals/2026/12/houthi-missile-debris-kills-2-saudi-capital"
+     "id": "tg_army21ye_4303",
+     "title": "Houthi military spokesman Telegram (English), four operations in Riyadh, Jeddah and Jizan, Dec 27",
+     "url": "https://t.me/army21ye/4303"
     },
     {
-     "id": "tg_army21ye_4296",
-     "title": "Houthi military spokesman Telegram (Arabic), 197 Saudi air strikes in 24 hours, Dec 26",
-     "url": "https://t.me/army21ye/4296"
+     "id": "mee_1227_coalition3",
+     "title": "Middle East Eye live blog, Saudi-led coalition says it intercepted three Houthi drones (Dec 27)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-three-houthi-drones-launched"
     },
     {
-     "id": "aj_1227_yemen",
-     "title": "Al Jazeera, Yemen gov’t forces launch air raids on Houthi targets in several provinces (Dec 27)",
-     "url": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces"
+     "id": "am_1227_taizmarket",
+     "title": "Al-Monitor (Reuters), Houthis, Yemeni government forces exchange blame over deadly Taiz market strike (Dec 27)",
+     "url": "https://www.al-monitor.com/originals/2026/12/houthis-yemeni-government-forces-exchange-blame-over-deadly-taiz-market-strike"
     }
    ],
    "claims": [
     {
-     "who": "Saudi civil defence",
-     "says": "Two women killed and 24 wounded in Riyadh by debris from an intercepted missile.",
-     "source": "am_1226_riyadh"
+     "who": "Houthi armed forces",
+     "says": "Four operations on Riyadh, Jeddah port and Jizan.",
+     "source": "tg_army21ye_4303"
     },
     {
-     "who": "Houthi military spokesman",
-     "says": "197 Saudi air raids in 24 hours across Sanaa and 11 governorates.",
-     "source": "tg_army21ye_4296"
+     "who": "Saudi-led coalition",
+     "says": "Intercepted three Houthi drones.",
+     "source": "mee_1227_coalition3"
     }
    ],
    "points": [
@@ -14105,10 +14447,15 @@
   {
    "label": "Gaza: killed since Oct 2023",
    "category": "casualties",
-   "asOf": "2026-12-27",
-   "asOfNote": "Dec 27, 2026",
+   "asOf": "2026-12-28",
+   "asOfNote": "Dec 28, 2026",
    "status": "DISPUTED",
    "rows": [
+    {
+     "who": "Gaza health ministry (Telegram, Dec 28)",
+     "value": "74,999 killed, 176,810 injured (does not separate fighters)",
+     "source": "tg_mohgaza_7868"
+    },
     {
      "who": "Gaza health ministry (Telegram, Dec 27)",
      "value": "74,993 killed, 176,804 injured (does not separate fighters)",
@@ -14124,8 +14471,9 @@
      "value": "No comparable total; says many killed were fighters"
     }
    ],
-   "note": "Figure was 74,982 on Dec 26, 74,968 on Dec 24 and 74,962 on Dec 23. Cumulative total as posted by the ministry on Dec 27.",
+   "note": "Figure was 74,993 on Dec 27, 74,982 on Dec 26 and 74,968 on Dec 24. Cumulative total as posted by the ministry on Dec 28.",
    "sources": [
+    "tg_mohgaza_7868",
     "tg_mohgaza_7862",
     "tg_mohgaza_7860",
     "tg_mohgaza_7858",
@@ -14142,10 +14490,15 @@
   {
    "label": "Gaza: killed since the Oct 10, 2025 ceasefire",
    "category": "casualties",
-   "asOf": "2026-12-27",
-   "asOfNote": "Dec 27, 2026 (Gaza health ministry Telegram; OCHA to Dec 14)",
+   "asOf": "2026-12-28",
+   "asOfNote": "Dec 28, 2026 (Gaza health ministry Telegram; OCHA to Dec 14)",
    "status": "DISPUTED",
    "rows": [
+    {
+     "who": "Gaza health ministry (Telegram, Dec 28)",
+     "value": "1,849 killed, 6,659 injured since the ceasefire; 861 bodies recovered; 6 deaths (3 new, 2 from earlier injuries, 1 recovered body) and 6 injuries reached hospitals in the 24 hours to Dec 28; 74,999 killed overall",
+     "source": "tg_mohgaza_7868"
+    },
     {
      "who": "Gaza health ministry (Telegram, Dec 27)",
      "value": "1,844 killed, 6,654 injured since the ceasefire; 860 bodies recovered; 11 deaths (10 new, one from earlier injuries) and 18 injuries reached hospitals in the 24 hours to Dec 27; 74,993 killed overall",
@@ -14208,6 +14561,7 @@
    ],
    "note": "UN verification lags; counts cover different periods. The MoH post dates the ceasefire to Oct 11; the map keeps the Oct 10 label. The Israeli military row dates from Nov 11 (Reuters).",
    "sources": [
+    "tg_mohgaza_7868",
     "tg_mohgaza_7862",
     "tg_mohgaza_7860",
     "tg_mohgaza_7858",
@@ -14240,22 +14594,23 @@
   {
    "label": "Lebanon: killed since Mar 2, 2026",
    "category": "casualties",
-   "asOf": "2026-12-20",
-   "asOfNote": "Dec 20, 2026 (ministry report via IRNA; counts Mar 2 to Dec 19)",
+   "asOf": "2026-12-28",
+   "asOfNote": "Dec 28, 2026 (ministry report via IRNA, announced Dec 27)",
    "status": "ONE_PARTY",
    "rows": [
     {
-     "who": "Lebanon Ministry of Public Health (via IRNA, Dec 20)",
-     "value": "4,393 killed, 12,441 injured between Mar 2 and Dec 19; 8,960 killed and over 30,677 injured since Oct 8, 2023",
-     "source": "tg_irna_43380"
+     "who": "Lebanon Ministry of Public Health (via IRNA, Dec 28)",
+     "value": "4,397 killed, 12,450 injured since Mar 2; 8,964 killed and 30,686 injured since Oct 2023",
+     "source": "tg_irna_43695"
     },
     {
      "who": "Hezbollah",
      "value": "Publishes no count of its dead"
     }
    ],
-   "note": "Ministry does not separate civilians and fighters. Read only through Iranian state news agency IRNA's relay of the ministry statement, not the ministry's own page.",
+   "note": "Ministry does not separate civilians and fighters. Previous figure: 4,393 killed to Dec 19. Read only through IRNA's relay of the ministry statement (it cites the Palestine Information Center), not the ministry's own page.",
    "sources": [
+    "tg_irna_43695",
     "tg_irna_43380",
     "moph_1012",
     "mtv_1012"
@@ -18349,6 +18704,106 @@
    "id": "tg_mohgaza_7862",
    "title": "Gaza Ministry of Health Telegram (Arabic), daily statistical report, Dec 27",
    "url": "https://t.me/MOHMediaGaza/7862"
+  },
+  {
+   "id": "tg_mohgaza_7868",
+   "title": "Gaza Ministry of Health Telegram, daily report Dec 28",
+   "url": "https://t.me/MOHMediaGaza/7868"
+  },
+  {
+   "id": "tg_irna_43695",
+   "title": "IRNA English Telegram, Lebanon death toll since March reaches 4,397 (Lebanese Health Ministry), Dec 28",
+   "url": "https://t.me/Irna_en/43695"
+  },
+  {
+   "id": "am_1228_beirut",
+   "title": "Al-Monitor (AFP), Explosions in south Beirut caused by factory chemical reaction, Hezbollah says (Dec 27-28)",
+   "url": "https://www.al-monitor.com/originals/2026/12/explosions-south-beirut-caused-factory-chemical-reaction-hezbollah-says"
+  },
+  {
+   "id": "tg_tasnim_55965",
+   "title": "Tasnim English Telegram, Hezbollah: Beirut explosion not caused by Israeli attacks, Dec 28",
+   "url": "https://t.me/Tasnimnews_en/55965"
+  },
+  {
+   "id": "am_1227_bekaa",
+   "title": "Al-Monitor (Reuters), Israel launches wave of strikes on eastern Lebanon (Dec 27)",
+   "url": "https://www.al-monitor.com/originals/2026/12/israel-launches-wave-strikes-eastern-lebanon-after-killing-hezbollah-military"
+  },
+  {
+   "id": "tg_idf_19673",
+   "title": "IDF Telegram, IDF dismantled Hezbollah weapons storage facility and missile-production site in Bekaa, Dec 27",
+   "url": "https://t.me/idfofficial/19673"
+  },
+  {
+   "id": "aj_1228_nabichit",
+   "title": "Al Jazeera, Israeli air strike interrupts live report in eastern Lebanon (Dec 28)",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/israeli-air-strike-interrupts-live-report-in-eastern-lebanon"
+  },
+  {
+   "id": "am_1227_taizmarket",
+   "title": "Al-Monitor (Reuters), Houthis, Yemeni government forces exchange blame over deadly Taiz market strike (Dec 27)",
+   "url": "https://www.al-monitor.com/originals/2026/12/houthis-yemeni-government-forces-exchange-blame-over-deadly-taiz-market-strike"
+  },
+  {
+   "id": "mee_1227_taiz18",
+   "title": "Middle East Eye live blog, Houthis say 18 killed in strike on Taiz, Yemen government denies blame (Dec 27)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-18-killed-strike-taiz-yemen-government-denies-blame"
+  },
+  {
+   "id": "tg_army21ye_4303",
+   "title": "Houthi military spokesman Telegram (English), four operations in Riyadh, Jeddah and Jizan, Dec 27",
+   "url": "https://t.me/army21ye/4303"
+  },
+  {
+   "id": "mee_1227_ukmto",
+   "title": "Middle East Eye live blog, Tanker struck by unknown projectile off Oman's Khasab, UKMTO says (Dec 27)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-struck-unknown-projectile-omans-khasab-ukmto-says"
+  },
+  {
+   "id": "tg_irna_43709",
+   "title": "IRNA English Telegram, Three oil tankers catch fire after striking naval mines east of Hormuz, Dec 28",
+   "url": "https://t.me/Irna_en/43709"
+  },
+  {
+   "id": "tg_tasnim_56070",
+   "title": "Tasnim English Telegram, IRGC Navy: explosions on two oil tankers north of Kharg Island and west of Hormuz, Dec 28",
+   "url": "https://t.me/Tasnimnews_en/56070"
+  },
+  {
+   "id": "tg_irna_43691",
+   "title": "IRNA English Telegram, Iranian Army downs US MQ-170 drone over Qeshm Island, Dec 27",
+   "url": "https://t.me/Irna_en/43691"
+  },
+  {
+   "id": "tg_tasnim_55941",
+   "title": "Tasnim English Telegram, Army's electronic warfare system shoots down US MQM-170 drone, Dec 27",
+   "url": "https://t.me/Tasnimnews_en/55941"
+  },
+  {
+   "id": "mee_1227_kurd",
+   "title": "Middle East Eye live blog (Reuters), Drone strike hits Iranian Kurdish opposition group camp in Iraq (Dec 27)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/explosive-laden-drone-hits-iranian-kurdish-opposition-group-camp-iraq"
+  },
+  {
+   "id": "am_1227_talks",
+   "title": "Al-Monitor (Reuters), US asked Iran for direct talks, says senior Iranian official (Dec 27)",
+   "url": "https://www.al-monitor.com/originals/2026/12/us-asked-iran-direct-talks-says-senior-iranian-official"
+  },
+  {
+   "id": "tg_irna_43713",
+   "title": "IRNA English Telegram, Direct talks with US meaningless without addressing sanctions: Iran, Dec 28",
+   "url": "https://t.me/Irna_en/43713"
+  },
+  {
+   "id": "mee_1227_jabalia",
+   "title": "Middle East Eye live blog, Israeli air strike kills one Palestinian in Gaza (Dec 27)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-air-strike-kills-one-palestinian-gaza"
+  },
+  {
+   "id": "mee_1227_coalition3",
+   "title": "Middle East Eye live blog, Saudi-led coalition says it intercepted three Houthi drones (Dec 27)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-three-houthi-drones-launched"
   }
  ]
 }
