@@ -2,10 +2,11 @@
  "schemaVersion": 1,
  "map": "sudan",
  "meta": {
-  "lastUpdated": "2026-12-28T07:22:36-05:00",
+  "lastUpdated": "2026-12-29T07:23:04-05:00",
   "coverage": "2026-10-19 to 2026-12-26",
   "notes": [
-   "Correction: fixed a wording error in gallabat-1225 (Libya (Tripoli) listed among the states backing Sudan; it is not 'Egypt-backed')."
+   "Refreshed Dec 29, 2026 (morning, Toronto) from MSF (via ReliefWeb), Al Jazeera and Radio Dabanga, all read in full.",
+   "Scheduled run was blocked at the clone step; landed by main-agent rescue under Aaron's Dec 12 standing approval."
   ]
  },
  "events": [
@@ -1920,7 +1921,7 @@
    "type": "ground",
    "status": "DISPUTED",
    "title": "Army and RSF both claim victory in cross-border battle at Gallabat",
-   "caption": "SAF said RSF forces crossed from Ethiopia at dawn on Dec 25 and attacked the Gallabat border crossing; SAF said the attack was repelled\nTasees spokesman Ahmed Taqad Lisan announced on Dec 28 that their forces control Gallabat, Um Kharayit and Kunaynah; pro-RSF media also claimed Basunda\nLocal sources told Sudan War Monitor the army withdrew to Jabal Dollar and the RSF holds Gallabat and Um Kharayit; RSF video showed its fighters at the border gate\nArtillery hit homes and fuel stations inside Ethiopia; about 50 wounded were seen at Genda Wuha hospital, per Reuters via a resident\nIOM: 4,975 people fled Gallabat on Dec 25 alone; 5,750 displaced in Basunda locality since Dec 5; residents also fled Gedaref city toward Wad Madani\nA Sukhoi jet struck the attacking forces along the border; RSF supporters claimed Turkish-made army drones were shot down at Gallabat on Dec 28\nOn Dec 27 Sudan's Security and Defence Council declared Ethiopia an “aggressor state”; Egypt, Saudi Arabia, Libya (Tripoli), Pakistan and Kuwait backed Sudan; Ethiopia denies backing the RSF\nUN humanitarian chief Denise Brown: thousands have fled in Gedaref, where 55,000 refugees and 150,000 displaced people already live",
+   "caption": "SAF said RSF forces crossed from Ethiopia at dawn on Dec 25 and attacked the Gallabat border crossing; SAF said the attack was repelled\nTasees spokesman Ahmed Taqad Lisan announced on Dec 28 that their forces control Gallabat, Um Kharayit and Kunaynah; pro-RSF media also claimed Basunda\nLocal sources told Sudan War Monitor the army withdrew to Jabal Dollar and the RSF holds Gallabat and Um Kharayit; RSF video showed its fighters at the border gate\nIOM (Dec 28): 8,300 people displaced in Basunda locality since Dec 5, and 1,760 in Eastern Gallabat locality since Dec 11, including 1,000 who fled Doka and nearby villages on Dec 27\nOn Dec 27 Sudan recalled its ambassador from Ethiopia for consultations and closed the Gallabat–Metema crossing; its defence minister accused Ethiopia of forces, camps, airports and logistics for the RSF\nEthiopian PM adviser Getachew Reda denied Friday's attack was launched from Ethiopian territory, acknowledging a past RSF presence he blamed on porous borders\nOn Dec 27 Sudan's Security and Defence Council declared Ethiopia an “aggressor state”; UN chief Guterres voiced grave concern on Dec 28 and called for an immediate halt to hostilities",
    "claims": [
     {
      "who": "Sudanese Armed Forces",
@@ -1972,6 +1973,16 @@
      "id": "swm_1228_east",
      "title": "Continued battles in eastern Sudan as Tasees forces take Gallabat and several areas (in Arabic)",
      "url": "https://sudanwarmonitor.com/p/bc0"
+    },
+    {
+     "id": "aj_1229_border",
+     "title": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
+     "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise"
+    },
+    {
+     "id": "dabanga_1228_recall",
+     "title": "Sudan recalls ambassador from Ethiopia, closes Galabat border crossing",
+     "url": "https://www.dabangasudan.org/en/all-news/article/sudan-recalls-ambassador-from-ethiopia-closes-galabat-border-crossing"
     }
    ],
    "read": "full"
@@ -2013,7 +2024,7 @@
    "type": "drone",
    "status": "UNVERIFIED",
    "title": "Drones damage Roseires youth centre and historic sports club",
-   "caption": "Drones struck Ed Damazin and El Roseires in Blue Nile state early on Dec 25.\nIn El Roseires the youth centre was hit: its kindergarten was destroyed and the main hall and theatre badly damaged; the historic Heart of the Lion sports club, founded in 1946, was also hit.\nState officials said there were no casualties; the report did not name who launched the drones.",
+   "caption": "Drones struck Ed Damazin and El Roseires in Blue Nile state early on Dec 25.\nIn El Roseires the youth centre was hit: its kindergarten was destroyed and the main hall and theatre badly damaged; the historic Heart of the Lion sports club, founded in 1946, was also hit.\nState officials said there were no casualties; the report did not name who launched the drones.\nMSF reported on Dec 28 that the same morning's strikes also hit Damazin: RSF drones struck the Karama 10 displacement camp, killing 3 people and injuring 53 (see damazin-1225)",
    "lat": 11.8659,
    "lon": 34.3869,
    "coordPrecision": "city",
@@ -2023,6 +2034,11 @@
      "id": "dabanga_1225_roseires",
      "title": "Sudan war: Drone strikes damage Blue Nile youth centre and historic sports club",
      "url": "https://www.dabangasudan.org/en/all-news/article/sudan-war-drone-strikes-damage-blue-nile-youth-centre-and-historic-sports-club"
+    },
+    {
+     "id": "msf_1228_damazin",
+     "title": "MSF Sudan: Teams respond to Christmas Day drone strikes in Blue Nile State",
+     "url": "https://reliefweb.int/report/sudan/msf-sudan-teams-respond-christmas-day-drone-strikes-blue-nile-state"
     }
    ],
    "read": "full"
@@ -2066,6 +2082,29 @@
      "source": "swm_1228_east"
     }
    ]
+  },
+  {
+   "id": "damazin-1225",
+   "title": "RSF drones hit Karama 10 displacement camp in Damazin, killing three, MSF says",
+   "date": "2026-12-25",
+   "place": "Damazin",
+   "lat": 11.7891,
+   "lon": 34.3592,
+   "coordPrecision": "city",
+   "region": "blue-nile",
+   "front": "Blue Nile & the south",
+   "oblast": "Blue Nile",
+   "type": "drone",
+   "status": "CONFIRMED",
+   "caption": "MSF said RSF drone attacks on Damazin on Dec 25 hit the Karama 10 displacement camp\nThree people were killed and 53 injured; MSF helped move the wounded to Damazin Teaching Hospital, some in critical condition\nThe drone struck less than 2.5 km from the site of MSF's mobile clinic in the camp\nKarama 10 shelters more than 60,000 people, with 100 to 120 more arriving daily as fighting spreads across Blue Nile, MSF said",
+   "sources": [
+    {
+     "id": "msf_1228_damazin",
+     "title": "MSF Sudan: Teams respond to Christmas Day drone strikes in Blue Nile State",
+     "url": "https://reliefweb.int/report/sudan/msf-sudan-teams-respond-christmas-day-drone-strikes-blue-nile-state"
+    }
+   ],
+   "read": "full"
   },
   {
    "id": "kauda-1226",
@@ -2157,7 +2196,7 @@
    ]
   },
   {
-   "asOf": "2026-12-23",
+   "asOf": "2026-12-28",
    "asOfNote": "Dec 23, 2026",
    "category": "humanitarian",
    "label": "Blue Nile: displaced people",
@@ -2192,6 +2231,10 @@
      "who": "IOM via UN News (Dec 23)",
      "value": "Blue Nile hosted more than 553,000 displaced people at the end of November; violence in the state has displaced more than 378,000 people since the start of the year, and the displaced total jumped by more than 50 per cent from the roughly 251,000 recorded on Nov 25",
      "source": "unnews_1223_bluenile"
+    },
+    {
+     "who": "IOM via MSF (statement, Dec 28)",
+     "value": "At least 258,657 people displaced in Blue Nile between mid-October and Dec 12, 2026; more than half a million people are now displaced within the state in total."
     }
    ],
    "sources": [
@@ -2663,6 +2706,21 @@
    "id": "swm_1228_east",
    "title": "Continued battles in eastern Sudan as Tasees forces take Gallabat and several areas (in Arabic)",
    "url": "https://sudanwarmonitor.com/p/bc0"
+  },
+  {
+   "id": "msf_1228_damazin",
+   "title": "MSF Sudan: Teams respond to Christmas Day drone strikes in Blue Nile State",
+   "url": "https://reliefweb.int/report/sudan/msf-sudan-teams-respond-christmas-day-drone-strikes-blue-nile-state"
+  },
+  {
+   "id": "aj_1229_border",
+   "title": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
+   "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise"
+  },
+  {
+   "id": "dabanga_1228_recall",
+   "title": "Sudan recalls ambassador from Ethiopia, closes Galabat border crossing",
+   "url": "https://www.dabangasudan.org/en/all-news/article/sudan-recalls-ambassador-from-ethiopia-closes-galabat-border-crossing"
   }
  ]
 }
