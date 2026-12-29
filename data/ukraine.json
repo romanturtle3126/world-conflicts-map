@@ -2,11 +2,11 @@
  "schemaVersion": 1,
  "map": "ukraine",
  "meta": {
-  "lastUpdated": "2026-12-28T06:04:37-05:00",
+  "lastUpdated": "2026-12-29T06:04:11-05:00",
   "coverage": "2026-10-10 to 2026-12-28",
   "notes": [
-   "Refreshed Dec 28, 2026 (about 6am Eastern Time) from the headline leads, Telegram previews (kpszsu, GeneralStaffZSU, mod_russia), Kyiv Independent articles, Ukrinform and the ISW assessment for Dec 27.",
-   "Not read: X posts (the embed service returns no post text); the Air Force's overnight launch tally for Dec 27-28 (not yet in the Telegram preview); ISW's Dec 28 assessment (not yet published). Pravda articles are often blocked, so some leads (Kherson blackout, Zaporizhzhia, Kharkiv, Sloviansk casualties) are covered only in the daily stat or not added.",
+   "Refreshed Dec 29, 2026 (about 6am Eastern Time) from the headline leads, Telegram previews (kpszsu, GeneralStaffZSU, mod_russia), Kyiv Independent, Ukrinform and Al Jazeera articles.",
+   "Not read: X posts; the Air Force's overnight launch tally for Dec 28-29 (not in the Telegram preview); ISW's Dec 28 assessment (not found); Ukrainska Pravda articles (blocked, so a reported rise in the Kremenchuk toll to three was not added).",
    "Coordinates are city-level or approximate (see coordPrecision); markers flagged 'oblast' are not geolocated.",
    "Casualty figures are as reported by the cited outlet at time of writing and may have been revised."
   ]
@@ -10290,18 +10290,121 @@
    "oblast": "Smolensk Oblast, Russia",
    "front": "Russia (rear)",
    "type": "deep-strike",
-   "status": "UNVERIFIED",
-   "title": "Reported Ukrainian missile strike on the Smolensk Aviation Plant",
-   "caption": "Kyiv Independent cites the monitoring channel Exilenova Plus reporting a massive fire at the Smolensk aerospace plant after a missile hit overnight.\nThe plant is sanctioned and, per Ukrainian military intelligence (HUR), makes Kh-59 and Kh-101 cruise missiles.\nKyiv Independent says the report is still developing; neither Ukraine's military nor Russian officials had confirmed the strike or the damage when it was published.",
+   "status": "ONE_PARTY",
+   "title": "Ukraine's General Staff confirms strike on the Smolensk Aviation Plant",
+   "caption": "Ukraine's General Staff says its forces hit the Smolensk Aviation Plant overnight on Dec 28; explosions and a fire engulfed the site.\nIt says the plant makes Kh-59 and Kh-101 missile parts and calls it a legitimate military target; damage is still being assessed.\nKyiv Independent earlier cited the monitoring channel Exilenova Plus reporting a massive fire.\nNo Russian statement on the plant was found; Al Jazeera says a drone attack damaged an industrial plant in Smolensk, without further detail.",
    "lat": 54.7783,
    "lon": 32.0509,
    "coordPrecision": "city",
    "place": "Smolensk",
+   "claims": [
+    {
+     "who": "Ukraine's General Staff",
+     "says": "Struck the Smolensk Aviation Plant overnight on Dec 28; fire at the site; damage being assessed.",
+     "source": "gs_smolensk_1228"
+    }
+   ],
    "sources": [
     {
      "id": "ki_smolensk_1228",
      "title": "Kyiv Independent: Ukrainian missiles reportedly strike Russian aerospace plant in Smolensk (Dec 28)",
      "url": "https://kyivindependent.com/ukrainian-missiles-reportedly-strike-russian-aerospace-plant-in-smolensk/"
+    },
+    {
+     "id": "gs_smolensk_1228",
+     "title": "General Staff of Ukraine (Telegram): strike on the plant that assembles missiles, Dec 28",
+     "url": "https://t.me/GeneralStaffZSU/43306"
+    },
+    {
+     "id": "ukrinform_smolensk_1228",
+     "title": "Ukrinform: General Staff confirms strike on Smolensk aircraft factory (Dec 28)",
+     "url": "https://www.ukrinform.net/rubric-ato/4199653-general-staff-confirms-strike-on-smolensk-aircraft-factory-producing-missiles-used-to-attack-ukraine.html"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "shostka-1228",
+   "date": "2026-12-28",
+   "region": "north",
+   "oblast": "Sumy",
+   "front": "North (Sumy)",
+   "type": "drone",
+   "status": "CONFIRMED",
+   "title": "Russian drone strike at a shelter entrance in Shostka kills 3",
+   "caption": "A Russian drone hit the entrance to a bomb shelter in Shostka, Sumy Oblast, on Dec 28.\nGovernor Oleh Hryhorov says three civilians died (a 52-year-old woman and men aged 34 and 48) and several others were injured.\nHe says the victims had come to work that morning; the third body was recovered from the rubble hours later.\nSearch and rescue work was continuing when Kyiv Independent published.",
+   "lat": 51.8643,
+   "lon": 33.4728,
+   "coordPrecision": "city",
+   "place": "Shostka",
+   "sources": [
+    {
+     "id": "ki_shostka_1228",
+     "title": "Kyiv Independent: 3 killed after Russian drone strikes entrance to shelter in Shostka, officials say (Dec 28)",
+     "url": "https://kyivindependent.com/3-killed-after-russian-drone-strikes-entrance-to-shelter-in-shostka-officials-say/"
+    },
+    {
+     "id": "ukrinform_shostka_1228",
+     "title": "Ukrinform: Death toll from Russian drone attacks on Shostka rises to three (Dec 28)",
+     "url": "https://www.ukrinform.net/rubric-ato/4199753-death-toll-from-russian-drone-attacks-on-shostka-rises-to-three.html"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "barvinkove-1228",
+   "date": "2026-12-28",
+   "region": "north",
+   "oblast": "Kharkiv",
+   "front": "North (Kharkiv)",
+   "type": "drone",
+   "status": "CONFIRMED",
+   "title": "Russian jet-powered drone sets two cars ablaze in Barvinkove, killing 4",
+   "caption": "Kharkiv Regional Prosecutor's Office says a strike at about 10:30 on Dec 28 set two civilian cars on fire; three men and a woman inside were killed.\nPreliminary information points to jet-powered drones; houses and an apartment building were also damaged.\nAl Jazeera reports the same toll for Barvinkove.\nProsecutors opened a war-crime investigation.",
+   "lat": 48.9052,
+   "lon": 37.0226,
+   "coordPrecision": "city",
+   "place": "Barvinkove",
+   "sources": [
+    {
+     "id": "ukrinform_barvinkove_1228",
+     "title": "Ukrinform: Four people killed in Russian strike on Kharkiv region (Dec 28)",
+     "url": "https://www.ukrinform.net/rubric-ato/4199679-four-people-killed-in-russian-strike-on-kharkiv-region.html"
+    },
+    {
+     "id": "aj_1228",
+     "title": "Al Jazeera: Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland (Dec 28)",
+     "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "kinburn-1228",
+   "date": "2026-12-28",
+   "region": "south",
+   "oblast": "Mykolaiv",
+   "front": "South",
+   "type": "other",
+   "status": "ONE_PARTY",
+   "title": "Ukraine says Russia forcibly removed 33 civilians from Kinburn Spit",
+   "caption": "Ukraine's Odesa Operational Tactical Group and Southern Defense Forces say Russian troops forcibly relocated at least 33 civilians from the occupied Kinburn Spit.\nThey say this followed a Ukrainian drone aid drop to about 85 trapped residents in early December, and that the civilians were taken to an FSB facility for 'filtration'.\nUkraine says Russia used the Christmas ceasefire to do it and warns of coerced false testimony.\nThese are Ukrainian military claims; Kyiv Independent did not verify them and no Russian response was found.\nThe marker is placed near Ochakiv; the spit itself is not geolocated.",
+   "lat": 46.6147,
+   "lon": 31.5451,
+   "coordPrecision": "approx",
+   "place": "Ochakiv",
+   "claims": [
+    {
+     "who": "Ukraine's Odesa Operational Tactical Group",
+     "says": "Russia forcibly removed over 30 civilians from Kinburn Spit to cover up a humanitarian crisis.",
+     "source": "ki_kinburn_1228"
+    }
+   ],
+   "sources": [
+    {
+     "id": "ki_kinburn_1228",
+     "title": "Kyiv Independent: Russia forcibly relocates over 30 civilians from Kinburn Spit, Ukrainian military says (Dec 28)",
+     "url": "https://kyivindependent.com/russia-forcibly-relocates-over-30-civilians-from-kinburn-spit-after-ukrainian-humanitarian-mission-delivers-aid-ukrainian-military-says/"
     }
    ],
    "read": "full"
@@ -10311,22 +10414,17 @@
   {
    "label": "Russian military personnel losses (cumulative, since Feb 24, 2022)",
    "category": "casualties",
-   "asOf": "2026-12-28",
+   "asOf": "2026-12-29",
    "status": "ONE_PARTY",
    "ukraine": {
-    "value": "About 1,709,386 killed and wounded as of Dec 28, including +1,635 over the past day (General Staff)",
-    "source": "gs_loss_1228"
+    "value": "About 1,711,000 (+1,614 in the past day), General Staff, Dec 29",
+    "source": "gs_loss_1229"
    },
    "russia": {
-    "value": "No official cumulative figure published",
+    "value": "No official figure published",
     "source": null
    },
-   "independent": [
-    {
-     "value": "285,023 named confirmed deaths (BBC Russian/Mediazona, Oct 30; a floor). Experts' estimate of actual deaths: 518,224-633,384",
-     "source": "bbcru_losses"
-    }
-   ]
+   "independent": []
   },
   {
    "label": "Ukrainian military losses (Oct 24-30, 2026)",
@@ -10345,22 +10443,17 @@
   {
    "label": "Russian equipment losses (cumulative)",
    "category": "equipment",
-   "asOf": "2026-12-28",
+   "asOf": "2026-12-29",
    "status": "ONE_PARTY",
    "ukraine": {
-    "value": "12,624 tanks; 26,573 AFVs; 53,957 artillery; 2,363 MLRS; 1,826 air defence; 457 aircraft; 356 helicopters; 656,817 operational-tactical UAVs (General Staff, Dec 28)",
-    "source": "gs_loss_1228"
+    "value": "12,628 tanks; 26,606 AFVs; 53,968 artillery; 2,363 MLRS; 1,827 air defence; 457 aircraft; 356 helicopters; 657,263 operational-tactical UAVs (General Staff, Dec 29)",
+    "source": "gs_loss_1229"
    },
    "russia": {
     "value": "No official figure published",
     "source": null
    },
-   "independent": [
-    {
-     "value": "Oryx visually-confirmed counts not retrieved for this snapshot",
-     "source": null
-    }
-   ]
+   "independent": []
   },
   {
    "label": "Territory change since Sep 1, 2026",
@@ -12281,6 +12374,36 @@
    "russia": {
     "value": "MoD claims 198 fixed-wing drones destroyed overnight over Belgorod, Bryansk, Voronezh, Kursk, Rostov oblasts, Krasnodar and Stavropol krais, Adygea, Crimea and the Black and Azov seas",
     "source": "mod_pvo_1228"
+   },
+   "independent": []
+  },
+  {
+   "label": "Russian drones and missiles launched at Ukraine (night of Dec 27-28)",
+   "category": "shootdowns",
+   "asOf": "2026-12-29",
+   "status": "ONE_PARTY",
+   "ukraine": {
+    "value": "Air Force: 197 drones overnight; 165 shot down or suppressed by 8 a.m. (per Kyiv Independent)",
+    "source": "ki_shostka_1228"
+   },
+   "russia": {
+    "value": "MoD says its drones struck transport, energy and port infrastructure on Dec 28; no launch numbers given",
+    "source": "mod_energy_1228b"
+   },
+   "independent": []
+  },
+  {
+   "label": "Ukrainian drones shot down over Russia (night of Dec 28-29)",
+   "category": "shootdowns",
+   "asOf": "2026-12-29",
+   "status": "ONE_PARTY",
+   "ukraine": {
+    "value": "No count published",
+    "source": null
+   },
+   "russia": {
+    "value": "MoD claims 21 fixed-wing drones destroyed overnight over Bryansk Oblast and Crimea; 29 more over Krasnodar Krai, Crimea and the Black Sea between 8:00 and 20:00 Moscow time on Dec 28",
+    "source": "mod_pvo_1229"
    },
    "independent": []
   }
@@ -15500,6 +15623,56 @@
    "id": "ki_smolensk_1228",
    "title": "Kyiv Independent: Ukrainian missiles reportedly strike Russian aerospace plant in Smolensk (Dec 28)",
    "url": "https://kyivindependent.com/ukrainian-missiles-reportedly-strike-russian-aerospace-plant-in-smolensk/"
+  },
+  {
+   "id": "gs_loss_1229",
+   "title": "General Staff of Ukraine (Telegram): Russian combat losses as of Dec 29",
+   "url": "https://t.me/GeneralStaffZSU/43311"
+  },
+  {
+   "id": "mod_pvo_1229",
+   "title": "Russian MoD (Telegram): overnight air-defence summary, Dec 29",
+   "url": "https://t.me/mod_russia/70368"
+  },
+  {
+   "id": "mod_energy_1228b",
+   "title": "Russian MoD (Telegram): strikes on transport, energy and port infrastructure, Dec 28",
+   "url": "https://t.me/mod_russia/70346"
+  },
+  {
+   "id": "ki_shostka_1228",
+   "title": "Kyiv Independent: 3 killed after Russian drone strikes entrance to shelter in Shostka, officials say (Dec 28)",
+   "url": "https://kyivindependent.com/3-killed-after-russian-drone-strikes-entrance-to-shelter-in-shostka-officials-say/"
+  },
+  {
+   "id": "ukrinform_shostka_1228",
+   "title": "Ukrinform: Death toll from Russian drone attacks on Shostka rises to three (Dec 28)",
+   "url": "https://www.ukrinform.net/rubric-ato/4199753-death-toll-from-russian-drone-attacks-on-shostka-rises-to-three.html"
+  },
+  {
+   "id": "ukrinform_barvinkove_1228",
+   "title": "Ukrinform: Four people killed in Russian strike on Kharkiv region (Dec 28)",
+   "url": "https://www.ukrinform.net/rubric-ato/4199679-four-people-killed-in-russian-strike-on-kharkiv-region.html"
+  },
+  {
+   "id": "aj_1228",
+   "title": "Al Jazeera: Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland (Dec 28)",
+   "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland"
+  },
+  {
+   "id": "gs_smolensk_1228",
+   "title": "General Staff of Ukraine (Telegram): strike on the plant that assembles missiles, Dec 28",
+   "url": "https://t.me/GeneralStaffZSU/43306"
+  },
+  {
+   "id": "ukrinform_smolensk_1228",
+   "title": "Ukrinform: General Staff confirms strike on Smolensk aircraft factory (Dec 28)",
+   "url": "https://www.ukrinform.net/rubric-ato/4199653-general-staff-confirms-strike-on-smolensk-aircraft-factory-producing-missiles-used-to-attack-ukraine.html"
+  },
+  {
+   "id": "ki_kinburn_1228",
+   "title": "Kyiv Independent: Russia forcibly relocates over 30 civilians from Kinburn Spit, Ukrainian military says (Dec 28)",
+   "url": "https://kyivindependent.com/russia-forcibly-relocates-over-30-civilians-from-kinburn-spit-after-ukrainian-humanitarian-mission-delivers-aid-ukrainian-military-says/"
   }
  ]
 }

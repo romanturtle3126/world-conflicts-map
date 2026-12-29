@@ -2,6 +2,17 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-29 06:04 Toronto — Ukraine — OK
+- Added 3 event(s):
+  - `shostka-1228` 2026-12-28 [CONFIRMED] Russian drone strike at a shelter entrance in Shostka kills 3
+  - `barvinkove-1228` 2026-12-28 [CONFIRMED] Russian jet-powered drone sets two cars ablaze in Barvinkove, killing 4
+  - `kinburn-1228` 2026-12-28 [ONE_PARTY] Ukraine says Russia forcibly removed 33 civilians from Kinburn Spit
+- Updated 1 event(s):
+  - `smolensk-1228` changed status, title, caption, sources, claims (status UNVERIFIED → ONE_PARTY)
+- Stats: 2 updated, 2 added
+- 10 new source link(s)
+- Totals: 350 events, 124 stats, 653 sources; coverage 2026-10-10 to 2026-12-28
+
 ## 2026-12-28 07:22 Toronto — Sudan — OK
 - Updated 1 event(s):
   - `gallabat-1225` changed caption
