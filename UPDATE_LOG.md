@@ -2,6 +2,19 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-29 06:36 Toronto — Middle East — OK
+- Added 6 event(s):
+  - `khasab-1229` 2026-12-28 [ONE_PARTY] Nakilat says Qatari LNG carrier Bu Samra hit by 'unidentified objects' in Hormuz; no one hurt
+  - `khasab-1229-2` 2026-12-29 [ONE_PARTY] IRGC Navy says three tankers on 'unauthorized routes' hit mines and burned in and near Hormuz
+  - `tubas-1228` 2026-12-28 [UNVERIFIED] Local media: Israeli soldiers kill 16-year-old in Tubas raid and withhold body; another teenager critical
+  - `gaza-1228` 2026-12-28 [ONE_PARTY] Gaza MoH says toll passes 75,000 after medic Anwar Abu Rayala killed; Anadolu says Israeli gunfire
+  - `sanaa-1228` 2026-12-28 [ONE_PARTY] Houthi spokesman says Saudi jets and missiles hit Yemen 204 times in 24 hours, killing dozens
+  - `tehran-1228` 2026-12-28 [ONE_PARTY] Iran says no talks with US until sanctions and naval blockade end, after Vance and Bessent offer direct talks
+- Stats: 2 updated, 0 added
+- Lanes: 1 updated
+- 10 new source link(s)
+- Totals: 423 events, 18 stats, 784 sources; coverage 2026-10-06 to 2026-12-29
+
 ## 2026-12-29 06:04 Toronto — Ukraine — OK
 - Added 3 event(s):
   - `shostka-1228` 2026-12-28 [CONFIRMED] Russian drone strike at a shelter entrance in Shostka kills 3
