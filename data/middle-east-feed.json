@@ -1,12 +1,12 @@
 {
  "meta": {
-  "lastUpdated": "2026-12-29T11:05:01+00:00",
+  "lastUpdated": "2026-12-29T11:37:02+00:00",
   "note": "Auto-pulled headlines. Unverified until reviewed.",
   "feeds": [
    {
     "source": "Al Jazeera",
     "ok": true,
-    "count": 5
+    "count": 6
    },
    {
     "source": "BBC News Middle East",
@@ -25,8 +25,8 @@
    },
    {
     "source": "France 24 Middle East",
-    "ok": true,
-    "count": 25
+    "ok": false,
+    "error": "HTTP 403"
    },
    {
     "source": "Al-Monitor",
@@ -71,7 +71,7 @@
    {
     "source": "Tasnim English (Telegram)",
     "ok": true,
-    "count": 3
+    "count": 4
    },
    {
     "source": "IRNA English (Telegram)",
@@ -81,6 +81,37 @@
   ]
  },
  "items": [
+  {
+   "headline": "Ben Gvir to head child rights committee after abuse of Palestinian children in prisons he oversaw",
+   "source": "Middle East Eye",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/ben-gvir-head-child-rights-committee-after-abuse-palestinian-children",
+   "date": "2026-12-29T11:35:04.000Z"
+  },
+  {
+   "headline": "UK says it cannot support US strikes on Cuba",
+   "source": "Middle East Eye",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/uk-says-it-cannot-support-us-strikes-cuba",
+   "date": "2026-12-29T11:31:02.000Z"
+  },
+  {
+   "headline": "Israeli forces shoot dead 10-year-old Palestinian girl in northern Gaza",
+   "source": "Middle East Eye",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-shoot-dead-10-year-old-palestinian-girl-northern-gaza",
+   "date": "2026-12-29T11:26:41.000Z"
+  },
+  {
+   "headline": "Denial of criticism attributed to the Navy Commander of the IRGC 🔹Following the publication of an online interview in which criticism of the “Be Vaqt Iran” program was attributed to the Navy Commander of the IRGC using specific wording, the Public Relations Office of the…",
+   "source": "Tasnim English (Telegram)",
+   "official": "Iran (IRGC-affiliated Tasnim)",
+   "link": "https://t.me/Tasnimnews_en/56314",
+   "date": "2026-12-29T11:20:34.000Z"
+  },
+  {
+   "headline": "Gaza tents flooded as officials warn storm poses ‘extreme danger’",
+   "source": "Al Jazeera",
+   "link": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger?traffic_source=rss",
+   "date": "2026-12-29T10:59:24.000Z"
+  },
   {
    "headline": "Tehran sees 'misunderstandings' with Baghdad as Iraq moves to disarm Iran-allied groups",
    "source": "Al-Monitor",
@@ -271,12 +302,6 @@
    "source": "Al-Monitor",
    "link": "https://www.al-monitor.com/originals/2026/12/iran-says-no-talks-us-unless-sanctions-lifted-naval-blockade-ended",
    "date": "2026-12-29T04:46:29.000Z"
-  },
-  {
-   "headline": "Death toll in Gaza Strip reaches 75,000, health ministry says",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says",
-   "date": "2026-12-29T00:47:40.000Z"
   },
   {
    "headline": "Palestinian detainee hospitalized after stabbing by Israeli soldiers during arrest, local media reports",
@@ -473,23 +498,11 @@
    "date": "2026-12-28T16:46:55.000Z"
   },
   {
-   "headline": "No, Israel isn’t getting ready to ban Christianity",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/middle-east/20261228-israel-ready-ban-christianity",
-   "date": "2026-12-28T16:42:36.000Z"
-  },
-  {
    "headline": "شن الطيران الحربي السعودي خلال الـ24 ساعة الماضية 204 غارةً جويةً وصاروخاً استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات تعز ولحج ومأرب وذمار وصعدة والجوف والضالع وعمران وذلك من خلال طائرات \"F-15\" و \"تايفون\" أقلعت من قاعدتي خميس مشيط والطائف والعدوان الصاروخي من نجران…",
    "source": "Houthi military spokesman (Telegram)",
    "official": "Houthis (Yemeni Armed Forces)",
    "link": "https://t.me/army21ye/4308",
    "date": "2026-12-28T16:42:08.000Z"
-  },
-  {
-   "headline": "Israel to promote children's mental health at Unicef after killing nearly 22,000 children in Gaza",
-   "source": "Middle East Eye",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-promote-childrens-mental-health-unicef-after-killing-nearly-22000",
-   "date": "2026-12-28T16:32:44.000Z"
   },
   {
    "headline": "🖥 Leader’s adviser: US behavior toward Cuba reflects ‘law of the jungle’ 📌 Tehran, IRNA – Mohammad Mokhber, an adviser to the Leader of the Islamic Revolution, has described US behavior toward Cuba and President Donald Trump’s threats against the country as an example of…",
@@ -503,12 +516,6 @@
    "source": "Al-Monitor",
    "link": "https://www.al-monitor.com/originals/2026/12/iran-hezbollah-condemn-us-strikes-cuba-gulf-states-stay-silent-what-know",
    "date": "2026-12-28T16:09:29.000Z"
-  },
-  {
-   "headline": "Israel to promote children's mental health at Unicef after killing nearly 22,000 children in Gaza",
-   "source": "Middle East Eye",
-   "link": "https://www.middleeasteye.net/news/israel-promote-childrens-mental-health-unicef-after-killing-nearly-22000-children-gaza",
-   "date": "2026-12-28T16:09:06.000Z"
   },
   {
    "headline": "Trump’s admission: I believe a war against Iran wouldn’t be popular @TasnimNews",
@@ -537,12 +544,6 @@
    "official": "Iran (IRGC-affiliated Tasnim)",
    "link": "https://t.me/Tasnimnews_en/56124",
    "date": "2026-12-28T15:52:23.000Z"
-  },
-  {
-   "headline": "Palestinian death toll in Gaza reaches 75,000: Health Ministry",
-   "source": "Middle East Eye",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-death-toll-gaza-reached-75000-health-ministry",
-   "date": "2026-12-28T15:52:03.000Z"
   },
   {
    "headline": "Trump invokes Iran, drone threats to explain US attack on Cuba",
@@ -786,12 +787,6 @@
    "date": "2026-12-28T09:28:03.000Z"
   },
   {
-   "headline": "Israel's Eisenkot orders task force to tackle violence after 100 arrested during anti-govt riots",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/middle-east/20261228-israel-s-eisenkot-orders-task-force-to-tackle-violence-after-100-arrested-during-anti-govt-riots",
-   "date": "2026-12-28T09:04:25.000Z"
-  },
-  {
    "headline": "🌍 Direct talks with US meaningless without addressing sanctions: Iran 📌 Tehran, IRNA – Iran’s Foreign Ministry spokesperson says direct negotiations with the United States would be meaningless unless the issue of sanctions and the economic blockade is addressed. Esmaeil…",
    "source": "IRNA English (Telegram)",
    "official": "Iran (state agency IRNA)",
@@ -881,12 +876,6 @@
    "official": "Iran (state agency IRNA)",
    "link": "https://t.me/Irna_en/43695",
    "date": "2026-12-28T05:54:41.000Z"
-  },
-  {
-   "headline": "Explosions in south Beirut caused by factory chemical reaction, Hezbollah says",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/middle-east/20261228-live-explosions-in-south-beirut-caused-by-factory-chemical-reaction-hezbollah-says",
-   "date": "2026-12-28T03:33:01.000Z"
   },
   {
    "headline": "Hezbollah: Beirut explosion not caused by Israeli attacks Ibrahim al-Mousawi, Hezbollah’s spokesperson: 🔹What happened in southern Beirut was not the result of Israeli bombings or attacks. 🔹A chemical reaction in a laboratory led to fires and explosions in southern Beirut.…",
@@ -1167,77 +1156,16 @@
    "date": "2026-12-27T14:26:24.000Z"
   },
   {
-   "headline": "The Governor of Israel’s Central Bank has resigned 🔹Amir Yaron, Governor of the Bank of Israel, announced his resignation today via a letter posted on the bank’s website. @TasnimNews",
-   "source": "Tasnim English (Telegram)",
-   "official": "Iran (IRGC-affiliated Tasnim)",
-   "link": "https://t.me/Tasnimnews_en/55902",
-   "date": "2026-12-27T14:02:13.000Z"
-  },
-  {
-   "headline": "Hezbollah commander killed near Beirut",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/hezbollah-commander-killed-near-beirut",
-   "date": "2026-12-27T13:36:18.000Z"
-  },
-  {
-   "headline": "Hezbollah says commander’s killing by Israel will have ‘dangerous consequences’ on region",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/middle-east/20261227-hezbollah-says-commander-s-killing-by-israel-will-have-dangerous-consequences",
-   "date": "2026-12-27T10:57:39.000Z"
-  },
-  {
-   "headline": "Israel: Gadi Eisenkot holds emergency meeting",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/israel-gadi-eisenkot-holds-emergency-meeting",
-   "date": "2026-12-27T09:52:58.000Z"
-  },
-  {
-   "headline": "Pro-Netanyahu supporters clash with police, set fires",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/pro-netanyahu-supporters-clash-with-police-set-fires",
-   "date": "2026-12-27T09:51:51.000Z"
-  },
-  {
-   "headline": "Hezbollah confirms death of chief of staff in Israeli strike",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/hezbollah-confirms-death-of-chief-of-staff-in-israeli-strike",
-   "date": "2026-12-27T09:31:58.000Z"
-  },
-  {
    "headline": "Beirut flights to resume after street protests stopped air travel",
    "source": "BBC News Middle East",
    "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-27T09:18:03.000Z"
   },
   {
-   "headline": "Three explosions heard in Hezbollah stronghold in south Beirut",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut",
-   "date": "2026-12-27T06:03:18.000Z"
-  },
-  {
-   "headline": "Thousands rally against Israel's new government, sparking clashes with police",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/middle-east/20261226-thousands-rally-against-israel-s-new-govt-sparking-clashes-with-police",
-   "date": "2026-12-26T21:11:41.000Z"
-  },
-  {
-   "headline": "Hezbollah supporters keep up Beirut airport roads blockade in fresh protests",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests",
-   "date": "2026-12-26T19:35:39.000Z"
-  },
-  {
    "headline": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
    "source": "BBC News Middle East",
    "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-26T19:03:59.000Z"
-  },
-  {
-   "headline": "Israeli strikes on Gaza kill at least 11, including child",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence",
-   "date": "2026-12-26T18:17:40.000Z"
   },
   {
    "headline": "Christmas in Gaza: Wishes of peace and justice for all",
@@ -1250,12 +1178,6 @@
    "source": "UN News Middle East",
    "link": "https://news.un.org/feed/view/en/story/2026/12/1169056",
    "date": "2026-12-25T12:00:00.000Z"
-  },
-  {
-   "headline": "Bethlehem marks Christmas with hopes for a better future in the occupied West Bank",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/middle-east/20261224-bethlehem-celebrates-christmas-with-hopes-for-post-war-future-in-occupied-west-bank",
-   "date": "2026-12-24T13:07:40.000Z"
   },
   {
    "headline": "Grotto believed to be birthplace of Jesus gets first makeover for 600 years",
@@ -1282,28 +1204,10 @@
    "date": "2026-12-23T13:54:28.000Z"
   },
   {
-   "headline": "US President: \"No immediate plan\" for more stikres on Iran",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/us-president-no-immediate-plan-for-more-stikres-on-iran",
-   "date": "2026-12-23T12:11:20.000Z"
-  },
-  {
    "headline": "Iran: Repression intensifies a year after protest crackdown",
    "source": "UN News Middle East",
    "link": "https://news.un.org/feed/view/en/story/2026/12/1169062",
    "date": "2026-12-23T12:00:00.000Z"
-  },
-  {
-   "headline": "Hezbollah supporters block roads in escalated anti-government protests in Beirut",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut",
-   "date": "2026-12-23T08:10:13.000Z"
-  },
-  {
-   "headline": "Trump has 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot",
-   "date": "2026-12-23T00:39:40.000Z"
   },
   {
    "headline": "U.S. Forces Disable Non-Compliant Merchant Vessel in Gulf of Oman",
@@ -1312,28 +1216,10 @@
    "date": "2026-12-22T20:49:26.000Z"
   },
   {
-   "headline": "Lebanon: French president has vowed to support government",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/lebanon-french-president-has-vowed-to-support-government",
-   "date": "2026-12-22T17:12:37.000Z"
-  },
-  {
    "headline": "Houthis and Yemen government trade blame after strike kills 17",
    "source": "BBC News Middle East",
    "link": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-22T17:11:51.000Z"
-  },
-  {
-   "headline": "Macron pledges support for Lebanese reconstruction",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/video/20261222-macron-pledges-support-for-lebanese-reconstruction",
-   "date": "2026-12-22T16:46:12.000Z"
-  },
-  {
-   "headline": "Knesset to probe claims of Iran strike",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/knesset-to-probe-claims-of-iran-strike",
-   "date": "2026-12-22T16:10:32.000Z"
   },
   {
    "headline": "Iran blames US for deadly drone strike in Iraq",
@@ -1348,40 +1234,10 @@
    "date": "2026-12-22T12:00:00.000Z"
   },
   {
-   "headline": "Gadi Eisenkot to meet with Trump in Florida",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/gadi-eisenkot-to-meet-with-trump-in-florida",
-   "date": "2026-12-22T09:27:48.000Z"
-  },
-  {
-   "headline": "Prominent arrests over 2020 Beirut blast",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/prominent-arrests-over-2020-beirut-blast",
-   "date": "2026-12-22T09:26:53.000Z"
-  },
-  {
-   "headline": "Emmanuel Macron visits French troops in Lebanon",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/emmanuel-macron-visits-french-troops-in-lebanon",
-   "date": "2026-12-22T09:25:38.000Z"
-  },
-  {
    "headline": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
    "source": "BBC News Middle East",
    "link": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-22T06:00:17.000Z"
-  },
-  {
-   "headline": "Trump and Eisenkot discuss Hamas, Syria and Lebanon in first face-to-face talks",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/middle-east/20261222-live-un-raises-appeal-to-4-6-billion-in-2027-as-gazans-struggle-to-survive",
-   "date": "2026-12-22T04:33:21.000Z"
-  },
-  {
-   "headline": "Israel's Eisenkot to meet Trump for first time, seeking reset in ties after Netanyahu",
-   "source": "France 24 Middle East",
-   "link": "https://www.france24.com/en/middle-east/20261222-israel-s-eisenkot-to-meet-trump-for-first-time-seeking-reset-in-ties-after-netanyahu",
-   "date": "2026-12-22T02:05:19.000Z"
   },
   {
    "headline": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
