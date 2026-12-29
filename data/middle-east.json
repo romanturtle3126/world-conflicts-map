@@ -2,12 +2,11 @@
  "schemaVersion": 1,
  "map": "middle-east",
  "meta": {
-  "lastUpdated": "2026-12-28T06:37:53-05:00",
-  "coverage": "2026-10-06 to 2026-12-28",
+  "lastUpdated": "2026-12-29T06:36:07-05:00",
+  "coverage": "2026-10-06 to 2026-12-29",
   "notes": [
-   "Second pass: re-sends riyadh-1227 and red-sea-lane, quarantined in the first pass for a source id clash; the other items of this refresh merged in the first pass.",
-   "Refreshed Dec 28 2026 (about 7:45 am Eastern Time) from the headline leads file, IDF, State of Israel/PMO, IRNA, Tasnim, Gaza MoH and Houthi military spokesman Telegram posts (read via t.me embeds), Reuters and AFP copy via Al-Monitor, Middle East Eye live blog (incl. UKMTO and Reuters items), Al Jazeera, and the OCHA oPt updates page.",
-   "Not read: UKMTO site (403; the Dec 27 warning was read only as relayed by Middle East Eye); ISW/CTP site (403; its Dec 28 update not found, search shows none since Dec 24); CENTCOM site (403; no new CENTCOM release in the feed since Dec 22); X (search returned no usable posts, nothing read through the embed service). OCHA oPt lists no situation report after Dec 18, only the Dec 22 appeal and Dec 24 monitoring report, not opened. Tasnim's Dec 28 IRGC tanker post was readable only as an opening. IDF Dec 28 Gaza summary post readable only as a headline. Brent, Suez lane and Hormuz traffic not refreshed: no new data read.",
+   "Refreshed Dec 29, 2026 (about 7:00 AM Eastern Time) from the headline leads file, all official items in it (IDF, Israel/PMO, CENTCOM, Gaza MoH, Houthi spokesman, Tasnim, IRNA), Al Jazeera, Al-Monitor (Reuters), Middle East Eye and Critical Threats/ISW Iran Update of Dec 28.",
+   "Not read: UKMTO (site blocked by security service), ISW front page (blocked; the Critical Threats copy was read), France 24 (access denied), UN OCHA oPt (updates index opened, no newer situation report identified), X posts (no direct access). Iran/Houthi/Gaza claims come from their Telegram channels and are that party's claim only.",
    "Marker positions are approximate (see coordPrecision)."
   ]
  },
@@ -14273,6 +14272,204 @@
      "source": "tg_tasnim_56070"
     }
    ]
+  },
+  {
+   "id": "khasab-1229",
+   "date": "2026-12-28",
+   "region": "gulf",
+   "oblast": "Strait of Hormuz",
+   "front": "Iran war / Gulf / Yemen",
+   "read": "full",
+   "type": "naval",
+   "status": "ONE_PARTY",
+   "title": "Nakilat says Qatari LNG carrier Bu Samra hit by 'unidentified objects' in Hormuz; no one hurt",
+   "caption": "- Qatar Gas Transport Company (Nakilat) said the Bu Samra gas carrier was hit by multiple unidentified objects while transiting the Strait of Hormuz on Monday; none of the crew was hurt.\n- Nakilat said it would assess any pollution or environmental impact and criticised any action that endangers seafarers and shipping.\n- Al Jazeera calls it the fourth incident involving a Qatari gas carrier in Gulf waters this month; the Al Shamal was hit on Dec 22 and Qatar wrote to the UN blaming Iran for that attack.\n- No attacker was named for the Bu Samra and no independent confirmation was found.",
+   "lat": 26.1799,
+   "lon": 56.2477,
+   "coordPrecision": "oblast",
+   "place": "Khasab",
+   "sources": [
+    {
+     "id": "aj_1229_nakilat",
+     "title": "Al Jazeera: Qatari gas carrier struck by unidentified objects in Strait of Hormuz (Dec 29)",
+     "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Qatar Gas Transport Co (Nakilat)",
+     "says": "Bu Samra was struck by multiple unidentified objects in Hormuz on Dec 28; no crew injured.",
+     "source": "aj_1229_nakilat"
+    }
+   ]
+  },
+  {
+   "id": "tubas-1228",
+   "date": "2026-12-28",
+   "region": "westbank",
+   "oblast": "West Bank",
+   "front": "Gaza & West Bank",
+   "read": "full",
+   "type": "ground",
+   "status": "UNVERIFIED",
+   "title": "Local media: Israeli soldiers kill 16-year-old in Tubas raid and withhold body; another teenager critical",
+   "caption": "- Middle East Eye, citing local media, reports soldiers killed Mohammad Mustafa Masaid, 16, in a raid on Tubas on Monday and withheld his body.\n- A second 16-year-old was reported in critical condition after being shot.\n- The report says a 16-year-old, Mohammad Daraghmeh, was killed in a raid on Tubas on Dec 22.\n- No Israeli military statement was found for this raid; no independent confirmation. No party claim found.",
+   "lat": 32.3209,
+   "lon": 35.3699,
+   "coordPrecision": "city",
+   "place": "Tubas",
+   "sources": [
+    {
+     "id": "mee_1228_tubas",
+     "title": "Middle East Eye live blog: Israeli soldiers kill 16-year-old Palestinian in West Bank, withhold body (Dec 28)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-soldiers-kill-16-year-old-palestinian-withhold-body-west-bank"
+    }
+   ]
+  },
+  {
+   "id": "gaza-1228",
+   "date": "2026-12-28",
+   "region": "gaza",
+   "oblast": "Gaza Strip",
+   "front": "Gaza & West Bank",
+   "read": "full",
+   "type": "other",
+   "status": "ONE_PARTY",
+   "title": "Gaza MoH says toll passes 75,000 after medic Anwar Abu Rayala killed; Anadolu says Israeli gunfire",
+   "caption": "- The Gaza health ministry said the toll since the war began reached 75,000 with the death of medic Anwar Abu Rayala; its Dec 29 daily report gives 75,002 killed and 176,817 injured.\n- Since the Oct 2025 ceasefire the ministry counts 1,851 killed and 6,666 injured.\n- Middle East Eye, citing Anadolu, says Israeli gunfire killed Abu Rayala in the Sudaniya area of northern Gaza on Monday, and that a 10-year-old girl died after being shot in Beit Lahia.\n- The ministry does not separate fighters from civilians; the Israeli military did not comment on these cases in the sources read.\n- No independent verification of individual deaths. No party claim found.",
+   "lat": 31.5464,
+   "lon": 34.4951,
+   "coordPrecision": "approx",
+   "place": "Beit Lahia",
+   "sources": [
+    {
+     "id": "tg_mohgaza_7869",
+     "title": "Gaza Ministry of Health Telegram, toll rises to 75,000 (Dec 28)",
+     "url": "https://t.me/MOHMediaGaza/7869"
+    },
+    {
+     "id": "tg_mohgaza_7870",
+     "title": "Gaza Ministry of Health Telegram, daily statistical report (Dec 29)",
+     "url": "https://t.me/MOHMediaGaza/7870"
+    },
+    {
+     "id": "mee_1229_gaza75k",
+     "title": "Middle East Eye: With killing of doctor, death toll of Israel's genocide in Gaza exceeds 75,000 (Dec 29)",
+     "url": "https://www.middleeasteye.net/news/gaza-genocide-death-toll-exceeds-75000-israel-kills-doctor"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Gaza Ministry of Health",
+     "says": "Toll since the war began reached 75,000 on Dec 28 and 75,002 on Dec 29; 1,851 killed since the ceasefire.",
+     "source": "tg_mohgaza_7870"
+    }
+   ]
+  },
+  {
+   "id": "sanaa-1228",
+   "date": "2026-12-28",
+   "region": "yemen",
+   "oblast": "Yemen",
+   "front": "Iran war / Gulf / Yemen",
+   "read": "full",
+   "type": "airstrike",
+   "status": "ONE_PARTY",
+   "title": "Houthi spokesman says Saudi jets and missiles hit Yemen 204 times in 24 hours, killing dozens",
+   "caption": "- Houthi military spokesman Yahya Saree said Saudi F-15 and Typhoon jets and missiles from Najran carried out 204 strikes on Sanaa and eight governorates including Taiz, Lahij and Marib in 24 hours.\n- He said dozens of civilians, including women and children, were killed or wounded and put the total since the escalation at 9,834 strikes.\n- No Saudi or coalition statement on these strikes was found and the figures are unverified.",
+   "lat": 15.3545,
+   "lon": 44.2065,
+   "coordPrecision": "oblast",
+   "place": "Sanaa",
+   "sources": [
+    {
+     "id": "tg_army21ye_4308",
+     "title": "Houthi military spokesman Telegram, 204 Saudi air strikes and missiles in 24 hours (Dec 28)",
+     "url": "https://t.me/army21ye/4308"
+    },
+    {
+     "id": "mee_1228_saudi_yemen",
+     "title": "Middle East Eye live blog: Saudi attacks on Yemen kill, wound civilians, including children, Houthis say (Dec 28)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-attacks-targeted-civilians-killed-children-yemen-houthis-say"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Houthis (military spokesman)",
+     "says": "Saudi jets and missiles carried out 204 strikes in 24 hours, killing or wounding dozens of civilians.",
+     "source": "tg_army21ye_4308"
+    }
+   ]
+  },
+  {
+   "id": "tehran-1228",
+   "date": "2026-12-28",
+   "region": "iran-war",
+   "oblast": "Iran",
+   "front": "Iran war / Gulf / Yemen",
+   "read": "full",
+   "type": "diplomacy",
+   "status": "ONE_PARTY",
+   "title": "Iran says no talks with US until sanctions and naval blockade end, after Vance and Bessent offer direct talks",
+   "caption": "- Iran's Foreign Ministry spokesman Esmaeil Baghaei said Iran will not negotiate unless sanctions are lifted, the US naval blockade ends and war on all fronts stops.\n- He said the US message offered direct talks that excluded the blockade and sanctions; an Iranian security official said Iran answered by repeating its seven conditions.\n- Axios reported that Vice President Vance and Treasury Secretary Bessent sent a written offer of direct talks; the White House, VP's office and Treasury did not respond to Reuters.\n- Critical Threats/ISW says Iran remains unwilling to compromise and that Mohsen Rezaei doubts a lasting deal is viable.",
+   "lat": 35.6944,
+   "lon": 51.4215,
+   "coordPrecision": "city",
+   "place": "Tehran",
+   "sources": [
+    {
+     "id": "am_1228_talks",
+     "title": "Al-Monitor (Reuters): Iran says no talks with US unless sanctions lifted, naval blockade ended (Dec 28)",
+     "url": "https://www.al-monitor.com/originals/2026/12/iran-says-no-talks-us-unless-sanctions-lifted-naval-blockade-ended"
+    },
+    {
+     "id": "ct_1228",
+     "title": "Critical Threats / ISW: Iran Update, December 28, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-28-2026"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Iran (Foreign Ministry)",
+     "says": "No talks unless sanctions are lifted, the blockade ends and war on all fronts stops; the US offer excluded these.",
+     "source": "am_1228_talks"
+    },
+    {
+     "who": "United States",
+     "says": "No on-record response found; Axios reports Vance and Bessent offered direct talks without immediate sanctions or blockade relief.",
+     "source": "ct_1228"
+    }
+   ]
+  },
+  {
+   "id": "khasab-1229-2",
+   "date": "2026-12-29",
+   "region": "gulf",
+   "oblast": "Strait of Hormuz",
+   "front": "Iran war / Gulf / Yemen",
+   "read": "full",
+   "type": "naval",
+   "status": "ONE_PARTY",
+   "title": "IRGC Navy says three tankers on 'unauthorized routes' hit mines and burned in and near Hormuz",
+   "caption": "- IRNA says the IRGC Navy announced three tankers that tried to pass through the strait on unauthorized routes at the same time hit naval mines, exploded and caught fire.\n- It says one was north of Khasab and two west of the strait, and that they did so despite US fighter-jet air cover.\n- No names, flags or casualties were given; no independent confirmation or US statement was found.",
+   "lat": 26.1799,
+   "lon": 56.2477,
+   "coordPrecision": "oblast",
+   "place": "Khasab",
+   "sources": [
+    {
+     "id": "tg_irna_43734",
+     "title": "IRNA English Telegram, Three oil tankers explode west of Strait of Hormuz, north of Khasab, Dec 29",
+     "url": "https://t.me/Irna_en/43734"
+    }
+   ],
+   "claims": [
+    {
+     "who": "IRGC Navy",
+     "says": "Three tankers on unauthorized routes hit naval mines and burned; US jets provided air cover.",
+     "source": "tg_irna_43734"
+    }
+   ]
   }
  ],
  "lanes": [
@@ -14280,34 +14477,39 @@
    "id": "hormuz-lane",
    "name": "Strait of Hormuz",
    "status": "DISPUTED",
-   "text": "Dec 27-28: UKMTO reports a tanker struck by an unknown projectile 18 nm northeast of Khasab (crew safe); Iran's Navy says three more tankers hit mines east of the strait overnight and the IRGC Navy says two more burned near Kharg Island. Iran also says it downed a US drone near Qeshm; none of the mine claims was independently confirmed.",
+   "text": "Dec 28-29: Nakilat says its LNG carrier Bu Samra was hit by unidentified objects in the strait (crew safe), and the IRGC Navy says three more tankers hit mines near Khasab and west of the strait. UKMTO reported a tanker struck by an unknown projectile on Dec 27; none of the mine claims was independently confirmed.",
    "sources": [
+    {
+     "id": "aj_1229_nakilat",
+     "title": "Al Jazeera: Qatari gas carrier struck by unidentified objects in Strait of Hormuz (Dec 29)",
+     "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz"
+    },
+    {
+     "id": "tg_irna_43734",
+     "title": "IRNA English Telegram, Three oil tankers explode west of Strait of Hormuz, north of Khasab, Dec 29",
+     "url": "https://t.me/Irna_en/43734"
+    },
     {
      "id": "mee_1227_ukmto",
      "title": "Middle East Eye live blog, Tanker struck by unknown projectile off Oman's Khasab, UKMTO says (Dec 27)",
      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-struck-unknown-projectile-omans-khasab-ukmto-says"
-    },
-    {
-     "id": "tg_irna_43709",
-     "title": "IRNA English Telegram, Three oil tankers catch fire after striking naval mines east of Hormuz, Dec 28",
-     "url": "https://t.me/Irna_en/43709"
-    },
-    {
-     "id": "tg_tasnim_56070",
-     "title": "Tasnim English Telegram, IRGC Navy: explosions on two oil tankers north of Kharg Island and west of Hormuz, Dec 28",
-     "url": "https://t.me/Tasnimnews_en/56070"
     }
    ],
    "claims": [
     {
+     "who": "Qatar Gas Transport Co (Nakilat)",
+     "says": "Bu Samra hit by unidentified objects; no crew injured.",
+     "source": "aj_1229_nakilat"
+    },
+    {
+     "who": "IRGC Navy",
+     "says": "Three tankers on unauthorized routes hit naval mines and burned.",
+     "source": "tg_irna_43734"
+    },
+    {
      "who": "UKMTO",
      "says": "A tanker was struck by an unknown projectile 18 nm northeast of Khasab; all crew safe.",
      "source": "mee_1227_ukmto"
-    },
-    {
-     "who": "Iranian Navy",
-     "says": "Three tankers hit mines east of Hormuz after entering a restricted area.",
-     "source": "tg_irna_43709"
     }
    ],
    "points": [
@@ -14447,10 +14649,15 @@
   {
    "label": "Gaza: killed since Oct 2023",
    "category": "casualties",
-   "asOf": "2026-12-28",
-   "asOfNote": "Dec 28, 2026",
+   "asOf": "2026-12-29",
+   "asOfNote": "Dec 29, 2026",
    "status": "DISPUTED",
    "rows": [
+    {
+     "who": "Gaza health ministry (Telegram, Dec 29)",
+     "value": "75,002 killed, 176,817 injured (does not separate fighters); the ministry said on Dec 28 the toll had reached 75,000",
+     "source": "tg_mohgaza_7870"
+    },
     {
      "who": "Gaza health ministry (Telegram, Dec 28)",
      "value": "74,999 killed, 176,810 injured (does not separate fighters)",
@@ -14469,10 +14676,16 @@
     {
      "who": "Israeli military",
      "value": "No comparable total; says many killed were fighters"
+    },
+    {
+     "who": "Israeli military",
+     "value": "No comparable total; says many killed were fighters"
     }
    ],
-   "note": "Figure was 74,993 on Dec 27, 74,982 on Dec 26 and 74,968 on Dec 24. Cumulative total as posted by the ministry on Dec 28.",
+   "note": "Figure was 74,999 on Dec 28, 74,993 on Dec 27 and 74,982 on Dec 26. Cumulative total as posted by the ministry on Dec 29.",
    "sources": [
+    "tg_mohgaza_7870",
+    "tg_mohgaza_7869",
     "tg_mohgaza_7868",
     "tg_mohgaza_7862",
     "tg_mohgaza_7860",
@@ -14482,18 +14695,21 @@
     "tg_mohgaza_7841",
     "tg_mohgaza_7839",
     "tg_mohgaza_7833",
-    "tg_mohgaza_7831",
-    "tg_mohgaza_7817",
-    "tg_mohgaza_7812"
+    "tg_mohgaza_7831"
    ]
   },
   {
    "label": "Gaza: killed since the Oct 10, 2025 ceasefire",
    "category": "casualties",
-   "asOf": "2026-12-28",
-   "asOfNote": "Dec 28, 2026 (Gaza health ministry Telegram; OCHA to Dec 14)",
+   "asOf": "2026-12-29",
+   "asOfNote": "Dec 29, 2026 (Gaza health ministry Telegram; OCHA to Dec 14)",
    "status": "DISPUTED",
    "rows": [
+    {
+     "who": "Gaza health ministry (Telegram, Dec 29)",
+     "value": "1,851 killed, 6,666 injured since the ceasefire; 862 bodies recovered; 3 deaths (2 new, 1 recovered body) and 7 injuries reached hospitals in the 24 hours to Dec 29; 75,002 killed overall",
+     "source": "tg_mohgaza_7870"
+    },
     {
      "who": "Gaza health ministry (Telegram, Dec 28)",
      "value": "1,849 killed, 6,659 injured since the ceasefire; 861 bodies recovered; 6 deaths (3 new, 2 from earlier injuries, 1 recovered body) and 6 injuries reached hospitals in the 24 hours to Dec 28; 74,999 killed overall",
@@ -14561,6 +14777,7 @@
    ],
    "note": "UN verification lags; counts cover different periods. The MoH post dates the ceasefire to Oct 11; the map keeps the Oct 10 label. The Israeli military row dates from Nov 11 (Reuters).",
    "sources": [
+    "tg_mohgaza_7870",
     "tg_mohgaza_7868",
     "tg_mohgaza_7862",
     "tg_mohgaza_7860",
@@ -14571,8 +14788,7 @@
     "tg_mohgaza_7841",
     "tg_mohgaza_7839",
     "ocha_1217",
-    "tg_mohgaza_7833",
-    "tg_mohgaza_7831"
+    "tg_mohgaza_7833"
    ]
   },
   {
@@ -18804,6 +19020,56 @@
    "id": "mee_1227_coalition3",
    "title": "Middle East Eye live blog, Saudi-led coalition says it intercepted three Houthi drones (Dec 27)",
    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-three-houthi-drones-launched"
+  },
+  {
+   "id": "aj_1229_nakilat",
+   "title": "Al Jazeera: Qatari gas carrier struck by unidentified objects in Strait of Hormuz (Dec 29)",
+   "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz"
+  },
+  {
+   "id": "tg_irna_43734",
+   "title": "IRNA English Telegram, Three oil tankers explode west of Strait of Hormuz, north of Khasab, Dec 29",
+   "url": "https://t.me/Irna_en/43734"
+  },
+  {
+   "id": "mee_1228_tubas",
+   "title": "Middle East Eye live blog: Israeli soldiers kill 16-year-old Palestinian in West Bank, withhold body (Dec 28)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-soldiers-kill-16-year-old-palestinian-withhold-body-west-bank"
+  },
+  {
+   "id": "mee_1229_gaza75k",
+   "title": "Middle East Eye: With killing of doctor, death toll of Israel's genocide in Gaza exceeds 75,000 (Dec 29)",
+   "url": "https://www.middleeasteye.net/news/gaza-genocide-death-toll-exceeds-75000-israel-kills-doctor"
+  },
+  {
+   "id": "tg_mohgaza_7869",
+   "title": "Gaza Ministry of Health Telegram, toll rises to 75,000 (Dec 28)",
+   "url": "https://t.me/MOHMediaGaza/7869"
+  },
+  {
+   "id": "tg_mohgaza_7870",
+   "title": "Gaza Ministry of Health Telegram, daily statistical report (Dec 29)",
+   "url": "https://t.me/MOHMediaGaza/7870"
+  },
+  {
+   "id": "tg_army21ye_4308",
+   "title": "Houthi military spokesman Telegram, 204 Saudi air strikes and missiles in 24 hours (Dec 28)",
+   "url": "https://t.me/army21ye/4308"
+  },
+  {
+   "id": "mee_1228_saudi_yemen",
+   "title": "Middle East Eye live blog: Saudi attacks on Yemen kill, wound civilians, including children, Houthis say (Dec 28)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-attacks-targeted-civilians-killed-children-yemen-houthis-say"
+  },
+  {
+   "id": "am_1228_talks",
+   "title": "Al-Monitor (Reuters): Iran says no talks with US unless sanctions lifted, naval blockade ended (Dec 28)",
+   "url": "https://www.al-monitor.com/originals/2026/12/iran-says-no-talks-us-unless-sanctions-lifted-naval-blockade-ended"
+  },
+  {
+   "id": "ct_1228",
+   "title": "Critical Threats / ISW: Iran Update, December 28, 2026",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-december-28-2026"
   }
  ]
 }
