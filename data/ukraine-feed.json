@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastUpdated": "2026-12-29T12:23:43+00:00",
+  "lastUpdated": "2026-12-29T12:56:08+00:00",
   "note": "Auto-pulled headlines. Unverified until reviewed.",
   "feeds": [
    {
@@ -36,7 +36,7 @@
    {
     "source": "Al Jazeera",
     "ok": true,
-    "count": 0
+    "count": 1
    },
    {
     "source": "UK Ministry of Defence (GOV.UK)",
@@ -57,6 +57,18 @@
  },
  "items": [
   {
+   "headline": "What ties does Cuba have to Russia and China, and could they act?",
+   "source": "Al Jazeera",
+   "link": "https://www.aljazeera.com/news/2026/12/29/what-ties-does-cuba-have-to-russia-and-china-and-could-they-act?traffic_source=rss",
+   "date": "2026-12-29T12:46:45.000Z"
+  },
+  {
+   "headline": "Romania allocates $60 million for US weapons for Ukraine through PURL mechanism",
+   "source": "Kyiv Independent",
+   "link": "https://kyivindependent.com/romania-allocates-60-million-for-us-weapons-for-ukraine-through-purl-mechanism/",
+   "date": "2026-12-29T12:35:50.000Z"
+  },
+  {
    "headline": "Woman sentenced in Poland for attacking 13-year-old Ukrainian girl and pulling her hair",
    "source": "Ukrainska Pravda",
    "link": "https://www.pravda.com.ua/eng/news/2026/12/29/8069905/",
@@ -74,6 +86,12 @@
    "official": "Russia",
    "link": "https://t.me/mod_russia/70376",
    "date": "2026-12-29T12:05:22.000Z"
+  },
+  {
+   "headline": "Burundi's government complains that Russia is recruiting its citizens for war in Ukraine",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/29/8069902/",
+   "date": "2026-12-29T12:03:00.000Z"
   },
   {
    "headline": "Russian attack sets cars and fuel tanker ablaze at central Zaporizhzhia gas station",
@@ -360,12 +378,6 @@
    "date": "2026-12-29T05:37:31.000Z"
   },
   {
-   "headline": "Russia attacked 16 settlements in Sumy Oblast: three killed and 10 injured",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/29/8069849/",
-   "date": "2026-12-29T05:27:00.000Z"
-  },
-  {
    "headline": "26 EU countries call for de-escalation around Cuba and respect for international law",
    "source": "Ukrinform",
    "link": "https://www.ukrinform.net/rubric-polytics/4199785-26-eu-countries-call-for-deescalation-around-cuba-and-respect-for-international-law.html",
@@ -583,12 +595,6 @@
    "source": "Kyiv Independent",
    "link": "https://kyivindependent.com/home-for-christmas-inside-ukraines-largest-pow-exchange/",
    "date": "2026-12-28T16:09:55.000Z"
-  },
-  {
-   "headline": "Le Pen, Meloni, Tusk — a guide to 2027 elections that will shape Europe's future and its support for Ukraine",
-   "source": "Kyiv Independent",
-   "link": "https://kyivindependent.com/le-pen-meloni-tusk-key-european-elections-to-watch-in-2027/",
-   "date": "2026-12-28T15:48:00.000Z"
   },
   {
    "headline": "What Russia thinks of US strikes on Cuba",
@@ -1023,13 +1029,6 @@
    "source": "BBC News Europe",
    "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-26T13:05:14.000Z"
-  },
-  {
-   "headline": "Илья Соснин и Михаил Акишин служат в расчете дрона-перехватчика «Сокол В2» 297-й гвардейской зенитной ракетной бригады. Оператор Илья родом из Саратовской области. Там работал на тракторном заводе, потом пошёл на срочку и подписал контракт. Летает на БПЛА с апреля, но уже…",
-   "source": "Russian Defence Ministry (Telegram)",
-   "official": "Russia",
-   "link": "https://t.me/mod_russia/70300",
-   "date": "2026-12-26T12:43:46.000Z"
   },
   {
    "headline": "Falling birth rates: Russia's controversial anti-abortion drive",
