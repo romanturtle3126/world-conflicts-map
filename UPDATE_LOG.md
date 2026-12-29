@@ -2,6 +2,16 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-29 07:23 Toronto — Sudan — OK
+- Added 1 event(s):
+  - `damazin-1225` 2026-12-25 [CONFIRMED] RSF drones hit Karama 10 displacement camp in Damazin, killing three, MSF says
+- Updated 2 event(s):
+  - `roseires-1225` changed caption, sources
+  - `gallabat-1225` changed caption, sources
+- Stats: 1 updated, 0 added
+- 3 new source link(s)
+- Totals: 70 events, 4 stats, 92 sources; coverage 2026-10-19 to 2026-12-26
+
 ## 2026-12-29 06:36 Toronto — Middle East — OK
 - Added 6 event(s):
   - `khasab-1229` 2026-12-28 [ONE_PARTY] Nakilat says Qatari LNG carrier Bu Samra hit by 'unidentified objects' in Hormuz; no one hurt
