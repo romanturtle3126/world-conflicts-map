@@ -64,10 +64,13 @@ h1{margin:0;font-size:22px;font-weight:500;letter-spacing:0;display:flex;align-i
 .sr{display:flex;align-items:center;gap:9px;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--outv);padding:10px 12px;cursor:pointer;color:var(--fg)}
 .sr:last-child{border-bottom:0}
 .sr .d{width:9px;height:9px;border-radius:50%;flex:none}
-.sr-t{flex:1;min-width:0;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sr{flex-wrap:wrap}
+.sr-t{flex:1 1 calc(100% - 20px);min-width:0;font-size:14px;white-space:normal;overflow:visible}
+.sr-m{order:3;margin-left:18px}
+.sr .badge{order:4;margin-left:auto}
 .sr-m{font:10.5px var(--mono);color:var(--mut);flex:none;text-transform:uppercase;letter-spacing:.3px}
 .sr-none{padding:10px 12px;color:var(--mut);font-size:13px}
-.chips{display:flex;gap:8px;overflow-x:auto;padding:10px 0 2px;scrollbar-width:none}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:10px 0 2px;scrollbar-width:none;-webkit-mask-image:linear-gradient(to right,#000 93%,transparent 100%);mask-image:linear-gradient(to right,#000 93%,transparent 100%)}
 .chips::-webkit-scrollbar{display:none}
 .chips[hidden]{display:none}
 .chip{--c:var(--cyan);flex:none;display:flex;align-items:center;gap:8px;height:36px;padding:0 15px;border-radius:10px;border:1px solid var(--out);background:transparent;color:var(--fg);font-size:14px;font-weight:500;cursor:pointer;white-space:nowrap;transition:background .2s,transform .15s,opacity .2s}
@@ -305,3 +308,18 @@ nav#tabs button.active svg{transform:translateY(-1px) scale(1.08)}
 #stats{gap:0}
 .bigbtn{height:44px}
 }
+
+#splash{position:fixed;inset:0;z-index:200;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:24px;text-align:center;transition:opacity .45s ease}
+#splash.done{opacity:0;pointer-events:none}
+.sp-logo{font-size:26px;font-weight:800;letter-spacing:.14em;color:var(--fg)}
+.sp-sub{font-size:13.5px;color:var(--mut)}
+.sp-bar{width:180px;height:4px;border-radius:2px;background:var(--card);overflow:hidden}
+.sp-bar span{display:block;height:100%;width:40%;border-radius:2px;background:var(--p);animation:spload 1.1s ease-in-out infinite alternate}
+@keyframes spload{from{transform:translateX(-60%)}to{transform:translateX(320%)}}
+.setgrp{font-size:11.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--mut);margin:16px 2px 8px}
+.setcard{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.setcard p{margin:0;font-size:13.5px;line-height:1.55;color:var(--fg)}
+.setname{font-size:16.5px;font-weight:700;margin-bottom:6px}
+.setver{margin-top:10px;font-size:11.5px;letter-spacing:.06em;color:var(--mut)}
+.setbody{padding:6px 14px calc(20px + var(--sab))}
+.titlebar .sub{font-size:12.5px}

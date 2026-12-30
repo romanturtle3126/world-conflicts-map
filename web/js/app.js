@@ -57,6 +57,7 @@
     });
   }
 
+  var SPLASH_T0 = Date.now();
   function boot() {
     initTabs(); initPanZoom(); initSheet(); initStatPage(); initReplay(); initRefresh(); initLinks(); initBack(); initModal(); initSearch();
     fetchJSON("maps.json").then(function (m) {
@@ -152,11 +153,17 @@
     document.title = S.cfg.title;
     $("#zfit").setAttribute("aria-label", S.cfg.fitLabel || "Fit map");
     renderUpdated(); renderChips(); drawMap(first); renderPresets(); setupReplay(); renderFeed(); renderStats();
+    var swait = Math.max(0, 900 - (Date.now() - SPLASH_T0));
+    setTimeout(function () { var sp = $("#splash"); if (sp) { sp.classList.add("done"); setTimeout(function () { sp.remove(); }, 500); } }, swait);
     applyRoute();
   }
   function renderUpdated() {
     var tag = S.from === "live" ? "" : ' · <span class="off">OFFLINE</span>';
-    $("#updated").innerHTML = "Data updated " + esc(fmtStamp(S.doc.meta.lastUpdated)) + tag;
+    var d = new Date(S.doc.meta.lastUpdated);
+    var mon = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][d.getMonth()];
+    var hh = d.getHours(), ap = hh >= 12 ? "PM" : "AM"; hh = hh % 12 || 12;
+    var mm = ("0" + d.getMinutes()).slice(-2);
+    $("#updated").innerHTML = "Updated " + mon + " " + d.getDate() + ", " + hh + ":" + mm + " " + ap;
     renderStale();
   }
   function toast(msg) {
@@ -165,7 +172,7 @@
   }
 
   /* ---------- Routing (#/map, #/feed, #/stats, #/map/<event id>). Android Back walks this history. ---------- */
-  var TABS = ["map", "feed", "stats"];
+  var TABS = ["map", "feed", "stats", "settings"];
   function route() { var m = (location.hash || "").replace(/^#\/?/, "").split("/"); return { tab: TABS.indexOf(m[0]) >= 0 ? m[0] : "map", ev: m[1] ? decodeURIComponent(m[1]) : null }; }
   var flyNext = false;
   function nav(tab, ev, replace, fly) {
@@ -182,9 +189,9 @@
     var r = route();
     $$("#tabs button").forEach(function (b) { b.classList.toggle("active", b.dataset.tab === r.tab); });
     $$(".tab").forEach(function (t) { t.classList.toggle("active", t.id === "tab-" + r.tab); });
-    $("#chips").hidden = r.tab === "stats";
-    var sw2 = $("#searchwrap"); if (sw2) sw2.hidden = r.tab === "stats";
-    if (r.tab !== curTab) { curTab = r.tab; if (r.tab === "stats") animateBars(); if (r.tab === "map" && gMk) requestAnimationFrame(function () { if (S.needFit) { vb = boxTarget(HOME); S.needFit = false; } setVB(); }); }
+    $("#chips").hidden = r.tab === "stats" || r.tab === "settings";
+    var sw2 = $("#searchwrap"); if (sw2) sw2.hidden = r.tab === "stats" || r.tab === "settings";
+    if (r.tab !== curTab) { curTab = r.tab; if (r.tab === "stats") animateBars(); if (r.tab === "settings") renderSettings(); if (r.tab === "map" && gMk) requestAnimationFrame(function () { if (S.needFit) { vb = boxTarget(HOME); S.needFit = false; } setVB(); }); }
     if (r.ev && S.doc) showIncident(r.ev, flyNext); else hideSheet();
     flyNext = false;
   }
@@ -797,11 +804,21 @@
     return 0;
   }
   function updBridge() { return window.WarUpdate || null; }
+  function renderSettings() {
+    var el = $("#settingsbody"); if (!el) return;
+    var h = '<div class="setgrp">About</div><div class="setcard"><div class="setname">World Conflicts Map</div>'
+      + '<p>Live, sourced event maps for the Russia\u2013Ukraine war, the Middle East wars and Sudan. Every event is labelled by how well it is sourced.</p>'
+      + '<div class="setver">APP VERSION&nbsp; ' + esc(UPD.version || "\u2014") + '</div></div>';
+    if (NATIVE) h += updBoxHTML();
+    h += '<div class="setgrp">Data</div><div class="setcard"><p>Map data updates itself daily \u2014 no app update needed. The refresh button on the map pulls the newest data right away.</p></div>';
+    el.innerHTML = h;
+    wireUpd();
+  }
   window.__WCM_UPDATE_EVENT__ = function (s) {
     if (s === "need-permission") { UPD.state = "available"; UPD.msg = "Allow installs from this app on the system screen that just opened, then tap Update now again."; }
     else if (s === "started") { UPD.state = "downloading"; UPD.msg = "Downloaded. Android's install prompt should be showing."; }
     else if (s === "failed") { UPD.state = "available"; UPD.msg = "The download failed. Check your connection and try again."; }
-    if (S.doc) renderFeed();
+    if (S.doc) renderFeed(); renderSettings();
   };
   function appVersion() {
     var A = CAP && CAP.Plugins && CAP.Plugins.App;
@@ -882,7 +899,7 @@
     $("#feed").innerHTML = updBannerHTML() + mapRoomHTML() + changeStrip() + list.map(function (i, n) {
       return '<article class="fcard" data-id="' + esc(i.id) + '" style="--c:' + esc(groupOf(i).color) + ";animation-delay:" + Math.min(n * 35, 500) + 'ms"><div class="fmeta"><span>' +
         esc(dateText(i)) + " · " + esc(TYPE_NAME[i.type] || i.type) + " · " + esc(i.oblast) + "</span><span>" + badge(i.status) + tags(i) + "</span></div><h3>" + esc(i.title) + "</h3><p>" + esc(i.caption) + "</p>" + quality(i) + srcList(i.sources) + "</article>";
-    }).join("") + (list.length ? "" : '<div class="empty">No events for this filter.</div>') + headlines() + updBoxHTML();
+    }).join("") + (list.length ? "" : '<div class="empty">No events for this filter.</div>') + headlines();
     wireMapRoom(); wireUpd();
     $$(".fcard").forEach(function (c) { c.onclick = function () { nav("map", c.dataset.id, false, true); }; });
     $$(".chg a").forEach(function (a) { a.onclick = function (e) { e.preventDefault(); nav("map", a.dataset.go, false, true); }; });
@@ -893,9 +910,7 @@
     if (f.headline) return f.headline;
     if (f.sub) return f.sub;
     var v = (f.ukraine && f.ukraine.value) || (f.russia && f.russia.value) || (f.rows && f.rows[0] && f.rows[0].text) || "";
-    v = String(v).split(";")[0].trim();
-    if (v.length > 56) v = v.slice(0, 56).replace(/\s+\S*$/, "") + "\u2026";
-    return v;
+    return String(v).split(";")[0].trim();
   }
   function renderStats() {
     var counts = {}, total = 0;
