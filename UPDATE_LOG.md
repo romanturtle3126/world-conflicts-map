@@ -2,6 +2,17 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-30 06:04 Toronto — Ukraine — OK
+- Added 5 event(s):
+  - `kyiv-1230` 2026-12-30 [DISPUTED] Mass Russian missile and drone attack on Kyiv and Brovary hours before New Year's truce
+  - `kryvyi-rih-1230` 2026-12-30 [ONE_PARTY] Strikes on Kryvyi Rih energy system cause city-wide blackout; 223 miners trapped underground
+  - `odesa-1229` 2026-12-29 [ONE_PARTY] Widespread power cuts across Odesa region during air raid alert
+  - `zaporizhzhia-1229` 2026-12-29 [ONE_PARTY] Russian strike on Zaporizhzhia student dormitory kills 2, injures 9
+  - `maykop-1230` 2026-12-30 [UNVERIFIED] Reported Ukrainian missile strike on Khanskaya air base in Adygea
+- Stats: 1 updated, 2 added
+- 7 new source link(s)
+- Totals: 355 events, 126 stats, 660 sources; coverage 2026-10-10 to 2026-12-30
+
 ## 2026-12-29 07:23 Toronto — Sudan — OK
 - Added 1 event(s):
   - `damazin-1225` 2026-12-25 [CONFIRMED] RSF drones hit Karama 10 displacement camp in Damazin, killing three, MSF says
