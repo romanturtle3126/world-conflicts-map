@@ -1,6 +1,103 @@
 {
  "episodes": [
   {
+   "map": "middle-east",
+   "date": "2026-12-30",
+   "window": [
+    "2026-12-23",
+    "2026-12-29"
+   ],
+   "title": "The Map Room — Middle East: Mines in the Strait, a Death in Riyadh, and Iran's First Direct Strike",
+   "spotifyEpisodeId": "1oYNKFvrb0KByfazIb3ufv",
+   "durationSec": 2104,
+   "chapters": [
+    {
+     "title": "Hormuz: mine claims vs confirmed projectile hits",
+     "startSec": 61,
+     "eventIds": [
+      "khasab-1223",
+      "khasab-1224",
+      "khasab-1225",
+      "khasab-1226",
+      "khasab-1227",
+      "khasab-1227-2",
+      "khasab-1228",
+      "khasab-1229",
+      "khasab-1229-2",
+      "khasab-1230",
+      "sohar-1224",
+      "jask-1224",
+      "qeshm-1227"
+     ]
+    },
+    {
+     "title": "Yemen and Saudi Arabia: Riyadh deaths and the fight for Taiz",
+     "startSec": 279,
+     "eventIds": [
+      "riyadh-1224",
+      "riyadh-1226",
+      "riyadh-1227",
+      "taiz-1224",
+      "taiz-1227-2",
+      "mocha-1228",
+      "jeddah-1229",
+      "hodeidah-1229"
+     ]
+    },
+    {
+     "title": "Lebanon: Beirut blockades and the killing of Hezbollah's chief of staff",
+     "startSec": 597,
+     "eventIds": [
+      "beirut-1223",
+      "beirut-1224",
+      "beirut-1226",
+      "beirut-1226-2",
+      "baalbek-1223"
+     ]
+    },
+    {
+     "title": "Gaza: strikes under the ceasefire and a toll past 75,000",
+     "startSec": 772,
+     "eventIds": [
+      "gaza-1223",
+      "gaza-1224",
+      "gaza-1225",
+      "gaza-1225-2",
+      "gaza-1226-2",
+      "gaza-1228"
+     ]
+    },
+    {
+     "title": "Iran talks and Iraq: Tehran's price, Baghdad and Kataib Hezbollah",
+     "startSec": 939,
+     "eventIds": [
+      "tehran-1226",
+      "tehran-1227",
+      "tehran-1228",
+      "baghdad-1229",
+      "iskandariyah-1224"
+     ]
+    },
+    {
+     "title": "Claims check: the Nabi Chit strikes, Beqaa (disputed)",
+     "startSec": 1106,
+     "eventIds": [
+      "baalbek-1227"
+     ]
+    },
+    {
+     "title": "Case file: Iran's first direct strike on Israel, April 2024",
+     "startSec": 1326,
+     "eventIds": []
+    },
+    {
+     "title": "The concept: escalation and deterrence",
+     "startSec": 1722,
+     "eventIds": []
+    }
+   ]
+  },
+  {
    "chapters": [
     {
      "eventIds": [
