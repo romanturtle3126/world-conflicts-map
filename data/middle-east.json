@@ -2,11 +2,11 @@
  "schemaVersion": 1,
  "map": "middle-east",
  "meta": {
-  "lastUpdated": "2026-12-29T06:36:07-05:00",
-  "coverage": "2026-10-06 to 2026-12-29",
+  "lastUpdated": "2026-12-30T06:36:46-05:00",
+  "coverage": "2026-10-06 to 2026-12-30",
   "notes": [
-   "Refreshed Dec 29, 2026 (about 7:00 AM Eastern Time) from the headline leads file, all official items in it (IDF, Israel/PMO, CENTCOM, Gaza MoH, Houthi spokesman, Tasnim, IRNA), Al Jazeera, Al-Monitor (Reuters), Middle East Eye and Critical Threats/ISW Iran Update of Dec 28.",
-   "Not read: UKMTO (site blocked by security service), ISW front page (blocked; the Critical Threats copy was read), France 24 (access denied), UN OCHA oPt (updates index opened, no newer situation report identified), X posts (no direct access). Iran/Houthi/Gaza claims come from their Telegram channels and are that party's claim only.",
+   "Refreshed Dec 30, 2026 (about 7:00 AM Eastern Time) from the headline leads file and every official item in it (IDF, Israel/PMO, Gaza MoH, Houthi spokesman, Tasnim, IRNA; no new CENTCOM item), Middle East Eye live blog, Al Jazeera, Al-Monitor (Reuters) and Critical Threats/ISW Iran Update of Dec 29.",
+   "Not read: UKMTO site (403; its Dec 29 warning was read through Middle East Eye's embed), France 24 (403, so its 'tanker hit at Saudi port' item was not used), UN OCHA oPt (only the UN partners' flood figures via Al Jazeera), X posts directly. Brent and other stats not refreshed: no reliable settle found. Houthi, Iranian and IDF claims come from their Telegram channels and are that party's claim only.",
    "Marker positions are approximate (see coordPrecision)."
   ]
  },
@@ -14442,6 +14442,46 @@
    ]
   },
   {
+   "id": "mocha-1228",
+   "date": "2026-12-28",
+   "region": "yemen",
+   "oblast": "Yemen",
+   "front": "Iran war / Gulf / Yemen",
+   "read": "full",
+   "type": "airstrike",
+   "status": "DISPUTED",
+   "title": "Saudi air strike on Mocha kills 37, Yemen health ministry says; Yemeni official says armed Houthis were the target",
+   "caption": "- Yemen's health ministry spokesman Anis al-Asbahi said the toll from a Saudi air strike on the Red Sea port city of Mocha rose to 37 killed and 12 wounded, with rescuers still searching for missing people.\n- A Saudi-backed Yemeni government official told Reuters 'we are targeting groups of armed Houthis' and said Mocha was declared a closed military zone more than two months ago.\n- Middle East Eye's later report says the Houthis reported the 37 toll and called for evacuation of Saudi Red Sea ports in response.\n- The toll and the identity of the dead are not independently verified.",
+   "lat": 13.3181,
+   "lon": 43.2499,
+   "coordPrecision": "city",
+   "place": "Mocha",
+   "sources": [
+    {
+     "id": "mee_1229_mocha",
+     "title": "Middle East Eye live blog: Death toll from Saudi strike on Yemen's Red Sea port city rises to 37 (Dec 29)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/death-toll"
+    },
+    {
+     "id": "mee_1229_evac",
+     "title": "Middle East Eye live blog: Yemen's Houthis call for evacuation of all Saudi Red Sea ports (Dec 29)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-call-evacuation-all-saudi-red-sea-ports"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Yemen health ministry (spokesman Anis al-Asbahi)",
+     "says": "Saudi air strike on Mocha killed 37 and wounded 12; searches for missing continue.",
+     "source": "mee_1229_mocha"
+    },
+    {
+     "who": "Saudi-backed Yemeni government official",
+     "says": "The strikes target armed Houthi groups; Mocha was declared a closed military zone over two months ago.",
+     "source": "mee_1229_mocha"
+    }
+   ]
+  },
+  {
    "id": "khasab-1229-2",
    "date": "2026-12-29",
    "region": "gulf",
@@ -14470,6 +14510,374 @@
      "source": "tg_irna_43734"
     }
    ]
+  },
+  {
+   "id": "khasab-1230",
+   "date": "2026-12-29",
+   "region": "gulf",
+   "oblast": "Strait of Hormuz",
+   "front": "Iran war / Gulf / Yemen",
+   "read": "full",
+   "type": "naval",
+   "status": "CONFIRMED",
+   "title": "UKMTO: tanker struck by unknown projectile on inbound Hormuz transit; crew safe, no environmental impact reported",
+   "caption": "- UKMTO said it received a report of a tanker struck by an 'unknown projectile' during an inbound transit of the Strait of Hormuz (UKMTO warning 279-26).\n- The crew were reported safe and no environmental impact was reported.\n- UKMTO did not name an attacker; Middle East Eye carried the UKMTO post.\n- Separately, the IRGC Navy claimed three tankers hit mines the same day (see khasab-1229-2); no link between the reports was established. No party claim found.",
+   "lat": 26.1799,
+   "lon": 56.2477,
+   "coordPrecision": "oblast",
+   "place": "Khasab",
+   "sources": [
+    {
+     "id": "mee_1229_ukmto",
+     "title": "Middle East Eye live blog: Tanker hit by projectile in Strait of Hormuz, UKMTO says (Dec 29)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-hit-projectile-strait-hormuz-ukmto-says"
+    }
+   ]
+  },
+  {
+   "id": "hodeidah-1229",
+   "date": "2026-12-29",
+   "region": "yemen",
+   "oblast": "Yemen",
+   "front": "Iran war / Gulf / Yemen",
+   "read": "full",
+   "type": "airstrike",
+   "status": "DISPUTED",
+   "title": "Coalition says it destroyed Houthi missile and drone workshops; Houthi media report strikes on Ras Isa port",
+   "caption": "- Saudi-led coalition spokesman Turki al-Maliki said coalition forces struck and destroyed Houthi workshops used to assemble ballistic missile and drone components, and chemical production facilities for military purposes.\n- Houthi-affiliated media reported air strikes on Ras Isa port in Hodeidah governorate and blamed Saudi Arabia.\n- Houthi military spokesman Yahya Saree said Saudi aircraft and missiles carried out 238 strikes in 24 hours on Sanaa and nine other governorates, putting the total since the escalation at 10,072.\n- No independent confirmation of the targets or casualties was found.",
+   "lat": 15.3545,
+   "lon": 44.2065,
+   "coordPrecision": "oblast",
+   "place": "Sanaa",
+   "sources": [
+    {
+     "id": "mee_1229_rasisa",
+     "title": "Middle East Eye live blog: Air strikes target Ras Isa port in Yemen's Hodeidah (Dec 29)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/air-strikes-target-ras-isa-port-yemens-hodeidah"
+    },
+    {
+     "id": "tg_army21ye_4310",
+     "title": "Houthi military spokesman Telegram, 238 Saudi air strikes and missiles in 24 hours (Dec 29)",
+     "url": "https://t.me/army21ye/4310"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Saudi-led coalition (Turki al-Maliki)",
+     "says": "Struck and destroyed Houthi missile/drone assembly workshops and military chemical production facilities.",
+     "source": "mee_1229_rasisa"
+    },
+    {
+     "who": "Houthi-affiliated media",
+     "says": "Air strikes hit Ras Isa port in Hodeidah, blamed on Saudi Arabia.",
+     "source": "mee_1229_rasisa"
+    },
+    {
+     "who": "Houthi military spokesman",
+     "says": "238 Saudi air strikes and missiles in 24 hours; 10,072 since the escalation began.",
+     "source": "tg_army21ye_4310"
+    }
+   ]
+  },
+  {
+   "id": "jizan-1229",
+   "date": "2026-12-29",
+   "region": "yemen",
+   "oblast": "Saudi Arabia",
+   "front": "Iran war / Gulf / Yemen",
+   "read": "full",
+   "type": "drone",
+   "status": "ONE_PARTY",
+   "title": "Houthis claim four attacks on Saudi energy sites and Abha airport; Saudi Arabia has not confirmed",
+   "caption": "- Houthi military spokesman Yahya Saree said the Houthis hit energy storage stations in Najran and Jazan (causing fires), an Aramco pumping station east of Yanbu and Abha International Airport, in response to strikes on Houthi oil facilities.\n- Middle East Eye reports Saudi authorities had not confirmed the attacks.\n- Saudi civil defence issued an early-warning alert for Jazan province for a 'potential danger' and soon said the danger had passed; it did not link the alert to an attack.\n- The damage claims are unverified.",
+   "lat": 16.8892,
+   "lon": 42.5511,
+   "coordPrecision": "oblast",
+   "place": "Jizan",
+   "sources": [
+    {
+     "id": "mee_1229_houthi_energy",
+     "title": "Middle East Eye live blog: Houthis say they attacked energy facilities across Saudi Arabia (Dec 29)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-they-attacked-energy-facilities-across-saudi-arabia"
+    },
+    {
+     "id": "tg_army21ye_4311",
+     "title": "Houthi military spokesman Telegram, four operations on Saudi energy sites and Abha airport (Dec 29)",
+     "url": "https://t.me/army21ye/4311"
+    },
+    {
+     "id": "mee_1229_jazan",
+     "title": "Middle East Eye live blog: Saudi civil defence issues, then lifts emergency alert for Jazan (Dec 29)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-civil-defence-issues-then-lifts-emergency-alert-jazan"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Houthi military spokesman",
+     "says": "Four operations hit energy storage in Najran and Jazan, an Aramco pumping station east of Yanbu and Abha airport.",
+     "source": "tg_army21ye_4311"
+    },
+    {
+     "who": "Saudi civil defence",
+     "says": "Issued then lifted a danger alert for Jazan; no attack attributed.",
+     "source": "mee_1229_jazan"
+    }
+   ]
+  },
+  {
+   "id": "jeddah-1229",
+   "date": "2026-12-29",
+   "region": "yemen",
+   "oblast": "Saudi Arabia",
+   "front": "Iran war / Gulf / Yemen",
+   "read": "full",
+   "type": "claim",
+   "status": "ONE_PARTY",
+   "title": "Houthi coordination centre tells shipping to evacuate seven Saudi Red Sea ports including Jeddah and Yanbu",
+   "caption": "- The Houthi-run Humanitarian Operations Coordination Centre called for immediate evacuation of Saudi Red Sea ports: Jeddah, King Abdullah Port, Yanbu Commercial Port, King Fahd Industrial Port in Yanbu, Rabigh, Jizan and Neom.\n- Middle East Eye ties the notice to the Mocha strike toll of 37.\n- No Saudi response or shipping-industry reaction was found.",
+   "lat": 21.4901,
+   "lon": 39.1862,
+   "coordPrecision": "oblast",
+   "place": "Jeddah",
+   "sources": [
+    {
+     "id": "mee_1229_evac",
+     "title": "Middle East Eye live blog: Yemen's Houthis call for evacuation of all Saudi Red Sea ports (Dec 29)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-call-evacuation-all-saudi-red-sea-ports"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Houthi Humanitarian Operations Coordination Centre",
+     "says": "All seven named Saudi Red Sea ports should be evacuated immediately.",
+     "source": "mee_1229_evac"
+    }
+   ]
+  },
+  {
+   "id": "gaza-1229",
+   "date": "2026-12-29",
+   "region": "gaza",
+   "oblast": "Gaza Strip",
+   "front": "Gaza & West Bank",
+   "read": "full",
+   "type": "airstrike",
+   "status": "ONE_PARTY",
+   "title": "IDF says it killed five Hamas members in a northern Gaza strike and a man who crossed the yellow line",
+   "caption": "- The IDF said a strike on Saturday in northern Gaza killed three Hamas members named as Kamal, Issam and Rafat Balousha, and that earlier strikes killed two others, including a man it says infiltrated Kibbutz Nir Yitzhak on Oct 7.\n- On Dec 29 the IDF said troops in northern Gaza killed a man who crossed the yellow line and approached them in a threatening way.\n- On Dec 30 the IDF and ISA announced strikes last Wednesday that killed two Hamas commanders in the central camps and a Nukhba cell commander in Khan Yunis.\n- The IDF says it acts in a ceasefire and that Hamas is violating it; Gaza health authorities' account of these strikes was not found.",
+   "lat": 31.5464,
+   "lon": 34.4951,
+   "coordPrecision": "approx",
+   "place": "Beit Lahia",
+   "sources": [
+    {
+     "id": "tg_idf_19680",
+     "title": "IDF Telegram: IDF eliminated five Hamas members in northern Gaza (Dec 29)",
+     "url": "https://t.me/idfofficial/19680"
+    },
+    {
+     "id": "tg_idf_19682",
+     "title": "IDF Telegram: troops eliminated a man who crossed the yellow line in northern Gaza (Dec 29)",
+     "url": "https://t.me/idfofficial/19682"
+    },
+    {
+     "id": "tg_idf_19683",
+     "title": "IDF Telegram: IDF and ISA announce strikes on Hamas commanders in Gaza (Dec 30)",
+     "url": "https://t.me/idfofficial/19683"
+    }
+   ],
+   "claims": [
+    {
+     "who": "IDF",
+     "says": "Struck and killed Hamas members in northern Gaza; killed a man crossing the yellow line; says Hamas violates the ceasefire.",
+     "source": "tg_idf_19680"
+    }
+   ]
+  },
+  {
+   "id": "tayibe-1229",
+   "date": "2026-12-29",
+   "region": "israel",
+   "oblast": "Israel",
+   "front": "Iran war / Gulf / Yemen",
+   "read": "full",
+   "type": "unrest",
+   "status": "DISPUTED",
+   "title": "Palestinian man, 66, dies during police arrest raids in Tayibe; family says police blocked medics, police deny",
+   "caption": "- Israeli police raided Tayibe on Monday night and arrested at least 30 people, per lawyers, over a protest against a planned right-wing demonstration; police said nine were arrested.\n- Ziad Masarwa, 66, died of a heart attack as police arrested his son; his family told Haaretz police prevented medical staff reaching him.\n- Police deny this and say police medics gave initial treatment before an ambulance crew took over.\n- Joint List MP Ahmad Tibi condemned the police conduct; all those detained were later released, per Haaretz.",
+   "lat": 32.2662,
+   "lon": 35.0089,
+   "coordPrecision": "city",
+   "place": "Tayibe",
+   "sources": [
+    {
+     "id": "mee_1230_tayibe",
+     "title": "Middle East Eye: Palestinian citizen of Israel dies during police raid in Tayibe (Dec 30)",
+     "url": "https://www.middleeasteye.net/news/palestinian-citizen-israel-dies-during-police-raid-tayibe"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Masarwa family",
+     "says": "Police shoved him down and prevented medical staff from reaching him.",
+     "source": "mee_1230_tayibe"
+    },
+    {
+     "who": "Israel Police",
+     "says": "Police medics gave initial treatment before an ambulance crew took over.",
+     "source": "mee_1230_tayibe"
+    }
+   ]
+  },
+  {
+   "id": "baghdad-1229",
+   "date": "2026-12-29",
+   "region": "iraq",
+   "oblast": "Iraq",
+   "front": "Iraq & Iran internal",
+   "read": "full",
+   "type": "diplomacy",
+   "status": "CONFIRMED",
+   "title": "Iraqi PM meets Kataib Hezbollah chief; Baghdad says progress on bringing the group under state control by end of June 2027",
+   "caption": "- Prime Minister Ali al-Zaidi met Kataib Hezbollah Secretary-General Abu Hussein al-Hamidawi on Tuesday in Hadi al-Amiri's office to avert armed confrontation.\n- The PM's military spokesman said important milestones were achieved on integrating the group into the Popular Mobilization Forces before a June 30 deadline.\n- Kataib Hezbollah said the talks had 'positive outcomes' and reaffirmed an earlier weapons agreement, but did not say it would disarm.\n- Critical Threats/ISW reports a detained member said Kataib Hezbollah carried out recent tanker attacks in Iraqi waters (eight reports since Dec 15) and that Zaidi reversed a plan to free detainees; an Iraqi investigation says the attacks were launched from outside Iraq and a Zaidi adviser denied Iranian involvement.\n- Reuters reports Iran stepped up arms and cash to the group, citing sources.",
+   "lat": 33.3406,
+   "lon": 44.4009,
+   "coordPrecision": "city",
+   "place": "Baghdad",
+   "sources": [
+    {
+     "id": "am_1230_kh",
+     "title": "Al-Monitor (Reuters): Iraq says progress made at prime minister's crisis talks with Iran-backed militia (Dec 30)",
+     "url": "https://www.al-monitor.com/originals/2026/12/iraq-says-progress-made-prime-ministers-crisis-talks-iran-backed-militia"
+    },
+    {
+     "id": "ct_1229",
+     "title": "Critical Threats / ISW: Iran Update, December 29, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-29-2026"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Iraqi government (spokesman Sabah al-Numan)",
+     "says": "Progress made on integrating Kataib Hezbollah into the PMF before the June 30 deadline.",
+     "source": "am_1230_kh"
+    },
+    {
+     "who": "Kataib Hezbollah",
+     "says": "Talks had positive outcomes; weapons of the 'Islamic Resistance' belong to the Iraqi people and the PMF.",
+     "source": "am_1230_kh"
+    }
+   ]
+  },
+  {
+   "id": "gaza-1230",
+   "date": "2026-12-30",
+   "region": "gaza",
+   "oblast": "Gaza Strip",
+   "front": "Gaza & West Bank",
+   "read": "full",
+   "type": "other",
+   "status": "UNVERIFIED",
+   "title": "UN partners: rain floods 16 Gaza displacement sites, over 3,100 people affected; Gaza committee says 22 dead in storms",
+   "caption": "- Al Jazeera, citing UN humanitarian partners via Wafa, reports flooding at 16 displacement sites affecting 586 families (over 3,100 people), with 169 rooms and 67 tents damaged.\n- Gaza's Winter Emergency Committee spokesman Hassan al-Najjar said 22 people have died since the storms began, including five children from cold, and that over 230,000 families are at risk of flooding.\n- Gaza's Civil Defence warned more than 4,000 war-damaged buildings risk collapse.\n- OCHA called for more supplies and access; Israel's position was not stated in the article.",
+   "lat": 31.5016,
+   "lon": 34.4667,
+   "coordPrecision": "city",
+   "place": "Gaza",
+   "sources": [
+    {
+     "id": "aj_1230_rain",
+     "title": "Al Jazeera: UN warns heavy rain worsening Gaza crisis as tents flood for second day (Dec 30)",
+     "url": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Gaza Winter Emergency Committee",
+     "says": "22 people have died since storms began; severe shortage of tents, blankets, fuel and pumps.",
+     "source": "aj_1230_rain"
+    }
+   ]
+  },
+  {
+   "id": "salfit-1230",
+   "date": "2026-12-30",
+   "region": "westbank",
+   "oblast": "West Bank",
+   "front": "Gaza & West Bank",
+   "read": "full",
+   "type": "other",
+   "status": "UNVERIFIED",
+   "title": "Peace Now says Israeli planning council to discuss 427 new settlement homes in West Bank, including outpost near Bethlehem",
+   "caption": "- Peace Now says Israel's Higher Planning Council will discuss on Wednesday plans for 427 housing units: 397 in Bruchin, west of Salfit, and 30 in Aviya (formerly Shdema) near Beit Sahour, which would legalise an outpost.\n- Al Jazeera, citing Peace Now and Anadolu, describes the settlements as illegal under international law; no Israeli government comment was found.\n- Separately, the IDF says an interagency task force detained five Israeli civilians at violent outposts overnight and that rioters blocked roads and threw stones at forces; the IDF denies sponge rounds were used.",
+   "lat": 32.0837,
+   "lon": 35.1808,
+   "coordPrecision": "approx",
+   "place": "Salfit",
+   "sources": [
+    {
+     "id": "aj_1230_settle",
+     "title": "Al Jazeera: Israel considers 427 new settlement homes in occupied West Bank (Dec 30)",
+     "url": "https://www.aljazeera.com/news/2026/12/30/israel-considers-427-new-settlement-homes-in-occupied-west-bank"
+    },
+    {
+     "id": "tg_idf_19679",
+     "title": "IDF Telegram: joint IDF, COGAT and ISA announcement on enforcement at violent outposts (Dec 29)",
+     "url": "https://t.me/idfofficial/19679"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Peace Now",
+     "says": "Planning council to consider 427 units in Bruchin and Aviya.",
+     "source": "aj_1230_settle"
+    },
+    {
+     "who": "IDF / COGAT / ISA",
+     "says": "Enforcement against violent outposts; five Israeli civilians detained; no sponge rounds used.",
+     "source": "tg_idf_19679"
+    }
+   ]
+  },
+  {
+   "id": "tehran-1230",
+   "date": "2026-12-30",
+   "region": "iran-war",
+   "oblast": "Iran",
+   "front": "Iran war / Gulf / Yemen",
+   "read": "full",
+   "type": "diplomacy",
+   "status": "ONE_PARTY",
+   "title": "Iranian officials say Hormuz will stay closed and no talks until seven conditions are met",
+   "caption": "- Deputy parliament speaker Hamidreza Hajibabaei said Iran will not negotiate with the US until Tehran's seven conditions for reopening the Strait of Hormuz are accepted.\n- Mohammad Mokhber, adviser to the Leader, said per IRNA that Iran will not reopen the strait and will not allow the blockade to remain.\n- No US response to these statements was found.",
+   "lat": 35.6944,
+   "lon": 51.4215,
+   "coordPrecision": "city",
+   "place": "Tehran",
+   "sources": [
+    {
+     "id": "mee_1230_7cond",
+     "title": "Middle East Eye live blog: Iran rules out US talks until seven conditions on Strait of Hormuz met (Dec 30)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-rules-out-us-talks-until-seven-conditions-strait-hormuz-met"
+    },
+    {
+     "id": "tg_irna_43791",
+     "title": "IRNA English Telegram: Iran will keep Hormuz closed and break blockade, Leader's adviser says (Dec 30)",
+     "url": "https://t.me/Irna_en/43791"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Hamidreza Hajibabaei (Iran deputy speaker)",
+     "says": "No talks until the seven Hormuz conditions are implemented.",
+     "source": "mee_1230_7cond"
+    },
+    {
+     "who": "Mohammad Mokhber (Leader's adviser)",
+     "says": "Hormuz will not be reopened and the blockade will not be allowed to stay.",
+     "source": "tg_irna_43791"
+    }
+   ]
   }
  ],
  "lanes": [
@@ -14477,39 +14885,29 @@
    "id": "hormuz-lane",
    "name": "Strait of Hormuz",
    "status": "DISPUTED",
-   "text": "Dec 28-29: Nakilat says its LNG carrier Bu Samra was hit by unidentified objects in the strait (crew safe), and the IRGC Navy says three more tankers hit mines near Khasab and west of the strait. UKMTO reported a tanker struck by an unknown projectile on Dec 27; none of the mine claims was independently confirmed.",
+   "text": "Dec 29: UKMTO reported a tanker struck by an unknown projectile on an inbound transit (crew safe), and the IRGC Navy said three tankers hit mines. Dec 30: Iranian officials say Hormuz will stay closed until their seven conditions are met.",
    "sources": [
     {
-     "id": "aj_1229_nakilat",
-     "title": "Al Jazeera: Qatari gas carrier struck by unidentified objects in Strait of Hormuz (Dec 29)",
-     "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz"
+     "id": "mee_1229_ukmto",
+     "title": "Middle East Eye live blog: Tanker hit by projectile in Strait of Hormuz, UKMTO says (Dec 29)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-hit-projectile-strait-hormuz-ukmto-says"
     },
     {
-     "id": "tg_irna_43734",
-     "title": "IRNA English Telegram, Three oil tankers explode west of Strait of Hormuz, north of Khasab, Dec 29",
-     "url": "https://t.me/Irna_en/43734"
-    },
-    {
-     "id": "mee_1227_ukmto",
-     "title": "Middle East Eye live blog, Tanker struck by unknown projectile off Oman's Khasab, UKMTO says (Dec 27)",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-struck-unknown-projectile-omans-khasab-ukmto-says"
+     "id": "mee_1230_7cond",
+     "title": "Middle East Eye live blog: Iran rules out US talks until seven conditions on Strait of Hormuz met (Dec 30)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-rules-out-us-talks-until-seven-conditions-strait-hormuz-met"
     }
    ],
    "claims": [
     {
-     "who": "Qatar Gas Transport Co (Nakilat)",
-     "says": "Bu Samra hit by unidentified objects; no crew injured.",
-     "source": "aj_1229_nakilat"
-    },
-    {
-     "who": "IRGC Navy",
-     "says": "Three tankers on unauthorized routes hit naval mines and burned.",
-     "source": "tg_irna_43734"
-    },
-    {
      "who": "UKMTO",
-     "says": "A tanker was struck by an unknown projectile 18 nm northeast of Khasab; all crew safe.",
-     "source": "mee_1227_ukmto"
+     "says": "Tanker struck by an unknown projectile on an inbound transit; crew safe.",
+     "source": "mee_1229_ukmto"
+    },
+    {
+     "who": "Iran (Hajibabaei)",
+     "says": "No talks until the seven Hormuz conditions are met.",
+     "source": "mee_1230_7cond"
     }
    ],
    "points": [
@@ -14548,34 +14946,29 @@
    "id": "red-sea-lane",
    "name": "Red Sea / Bab el-Mandeb",
    "status": "DISPUTED",
-   "text": "Dec 27: the Houthis claim four strikes on Riyadh, Jeddah port and Jizan and the coalition says it downed three Houthi drones; at least 18 died at a Taiz market, with Houthis and the Yemeni government blaming each other (claims, not independently verified).",
+   "text": "Dec 29: the Houthi coordination centre told shipping to evacuate seven Saudi Red Sea ports, and the Houthis claim attacks on Saudi energy sites; the coalition says it struck Houthi workshops. Saudi Arabia has not confirmed the Houthi claims.",
    "sources": [
     {
-     "id": "tg_army21ye_4303",
-     "title": "Houthi military spokesman Telegram (English), four operations in Riyadh, Jeddah and Jizan, Dec 27",
-     "url": "https://t.me/army21ye/4303"
+     "id": "mee_1229_evac",
+     "title": "Middle East Eye live blog: Yemen's Houthis call for evacuation of all Saudi Red Sea ports (Dec 29)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-call-evacuation-all-saudi-red-sea-ports"
     },
     {
-     "id": "mee_1227_coalition3",
-     "title": "Middle East Eye live blog, Saudi-led coalition says it intercepted three Houthi drones (Dec 27)",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-three-houthi-drones-launched"
-    },
-    {
-     "id": "am_1227_taizmarket",
-     "title": "Al-Monitor (Reuters), Houthis, Yemeni government forces exchange blame over deadly Taiz market strike (Dec 27)",
-     "url": "https://www.al-monitor.com/originals/2026/12/houthis-yemeni-government-forces-exchange-blame-over-deadly-taiz-market-strike"
+     "id": "mee_1229_houthi_energy",
+     "title": "Middle East Eye live blog: Houthis say they attacked energy facilities across Saudi Arabia (Dec 29)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-they-attacked-energy-facilities-across-saudi-arabia"
     }
    ],
    "claims": [
     {
-     "who": "Houthi armed forces",
-     "says": "Four operations on Riyadh, Jeddah port and Jizan.",
-     "source": "tg_army21ye_4303"
+     "who": "Houthi coordination centre",
+     "says": "Evacuate seven named Saudi Red Sea ports immediately.",
+     "source": "mee_1229_evac"
     },
     {
-     "who": "Saudi-led coalition",
-     "says": "Intercepted three Houthi drones.",
-     "source": "mee_1227_coalition3"
+     "who": "Houthi military spokesman",
+     "says": "Hit energy sites in Najran, Jazan, near Yanbu and Abha airport.",
+     "source": "tg_army21ye_4311"
     }
    ],
    "points": [
@@ -19070,6 +19463,101 @@
    "id": "ct_1228",
    "title": "Critical Threats / ISW: Iran Update, December 28, 2026",
    "url": "https://www.criticalthreats.org/analysis/iran-update-december-28-2026"
+  },
+  {
+   "id": "mee_1229_ukmto",
+   "title": "Middle East Eye live blog: Tanker hit by projectile in Strait of Hormuz, UKMTO says (Dec 29)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-hit-projectile-strait-hormuz-ukmto-says"
+  },
+  {
+   "id": "mee_1229_mocha",
+   "title": "Middle East Eye live blog: Death toll from Saudi strike on Yemen's Red Sea port city rises to 37 (Dec 29)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/death-toll"
+  },
+  {
+   "id": "mee_1229_evac",
+   "title": "Middle East Eye live blog: Yemen's Houthis call for evacuation of all Saudi Red Sea ports (Dec 29)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-call-evacuation-all-saudi-red-sea-ports"
+  },
+  {
+   "id": "mee_1229_rasisa",
+   "title": "Middle East Eye live blog: Air strikes target Ras Isa port in Yemen's Hodeidah (Dec 29)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/air-strikes-target-ras-isa-port-yemens-hodeidah"
+  },
+  {
+   "id": "tg_army21ye_4310",
+   "title": "Houthi military spokesman Telegram, 238 Saudi air strikes and missiles in 24 hours (Dec 29)",
+   "url": "https://t.me/army21ye/4310"
+  },
+  {
+   "id": "mee_1229_houthi_energy",
+   "title": "Middle East Eye live blog: Houthis say they attacked energy facilities across Saudi Arabia (Dec 29)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-they-attacked-energy-facilities-across-saudi-arabia"
+  },
+  {
+   "id": "tg_army21ye_4311",
+   "title": "Houthi military spokesman Telegram, four operations on Saudi energy sites and Abha airport (Dec 29)",
+   "url": "https://t.me/army21ye/4311"
+  },
+  {
+   "id": "mee_1229_jazan",
+   "title": "Middle East Eye live blog: Saudi civil defence issues, then lifts emergency alert for Jazan (Dec 29)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-civil-defence-issues-then-lifts-emergency-alert-jazan"
+  },
+  {
+   "id": "tg_idf_19680",
+   "title": "IDF Telegram: IDF eliminated five Hamas members in northern Gaza (Dec 29)",
+   "url": "https://t.me/idfofficial/19680"
+  },
+  {
+   "id": "tg_idf_19682",
+   "title": "IDF Telegram: troops eliminated a man who crossed the yellow line in northern Gaza (Dec 29)",
+   "url": "https://t.me/idfofficial/19682"
+  },
+  {
+   "id": "tg_idf_19683",
+   "title": "IDF Telegram: IDF and ISA announce strikes on Hamas commanders in Gaza (Dec 30)",
+   "url": "https://t.me/idfofficial/19683"
+  },
+  {
+   "id": "aj_1230_rain",
+   "title": "Al Jazeera: UN warns heavy rain worsening Gaza crisis as tents flood for second day (Dec 30)",
+   "url": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day"
+  },
+  {
+   "id": "aj_1230_settle",
+   "title": "Al Jazeera: Israel considers 427 new settlement homes in occupied West Bank (Dec 30)",
+   "url": "https://www.aljazeera.com/news/2026/12/30/israel-considers-427-new-settlement-homes-in-occupied-west-bank"
+  },
+  {
+   "id": "tg_idf_19679",
+   "title": "IDF Telegram: joint IDF, COGAT and ISA announcement on enforcement at violent outposts (Dec 29)",
+   "url": "https://t.me/idfofficial/19679"
+  },
+  {
+   "id": "mee_1230_tayibe",
+   "title": "Middle East Eye: Palestinian citizen of Israel dies during police raid in Tayibe (Dec 30)",
+   "url": "https://www.middleeasteye.net/news/palestinian-citizen-israel-dies-during-police-raid-tayibe"
+  },
+  {
+   "id": "am_1230_kh",
+   "title": "Al-Monitor (Reuters): Iraq says progress made at prime minister's crisis talks with Iran-backed militia (Dec 30)",
+   "url": "https://www.al-monitor.com/originals/2026/12/iraq-says-progress-made-prime-ministers-crisis-talks-iran-backed-militia"
+  },
+  {
+   "id": "ct_1229",
+   "title": "Critical Threats / ISW: Iran Update, December 29, 2026",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-december-29-2026"
+  },
+  {
+   "id": "mee_1230_7cond",
+   "title": "Middle East Eye live blog: Iran rules out US talks until seven conditions on Strait of Hormuz met (Dec 30)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-rules-out-us-talks-until-seven-conditions-strait-hormuz-met"
+  },
+  {
+   "id": "tg_irna_43791",
+   "title": "IRNA English Telegram: Iran will keep Hormuz closed and break blockade, Leader's adviser says (Dec 30)",
+   "url": "https://t.me/Irna_en/43791"
   }
  ]
 }
