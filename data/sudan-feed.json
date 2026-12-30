@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastUpdated": "2026-12-30T02:53:40+00:00",
+  "lastUpdated": "2026-12-30T11:05:44+00:00",
   "note": "Auto-pulled headlines. Unverified until reviewed.",
   "feeds": [
    {
@@ -15,8 +15,8 @@
    },
    {
     "source": "ReliefWeb Sudan",
-    "ok": true,
-    "count": 20
+    "ok": false,
+    "error": "HTTP 406"
    },
    {
     "source": "BBC News Africa",
@@ -42,46 +42,22 @@
  },
  "items": [
   {
-   "headline": "Sudan: Statement: INGOs Alarmed by Regional Escalation & Displacement in Gedaref State",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/statement-ingos-alarmed-regional-escalation-displacement-gedaref-state",
-   "date": "2026-12-30T01:41:29.000Z"
+   "headline": "القوات المشتركة تعلن إستعادة منطقة عد الخير بشمال دارفور",
+   "source": "Sudan War Monitor",
+   "link": "https://sudanwarmonitor.com/p/87c",
+   "date": "2026-12-30T10:34:51.000Z"
   },
   {
-   "headline": "MSF suspends South Sudan clinics after staff attacks",
+   "headline": "Sudan’s year of war in numbers: Drones, displacement and hunger",
    "source": "Al Jazeera",
-   "link": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks?traffic_source=rss",
-   "date": "2026-12-29T20:01:23.000Z"
-  },
-  {
-   "headline": "WFP Sudan Market Monitor - December 2026",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/wfp-sudan-market-monitor-december-2026",
-   "date": "2026-12-29T12:55:28.000Z"
-  },
-  {
-   "headline": "El Niño-related Drought Assessment June-August 2026 | Sudan",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/el-nino-related-drought-assessment-june-august-2026-sudan",
-   "date": "2026-12-29T12:33:06.000Z"
+   "link": "https://www.aljazeera.com/news/2026/12/30/sudans-year-of-war-in-numbers-drones-displacement-and-hunger?traffic_source=rss",
+   "date": "2026-12-30T05:46:39.000Z"
   },
   {
    "headline": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
    "source": "BBC News Africa",
    "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-29T11:22:35.000Z"
-  },
-  {
-   "headline": "WFP Sudan Country Brief - December 2026",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/wfp-sudan-country-brief-december-2026",
-   "date": "2026-12-29T08:19:20.000Z"
-  },
-  {
-   "headline": "WFP Sudan Monthly Snapshot - November 2026",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/wfp-sudan-monthly-snapshot-november-2026",
-   "date": "2026-12-29T08:16:39.000Z"
   },
   {
    "headline": "Blue Nile testimonies: Radio Dabanga, the voice that reached people and the eye that recorded the truth in Sudan",
@@ -100,18 +76,6 @@
    "source": "Radio Dabanga",
    "link": "https://www.dabangasudan.org/en/all-news/article/african-union-urges-sudan-and-ethiopia-to-address-security-concerns-through-dialogue",
    "date": "2026-12-28T16:03:16.000Z"
-  },
-  {
-   "headline": "MSF Sudan: Teams respond to Christmas Day drone strikes in Blue Nile State",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/msf-sudan-teams-respond-christmas-day-drone-strikes-blue-nile-state",
-   "date": "2026-12-28T14:27:53.000Z"
-  },
-  {
-   "headline": "Sudan Situation Analysis: (13/11/2026 - 29/11/2026)",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/sudan-situation-analysis-13112026-29112026",
-   "date": "2026-12-28T12:13:09.000Z"
   },
   {
    "headline": "Sudan recalls ambassador from Ethiopia, closes Galabat border crossing",
@@ -180,22 +144,10 @@
    "date": "2026-12-27T12:00:00.000Z"
   },
   {
-   "headline": "Statement by the United Nations Resident and Humanitarian Coordinator in Sudan, Denise Brown, on escalation of conflict in Gedaref",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/statement-united-nations-resident-and-humanitarian-coordinator-sudan-denise-brown-escalation-conflict-gedaref",
-   "date": "2026-12-27T11:15:11.000Z"
-  },
-  {
    "headline": "18 years at the heart of the region: how Radio Dabanga reshaped eastern Sudan’s media landscape",
    "source": "Radio Dabanga",
    "link": "https://www.dabangasudan.org/en/all-news/article/18-years-at-the-heart-of-the-region-how-radio-dabanga-reshaped-eastern-sudans-media-landscape",
    "date": "2026-12-27T11:00:00.000Z"
-  },
-  {
-   "headline": "UNHCR Sudan Flash Update #3 – Blue Nile State",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/unhcr-sudan-flash-update-3-blue-nile-state",
-   "date": "2026-12-27T08:03:11.000Z"
   },
   {
    "headline": "Sudan Armed Forces claim RSF ground attack repelled as drones hit El Gedaref",
@@ -204,46 +156,10 @@
    "date": "2026-12-25T13:17:00.000Z"
   },
   {
-   "headline": "Sudan Emergency: Population movements from Sudan (21 December 2026)",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/sudan-emergency-population-movements-sudan-21-december-2026",
-   "date": "2026-12-24T17:03:10.000Z"
-  },
-  {
-   "headline": "Sudan Humanitarian Fund (SHF): 2026 Eighth Reserve Allocation Strategy",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/sudan-humanitarian-fund-shf-2026-eighth-reserve-allocation-strategy",
-   "date": "2026-12-24T16:06:14.000Z"
-  },
-  {
    "headline": "War-torn Sudan launches polio vaccine drive in 12 states",
    "source": "UN News Africa",
    "link": "https://news.un.org/feed/view/en/story/2026/12/1169070",
    "date": "2026-12-24T12:00:00.000Z"
-  },
-  {
-   "headline": "Sudan advances nationwide polio outbreak response in 12 states",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/sudan-advances-nationwide-polio-outbreak-response-12-states",
-   "date": "2026-12-24T02:42:24.000Z"
-  },
-  {
-   "headline": "Sudan | Joint Market Monitoring Initiative (JMMI) Market Overview, 1- 9 December 2026",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/sudan-joint-market-monitoring-initiative-jmmi-market-overview-1-9-december-2026",
-   "date": "2026-12-23T21:03:19.000Z"
-  },
-  {
-   "headline": "Sudan | Joint Market Monitoring Initiative (JMMI) Market Overview, 05 - 14 November 2026",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/sudan-joint-market-monitoring-initiative-jmmi-market-overview-05-14-november-2026",
-   "date": "2026-12-23T21:03:08.000Z"
-  },
-  {
-   "headline": "Sudan Cash Working Group: Multipurpose Cash and Cash & Voucher Assistance Overview – 2027",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/sudan-cash-working-group-multipurpose-cash-and-cash-voucher-assistance-overview-2027",
-   "date": "2026-12-23T15:55:26.000Z"
   },
   {
    "headline": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
@@ -252,28 +168,10 @@
    "date": "2026-12-23T12:00:00.000Z"
   },
   {
-   "headline": "Gender Alert: Registration, Access, Funding and Related Operational Constraints Affecting Women-led and Women-Rights Organisations in Sudan",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/gender-alert-registration-access-funding-and-related-operational-constraints-affecting-women-led-and-women-rights-organisations-sudan",
-   "date": "2026-12-23T08:43:25.000Z"
-  },
-  {
    "headline": "بعد استهداف الجيش السوداني مدينتي نيالا وزالنجي مسيرات عسكرية تضرب غبيش وابو كارنكا والقلابات",
    "source": "Sudan War Monitor",
    "link": "https://sudanwarmonitor.com/p/384",
    "date": "2026-12-23T07:39:56.000Z"
-  },
-  {
-   "headline": "Blue Nile, Sudan: Displacement Outpacing Humanitarian Response - An urgent call to scale up life-saving assistance (December 2026)",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/blue-nile-sudan-displacement-outpacing-humanitarian-response-urgent-call-scale-life-saving-assistance-december-2026",
-   "date": "2026-12-23T02:15:39.000Z"
-  },
-  {
-   "headline": "DTM Sudan Focused Flash Alert: Blue Nile State (Update 007) | Publication Date: 22 December 2026",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/dtm-sudan-focused-flash-alert-blue-nile-state-update-007-publication-date-22-december-2026",
-   "date": "2026-12-23T02:03:17.000Z"
   },
   {
    "headline": "Sudan and Ethiopia: Is a broader war looming at the Horn of Africa?",
@@ -286,18 +184,6 @@
    "source": "Sudan War Monitor",
    "link": "https://sudanwarmonitor.com/p/43-10",
    "date": "2026-12-22T16:10:47.000Z"
-  },
-  {
-   "headline": "Sudan Shelter and NFI Cluster Cash and Voucher Assistance Guidelines (Revision 1, November 2026. First published May 2025.)",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/sudan-shelter-and-nfi-cluster-cash-and-voucher-assistance-guidelines-revision-1-november-2026-first-published-may-2025",
-   "date": "2026-12-22T14:04:49.000Z"
-  },
-  {
-   "headline": "DTM Sudan Displacement and Return Snapshot - Update 12 (21 December 2026)",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/dtm-sudan-displacement-and-return-snapshot-update-12-21-december-2026",
-   "date": "2026-12-22T14:03:23.000Z"
   },
   {
    "headline": "مرور 3 سنوات علي اعتقال مدنيين من قبل الاستخبارات العسكرية للقوات المسلحة في مدينة الكاملين",
@@ -412,12 +298,6 @@
    "source": "Sudan War Monitor",
    "link": "https://sudanwarmonitor.com/p/aa3",
    "date": "2026-12-16T07:52:55.000Z"
-  },
-  {
-   "headline": "الطيران المسير يوقع 10 قتلى واصابة امرأتين في منطقة غبيش",
-   "source": "Sudan War Monitor",
-   "link": "https://sudanwarmonitor.com/p/10-cc4",
-   "date": "2026-12-15T21:22:11.000Z"
   },
   {
    "headline": "Escalating violence in Sudan’s Blue Nile displaces thousands",
