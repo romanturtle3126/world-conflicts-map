@@ -2,10 +2,10 @@
  "schemaVersion": 1,
  "map": "sudan",
  "meta": {
-  "lastUpdated": "2026-12-29T07:23:04-05:00",
-  "coverage": "2026-10-19 to 2026-12-26",
+  "lastUpdated": "2026-12-30T07:21:37-05:00",
+  "coverage": "2026-10-19 to 2026-12-29",
   "notes": [
-   "Refreshed Dec 29, 2026 (morning, Toronto) from MSF (via ReliefWeb), Al Jazeera and Radio Dabanga, all read in full.",
+   "Refreshed Dec 30, 2026 (morning, Toronto) from Sudan War Monitor (Arabic, read in full) and the Sudan INGO Forum statement via ReliefWeb (read in full).",
    "Scheduled run was blocked at the clone step; landed by main-agent rescue under Aaron's Dec 12 standing approval."
   ]
  },
@@ -1921,7 +1921,7 @@
    "type": "ground",
    "status": "DISPUTED",
    "title": "Army and RSF both claim victory in cross-border battle at Gallabat",
-   "caption": "SAF said RSF forces crossed from Ethiopia at dawn on Dec 25 and attacked the Gallabat border crossing; SAF said the attack was repelled\nTasees spokesman Ahmed Taqad Lisan announced on Dec 28 that their forces control Gallabat, Um Kharayit and Kunaynah; pro-RSF media also claimed Basunda\nLocal sources told Sudan War Monitor the army withdrew to Jabal Dollar and the RSF holds Gallabat and Um Kharayit; RSF video showed its fighters at the border gate\nIOM (Dec 28): 8,300 people displaced in Basunda locality since Dec 5, and 1,760 in Eastern Gallabat locality since Dec 11, including 1,000 who fled Doka and nearby villages on Dec 27\nOn Dec 27 Sudan recalled its ambassador from Ethiopia for consultations and closed the Gallabat–Metema crossing; its defence minister accused Ethiopia of forces, camps, airports and logistics for the RSF\nEthiopian PM adviser Getachew Reda denied Friday's attack was launched from Ethiopian territory, acknowledging a past RSF presence he blamed on porous borders\nOn Dec 27 Sudan's Security and Defence Council declared Ethiopia an “aggressor state”; UN chief Guterres voiced grave concern on Dec 28 and called for an immediate halt to hostilities",
+   "caption": "SAF said RSF forces crossed from Ethiopia at dawn on Dec 25 and attacked the Gallabat border crossing; SAF said the attack was repelled\nTasees spokesman Ahmed Taqad Lisan announced on Dec 28 that their forces control Gallabat, Um Kharayit and Kunaynah; pro-RSF media also claimed Basunda\nLocal sources told Sudan War Monitor the army withdrew to Jabal Dollar and the RSF holds Gallabat and Um Kharayit; RSF video showed its fighters at the border gate\nIOM (Dec 28): 8,300 people displaced in Basunda locality since Dec 5, and 1,760 in Eastern Gallabat locality since Dec 11, including 1,000 who fled Doka and nearby villages on Dec 27\nOn Dec 27 Sudan recalled its ambassador from Ethiopia for consultations and closed the Gallabat–Metema crossing; its defence minister accused Ethiopia of forces, camps, airports and logistics for the RSF\nEthiopian PM adviser Getachew Reda denied Friday's attack was launched from Ethiopian territory, acknowledging a past RSF presence he blamed on porous borders\nOn Dec 27 Sudan's Security and Defence Council declared Ethiopia an “aggressor state”; UN chief Guterres voiced grave concern on Dec 28 and called for an immediate halt to hostilities\nThe Sudan INGO Forum (Dec 28) said drone strikes since mid-December also hit Taya village and Gedaref town, with several civilian casualties; the displaced are sheltering with host communities and in overcrowded gathering sites",
    "claims": [
     {
      "who": "Sudanese Armed Forces",
@@ -1983,6 +1983,11 @@
      "id": "dabanga_1228_recall",
      "title": "Sudan recalls ambassador from Ethiopia, closes Galabat border crossing",
      "url": "https://www.dabangasudan.org/en/all-news/article/sudan-recalls-ambassador-from-ethiopia-closes-galabat-border-crossing"
+    },
+    {
+     "id": "ingoforum_1228",
+     "title": "Statement: INGOs Alarmed by Regional Escalation & Displacement in Gedaref State",
+     "url": "https://reliefweb.int/report/sudan/statement-ingos-alarmed-regional-escalation-displacement-gedaref-state"
     }
    ],
    "read": "full"
@@ -2125,6 +2130,29 @@
      "id": "dabanga_1226_nuba",
      "title": "Sudan famine: Starvation claims 650+ lives in Nuba Mountains",
      "url": "https://www.dabangasudan.org/en/all-news/article/starvation-claims-650-lives-in-sudans-nuba-mountains"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "ad-al-khair-1229",
+   "title": "Joint Force says it recaptured Ad al-Khair in North Darfur after two days of battles with the RSF",
+   "date": "2026-12-29",
+   "place": "Karnoi",
+   "lat": 15.0755,
+   "lon": 23.2586,
+   "coordPrecision": "approx",
+   "region": "north-darfur",
+   "front": "Kordofan & Darfur",
+   "oblast": "North Darfur",
+   "type": "ground",
+   "status": "ONE_PARTY",
+   "caption": "The Joint Force (SAF-aligned) announced on Dec 30 that it retook the Ad al-Khair area in Karnoi locality, North Darfur, after battles with the RSF on Dec 28–29\nPer the Joint Force statement via Sudan War Monitor: the RSF attacked its positions from Dec 26 after weeks of buildup at Abu Qamra, entered civilian areas on Dec 28 evening and looted livestock and property, and was pushed out on Dec 29\nThe Joint Force claimed 18 RSF combat vehicles destroyed and 12 captured; its videos purported to show RSF dead and prisoners; Sudan War Monitor reported large numbers killed on both sides\nAd al-Khair, about 30 km southeast of El Tina, is a corridor toward Karnoi and supply routes to the Chad and Libya borders, and a last Joint Force and army stronghold in Darfur",
+   "sources": [
+    {
+     "id": "swm_1230_karnoi",
+     "title": "Joint Force announces recapture of Ad al-Khair area in North Darfur",
+     "url": "https://sudanwarmonitor.com/p/87c"
     }
    ],
    "read": "full"
@@ -2721,6 +2749,16 @@
    "id": "dabanga_1228_recall",
    "title": "Sudan recalls ambassador from Ethiopia, closes Galabat border crossing",
    "url": "https://www.dabangasudan.org/en/all-news/article/sudan-recalls-ambassador-from-ethiopia-closes-galabat-border-crossing"
+  },
+  {
+   "id": "swm_1230_karnoi",
+   "title": "Joint Force announces recapture of Ad al-Khair area in North Darfur",
+   "url": "https://sudanwarmonitor.com/p/87c"
+  },
+  {
+   "id": "ingoforum_1228",
+   "title": "Statement: INGOs Alarmed by Regional Escalation & Displacement in Gedaref State",
+   "url": "https://reliefweb.int/report/sudan/statement-ingos-alarmed-regional-escalation-displacement-gedaref-state"
   }
  ]
 }
