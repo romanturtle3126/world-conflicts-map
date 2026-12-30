@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastUpdated": "2026-12-30T12:07:53+00:00",
+  "lastUpdated": "2026-12-30T16:08:36+00:00",
   "note": "Auto-pulled headlines. Unverified until reviewed.",
   "feeds": [
    {
@@ -21,7 +21,7 @@
    {
     "source": "BBC News Africa",
     "ok": true,
-    "count": 3
+    "count": 2
    },
    {
     "source": "DW Africa",
@@ -31,16 +31,46 @@
    {
     "source": "UN News Africa",
     "ok": true,
-    "count": 10
+    "count": 11
    },
    {
     "source": "Al Jazeera",
     "ok": true,
-    "count": 0
+    "count": 1
    }
   ]
  },
  "items": [
+  {
+   "headline": "Conditions dire for Sudanese refugees in South Sudan camps after food aid stops",
+   "source": "Radio Dabanga",
+   "link": "https://www.dabangasudan.org/en/all-news/article/conditions-dire-for-sudanese-refugees-in-south-sudan-camps-after-food-aid-stops",
+   "date": "2026-12-30T16:01:43.000Z"
+  },
+  {
+   "headline": "Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups",
+   "source": "Al Jazeera",
+   "link": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups?traffic_source=rss",
+   "date": "2026-12-30T15:25:56.000Z"
+  },
+  {
+   "headline": "Arab League condemns ‘Ethiopian attacks on Sudan’ as Addis Ababa rejects resolution",
+   "source": "Radio Dabanga",
+   "link": "https://www.dabangasudan.org/en/all-news/article/arab-league-condemns-ethiopian-attacks-on-sudan-as-addis-ababa-rejects-resolution",
+   "date": "2026-12-30T15:20:49.000Z"
+  },
+  {
+   "headline": "UK, Germany alarm at RSF attack on Sudan’s El Gedaref from Ethiopia",
+   "source": "Radio Dabanga",
+   "link": "https://www.dabangasudan.org/en/all-news/article/uk-germany-alarm-at-rsf-attack-on-sudans-el-gedaref-from-ethiopia",
+   "date": "2026-12-30T14:29:00.000Z"
+  },
+  {
+   "headline": "Sudan: Livelihoods, Labour and Market Integration Snapshot - North and South Kordofan States, December 2026",
+   "source": "ReliefWeb Sudan",
+   "link": "https://reliefweb.int/report/sudan/sudan-livelihoods-labour-and-market-integration-snapshot-north-and-south-kordofan-states-december-2026",
+   "date": "2026-12-30T12:33:07.000Z"
+  },
   {
    "headline": "القوات المشتركة تعلن إستعادة منطقة عد الخير بشمال دارفور",
    "source": "Sudan War Monitor",
@@ -100,6 +130,12 @@
    "source": "ReliefWeb Sudan",
    "link": "https://reliefweb.int/report/sudan/el-nino-related-drought-assessment-june-august-2026-sudan",
    "date": "2026-12-29T12:33:06.000Z"
+  },
+  {
+   "headline": "Sudan: WFP reaches fewer people as funding falls short",
+   "source": "UN News Africa",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169086",
+   "date": "2026-12-29T12:00:00.000Z"
   },
   {
    "headline": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
@@ -174,12 +210,6 @@
    "date": "2026-12-28T09:02:00.000Z"
   },
   {
-   "headline": "Sudan accuses Ethiopia of backing paramilitary RSF fighters in civil war",
-   "source": "BBC News Africa",
-   "link": "https://www.bbc.co.uk/news/articles/crwyywj9gn5lo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-28T06:34:34.000Z"
-  },
-  {
    "headline": "EU: ‘Sudan–Ethiopia hostilities risk destabilising region’",
    "source": "Radio Dabanga",
    "link": "https://www.dabangasudan.org/en/all-news/article/eu-sudan-ethiopia-hostilities-risk-destabilising-region",
@@ -196,12 +226,6 @@
    "source": "Radio Dabanga",
    "link": "https://www.dabangasudan.org/en/all-news/article/six-arab-and-islamic-countries-voice-concern-over-developments-on-sudans-eastern-border",
    "date": "2026-12-27T12:35:00.000Z"
-  },
-  {
-   "headline": "Ethiopian hospital treats 150+ wounded, including RSF fighters, after Sudan border clashes",
-   "source": "Radio Dabanga",
-   "link": "https://www.dabangasudan.org/en/all-news/article/ethiopian-hospital-treats-150-wounded-including-rsf-fighters-after-sudan-border-clashes",
-   "date": "2026-12-27T12:18:00.000Z"
   },
   {
    "headline": "Escalating violence forces thousands to flee in Sudan",
@@ -222,22 +246,10 @@
    "date": "2026-12-27T11:15:11.000Z"
   },
   {
-   "headline": "18 years at the heart of the region: how Radio Dabanga reshaped eastern Sudan’s media landscape",
-   "source": "Radio Dabanga",
-   "link": "https://www.dabangasudan.org/en/all-news/article/18-years-at-the-heart-of-the-region-how-radio-dabanga-reshaped-eastern-sudans-media-landscape",
-   "date": "2026-12-27T11:00:00.000Z"
-  },
-  {
    "headline": "UNHCR Sudan Flash Update #3 – Blue Nile State",
    "source": "ReliefWeb Sudan",
    "link": "https://reliefweb.int/report/sudan/unhcr-sudan-flash-update-3-blue-nile-state",
    "date": "2026-12-27T08:03:11.000Z"
-  },
-  {
-   "headline": "Sudan Armed Forces claim RSF ground attack repelled as drones hit El Gedaref",
-   "source": "Radio Dabanga",
-   "link": "https://www.dabangasudan.org/en/all-news/article/sudan-armed-forces-claim-rsf-ground-attack-repelled-as-drones-hit-el-gedaref",
-   "date": "2026-12-25T13:17:00.000Z"
   },
   {
    "headline": "Sudan Emergency: Population movements from Sudan (21 December 2026)",
@@ -268,12 +280,6 @@
    "source": "ReliefWeb Sudan",
    "link": "https://reliefweb.int/report/sudan/sudan-joint-market-monitoring-initiative-jmmi-market-overview-1-9-december-2026",
    "date": "2026-12-23T21:03:19.000Z"
-  },
-  {
-   "headline": "Sudan | Joint Market Monitoring Initiative (JMMI) Market Overview, 05 - 14 November 2026",
-   "source": "ReliefWeb Sudan",
-   "link": "https://reliefweb.int/report/sudan/sudan-joint-market-monitoring-initiative-jmmi-market-overview-05-14-november-2026",
-   "date": "2026-12-23T21:03:08.000Z"
   },
   {
    "headline": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
