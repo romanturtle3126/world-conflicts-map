@@ -2,11 +2,11 @@
  "schemaVersion": 1,
  "map": "ukraine",
  "meta": {
-  "lastUpdated": "2026-12-29T06:04:11-05:00",
-  "coverage": "2026-10-10 to 2026-12-28",
+  "lastUpdated": "2026-12-30T06:04:33-05:00",
+  "coverage": "2026-10-10 to 2026-12-30",
   "notes": [
-   "Refreshed Dec 29, 2026 (about 6am Eastern Time) from the headline leads, Telegram previews (kpszsu, GeneralStaffZSU, mod_russia), Kyiv Independent, Ukrinform and Al Jazeera articles.",
-   "Not read: X posts; the Air Force's overnight launch tally for Dec 28-29 (not in the Telegram preview); ISW's Dec 28 assessment (not found); Ukrainska Pravda articles (blocked, so a reported rise in the Kremenchuk toll to three was not added).",
+   "Refreshed Dec 30, 2026 (about 6am Eastern Time) from the headline leads, Telegram previews (kpszsu, GeneralStaffZSU, mod_russia), and Kyiv Independent and Ukrinform articles.",
+   "Not read: X posts (no X search run); ISW assessment (understandingwar.org returned 403); Ukrainska Pravda articles. The Dec 30 overnight attack was read from a Kyiv Independent article that was still being updated, so tolls may change.",
    "Coordinates are city-level or approximate (see coordPrecision); markers flagged 'oblast' are not geolocated.",
    "Casualty figures are as reported by the cited outlet at time of writing and may have been revised."
   ]
@@ -10408,17 +10408,149 @@
     }
    ],
    "read": "full"
+  },
+  {
+   "id": "odesa-1229",
+   "date": "2026-12-29",
+   "region": "south",
+   "oblast": "Odesa",
+   "front": "Odesa",
+   "type": "energy",
+   "status": "ONE_PARTY",
+   "title": "Widespread power cuts across Odesa region during air raid alert",
+   "caption": "Odesa regional military administration head Oleh Kipper says widespread power cuts hit the region during an air raid alert.\nHe says energy workers are restoring power to critical facilities first, then households.\nThe cause of the outages was not stated in the report.",
+   "lat": 46.4857,
+   "lon": 30.7438,
+   "coordPrecision": "oblast",
+   "place": "Odesa",
+   "sources": [
+    {
+     "id": "ukrinform_odesa_1229",
+     "title": "Ukrinform: Widespread power cuts hit Odesa region during air raid alert as energy workers race to restore supply",
+     "url": "https://www.ukrinform.net/rubric-ato/4200119-widespread-power-cuts-hit-odesa-region-during-air-raid-alert-as-energy-workers-race-to-restore-supply.html"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "zaporizhzhia-1229",
+   "date": "2026-12-29",
+   "region": "south",
+   "oblast": "Zaporizhzhia",
+   "front": "Zaporizhzhia",
+   "type": "airstrike",
+   "status": "ONE_PARTY",
+   "title": "Russian strike on Zaporizhzhia student dormitory kills 2, injures 9",
+   "caption": "Ukraine's State Emergency Service says 2 people died and 9 were injured when a student residence was hit on the afternoon of Dec 29.\nThe fourth and fifth floors were damaged and a fire broke out.\nSearch operations at the site have ended.",
+   "lat": 47.8517,
+   "lon": 35.1171,
+   "coordPrecision": "city",
+   "place": "Zaporizhzhya",
+   "sources": [
+    {
+     "id": "ukrinform_zap_1229",
+     "title": "Ukrinform: Search ends at Zaporizhzhia student dormitory strike site, with two dead and nine injured",
+     "url": "https://www.ukrinform.net/rubric-ato/4200099-search-ends-at-zaporizhzhia-student-dormitory-strike-site-with-two-dead-and-nine-injured.html"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "kyiv-1230",
+   "date": "2026-12-30",
+   "region": "rear",
+   "oblast": "Kyiv City",
+   "front": "Rear (Kyiv)",
+   "type": "combined",
+   "status": "DISPUTED",
+   "title": "Mass Russian missile and drone attack on Kyiv and Brovary hours before New Year's truce",
+   "caption": "Ukraine's Air Force says Russia launched 15 ballistic missiles, 40 cruise missiles and 350 long-range drones (280 of them jet-powered) overnight.\nThe Air Force says 310 drones, 38 cruise missiles and 2 ballistic missiles were downed or jammed.\nKyiv Independent reports 1 person killed and 5 injured in the latest attack: 1 dead in Brovary, 4 injured in Kyiv.\nA social services building in Dniprovskyi district was hit and debris fell on garages in Darnytskyi; water supply was cut in four districts.\nRussia's MoD says it hit military-industrial and energy sites in Kyiv, Kyiv Oblast and Lviv Oblast; it does not report civilian harm.\nThe New Year's truce is due to start at 11:01 p.m. Kyiv time on Dec 30.",
+   "lat": 50.4547,
+   "lon": 30.5238,
+   "coordPrecision": "city",
+   "place": "Kyiv",
+   "sources": [
+    {
+     "id": "ki_kyiv_1230",
+     "title": "Kyiv Independent: 1 killed, 4 injured as Russia targets Kyiv with missiles, drones hours before New Year's ceasefire begins",
+     "url": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/"
+    },
+    {
+     "id": "mod_strike_1230",
+     "title": "Russian MoD (Telegram): massive strike on military-industrial and energy facilities, Dec 30",
+     "url": "https://t.me/mod_russia/70390"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Ukraine's Air Force (via Kyiv Independent)",
+     "says": "15 ballistic missiles, 40 cruise missiles and 350 drones launched; 310 drones, 38 cruise and 2 ballistic missiles downed or jammed.",
+     "source": "ki_kyiv_1230"
+    },
+    {
+     "who": "Russia's MoD",
+     "says": "A massive strike hit military-industrial and energy facilities in Kyiv, Kyiv and Lviv oblasts, plus a dry-cargo ship heading for Odesa ports.",
+     "source": "mod_strike_1230"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "kryvyi-rih-1230",
+   "date": "2026-12-30",
+   "region": "south",
+   "oblast": "Dnipropetrovsk",
+   "front": "Rear (Dnipropetrovsk)",
+   "type": "energy",
+   "status": "ONE_PARTY",
+   "title": "Strikes on Kryvyi Rih energy system cause city-wide blackout; 223 miners trapped underground",
+   "caption": "Ukrainian officials, quoted by Kyiv Independent, say strikes on the energy system left Kryvyi Rih without power.\nThe officials say 223 miners were trapped underground after mines lost power and rescue operations were under way.\nNo outcome of the rescue was available at time of writing.",
+   "lat": 47.9057,
+   "lon": 33.394,
+   "coordPrecision": "city",
+   "place": "Kryvyy Rih",
+   "sources": [
+    {
+     "id": "ki_kyiv_1230",
+     "title": "Kyiv Independent: 1 killed, 4 injured as Russia targets Kyiv with missiles, drones hours before New Year's ceasefire begins",
+     "url": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "maykop-1230",
+   "date": "2026-12-30",
+   "region": "russia",
+   "oblast": "Adygea",
+   "front": "Deep strike (Russia)",
+   "type": "deep-strike",
+   "status": "UNVERIFIED",
+   "title": "Reported Ukrainian missile strike on Khanskaya air base in Adygea",
+   "caption": "Kyiv Independent reports a Ukrainian missile strike on Khanskaya air base near Maykop, citing a Ukrainian monitoring channel on Telegram.\nThe footage showing an explosion and fire is unverified.\nNeither Ukraine's General Staff nor Russia's MoD had commented in the article; damage is unknown.",
+   "lat": 44.6079,
+   "lon": 40.1024,
+   "coordPrecision": "approx",
+   "place": "Maykop",
+   "sources": [
+    {
+     "id": "ki_khanskaya_1230",
+     "title": "Kyiv Independent: Ukrainian missile reportedly strikes southern Russian air base",
+     "url": "https://kyivindependent.com/ukrainian-missiles-reportedly-strike-southern-russian-air-base/"
+    }
+   ],
+   "read": "full"
   }
  ],
  "stats": [
   {
    "label": "Russian military personnel losses (cumulative, since Feb 24, 2022)",
    "category": "casualties",
-   "asOf": "2026-12-29",
+   "asOf": "2026-12-30",
    "status": "ONE_PARTY",
    "ukraine": {
-    "value": "About 1,711,000 (+1,614 in the past day), General Staff, Dec 29",
-    "source": "gs_loss_1229"
+    "value": "About 1,713,144 (+2,144 in the past day), General Staff, Dec 30",
+    "source": "gs_loss_1230"
    },
    "russia": {
     "value": "No official figure published",
@@ -12404,6 +12536,36 @@
    "russia": {
     "value": "MoD claims 21 fixed-wing drones destroyed overnight over Bryansk Oblast and Crimea; 29 more over Krasnodar Krai, Crimea and the Black Sea between 8:00 and 20:00 Moscow time on Dec 28",
     "source": "mod_pvo_1229"
+   },
+   "independent": []
+  },
+  {
+   "label": "Russian drones and missiles launched at Ukraine (night of Dec 29-30)",
+   "category": "shootdowns",
+   "asOf": "2026-12-30",
+   "status": "DISPUTED",
+   "ukraine": {
+    "value": "Air Force: 15 ballistic missiles, 40 cruise missiles, 350 drones; 310 drones, 38 cruise and 2 ballistic missiles downed or jammed (per Kyiv Independent)",
+    "source": "ki_kyiv_1230"
+   },
+   "russia": {
+    "value": "MoD says it struck military-industrial and energy targets in Kyiv, Kyiv and Lviv oblasts with high-precision weapons and drones; no launch numbers given",
+    "source": "mod_strike_1230"
+   },
+   "independent": []
+  },
+  {
+   "label": "Ukrainian drones shot down over Russia (night of Dec 29-30)",
+   "category": "shootdowns",
+   "asOf": "2026-12-30",
+   "status": "ONE_PARTY",
+   "ukraine": {
+    "value": "No count published",
+    "source": null
+   },
+   "russia": {
+    "value": "MoD claims 69 fixed-wing drones destroyed overnight over Belgorod, Bryansk, Kursk and Rostov oblasts, Krasnodar Krai, Crimea and the Black and Azov seas",
+    "source": "mod_pvo_1230"
    },
    "independent": []
   }
@@ -15673,6 +15835,41 @@
    "id": "ki_kinburn_1228",
    "title": "Kyiv Independent: Russia forcibly relocates over 30 civilians from Kinburn Spit, Ukrainian military says (Dec 28)",
    "url": "https://kyivindependent.com/russia-forcibly-relocates-over-30-civilians-from-kinburn-spit-after-ukrainian-humanitarian-mission-delivers-aid-ukrainian-military-says/"
+  },
+  {
+   "id": "gs_loss_1230",
+   "title": "General Staff of Ukraine (Telegram): enemy losses as of Dec 30, 2026",
+   "url": "https://t.me/GeneralStaffZSU/43316"
+  },
+  {
+   "id": "mod_pvo_1230",
+   "title": "Russian MoD (Telegram): air defence claims overnight Dec 30",
+   "url": "https://t.me/mod_russia/70391"
+  },
+  {
+   "id": "mod_strike_1230",
+   "title": "Russian MoD (Telegram): massive strike on military-industrial and energy facilities, Dec 30",
+   "url": "https://t.me/mod_russia/70390"
+  },
+  {
+   "id": "ki_kyiv_1230",
+   "title": "Kyiv Independent: 1 killed, 4 injured as Russia targets Kyiv with missiles, drones hours before New Year's ceasefire begins",
+   "url": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/"
+  },
+  {
+   "id": "ukrinform_odesa_1229",
+   "title": "Ukrinform: Widespread power cuts hit Odesa region during air raid alert as energy workers race to restore supply",
+   "url": "https://www.ukrinform.net/rubric-ato/4200119-widespread-power-cuts-hit-odesa-region-during-air-raid-alert-as-energy-workers-race-to-restore-supply.html"
+  },
+  {
+   "id": "ukrinform_zap_1229",
+   "title": "Ukrinform: Search ends at Zaporizhzhia student dormitory strike site, with two dead and nine injured",
+   "url": "https://www.ukrinform.net/rubric-ato/4200099-search-ends-at-zaporizhzhia-student-dormitory-strike-site-with-two-dead-and-nine-injured.html"
+  },
+  {
+   "id": "ki_khanskaya_1230",
+   "title": "Kyiv Independent: Ukrainian missile reportedly strikes southern Russian air base",
+   "url": "https://kyivindependent.com/ukrainian-missiles-reportedly-strike-southern-russian-air-base/"
   }
  ]
 }
