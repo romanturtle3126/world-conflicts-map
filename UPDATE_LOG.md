@@ -2,6 +2,14 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-30 07:21 Toronto — Sudan — OK
+- Added 1 event(s):
+  - `ad-al-khair-1229` 2026-12-29 [ONE_PARTY] Joint Force says it recaptured Ad al-Khair in North Darfur after two days of battles with the RSF
+- Updated 1 event(s):
+  - `gallabat-1225` changed caption, sources
+- 2 new source link(s)
+- Totals: 71 events, 4 stats, 94 sources; coverage 2026-10-19 to 2026-12-29
+
 ## 2026-12-30 06:36 Toronto — Middle East — OK
 - Added 11 event(s):
   - `khasab-1230` 2026-12-29 [CONFIRMED] UKMTO: tanker struck by unknown projectile on inbound Hormuz transit; crew safe, no environmental impact reported
