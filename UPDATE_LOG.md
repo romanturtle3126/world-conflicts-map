@@ -2,6 +2,23 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-30 06:36 Toronto — Middle East — OK
+- Added 11 event(s):
+  - `khasab-1230` 2026-12-29 [CONFIRMED] UKMTO: tanker struck by unknown projectile on inbound Hormuz transit; crew safe, no environmental impact reported
+  - `mocha-1228` 2026-12-28 [DISPUTED] Saudi air strike on Mocha kills 37, Yemen health ministry says; Yemeni official says armed Houthis were the target
+  - `hodeidah-1229` 2026-12-29 [DISPUTED] Coalition says it destroyed Houthi missile and drone workshops; Houthi media report strikes on Ras Isa port
+  - `jizan-1229` 2026-12-29 [ONE_PARTY] Houthis claim four attacks on Saudi energy sites and Abha airport; Saudi Arabia has not confirmed
+  - `jeddah-1229` 2026-12-29 [ONE_PARTY] Houthi coordination centre tells shipping to evacuate seven Saudi Red Sea ports including Jeddah and Yanbu
+  - `gaza-1229` 2026-12-29 [ONE_PARTY] IDF says it killed five Hamas members in a northern Gaza strike and a man who crossed the yellow line
+  - `gaza-1230` 2026-12-30 [UNVERIFIED] UN partners: rain floods 16 Gaza displacement sites, over 3,100 people affected; Gaza committee says 22 dead in storms
+  - `salfit-1230` 2026-12-30 [UNVERIFIED] Peace Now says Israeli planning council to discuss 427 new settlement homes in West Bank, including outpost near Bethlehem
+  - `tayibe-1229` 2026-12-29 [DISPUTED] Palestinian man, 66, dies during police arrest raids in Tayibe; family says police blocked medics, police deny
+  - `baghdad-1229` 2026-12-29 [CONFIRMED] Iraqi PM meets Kataib Hezbollah chief; Baghdad says progress on bringing the group under state control by end of June 2027
+  - `tehran-1230` 2026-12-30 [ONE_PARTY] Iranian officials say Hormuz will stay closed and no talks until seven conditions are met
+- Lanes: 2 updated
+- 19 new source link(s)
+- Totals: 434 events, 18 stats, 803 sources; coverage 2026-10-06 to 2026-12-30
+
 ## 2026-12-30 06:04 Toronto — Ukraine — OK
 - Added 5 event(s):
   - `kyiv-1230` 2026-12-30 [DISPUTED] Mass Russian missile and drone attack on Kyiv and Brovary hours before New Year's truce
