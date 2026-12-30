@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastUpdated": "2026-12-30T11:05:39+00:00",
+  "lastUpdated": "2026-12-30T11:37:33+00:00",
   "note": "Auto-pulled headlines. Unverified until reviewed.",
   "feeds": [
    {
@@ -21,7 +21,7 @@
    {
     "source": "DW News",
     "ok": true,
-    "count": 14
+    "count": 15
    },
    {
     "source": "BBC News Europe",
@@ -57,10 +57,28 @@
  },
  "items": [
   {
+   "headline": "Germany: Federal prosecutors take over Russia-linked arson plot probe",
+   "source": "DW News",
+   "link": "https://www.dw.com/en/germany-federal-prosecutors-take-over-russia-linked-arson-plot-probe/a-80319659?maca=en-rss-en-all-1573-rdf",
+   "date": "2026-12-30T11:30:00.000Z"
+  },
+  {
+   "headline": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+   "source": "BBC News Europe",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-30T11:29:11.000Z"
+  },
+  {
+   "headline": "Two aircraft carrying Ukrainian POWs arrive in Belarus’ Gomel",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-ato/4200289-two-aircraft-carrying-ukrainian-pows-arrive-in-belarus-gomel.html",
+   "date": "2026-12-30T11:23:00.000Z"
+  },
+  {
    "headline": "Ukraine’s nuclear power plants scale back generation following massive Russian attack",
    "source": "Ukrinform",
    "link": "https://www.ukrinform.net/rubric-economy/4200282-ukraines-nuclear-power-plants-scale-back-generation-following-massive-russian-attack.html",
-   "date": "2026-12-30T11:03:47.000Z"
+   "date": "2026-12-30T11:03:00.000Z"
   },
   {
    "headline": "Вспахали норы врага 💥 Дроноводы 123-й отдельной мотострелковой бригады и 82-го отдельного мотострелкового полка группировки «Южная» настигли НРТК и пункты управления БПЛА противника. 📍район Славянско‑Краматорской агломерации #ВойскаБПС 🔹 Канал Минобороны России в MAКС –…",
@@ -82,11 +100,23 @@
    "date": "2026-12-30T10:34:00.000Z"
   },
   {
+   "headline": "Kyrgyzstan dissolves nearly 100 companies suspected of circumventing sanctions against Russia",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/30/8070064/",
+   "date": "2026-12-30T10:28:00.000Z"
+  },
+  {
    "headline": "⚡️ За 2026 рік росія втратила більше автотехніки, ніж за 2022–2025 роки разом З початку року Сили оборони України знищили й уразили 122 510 одиниць автомобільної техніки та автоцистерн противника. За чотири попередні роки повномасштабної війни — 72 418. Шість із десяти…",
    "source": "General Staff of Ukraine (Telegram)",
    "official": "Ukraine",
    "link": "https://t.me/GeneralStaffZSU/43321",
    "date": "2026-12-30T10:25:31.000Z"
+  },
+  {
+   "headline": "Ukrainian marines use Ayudag-6 drone for second civilian evacuation from occupied Oleshky – photo",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/30/8070063/",
+   "date": "2026-12-30T10:21:00.000Z"
   },
   {
    "headline": "Ukrainian forces reach state border in Kharkiv region",
@@ -475,28 +505,10 @@
    "date": "2026-12-30T00:58:47.000Z"
   },
   {
-   "headline": "Sevastopol builds protective “sarcophags” around substations using missile launch containers – social media",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-economy/4199832-sevastopol-builds-protective-sarcophagi-around-substations-using-missile-launch-containers-social-media.html",
-   "date": "2026-12-30T00:22:00.000Z"
-  },
-  {
    "headline": "Casualties, blackouts reported as Russia targets Kyiv with missiles, drones hours before New Year's ceasefire begins",
    "source": "Kyiv Independent",
    "link": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/",
    "date": "2026-12-29T23:18:46.000Z"
-  },
-  {
-   "headline": "Head of Zelenskyy's office says preparations are underway to evacuate people from another area occupied by Russia",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/30/8070001/",
-   "date": "2026-12-29T23:12:00.000Z"
-  },
-  {
-   "headline": "Head of Zelenskyy's office: Ukraine often debunks Russia's fabricated claims of battlefield successes for US officials",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/29/8069989/",
-   "date": "2026-12-29T21:23:00.000Z"
   },
   {
    "headline": "Ukraine's European allies donate locomotives as Russia targets railway infrastructure",
@@ -1040,12 +1052,6 @@
    "source": "DW News",
    "link": "https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176?maca=en-rss-en-all-1573-rdf",
    "date": "2026-12-26T16:03:00.000Z"
-  },
-  {
-   "headline": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-   "source": "BBC News Europe",
-   "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-26T13:05:14.000Z"
   },
   {
    "headline": "Falling birth rates: Russia's controversial anti-abortion drive",
