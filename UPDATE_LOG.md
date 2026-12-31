@@ -2,6 +2,19 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-31 06:04 Toronto — Ukraine — OK
+- Added 6 event(s):
+  - `lgov-1230` 2026-12-30 [ONE_PARTY] Russian governor says Ukrainian attack on Lgov killed 18 and injured 40 hours before the truce
+  - `pow-swap-1230` 2026-12-30 [CONFIRMED] New Year POW exchange begins: 350 for 350; Russia's MoD reports a further 350 returned on Dec 31
+  - `kherson-1230` 2026-12-30 [ONE_PARTY] Russian drone hits Kherson apartment, critically injuring 12-day-old baby
+  - `zaporizhzhia-1230` 2026-12-30 [ONE_PARTY] Russian attacks on Zaporizhzhia and its district kill 5 and injure 24 on Dec 30
+  - `henichesk-1230` 2026-12-30 [ONE_PARTY] Ukraine's General Staff says it hit a railway bridge near Henichesk and 10 other targets in occupied areas
+  - `kyiv-1231` 2026-12-31 [DISPUTED] New Year ceasefire holds overnight; Russia's MoD alleges 420 Ukrainian violations
+- Stats: 1 updated, 1 added
+- 11 new source link(s)
+- Totals: 361 events, 127 stats, 671 sources; coverage 2026-10-10 to 2026-12-31
+- warning: link https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo returned 403 (site may block bots)
+
 ## 2026-12-30 07:21 Toronto — Sudan — OK
 - Added 1 event(s):
   - `ad-al-khair-1229` 2026-12-29 [ONE_PARTY] Joint Force says it recaptured Ad al-Khair in North Darfur after two days of battles with the RSF
