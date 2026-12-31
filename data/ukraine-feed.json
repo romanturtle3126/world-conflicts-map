@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastUpdated": "2026-12-31T02:54:57+00:00",
+  "lastUpdated": "2026-12-31T11:05:42+00:00",
   "note": "Auto-pulled headlines. Unverified until reviewed.",
   "feeds": [
    {
@@ -21,7 +21,7 @@
    {
     "source": "DW News",
     "ok": true,
-    "count": 15
+    "count": 12
    },
    {
     "source": "BBC News Europe",
@@ -36,7 +36,7 @@
    {
     "source": "Al Jazeera",
     "ok": true,
-    "count": 1
+    "count": 0
    },
    {
     "source": "UK Ministry of Defence (GOV.UK)",
@@ -51,11 +51,368 @@
    {
     "source": "Russian Defence Ministry (Telegram)",
     "ok": true,
-    "count": 20
+    "count": 10
    }
   ]
  },
  "items": [
+  {
+   "headline": "Water supply fully restored across Kyiv",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-society/4200642-water-supply-fully-restored-across-kyiv.html",
+   "date": "2026-12-31T11:05:07.000Z"
+  },
+  {
+   "headline": "Ukraine brings home another 350 defenders in latest POW exchange",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-society/4200630-ukraine-brings-home-another-350-defenders-in-latest-pow-exchange.html",
+   "date": "2026-12-31T10:37:00.000Z"
+  },
+  {
+   "headline": "⚡️ С подконтрольной киевскому режиму территории возвращены 350 российских военнослужащих. Взамен переданы 350 военнопленных ВСУ. После оказания необходимой психологической и медицинской помощи российские военнослужащие будут доставлены в Российскую Федерацию…",
+   "source": "Russian Defence Ministry (Telegram)",
+   "official": "Russia",
+   "link": "https://t.me/mod_russia/70445",
+   "date": "2026-12-31T10:32:08.000Z"
+  },
+  {
+   "headline": "Ukraine returns 350 POWs from Russian captivity in 2nd stage of New Year's exchange",
+   "source": "Kyiv Independent",
+   "link": "https://kyivindependent.com/ukraine-returns-350-pows-from-russian-captivity-in-2nd-stage-of-new-years-exchange/",
+   "date": "2026-12-31T10:27:42.000Z"
+  },
+  {
+   "headline": "Kyiv to provide up to UAH 30,000 in aid to civilians injured in Russian attacks",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-society/4200625-kyiv-to-provide-up-to-uah-30000-in-aid-to-civilians-injured-in-russian-attacks.html",
+   "date": "2026-12-31T10:24:00.000Z"
+  },
+  {
+   "headline": "Ukrainian forces regain more territory in 2026 than in previous 3 years altogether, commander-in-chief says",
+   "source": "Kyiv Independent",
+   "link": "https://kyivindependent.com/ukrainian-forces-regain-more-territory-in-2026-than-in-previous-3-years-altogether-commander-in-chief-says/",
+   "date": "2026-12-31T10:22:42.000Z"
+  },
+  {
+   "headline": "Fourth stage of major prisoner exchange: another 350 Ukrainian defenders return home",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/31/8070223/",
+   "date": "2026-12-31T10:22:00.000Z"
+  },
+  {
+   "headline": "New Year among ruins: Ukrainian soldiers install decorated Christmas tree in Kupiansk – video",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/31/8070221/",
+   "date": "2026-12-31T10:05:00.000Z"
+  },
+  {
+   "headline": "SBU detains Achilles Brigade officer suspected of spying for Russia",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-crime/4200616-sbu-detains-achilles-brigade-officer-suspected-of-spying-for-russia.html",
+   "date": "2026-12-31T09:56:00.000Z"
+  },
+  {
+   "headline": "⚡️ С подконтрольной киевскому режиму территории возвращены 350 российских военнослужащих. Взамен переданы 350 военнопленных ВСУ. После оказания необходимой психологической и медицинской помощи российские военнослужащие будут доставлены в Российскую Федерацию для прохождения…",
+   "source": "Russian Defence Ministry (Telegram)",
+   "official": "Russia",
+   "link": "https://t.me/mod_russia/70444",
+   "date": "2026-12-31T09:53:56.000Z"
+  },
+  {
+   "headline": "До начала режима прекращения огня подразделениями группировки войск «Север» на Харьковском направлении нанесено поражение живой силе и технике механизированной бригады ВСУ и бригады теробороны в районах населенных пунктов Цуповка, Колодезное и Сонино Харьковской…",
+   "source": "Russian Defence Ministry (Telegram)",
+   "official": "Russia",
+   "link": "https://t.me/mod_russia/70443",
+   "date": "2026-12-31T09:41:31.000Z"
+  },
+  {
+   "headline": "Сводка Министерства обороны Российской Федерации о ходе проведения специальной военной операции по состоянию на 31 декабря 2026 г. ❗️ В соответствии с приказом Верховного Главнокомандующего Вооруженными Силами Российской Федерации все группировки войск в…",
+   "source": "Russian Defence Ministry (Telegram)",
+   "official": "Russia",
+   "link": "https://t.me/mod_russia/70442",
+   "date": "2026-12-31T09:41:11.000Z"
+  },
+  {
+   "headline": "Сводка Министерства обороны Российской Федерации о ходе проведения специальной военной операции по состоянию на 31 декабря 2026 г. ❗️ В соответствии с приказом Верховного Главнокомандующего Вооруженными Силами Российской Федерации все группировки войск в зоне специальной…",
+   "source": "Russian Defence Ministry (Telegram)",
+   "official": "Russia",
+   "link": "https://t.me/mod_russia/70441",
+   "date": "2026-12-31T09:40:49.000Z"
+  },
+  {
+   "headline": "Balaklava TPP in Sevastopol resumes operations on trial basis after Ukrainian strikes",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-society/4200607-balaklava-tpp-in-sevastopol-resumes-operations-on-trial-basis-after-ukrainian-strikes.html",
+   "date": "2026-12-31T09:36:00.000Z"
+  },
+  {
+   "headline": "Drapatyi in New Year’s address: Russia will lose. The only question is how soon",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-ato/4200602-drapatyi-in-new-years-address-russia-will-lose-the-only-question-is-how-soon.html",
+   "date": "2026-12-31T09:23:00.000Z"
+  },
+  {
+   "headline": "'In defiance of death' — In Kyiv, a Christmas ballet tells a story of resistance and immortality",
+   "source": "Kyiv Independent",
+   "link": "https://kyivindependent.com/in-defiance-of-death-in-kyiv-a-christmas-ballet-tells-a-story-of-resistance-and-immortality/",
+   "date": "2026-12-31T09:13:35.000Z"
+  },
+  {
+   "headline": "Russian attacks kill at least 2, injure 37 across Ukraine over past day as US-monitored New Year's ceasefire begins",
+   "source": "Kyiv Independent",
+   "link": "https://kyivindependent.com/russian-attacks-kill-at-least-2-injure-37-across-ukraine-as-us-monitored-new-years-ceasefire-begins/",
+   "date": "2026-12-31T09:06:44.000Z"
+  },
+  {
+   "headline": "⚡️ Понад 561 тисячу за рік: 85% усіх знешкоджених російських БпЛА припадають на 2026-й З початку 2026 року Сили оборони України знешкодили 561 116 російських БпЛА оперативно-тактичного рівня. Це 85% від загальної кількості за весь час повномасштабної війни, яка на ранок 31…",
+   "source": "General Staff of Ukraine (Telegram)",
+   "official": "Ukraine",
+   "link": "https://t.me/GeneralStaffZSU/43336",
+   "date": "2026-12-31T09:01:02.000Z"
+  },
+  {
+   "headline": "Russia restores WWII-era airfields near Estonian border",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-polytics/4200572-russia-restores-wwiiera-airfields-near-estonian-border.html",
+   "date": "2026-12-31T08:56:00.000Z"
+  },
+  {
+   "headline": "Widespread power outages persist across Ukraine",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/31/8070213/",
+   "date": "2026-12-31T08:56:00.000Z"
+  },
+  {
+   "headline": "Тверь, Новосибирск, Омск, Чита, Москва... Нам помогает вся страна! Тысячи неравнодушных людей каждый день собирают посылки, плетут сети и передают нашим бойцам всё самое нужное. За этой помощью стоят теплота ваших сердец, любовь и душевный подвиг, которые помогают нашим…",
+   "source": "Russian Defence Ministry (Telegram)",
+   "official": "Russia",
+   "link": "https://t.me/mod_russia/70436",
+   "date": "2026-12-31T08:55:20.000Z"
+  },
+  {
+   "headline": "Majority of Russian jet engines are from China – Guardian",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/31/8070210/",
+   "date": "2026-12-31T08:52:00.000Z"
+  },
+  {
+   "headline": "Commander-in-Chief Drapatyi: We enter 2027 without illusions, but Ukraine has the strength to strike Russia",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/31/8070209/",
+   "date": "2026-12-31T08:47:00.000Z"
+  },
+  {
+   "headline": "Xi Jinping ready to maintain close contact with Putin next year",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-polytics/4200566-xi-jinping-ready-to-maintain-close-contact-with-putin-next-year.html",
+   "date": "2026-12-31T08:30:00.000Z"
+  },
+  {
+   "headline": "Russia is restoring Second World War-era airfields near Estonian border – Estonian defence minister",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/31/8070207/",
+   "date": "2026-12-31T08:27:00.000Z"
+  },
+  {
+   "headline": "Ukrainians hope for respite ahead of new year ceasefire",
+   "source": "BBC News Europe",
+   "link": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-31T08:16:11.000Z"
+  },
+  {
+   "headline": "Артисты поздравили наших бойцов с Новым годом! 💬 Михаил Пореченков, Николай Басков, группа «Кипелов», Александр Маршал, Юта, Джанго и ВИА «Лейся, песня!» поблагодарили парней за их труд, пожелав крепкого здоровья, успехов в ратном деле и позитивного настроя на весь год! 🔹…",
+   "source": "Russian Defence Ministry (Telegram)",
+   "official": "Russia",
+   "link": "https://t.me/mod_russia/70429",
+   "date": "2026-12-31T08:12:21.000Z"
+  },
+  {
+   "headline": "Mykolaiv CHPP restores heat supply after power outage caused by Russian attacks",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-economy/4200562-mykolaiv-chpp-restores-heat-supply-after-power-outage-caused-by-russian-attacks.html",
+   "date": "2026-12-31T08:10:00.000Z"
+  },
+  {
+   "headline": "Найголовніше, що ми захищаємо, не завжди можна показати на мапі. Це право наших дітей мріяти і виростати вільними. З Новим роком! За це й боремося.",
+   "source": "General Staff of Ukraine (Telegram)",
+   "official": "Ukraine",
+   "link": "https://t.me/GeneralStaffZSU/43335",
+   "date": "2026-12-31T08:01:01.000Z"
+  },
+  {
+   "headline": "Захисники і захисниці України! Дякую вам за цей рік. За хоробрість, майстерність і за те, як підтримуєте одне одного. За те, що у 2026-му завдавали ворогу рекордних втрат і берегли своїх. Били окупантів на землі, у небі, на морі та в кіберпросторі, рятували життя у шпиталях і…",
+   "source": "General Staff of Ukraine (Telegram)",
+   "official": "Ukraine",
+   "link": "https://t.me/GeneralStaffZSU/43334",
+   "date": "2026-12-31T07:50:28.000Z"
+  },
+  {
+   "headline": "Search and rescue operations ongoing at blast site in Kyiv",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-emergencies/4200552-search-and-rescue-operations-ongoing-at-blast-site-in-kyiv.html",
+   "date": "2026-12-31T07:42:00.000Z"
+  },
+  {
+   "headline": "General Staff: Russia has lost 1,715,077 troops in Ukraine since Feb. 24, 2022",
+   "source": "Kyiv Independent",
+   "link": "https://kyivindependent.com/general-staff-russia-has-lost-1-715-077-troops-in-ukraine-since-feb-24-2022/",
+   "date": "2026-12-31T07:23:41.000Z"
+  },
+  {
+   "headline": "Russian drone attacks damage school and house in Mykolaiv region",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-ato/4200547-russian-drone-attacks-damage-school-and-house-in-mykolaiv-region.html",
+   "date": "2026-12-31T07:20:00.000Z"
+  },
+  {
+   "headline": "Растопим лед! Горячее поздравление от наших «Южан» 💥 На пороге нового, 2027 года, военнослужащие обращаются со словами поддержки и тёплыми пожеланиями ко всем соотечественникам и боевым товарищам. 🔹 MAКС – территория СВОих",
+   "source": "Russian Defence Ministry (Telegram)",
+   "official": "Russia",
+   "link": "https://t.me/mod_russia/70428",
+   "date": "2026-12-31T07:18:11.000Z"
+  },
+  {
+   "headline": "Almost 70% of Germans do not believe war in Ukraine will end in 2027",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/31/8070182/",
+   "date": "2026-12-31T07:09:00.000Z"
+  },
+  {
+   "headline": "War update: 114 clashes on front line over past day, Kostiantynivka sector sees fiercest fighting",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-ato/4200537-war-update-114-clashes-on-front-line-over-past-day-kostiantynivka-sector-sees-fiercest-fighting.html",
+   "date": "2026-12-31T06:55:00.000Z"
+  },
+  {
+   "headline": "New year ceasefire between Russia and Ukraine appears to be holding",
+   "source": "BBC News Europe",
+   "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-31T06:49:42.000Z"
+  },
+  {
+   "headline": "🎄 Наши Герои желают своим боевым товарищам, родным и всем россиянам двух вещей: здоровья и терпения! И самое главное: всем нам — скорейшей Победы. С наступающим Новым годом! «Герои спецоперации Z»",
+   "source": "Russian Defence Ministry (Telegram)",
+   "official": "Russia",
+   "link": "https://t.me/mod_russia/70427",
+   "date": "2026-12-31T06:48:38.000Z"
+  },
+  {
+   "headline": "Russian FPV drone attacks on Dnipropetrovsk region kill one person",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-ato/4200535-russian-fpv-drone-attacks-on-dnipropetrovsk-region-kill-one-person.html",
+   "date": "2026-12-31T06:33:00.000Z"
+  },
+  {
+   "headline": "Battlefield sees 114 clashes over past 24 hours – General Staff",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/31/8070179/",
+   "date": "2026-12-31T06:27:00.000Z"
+  },
+  {
+   "headline": "Russia’s war casualty toll in Ukraine up by 1,933 over past day",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-ato/4200530-russias-war-casualty-toll-in-ukraine-up-by-1933-over-past-day.html",
+   "date": "2026-12-31T06:10:00.000Z"
+  },
+  {
+   "headline": "Асы малого неба – волшебники большого праздника ✨ В ближайшем тылу фронтовой Дед Мороз собирает красные мешочки с гостинцами и отправляет «воздушные упряжки» в полет. 🎁 Среди суровых будней это больше, чем подарок – это тепло, частичка дома и искренняя забота, которые…",
+   "source": "Russian Defence Ministry (Telegram)",
+   "official": "Russia",
+   "link": "https://t.me/mod_russia/70426",
+   "date": "2026-12-31T05:59:33.000Z"
+  },
+  {
+   "headline": "US European Command says it is helping monitor ceasefire between Ukraine and Russia",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/31/8070178/",
+   "date": "2026-12-31T05:59:00.000Z"
+  },
+  {
+   "headline": "Оперативна інформація станом на 08:00 31.12.2026 щодо відбиття російського вторгнення Слава Україні! Розпочалася 1772-га доба широкомасштабної збройної агресії рф проти України. О 23:01 30 грудня розпочалося новорічне перемир'я. До його початку противник продовжував штурми й…",
+   "source": "General Staff of Ukraine (Telegram)",
+   "official": "Ukraine",
+   "link": "https://t.me/GeneralStaffZSU/43332",
+   "date": "2026-12-31T05:55:24.000Z"
+  },
+  {
+   "headline": "US monitors New Year ceasefire as 2nd Russia-Ukraine holiday truce underway",
+   "source": "Kyiv Independent",
+   "link": "https://kyivindependent.com/us-monitors-new-year-ceasefire-as-2nd-russia-ukraine-holiday-truce-underway/",
+   "date": "2026-12-31T05:46:13.000Z"
+  },
+  {
+   "headline": "Ukraine's Defense Forces destroy over 5,500 aerial targets in December",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-ato/4200527-ukraines-defense-forces-destroy-over-5500-aerial-targets-in-december.html",
+   "date": "2026-12-31T05:45:00.000Z"
+  },
+  {
+   "headline": "Two Il-76 aircraft carrying Ukrainian prisoners of war land in Belarus – photos",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/31/8070177/",
+   "date": "2026-12-31T05:34:00.000Z"
+  },
+  {
+   "headline": "New Year ceasefire to cover all of Ukraine and Black Sea",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-ato/4200525-new-year-ceasefire-to-cover-all-of-ukraine-and-black-sea.html",
+   "date": "2026-12-31T05:22:00.000Z"
+  },
+  {
+   "headline": "Russia loses 1,933 soldiers and 24 tanks over past day",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/31/8070176/",
+   "date": "2026-12-31T04:42:00.000Z"
+  },
+  {
+   "headline": "Ukraine’s NSDC explains how arms exports work",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-defense/4200413-ukraines-nsdc-explains-how-arms-exports-work.html",
+   "date": "2026-12-31T04:32:00.000Z"
+  },
+  {
+   "headline": "Загальні бойові втрати противника від початку повномасштабного вторгнення станом на 31 грудня 2026 року Минулої доби, до початку новорічного перемир'я, противник продовжував штурми й намагався просунутися вперед. Сили оборони України відбивали ці атаки та завдавали окупантам…",
+   "source": "General Staff of Ukraine (Telegram)",
+   "official": "Ukraine",
+   "link": "https://t.me/GeneralStaffZSU/43331",
+   "date": "2026-12-31T04:27:12.000Z"
+  },
+  {
+   "headline": "Xi Jinping says he expects close contact with Putin in 2027",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/31/8070175/",
+   "date": "2026-12-31T04:16:00.000Z"
+  },
+  {
+   "headline": "DeepState: Russian forces advance near Bilytske in Donetsk Oblast",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/31/8070174/",
+   "date": "2026-12-31T03:45:00.000Z"
+  },
+  {
+   "headline": "Kyiv region and Ukraine’s left bank face difficult energy situation – Energy Minister",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-economy/4200472-kyiv-region-and-ukraines-left-bank-face-difficult-energy-situation-energy-minister.html",
+   "date": "2026-12-31T03:31:00.000Z"
+  },
+  {
+   "headline": "The ones who stay in Omelas: on the fragility of our civilisation and the power of love",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/articles/2026/12/31/8069996/",
+   "date": "2026-12-31T03:30:00.000Z"
+  },
+  {
+   "headline": "Double terrorist attack foiled in Dnipro; Russian agent killed and 12 people injured",
+   "source": "Ukrinform",
+   "link": "https://www.ukrinform.net/rubric-crime/4200357-double-terrorist-attack-foiled-in-dnipro-russian-agent-killed-and-12-people-injured.html",
+   "date": "2026-12-31T02:31:00.000Z"
+  },
+  {
+   "headline": "Reuters: Merz says supporting Ukraine is in Germany's interests in New Year address",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/31/8070172/",
+   "date": "2026-12-31T02:09:00.000Z"
+  },
   {
    "headline": "Новогодний привет от «богов войны» 👋 Присоединяемся к поздравлениям наших парней 🤝 🔹 Канал Минобороны России в MAКС – только для своих!",
    "source": "Russian Defence Ministry (Telegram)",
@@ -78,13 +435,25 @@
   {
    "headline": "Khmelnytskyi region hands over five vehicles worth UAH 11.7M to AFU",
    "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-society/4200204-khmelnytskyi-region-hands-over-five-vehicles-worth-uah-117m-to-afu.html",
+   "link": "https://www.ukrinform.net/rubric-defense/4200204-khmelnytskyi-region-hands-over-five-vehicles-worth-uah-117m-to-afu.html",
    "date": "2026-12-30T23:32:00.000Z"
+  },
+  {
+   "headline": "Russian strike on Kherson Oblast kills 67-year-old man and injures another",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/31/8070169/",
+   "date": "2026-12-30T23:08:00.000Z"
+  },
+  {
+   "headline": "Power engineers stabilise electricity supply in Kyiv Oblast: scheduled outages resume",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/31/8070168/",
+   "date": "2026-12-30T22:52:00.000Z"
   },
   {
    "headline": "278 children remain in Sloviansk community",
    "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-society/4200148-278-children-remain-in-sloviansk-community.html",
+   "link": "https://www.ukrinform.net/rubric-ato/4200148-278-children-remain-in-sloviansk-community.html",
    "date": "2026-12-30T22:28:00.000Z"
   },
   {
@@ -94,22 +463,22 @@
    "date": "2026-12-30T22:25:54.000Z"
   },
   {
+   "headline": "Energy minister: Ukraine is preparing to use ceasefire to repair energy facilities",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/30/8070165/",
+   "date": "2026-12-30T21:40:00.000Z"
+  },
+  {
    "headline": "Kyiv connects 40 public drinking water stations to generators amid water supply disruptions",
    "source": "Ukrinform",
    "link": "https://www.ukrinform.net/rubric-society/4200488-kyiv-connects-40-public-drinking-water-stations-to-generators-amid-water-supply-disruptions.html",
-   "date": "2026-12-30T21:23:20.000Z"
+   "date": "2026-12-30T21:23:00.000Z"
   },
   {
    "headline": "War update: 99 combat engagements reported on front line, 13 Russian attacks repelled on Kostiantynivka axis",
    "source": "Ukrinform",
    "link": "https://www.ukrinform.net/rubric-ato/4200486-war-update-99-combat-engagements-reported-on-front-line-13-russian-attacks-repelled-on-kostiantynivka-axis.html",
-   "date": "2026-12-30T21:09:02.000Z"
-  },
-  {
-   "headline": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-   "source": "BBC News Europe",
-   "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-30T21:03:27.000Z"
+   "date": "2026-12-30T21:09:00.000Z"
   },
   {
    "headline": "❗️ В соответствии с решением Верховного Главнокомандующего Вооруженными Силами Российской Федерации в период с нуля часов одной минуты (мск) 31-го декабря 2026 года до нуля часов одной минуты (мск) 2-го января 2027 года в зоне проведения Специальной военной операции на…",
@@ -119,28 +488,10 @@
    "date": "2026-12-30T21:02:20.000Z"
   },
   {
-   "headline": "Russian drone attack on Kherson injures three adults and infant",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-ato/4200482-russian-drone-attack-on-kherson-injures-three-adults-and-infant.html",
-   "date": "2026-12-30T20:48:00.000Z"
-  },
-  {
-   "headline": "Russian strike destroys recreation complex in Zaporizhzhia, injuring one",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-ato/4200481-russian-strike-destroys-recreation-complex-in-zaporizhzhia-injuring-one.html",
-   "date": "2026-12-30T20:34:00.000Z"
-  },
-  {
-   "headline": "New Ukraine peace talks possible in January, Kremlin says",
-   "source": "Al Jazeera",
-   "link": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss",
-   "date": "2026-12-30T20:26:15.000Z"
-  },
-  {
-   "headline": "Russian FPV drone strike on minibus in Sloviansk injures five",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-ato/4200479-russian-fpv-drone-strike-on-minibus-in-sloviansk-injures-five.html",
-   "date": "2026-12-30T20:19:00.000Z"
+   "headline": "Kim Jong Un promises Russia further military support in war against Ukraine",
+   "source": "Ukrainska Pravda",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/30/8070161/",
+   "date": "2026-12-30T20:15:00.000Z"
   },
   {
    "headline": "Russian drone attack critically injures 12-day-old baby in Kherson hours before New Year's ceasefire",
@@ -156,12 +507,6 @@
    "date": "2026-12-30T20:03:12.000Z"
   },
   {
-   "headline": "Second ceasefire period to take effect at 11:01 p.m. today – General Staff",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-ato/4200474-second-ceasefire-period-to-take-effect-at-1101-pm-today-general-staff.html",
-   "date": "2026-12-30T20:02:54.000Z"
-  },
-  {
    "headline": "🎄 Днем меняем ландшафт, вечером наводим декор) 👌 У наших парней и в бою, и в быту все красиво! 🤝 Спасибо, что поддерживаете, с наступающим от наступающих! 🔹 MAКС – территория СВОих",
    "source": "Russian Defence Ministry (Telegram)",
    "official": "Russia",
@@ -169,28 +514,10 @@
    "date": "2026-12-30T19:47:14.000Z"
   },
   {
-   "headline": "Zaporizhzhia NPP loses external power for second time in 24 hours",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-economy/4200470-zaporizhzhia-npp-loses-external-power-for-second-time-in-24-hours.html",
-   "date": "2026-12-30T19:34:00.000Z"
-  },
-  {
    "headline": "Newborn baby girl in critical condition after Russian drone hits apartment in Kherson",
    "source": "Ukrainska Pravda",
    "link": "https://www.pravda.com.ua/eng/news/2026/12/30/8070157/",
    "date": "2026-12-30T19:27:00.000Z"
-  },
-  {
-   "headline": "Ukraine will have to rebuild some energy system components almost from scratch – Zelensky",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-ato/4200469-ukraine-will-have-to-rebuild-some-energy-system-components-almost-from-scratch-zelensky.html",
-   "date": "2026-12-30T19:22:00.000Z"
-  },
-  {
-   "headline": "Russia intensifies strikes ahead of ceasefires in tactic echoing World War I – Czech analyst",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-ato/4200464-russia-intensifies-strikes-ahead-of-ceasefires-in-tactic-echoing-world-war-i-czech-analyst.html",
-   "date": "2026-12-30T19:14:00.000Z"
   },
   {
    "headline": "📆 Главное за день 🤝 Наступающих − с наступающим: в преддверии праздника Андрей Белоусов поздравил военнослужащих с новым, 2027 годом. 🎮 «К бою готовы!»: Министр обороны РФ проверил подготовку военнослужащих войск БПС на полигоне Московского военного округа. ↗️ Темп только…",
@@ -207,28 +534,10 @@
    "date": "2026-12-30T19:00:58.000Z"
   },
   {
-   "headline": "Ukrainian Navy hits another Russian Su-34 aircraft",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-ato/4200437-ukrainian-navy-hits-another-russian-su34-aircraft.html",
-   "date": "2026-12-30T18:58:00.000Z"
-  },
-  {
    "headline": "'All he really wants is to inflict pain' — Zelensky rebuffs Trump's claim Putin wants peace",
    "source": "Kyiv Independent",
    "link": "https://kyivindependent.com/all-he-really-wants-is-to-inflict-pain-zelensky-rebuffs-trumps-claim-putin-wants-peace/",
    "date": "2026-12-30T18:55:00.000Z"
-  },
-  {
-   "headline": "French presidential candidate backs idea of downing Russian missiles over Ukraine",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/30/8070155/",
-   "date": "2026-12-30T18:43:00.000Z"
-  },
-  {
-   "headline": "Russia’s attacks on energy infrastructure prove Putin has no intention of ending war, Zelensky says",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-polytics/4200432-russias-attacks-on-energy-infrastructure-prove-putin-has-no-intention-of-ending-war-zelensky-says.html",
-   "date": "2026-12-30T18:38:00.000Z"
   },
   {
    "headline": "Наш генетический код − победа! #СобытиеДня 🔹 Курс на MAКС!",
@@ -238,28 +547,10 @@
    "date": "2026-12-30T18:37:34.000Z"
   },
   {
-   "headline": "Ukrainians hope for respite ahead of new year ceasefire",
-   "source": "BBC News Europe",
-   "link": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-30T18:33:47.000Z"
-  },
-  {
-   "headline": "Ukraine's defence forces hamper Russian logistics in south, hitting bridge near Henichesk",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/30/8070153/",
-   "date": "2026-12-30T18:33:00.000Z"
-  },
-  {
    "headline": "Court rules in favor of 90-year-old artist Ivan Marchuk's fight to protect rights to his work",
    "source": "Kyiv Independent",
    "link": "https://kyivindependent.com/court-rules-in-favor-of-90-year-old-artist-ivan-marchuks-fight-to-protect-rights-to-his-work/",
    "date": "2026-12-30T18:31:20.000Z"
-  },
-  {
-   "headline": "Widespread blackouts hit Kyiv and surrounding areas",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-economy/4200428-widespread-blackouts-hit-kyiv-and-surrounding-areas.html",
-   "date": "2026-12-30T18:18:00.000Z"
   },
   {
    "headline": "Для добрых дел нет расстояний 🤗 Бойцы «Центра» исполнили мечту мальчика из Оренбургской области. Серёжа Беляев из села Тоцкое попросил на Новый год очки виртуальной реальности. Его открытка с желанием попала на ёлку в один из блиндажей тылового района спецоперации и была…",
@@ -269,22 +560,10 @@
    "date": "2026-12-30T18:13:05.000Z"
   },
   {
-   "headline": "Zelenskyy on Trump's claim that Putin \"wants to end war\": remarks like this mask Russia's intentions",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/30/8070152/",
-   "date": "2026-12-30T18:05:00.000Z"
-  },
-  {
    "headline": "Weaponizing winter is a crime against humanity that Russia must answer for",
    "source": "Kyiv Independent",
    "link": "https://kyivindependent.com/weaponizing-winter-is-a-crime-against-humanity-that-russia-must-answer-for/",
    "date": "2026-12-30T18:02:20.000Z"
-  },
-  {
-   "headline": "SSU releases exclusive footage of prisoner exchange",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-society/4200423-ssu-releases-exclusive-footage-of-prisoner-exchange.html",
-   "date": "2026-12-30T17:59:00.000Z"
   },
   {
    "headline": "Даже в мороз наши «Гиацинты» цветут Разведка группировки «Восток» вскрыла пункты управления БПЛА и оборудованные опорники ВСУ в Запорожской области. Расчеты «Гиацинта-К» успешно отработали по целям ✅ Успехи наших парней и завораживающая мощь техники ➡️ в новых календарях на…",
@@ -294,34 +573,10 @@
    "date": "2026-12-30T17:41:35.000Z"
   },
   {
-   "headline": "Ukraine's Defense Forces strike 11 Russian military targets in TOT",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-ato/4200421-ukraines-defense-forces-strike-11-russian-military-targets-in-tot.html",
-   "date": "2026-12-30T17:41:00.000Z"
-  },
-  {
    "headline": "Ukraine 2026: Year in photos",
    "source": "Kyiv Independent",
    "link": "https://kyivindependent.com/ukraine-2026-year-in-photos/",
    "date": "2026-12-30T17:38:32.000Z"
-  },
-  {
-   "headline": "Russians attack minibus in Sloviansk, injuring five",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/30/8070144/",
-   "date": "2026-12-30T17:33:00.000Z"
-  },
-  {
-   "headline": "Ukraine takes first step towards bringing civilians home and expects the same from Russia – head of Zelenskyy's office",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/30/8070142/",
-   "date": "2026-12-30T17:29:00.000Z"
-  },
-  {
-   "headline": "Russia loses more military vehicles in 2026 than in previous four years of war combined – AFU General Staff",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-ato/4200406-russia-loses-more-military-vehicles-in-2026-than-in-previous-four-years-of-war-combined-afu-general-staff.html",
-   "date": "2026-12-30T17:21:00.000Z"
   },
   {
    "headline": "⚡️ В течение дня, с 8.00 до 20.00 мск, дежурными силами ПВО уничтожены 19 украинских беспилотных летательных аппаратов самолетного типа над территориями Белгородской, Курской, Ростовской областей, Республики Крым и над акваторией Черного моря. 🔹 Канал Минобороны России в…",
@@ -329,12 +584,6 @@
    "official": "Russia",
    "link": "https://t.me/mod_russia/70408",
    "date": "2026-12-30T17:17:08.000Z"
-  },
-  {
-   "headline": "\"More to come\": Fire Point shares new video of ballistic missile launch",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/30/8070140/",
-   "date": "2026-12-30T17:16:00.000Z"
   },
   {
    "headline": "Daytime explosion with no air raid alert near Kyiv office of nuclear safety center injures 4",
@@ -350,41 +599,11 @@
    "date": "2026-12-30T17:09:20.000Z"
   },
   {
-   "headline": "Budanov reports progress on exchange of civilian detainees",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-polytics/4200402-budanov-reports-progress-on-exchange-of-civilian-detainees.html",
-   "date": "2026-12-30T17:00:00.000Z"
-  },
-  {
-   "headline": "Russian strike temporarily halted gas transit on interstate route",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/30/8070146/",
-   "date": "2026-12-30T17:00:00.000Z"
-  },
-  {
-   "headline": "Seven of Kyiv's 10 districts left without power",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/30/8070133/",
-   "date": "2026-12-30T16:52:00.000Z"
-  },
-  {
    "headline": "350 захисників повернулися в Україну 🇺🇦 Вони сміються, плачуть та обіймають своїх, бо нарешті зустрінуть Новий рік удома. Це найкращий подарунок для усієї країни, адже люди – наша найбільша цінність. Повернемо кожного і кожну. Слава Україні! Підписатися на офіційний…",
    "source": "General Staff of Ukraine (Telegram)",
    "official": "Ukraine",
    "link": "https://t.me/GeneralStaffZSU/43327",
    "date": "2026-12-30T16:49:15.000Z"
-  },
-  {
-   "headline": "Explosion at Kyiv office center leaves four injured",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-emergencies/4200398-explosion-at-kyiv-office-center-leaves-four-injured.html",
-   "date": "2026-12-30T16:40:00.000Z"
-  },
-  {
-   "headline": "Baltic broadcasters to boycott Vienna Philharmonic concert over Russian conductor",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/30/8070132/",
-   "date": "2026-12-30T16:37:00.000Z"
   },
   {
    "headline": "Небо ведет – пехота берет ▫️ Бойцы группировки «Восток» зачистили укреплённый опорник ВСУ в Запорожской области. Оборону взломали благодаря четкой связке пехоты и операторов БПЛА. Как это работает на деле: 🎮 Контроль с воздуха. Пока штурмовики идут вперёд, в небе работают…",
@@ -394,18 +613,6 @@
    "date": "2026-12-30T16:33:43.000Z"
   },
   {
-   "headline": "Eight Ukrainian regions hit by widespread power outages – Ukrenergo",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-economy/4200397-eight-ukrainian-regions-hit-by-widespread-power-outages-ukrenergo.html",
-   "date": "2026-12-30T16:20:00.000Z"
-  },
-  {
-   "headline": "Third phase of major exchange brings 350 Ukrainians home",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-society/4200380-third-phase-of-major-exchange-brings-350-ukrainians-home.html",
-   "date": "2026-12-30T15:59:00.000Z"
-  },
-  {
    "headline": "Ёлки взмыли над позициями. Крутое поздравление от наших десантников 🎄 🍊 Праздник приходит везде, где его ждут! Бойцы Тульского и Ивановского гвардейских соединений ВДВ показали, как создают новогоднее настроение на передовой: нарядили ёлку и отправили её в полёт на дроне, а…",
    "source": "Russian Defence Ministry (Telegram)",
    "official": "Russia",
@@ -413,52 +620,10 @@
    "date": "2026-12-30T15:53:30.000Z"
   },
   {
-   "headline": "Baltic Sea washes up drone debris on Estonian coast, possibly from Ukrainian drones",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/30/8070126/",
-   "date": "2026-12-30T15:50:00.000Z"
-  },
-  {
-   "headline": "Putin's aide claims Russian and US leaders agreed on new talks in Abu Dhabi",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/30/8070125/",
-   "date": "2026-12-30T15:41:00.000Z"
-  },
-  {
-   "headline": "Widespread power outages sweep across Ukraine",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/30/8070123/",
-   "date": "2026-12-30T15:32:00.000Z"
-  },
-  {
-   "headline": "Explosion reported in Kyiv near State Centre for Nuclear and Radiation Safety office",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-emergencies/4200377-explosion-reported-in-kyiv-near-state-centre-for-nuclear-and-radiation-safety-office.html",
-   "date": "2026-12-30T15:28:00.000Z"
-  },
-  {
-   "headline": "Power outages disrupt metro services in three Ukrainian cities almost simultaneously",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/30/8070120/",
-   "date": "2026-12-30T15:14:00.000Z"
-  },
-  {
    "headline": "War costs Ukraine $190 million a day. Can it keep up?",
    "source": "Kyiv Independent",
    "link": "https://kyivindependent.com/war-costs-ukraine-190-million-a-day-can-it-keep-up/",
    "date": "2026-12-30T15:04:59.000Z"
-  },
-  {
-   "headline": "Zelensky says Russian attack aimed to disrupt electricity transmission between regions",
-   "source": "Ukrinform",
-   "link": "https://www.ukrinform.net/rubric-ato/4200358-zelensky-says-russian-attack-aimed-to-disrupt-electricity-transmission-between-regions.html",
-   "date": "2026-12-30T14:57:00.000Z"
-  },
-  {
-   "headline": "Leader of Ukrainian ruling party announces post-New Year major POW swap",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/30/8070117/",
-   "date": "2026-12-30T14:55:00.000Z"
   },
   {
    "headline": "Щойно відбувся третій етап великого обміну полоненими. Додому повертаються ще 350 українців. На них надзвичайно чекали рідні, близькі, друзі, знайомі і вся Україна. Ми й далі боротимемося за повернення кожного і кожної. Працюватимемо, щоб усі, на кого чекають, могли сказати:…",
@@ -474,47 +639,11 @@
    "date": "2026-12-30T14:44:12.000Z"
   },
   {
-   "headline": "Ukraine war: New Year ceasefire begins after POW swap",
-   "source": "DW News",
-   "link": "https://www.dw.com/en/ukraine-war-new-year-ceasefire-begins-after-pow-swap/live-80321708?maca=en-rss-en-all-1573-rdf",
-   "date": "2026-12-30T14:33:00.000Z"
-  },
-  {
    "headline": "Андрей Белоусов: «На пороге новый, 2027 год. Мы шли к нему твёрдо и уверенно − как и подобает защитникам Отечества» 🤝 Министр обороны РФ поздравил военнослужащих с наступающим Новым годом. Андрей Белоусов отметил, что успехи, достигнутые российскими войсками в уходящем году,…",
    "source": "Russian Defence Ministry (Telegram)",
    "official": "Russia",
    "link": "https://t.me/mod_russia/70404",
    "date": "2026-12-30T14:31:10.000Z"
-  },
-  {
-   "headline": "Trump claims Putin wants to end war",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/30/8070115/",
-   "date": "2026-12-30T14:22:00.000Z"
-  },
-  {
-   "headline": "Russia and Ukraine POW exchange underway in Belarus",
-   "source": "DW News",
-   "link": "https://www.dw.com/en/russia-and-ukraine-pow-exchange-underway-in-belarus/a-80320855?maca=en-rss-en-all-1573-rdf",
-   "date": "2026-12-30T14:22:00.000Z"
-  },
-  {
-   "headline": "Another 350 Ukrainians freed from Russian captivity – photos",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/30/8070114/",
-   "date": "2026-12-30T14:19:00.000Z"
-  },
-  {
-   "headline": "Ukrainians trust EU three times more than US, poll shows",
-   "source": "Kyiv Independent",
-   "link": "https://kyivindependent.com/ukrainians-trust-eu-three-times-more-than-us-poll-shows/",
-   "date": "2026-12-30T14:05:25.000Z"
-  },
-  {
-   "headline": "Ukrainian forces hit Su-34 fighter-bombers at airfield in Adygea",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/30/8070112/",
-   "date": "2026-12-30T14:05:00.000Z"
   },
   {
    "headline": "💥 Сили оборони уразили літаки Су-34 на авіабазі «Ханська» У ніч на 30 грудня Сили оборони України уразили літаки Су-34 противника на авіабазі «Ханська» в Республіці Адигея рф. Удар завдано в межах далекобійного вогневого ураження. Зафіксовано потужні вибухи, пожежу та…",
@@ -531,12 +660,6 @@
    "date": "2026-12-30T14:03:23.000Z"
   },
   {
-   "headline": "Zelenskyy says US should draw conclusions from Russian pre-ceasefire attacks",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/30/8070107/",
-   "date": "2026-12-30T13:56:00.000Z"
-  },
-  {
    "headline": "📑 Внесены изменения в правила предоставления целевых жилищных займов участникам накопительно-ипотечной системы жилищного обеспечения военнослужащих, упрощающие оформление военной ипотеки. 🖥 Теперь участник НИС сможет подать заявление в «Росвоенипотеку» для получения…",
    "source": "Russian Defence Ministry (Telegram)",
    "official": "Russia",
@@ -544,23 +667,11 @@
    "date": "2026-12-30T13:31:11.000Z"
   },
   {
-   "headline": "From Shaheds to Zircon: Ukrainian forces have destroyed over 5,500 missiles and drones in December",
-   "source": "Ukrainska Pravda",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/30/8070098/",
-   "date": "2026-12-30T13:21:00.000Z"
-  },
-  {
    "headline": "⚡️ С подконтрольной киевскому режиму территории возвращены 350 российских военнослужащих. Взамен переданы 350 военнопленных ВСУ. Возвращенные российские военнослужащие сейчас находятся на территории Республики Беларусь, с ними работает уполномоченная по правам человека в…",
    "source": "Russian Defence Ministry (Telegram)",
    "official": "Russia",
    "link": "https://t.me/mod_russia/70401",
    "date": "2026-12-30T13:16:00.000Z"
-  },
-  {
-   "headline": "After EU's unprecedented crypto ban, Kyrgyzstan shuts down 96 companies amid Russia sanctions evasion concerns",
-   "source": "Kyiv Independent",
-   "link": "https://kyivindependent.com/after-eus-unprecedented-crypto-ban-kyrgyzstan-shuts-down-96-companies-amid-russia-sanctions-evasion-concerns/",
-   "date": "2026-12-30T13:07:51.000Z"
   },
   {
    "headline": "A Ukrainian's double life as a stage director and air defence volunteer",
@@ -574,18 +685,6 @@
    "official": "Russia",
    "link": "https://t.me/mod_russia/70399",
    "date": "2026-12-30T12:02:00.000Z"
-  },
-  {
-   "headline": "Latin American volunteers retake three Kharkiv Oblast border villages, regiment says",
-   "source": "Kyiv Independent",
-   "link": "https://kyivindependent.com/latin-american-volunteers-retake-three-kharkiv-oblast-border-villages-regiment-says/",
-   "date": "2026-12-30T11:44:08.000Z"
-  },
-  {
-   "headline": "Germany: Federal prosecutors take over Russia-linked arson plot probe",
-   "source": "DW News",
-   "link": "https://www.dw.com/en/germany-federal-prosecutors-take-over-russia-linked-arson-plot-probe/a-80319659?maca=en-rss-en-all-1573-rdf",
-   "date": "2026-12-30T11:30:00.000Z"
   },
   {
    "headline": "Вспахали норы врага 💥 Дроноводы 123-й отдельной мотострелковой бригады и 82-го отдельного мотострелкового полка группировки «Южная» настигли НРТК и пункты управления БПЛА противника. 📍район Славянско‑Краматорской агломерации #ВойскаБПС 🔹 Канал Минобороны России в MAКС –…",
@@ -607,12 +706,6 @@
    "official": "Russia",
    "link": "https://t.me/mod_russia/70397",
    "date": "2026-12-30T10:00:37.000Z"
-  },
-  {
-   "headline": "Russian attacks cut power, heating and water hours before New Year's ceasefire, as 8 killed, 56 injured across Ukraine",
-   "source": "Kyiv Independent",
-   "link": "https://kyivindependent.com/russian-attacks-cut-power-heating-and-water-hours-before-new-years-ceasefire-as-8-killed-56-injured-across-ukraine/",
-   "date": "2026-12-30T09:56:33.000Z"
   },
   {
    "headline": "Головнокомандувач ЗС України підбив підсумки 2026 року та обговорив із командувачами плани на 2027 рік Головнокомандувач Збройних Сил України генерал-лейтенант Михайло Драпатий провів підсумкову річну нараду з вищим військовим керівництвом. У роботі взяли участь начальник…",
@@ -648,12 +741,6 @@
    "official": "Russia",
    "link": "https://t.me/mod_russia/70394",
    "date": "2026-12-30T07:35:42.000Z"
-  },
-  {
-   "headline": "General Staff: Russia has lost 1,713,144 troops in Ukraine since Feb. 24, 2022",
-   "source": "Kyiv Independent",
-   "link": "https://kyivindependent.com/general-staff-russia-has-lost-1-713-144-troops-in-ukraine-since-feb-24-2022/",
-   "date": "2026-12-30T07:23:12.000Z"
   },
   {
    "headline": "❗️ Сегодня ночью Вооруженными Силами Российской Федерации нанесен массированный удар высокоточным оружием наземного и воздушного базирования, ударными беспилотными летательными аппаратами. 💥 В результате удара поражены объекты военно-промышленного комплекса…",
@@ -710,12 +797,6 @@
    "official": "Russia",
    "link": "https://t.me/mod_russia/70388",
    "date": "2026-12-30T02:06:02.000Z"
-  },
-  {
-   "headline": "Casualties, blackouts reported as Russia targets Kyiv with missiles, drones hours before New Year's ceasefire begins",
-   "source": "Kyiv Independent",
-   "link": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/",
-   "date": "2026-12-29T23:18:46.000Z"
   },
   {
    "headline": "Оперативна інформація станом на 22:00 29.12.2026 щодо відбиття російського вторгнення Загалом від початку цієї доби відбулося 104 бойові зіткнення. Противник завдав 21 авіаційний удар, скинув 69 керованих авіабомб. Крім того, залучив для ураження 4171 дрон-камікадзе та…",
@@ -1034,62 +1115,6 @@
    "official": "Russia",
    "link": "https://t.me/mod_russia/70352",
    "date": "2026-12-28T11:57:05.000Z"
-  },
-  {
-   "headline": "Точность – правило королей неба из «Рубикона» 🔍 Разведка обнаружила здание ремонтной базы по восстановлению БПЛА противника среди домов жилого сектора. 🎯 Расчеты «Герани-4 Сикер» Центра «Рубикон» отработали по цели высокоточными ударами. Критических повреждений окружающих…",
-   "source": "Russian Defence Ministry (Telegram)",
-   "official": "Russia",
-   "link": "https://t.me/mod_russia/70351",
-   "date": "2026-12-28T11:04:39.000Z"
-  },
-  {
-   "headline": "👊 Разделали под орех: дроноводы 11-го армейского корпуса группировки «Север» не дают покоя ВСУ в Харьковской области. 💥 Под раздачу попали НРТК, техника и живая сила противника. 👉 Кстати, мы еще раздаем ссылки на наши календари. Забирайте, чтобы успеть подготовиться к…",
-   "source": "Russian Defence Ministry (Telegram)",
-   "official": "Russia",
-   "link": "https://t.me/mod_russia/70350",
-   "date": "2026-12-28T09:53:45.000Z"
-  },
-  {
-   "headline": "⚡️ Подразделения группировки войск «Центр» освободили населенные пункты Боковое и Урицкое Донецкой Народной Республики. Подробнее об успехах наших войск ➡️ в MAКС",
-   "source": "Russian Defence Ministry (Telegram)",
-   "official": "Russia",
-   "link": "https://t.me/mod_russia/70349",
-   "date": "2026-12-28T08:55:53.000Z"
-  },
-  {
-   "headline": "Это младший лейтенант Илья Храмов, заместитель командира группы специального назначения 83-й отдельной десантно-штурмовой бригады. Он удостоен звания Героя России за выполнение ряда задач в районе населённых пунктов Яблоновка и Варачино. Бойцов было всего четверо, и такой…",
-   "source": "Russian Defence Ministry (Telegram)",
-   "official": "Russia",
-   "link": "https://t.me/mod_russia/70348",
-   "date": "2026-12-28T07:19:40.000Z"
-  },
-  {
-   "headline": "Оперативна інформація станом на 08:00 28.12.2026 щодо відбиття російського вторгнення Слава Україні! Розпочалася 1769-та доба широкомасштабної збройної агресії рф проти України. Загалом минулої доби втрати російських загарбників становили 1635 осіб. Також знешкоджено п’ять…",
-   "source": "General Staff of Ukraine (Telegram)",
-   "official": "Ukraine",
-   "link": "https://t.me/GeneralStaffZSU/43303",
-   "date": "2026-12-28T06:21:50.000Z"
-  },
-  {
-   "headline": "⚡️ В течение прошедшей ночи дежурными силами ПВО перехвачены и уничтожены 198 украинских беспилотных летательных аппаратов самолетного типа над территориями Белгородской, Брянской, Воронежской, Курской, Ростовской областей, Краснодарского края, Ставропольского края,…",
-   "source": "Russian Defence Ministry (Telegram)",
-   "official": "Russia",
-   "link": "https://t.me/mod_russia/70347",
-   "date": "2026-12-28T06:18:19.000Z"
-  },
-  {
-   "headline": "❗️ Вооруженными Силами Российской Федерации нанесены удары беспилотными летательными аппаратами по объектам транспортной, энергетической и портовой инфраструктуры Украины, а также морским судам, задействованным в интересах ВСУ. 💥 В результате ударов поражены: ▪️ автодорожный…",
-   "source": "Russian Defence Ministry (Telegram)",
-   "official": "Russia",
-   "link": "https://t.me/mod_russia/70346",
-   "date": "2026-12-28T05:02:25.000Z"
-  },
-  {
-   "headline": "Загальні бойові втрати противника від початку повномасштабного вторгнення станом на 28 грудня 2026 року Противник не припиняє штурмів і намагається просуватися вперед. Сили оборони України відбивають ці атаки та завдають окупантам втрат, як і щодня від початку…",
-   "source": "General Staff of Ukraine (Telegram)",
-   "official": "Ukraine",
-   "link": "https://t.me/GeneralStaffZSU/43302",
-   "date": "2026-12-28T04:20:28.000Z"
   },
   {
    "headline": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
