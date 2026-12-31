@@ -2,11 +2,11 @@
  "schemaVersion": 1,
  "map": "middle-east",
  "meta": {
-  "lastUpdated": "2026-12-30T06:36:46-05:00",
-  "coverage": "2026-10-06 to 2026-12-30",
+  "lastUpdated": "2026-12-31T06:37:25-05:00",
+  "coverage": "2026-10-06 to 2026-12-31",
   "notes": [
-   "Refreshed Dec 30, 2026 (about 7:00 AM Eastern Time) from the headline leads file and every official item in it (IDF, Israel/PMO, Gaza MoH, Houthi spokesman, Tasnim, IRNA; no new CENTCOM item), Middle East Eye live blog, Al Jazeera, Al-Monitor (Reuters) and Critical Threats/ISW Iran Update of Dec 29.",
-   "Not read: UKMTO site (403; its Dec 29 warning was read through Middle East Eye's embed), France 24 (403, so its 'tanker hit at Saudi port' item was not used), UN OCHA oPt (only the UN partners' flood figures via Al Jazeera), X posts directly. Brent and other stats not refreshed: no reliable settle found. Houthi, Iranian and IDF claims come from their Telegram channels and are that party's claim only.",
+   "Refreshed Dec 31, 2026 (about 6:45 AM Eastern Time) from the headline leads file and the official items in it (IDF, Gaza MoH, Houthi spokesman, IRNA, Tasnim), Al-Monitor (Reuters), Al Jazeera, Middle East Eye live blog and Critical Threats/ISW Iran Update of Dec 30 (headline only).",
+   "Not read: UKMTO site (403; its Jazan advisory was read through Middle East Eye), CENTCOM press page (403; no new CENTCOM item in the leads file), UN OCHA oPt latest report (not opened this run), X posts directly. Brent stat not refreshed: only an intraday level (above $88) was found, no settle. Houthi, Iranian and IDF claims come from their Telegram channels and are that party’s claim only.",
    "Marker positions are approximate (see coordPrecision)."
   ]
  },
@@ -14878,6 +14878,407 @@
      "source": "tg_irna_43791"
     }
    ]
+  },
+  {
+   "id": "tripoli-1230",
+   "date": "2026-12-30",
+   "region": "lebanon",
+   "oblast": "Lebanon",
+   "front": "Lebanon & Syria",
+   "read": "full",
+   "type": "airstrike",
+   "status": "DISPUTED",
+   "title": "Israel says it hit a Hezbollah arms shipment on a bus in Tripoli; Hezbollah and the Lebanese army say no weapons were aboard",
+   "caption": "- Lebanon’s National News Agency says an Israeli drone fired three missiles at a Syrian-plated passenger bus on the Tripoli highway in the Beddawi area; no injuries were reported and two men who left the bus were arrested.\n- The IDF says it struck a weapons shipment bound for Hezbollah carried in a civilian vehicle, and took steps to limit harm to civilians.\n- Hezbollah denies the bus carried its weapons; the Lebanese army says a preliminary inspection found no weapons or ammunition.\n- Al-Monitor notes Israeli strikes in northern Lebanon are rare; Israel has escalated its Lebanon strikes since Dec 10.",
+   "lat": 34.4335,
+   "lon": 35.8442,
+   "coordPrecision": "city",
+   "place": "Tripoli",
+   "sources": [
+    {
+     "id": "am_1230_tripoli",
+     "title": "Al-Monitor: Israel says Hezbollah arms shipment hit in rare strike on Lebanon’s Tripoli (Dec 30)",
+     "url": "https://www.al-monitor.com/originals/2026/12/israel-says-hezbollah-arms-shipment-hit-rare-strike-lebanons-tripoli"
+    },
+    {
+     "id": "tg_idf_19685",
+     "title": "IDF Telegram: IDF struck a weapons shipment in the Tripoli area (Dec 30)",
+     "url": "https://t.me/idfofficial/19685"
+    },
+    {
+     "id": "mee_1230_busdeny",
+     "title": "Middle East Eye live blog: Hezbollah denies arms on bus hit by Israel (Dec 30)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-denies-arms-bus-hit-israel"
+    }
+   ],
+   "claims": [
+    {
+     "who": "IDF",
+     "says": "Struck a Hezbollah weapons shipment moved in a civilian vehicle near Tripoli.",
+     "source": "tg_idf_19685"
+    },
+    {
+     "who": "Hezbollah",
+     "says": "Denies that its weapons were on the bus; calls the claim false and baseless.",
+     "source": "mee_1230_busdeny"
+    },
+    {
+     "who": "Lebanese army",
+     "says": "Preliminary inspection found no weapons or munitions; the bus carried civilians.",
+     "source": "mee_1230_busdeny"
+    }
+   ]
+  },
+  {
+   "id": "riyadh-1230",
+   "date": "2026-12-30",
+   "region": "yemen",
+   "oblast": "Saudi Arabia",
+   "front": "Iran war / Gulf / Yemen",
+   "read": "full",
+   "type": "missile",
+   "status": "ONE_PARTY",
+   "title": "Saudi Arabia says it destroyed a Houthi ballistic missile fired at a Riyadh tower after Houthi evacuation warning",
+   "caption": "- The Houthis called for the immediate evacuation of Al Majdoul Tower, a 54-storey building on King Fahd Road in Riyadh; AFP reported an explosion heard in the city late Wednesday.\n- Saudi authorities sent a hostile aerial threat alert, then said they destroyed a ballistic missile fired by the Houthis at a tower in downtown Riyadh; no immediate reports of damage or casualties (Reuters).\n- The Houthis separately claimed an attack on Riyadh Power Station No. 8; Saudi Arabia has not confirmed that claim.",
+   "lat": 24.6877,
+   "lon": 46.7219,
+   "coordPrecision": "city",
+   "place": "Riyadh",
+   "sources": [
+    {
+     "id": "mee_1230_riyadh",
+     "title": "Middle East Eye live blog: Explosion heard in Riyadh after Houthis threaten to target commercial tower (Dec 30)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/explosion-heard-riyadh-after-houthis-threaten-target-commercial-tower"
+    },
+    {
+     "id": "am_1231_iranwar",
+     "title": "Al-Monitor (Reuters): Iran warns it is ready for return to war as Trump said to mull resuming strikes (Dec 31)",
+     "url": "https://www.al-monitor.com/originals/2026/12/iran-warns-it-ready-return-war-trump-said-mull-resuming-strikes"
+    },
+    {
+     "id": "tg_army21ye_4316",
+     "title": "Houthi military spokesman Telegram: four operations in Saudi Arabia (Dec 30)",
+     "url": "https://t.me/army21ye/4316"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Houthi military spokesman",
+     "says": "Called for evacuation of Al Majdoul Tower in Riyadh and claimed a strike on Riyadh Power Station No. 8.",
+     "source": "tg_army21ye_4316"
+    },
+    {
+     "who": "Saudi authorities",
+     "says": "Destroyed a Houthi ballistic missile fired at a downtown Riyadh tower; no immediate damage reports.",
+     "source": "am_1231_iranwar"
+    }
+   ]
+  },
+  {
+   "id": "jazan-1230",
+   "date": "2026-12-30",
+   "region": "yemen",
+   "oblast": "Saudi Arabia",
+   "front": "Iran war / Gulf / Yemen",
+   "read": "full",
+   "type": "drone",
+   "status": "CONFIRMED",
+   "title": "UKMTO: tanker struck by unknown projectile at Jazan refinery; Houthis claim four attacks on Saudi targets",
+   "caption": "- UKMTO said a verified source reported a tanker struck by an unknown projectile at the Jazan refinery on the Red Sea; the crew were safe and no environmental impact was identified (via MEE).\n- The Houthi military spokesman says four operations hit Riyadh Power Station No. 8, Jeddah port, Jizan Economic Port and a tanker inside it, and Abha airport, causing fires and damage.\n- Saudi Arabia has not confirmed the Houthi claims of damage at the other sites.",
+   "lat": 16.8892,
+   "lon": 42.5511,
+   "coordPrecision": "city",
+   "place": "Jazan",
+   "sources": [
+    {
+     "id": "mee_1230_jazan",
+     "title": "Middle East Eye live blog: Yemen’s Houthis say they struck tanker at Saudi port (Dec 30)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-they-struck-tanker-saudi-port"
+    },
+    {
+     "id": "tg_army21ye_4316",
+     "title": "Houthi military spokesman Telegram: four operations in Saudi Arabia (Dec 30)",
+     "url": "https://t.me/army21ye/4316"
+    }
+   ],
+   "claims": [
+    {
+     "who": "UKMTO",
+     "says": "A tanker was struck by an unknown projectile at the Jazan refinery; crew safe.",
+     "source": "mee_1230_jazan"
+    },
+    {
+     "who": "Houthi military spokesman",
+     "says": "Hit a power station in Riyadh, Jeddah port, Jizan port and a tanker, and Abha airport.",
+     "source": "tg_army21ye_4316"
+    }
+   ]
+  },
+  {
+   "id": "taiz-1230",
+   "date": "2026-12-30",
+   "region": "yemen",
+   "oblast": "Yemen",
+   "front": "Iran war / Gulf / Yemen",
+   "read": "full",
+   "type": "missile",
+   "status": "DISPUTED",
+   "title": "Taiz authorities say a Houthi missile killed one and wounded 52 in Wadi al-Qadi; Houthis deny firing any missile at Taiz",
+   "caption": "- The Taiz governorate’s Siege Affairs Office says a missile hit the Umm al-Qura neighbourhood in Wadi al-Qadi, killing one and wounding 52, including women and children.\n- Yemeni government forces say they carried out more than 48 air strikes on Houthi positions in Taiz governorate.\n- The Houthi spokesman denies firing any ballistic missile at Taiz and says the group has not targeted the city.",
+   "lat": 13.5795,
+   "lon": 44.0209,
+   "coordPrecision": "city",
+   "place": "Taiz",
+   "sources": [
+    {
+     "id": "mee_1230_taiz",
+     "title": "Middle East Eye live blog: One killed and dozens wounded in Houthi missile attack on Taiz, local authorities say (Dec 30)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/one-killed-and-dozens-wounded-houthi-missile-attack-taiz-local"
+    },
+    {
+     "id": "tg_army21ye_4313",
+     "title": "Houthi military spokesman Telegram: denies firing a ballistic missile at Taiz (Dec 30)",
+     "url": "https://t.me/army21ye/4313"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Taiz Siege Affairs Office",
+     "says": "Houthis fired a missile at Umm al-Qura, killing one and wounding 52.",
+     "source": "mee_1230_taiz"
+    },
+    {
+     "who": "Houthi military spokesman",
+     "says": "Denies launching any missile at Taiz.",
+     "source": "tg_army21ye_4313"
+    }
+   ]
+  },
+  {
+   "id": "bureij-1230",
+   "date": "2026-12-30",
+   "region": "gaza",
+   "oblast": "Gaza Strip",
+   "front": "Gaza & West Bank",
+   "read": "full",
+   "type": "airstrike",
+   "status": "ONE_PARTY",
+   "title": "Wafa: Israeli helicopter strike on a house in Bureij camp kills two and wounds nine",
+   "caption": "- Wafa reported that an Israeli helicopter bombed a house in the Bureij refugee camp in central Gaza on Wednesday evening, killing two Palestinians and wounding nine.\n- Medical sources said 11 people were wounded by Israeli strikes and gunfire across the Strip in 24 hours; Wafa puts the Gaza toll at at least 75,004.\n- No IDF statement on this strike was found. No party claim found from Israel.",
+   "lat": 31.4394,
+   "lon": 34.4031,
+   "coordPrecision": "approx",
+   "place": "Bureij",
+   "sources": [
+    {
+     "id": "mee_1230_bureij",
+     "title": "Middle East Eye live blog: Two Palestinians killed, nine wounded in Israeli helicopter strike on central Gaza house (Dec 30)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-palestinians-killed-nine-wounded-israeli-helicopter-strike-central"
+    },
+    {
+     "id": "tg_mohgaza_7871",
+     "title": "Gaza Ministry of Health Telegram, daily statistical report (Dec 30)",
+     "url": "https://t.me/MOHMediaGaza/7871"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Wafa (Palestinian news agency)",
+     "says": "Helicopter bombed a house in Bureij camp; two killed, nine wounded.",
+     "source": "mee_1230_bureij"
+    }
+   ]
+  },
+  {
+   "id": "daraa-1230",
+   "date": "2026-12-30",
+   "region": "syria",
+   "oblast": "Daraa, Syria",
+   "front": "Lebanon & Syria",
+   "read": "full",
+   "type": "ground",
+   "status": "ONE_PARTY",
+   "title": "IDF says fire hit its troops in southern Syria; Syrian state media say Israeli helicopter fire wounded a civilian in Abdin",
+   "caption": "- The IDF says fire was directed at its soldiers during activity in the security zone in southern Syria, with no injuries, and that air force aircraft were sent to the area.\n- Syrian state media reported one person wounded when an Israeli helicopter opened fire on the outskirts of Abdin in Daraa province; Al Jazeera reported Israeli forces advanced into the village and raided homes.\n- The exact village position is approximate; the marker sits on Daraa.",
+   "lat": 32.6189,
+   "lon": 36.1021,
+   "coordPrecision": "approx",
+   "place": "Daraa",
+   "sources": [
+    {
+     "id": "mee_1230_daraa",
+     "title": "Middle East Eye live blog: Israeli helicopter fire wounds civilian in Syria’s Daraa (Dec 30)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-helicopter-fire-wounds-civilian-syrias-daraa"
+    },
+    {
+     "id": "tg_idf_19686",
+     "title": "IDF Telegram: fire directed at IDF soldiers in the southern Syria security zone (Dec 30)",
+     "url": "https://t.me/idfofficial/19686"
+    }
+   ],
+   "claims": [
+    {
+     "who": "IDF",
+     "says": "Fire was directed at troops in the security zone; no injuries; aircraft dispatched.",
+     "source": "tg_idf_19686"
+    },
+    {
+     "who": "Syrian state media",
+     "says": "An Israeli helicopter fired on Abdin’s outskirts, wounding one civilian.",
+     "source": "mee_1230_daraa"
+    }
+   ]
+  },
+  {
+   "id": "zibqin-1230",
+   "date": "2026-12-30",
+   "region": "lebanon",
+   "oblast": "Lebanon",
+   "front": "Lebanon & Syria",
+   "read": "full",
+   "type": "airstrike",
+   "status": "ONE_PARTY",
+   "title": "IDF says it struck a Hezbollah underground shaft near a mosque in the Zibqin area of south Lebanon",
+   "caption": "- The IDF says it struck an underground shaft in the Zibqin area that Hezbollah used against troops, near a mosque.\n- Iranian outlet Tasnim also reported Israeli strikes around Zibqin.\n- No Hezbollah or Lebanese government account of this strike was found. No party claim found from Lebanon.",
+   "lat": 33.3789,
+   "lon": 35.4839,
+   "coordPrecision": "approx",
+   "place": "Nabatieh",
+   "sources": [
+    {
+     "id": "tg_idf_19687",
+     "title": "IDF Telegram: IDF struck a Hezbollah underground shaft in the Zibqin area (Dec 30)",
+     "url": "https://t.me/idfofficial/19687"
+    }
+   ],
+   "claims": [
+    {
+     "who": "IDF",
+     "says": "Struck a Hezbollah underground shaft near a mosque in Zibqin.",
+     "source": "tg_idf_19687"
+    }
+   ]
+  },
+  {
+   "id": "quneitra-1230",
+   "date": "2026-12-30",
+   "region": "syria",
+   "oblast": "Syria",
+   "front": "Lebanon & Syria",
+   "read": "full",
+   "type": "diplomacy",
+   "status": "CONFIRMED",
+   "title": "Israel hands Syria bodies of six men killed in its southern Syria “security zone” operation",
+   "caption": "- Syria received the bodies of six men killed by Israeli forces earlier this month, handed over by UN peacekeepers near Quneitra; the Israeli army confirmed the handover (AFP via MEE).\n- The IDF said on Dec 4 that it “eliminated” six “armed suspects” in the operation.\n- No party claim found beyond the IDF’s Dec 4 statement.",
+   "lat": 33.126,
+   "lon": 35.8246,
+   "coordPrecision": "city",
+   "place": "Quneitra",
+   "sources": [
+    {
+     "id": "mee_1230_bodies",
+     "title": "Middle East Eye live blog: Syria receives bodies of six men killed by Israel near Golan Heights (Dec 30)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/syria-receives-bodies-six-men-killed-israel-near-golan-heights"
+    }
+   ]
+  },
+  {
+   "id": "khasab-1231",
+   "date": "2026-12-31",
+   "region": "gulf",
+   "oblast": "Strait of Hormuz",
+   "front": "Iran war / Gulf / Yemen",
+   "read": "full",
+   "type": "naval",
+   "status": "ONE_PARTY",
+   "title": "Iran’s army says seven more tankers caught fire after hitting mines east of Hormuz, 13 in two days",
+   "caption": "- Iranian state media quote the army saying seven tankers caught fire after hitting naval mines in the Strait of Hormuz since 11:30 p.m. Wednesday, bringing the total to 13 over two days.\n- IRNA says the Navy told owners that statements by President Trump do not guarantee safe passage and that vessels using unauthorised routes would face more explosions.\n- Reuters could not verify the report; CENTCOM has earlier disputed similar claims, saying main transit routes were cleared of mines. No fresh CENTCOM comment was found.",
+   "lat": 26.1799,
+   "lon": 56.2477,
+   "coordPrecision": "oblast",
+   "place": "Khasab",
+   "sources": [
+    {
+     "id": "am_1231_mines",
+     "title": "Al-Monitor (Reuters): Iran says seven tankers caught fire after hitting naval mines in Hormuz (Dec 31)",
+     "url": "https://www.al-monitor.com/originals/2026/12/iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-hormuz"
+    },
+    {
+     "id": "tg_irna_43811",
+     "title": "IRNA English Telegram: Iranian Navy says seven tankers caught fire after striking mines (Dec 31)",
+     "url": "https://t.me/Irna_en/43811"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Iran’s army / Navy",
+     "says": "Seven tankers hit mines and burned east of Hormuz; 13 in two days; warns against unauthorised routes.",
+     "source": "tg_irna_43811"
+    },
+    {
+     "who": "US Central Command",
+     "says": "Earlier in December disputed similar Iranian mine claims, saying primary routes were cleared.",
+     "source": "am_1231_mines"
+    }
+   ]
+  },
+  {
+   "id": "tehran-1231",
+   "date": "2026-12-31",
+   "region": "iran-war",
+   "oblast": "Iran",
+   "front": "Iran war / Gulf / Yemen",
+   "read": "full",
+   "type": "diplomacy",
+   "status": "UNVERIFIED",
+   "title": "Reports Trump weighs resuming Iran strikes; Araghchi says Iran is ready for war; Brent tops $88",
+   "caption": "- The New York Times and Axios, citing unnamed officials, report Trump met security officials on Wednesday to discuss resuming strikes on Iran; the Times says no final decision was made.\n- Foreign Minister Abbas Araghchi said: “Do not threaten us. We are ready for war, more ready than any time before.”\n- Brent crude rose more than 4.5 percent on Thursday to above $88 a barrel (Al Jazeera); this is an intraday move, not a settle.\n- No White House statement was found.",
+   "lat": 35.6944,
+   "lon": 51.4215,
+   "coordPrecision": "city",
+   "place": "Tehran",
+   "sources": [
+    {
+     "id": "am_1231_iranwar",
+     "title": "Al-Monitor (Reuters): Iran warns it is ready for return to war as Trump said to mull resuming strikes (Dec 31)",
+     "url": "https://www.al-monitor.com/originals/2026/12/iran-warns-it-ready-return-war-trump-said-mull-resuming-strikes"
+    },
+    {
+     "id": "aj_1231_oil",
+     "title": "Al Jazeera: Oil prices spike after reports Trump considering new strikes on Iran (Dec 31)",
+     "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Iran (Araghchi)",
+     "says": "Iran is ready for war and warns the whole region should be careful.",
+     "source": "am_1231_iranwar"
+    }
+   ]
+  },
+  {
+   "id": "beirut-1231",
+   "date": "2026-12-31",
+   "region": "lebanon",
+   "oblast": "Lebanon",
+   "front": "Lebanon & Syria",
+   "read": "full",
+   "type": "unrest",
+   "status": "CONFIRMED",
+   "title": "Hezbollah supporters block roads near Lebanon’s central bank in Beirut",
+   "caption": "- Lebanon’s National News Agency reported Hezbollah supporters blocked roads to the Central Bank on Hamra Street and several Beirut intersections on Thursday.\n- They had blocked the Ring and Salim Salam bridges with burning tyres the day before.\n- The protests oppose the cabinet’s referral of the Dahr al-Baidar explosives truck case to the Judicial Council; Hezbollah acknowledged owning the truck.\n- No party claim found.",
+   "lat": 33.8933,
+   "lon": 35.5016,
+   "coordPrecision": "city",
+   "place": "Beirut",
+   "sources": [
+    {
+     "id": "aj_1231_bank",
+     "title": "Al Jazeera: Hezbollah protesters block roads near Lebanon’s central bank (Dec 31)",
+     "url": "https://www.aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank"
+    }
+   ]
   }
  ],
  "lanes": [
@@ -14885,29 +15286,29 @@
    "id": "hormuz-lane",
    "name": "Strait of Hormuz",
    "status": "DISPUTED",
-   "text": "Dec 29: UKMTO reported a tanker struck by an unknown projectile on an inbound transit (crew safe), and the IRGC Navy said three tankers hit mines. Dec 30: Iranian officials say Hormuz will stay closed until their seven conditions are met.",
+   "text": "Dec 31: Iran’s army says seven more tankers caught fire after hitting mines east of Hormuz, 13 in two days; Reuters could not verify it and CENTCOM has earlier disputed similar claims. Iran says the strait stays under its full control while reports say Trump is weighing renewed strikes.",
    "sources": [
     {
-     "id": "mee_1229_ukmto",
-     "title": "Middle East Eye live blog: Tanker hit by projectile in Strait of Hormuz, UKMTO says (Dec 29)",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-hit-projectile-strait-hormuz-ukmto-says"
+     "id": "am_1231_mines",
+     "title": "Al-Monitor (Reuters): Iran says seven tankers caught fire after hitting naval mines in Hormuz (Dec 31)",
+     "url": "https://www.al-monitor.com/originals/2026/12/iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-hormuz"
     },
     {
-     "id": "mee_1230_7cond",
-     "title": "Middle East Eye live blog: Iran rules out US talks until seven conditions on Strait of Hormuz met (Dec 30)",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-rules-out-us-talks-until-seven-conditions-strait-hormuz-met"
+     "id": "am_1231_iranwar",
+     "title": "Al-Monitor (Reuters): Iran warns it is ready for return to war as Trump said to mull resuming strikes (Dec 31)",
+     "url": "https://www.al-monitor.com/originals/2026/12/iran-warns-it-ready-return-war-trump-said-mull-resuming-strikes"
     }
    ],
    "claims": [
     {
-     "who": "UKMTO",
-     "says": "Tanker struck by an unknown projectile on an inbound transit; crew safe.",
-     "source": "mee_1229_ukmto"
+     "who": "Iran’s army / Navy",
+     "says": "Seven tankers hit mines east of Hormuz; 13 in two days.",
+     "source": "tg_irna_43811"
     },
     {
-     "who": "Iran (Hajibabaei)",
-     "says": "No talks until the seven Hormuz conditions are met.",
-     "source": "mee_1230_7cond"
+     "who": "Reuters",
+     "says": "Could not verify the Iranian report; CENTCOM has previously disputed similar claims.",
+     "source": "am_1231_mines"
     }
    ],
    "points": [
@@ -14946,29 +15347,29 @@
    "id": "red-sea-lane",
    "name": "Red Sea / Bab el-Mandeb",
    "status": "DISPUTED",
-   "text": "Dec 29: the Houthi coordination centre told shipping to evacuate seven Saudi Red Sea ports, and the Houthis claim attacks on Saudi energy sites; the coalition says it struck Houthi workshops. Saudi Arabia has not confirmed the Houthi claims.",
+   "text": "Dec 30: UKMTO reported a tanker struck by an unknown projectile at the Jazan refinery on Saudi Arabia’s Red Sea coast, and the Houthis claim attacks on Jeddah and Jizan ports, Abha airport and a Riyadh power station. Saudi Arabia has not confirmed the Houthi claims.",
    "sources": [
     {
-     "id": "mee_1229_evac",
-     "title": "Middle East Eye live blog: Yemen's Houthis call for evacuation of all Saudi Red Sea ports (Dec 29)",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-call-evacuation-all-saudi-red-sea-ports"
+     "id": "mee_1230_jazan",
+     "title": "Middle East Eye live blog: Yemen’s Houthis say they struck tanker at Saudi port (Dec 30)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-they-struck-tanker-saudi-port"
     },
     {
-     "id": "mee_1229_houthi_energy",
-     "title": "Middle East Eye live blog: Houthis say they attacked energy facilities across Saudi Arabia (Dec 29)",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-they-attacked-energy-facilities-across-saudi-arabia"
+     "id": "tg_army21ye_4316",
+     "title": "Houthi military spokesman Telegram: four operations in Saudi Arabia (Dec 30)",
+     "url": "https://t.me/army21ye/4316"
     }
    ],
    "claims": [
     {
-     "who": "Houthi coordination centre",
-     "says": "Evacuate seven named Saudi Red Sea ports immediately.",
-     "source": "mee_1229_evac"
+     "who": "UKMTO",
+     "says": "Tanker struck by an unknown projectile at Jazan refinery; crew safe.",
+     "source": "mee_1230_jazan"
     },
     {
      "who": "Houthi military spokesman",
-     "says": "Hit energy sites in Najran, Jazan, near Yanbu and Abha airport.",
-     "source": "tg_army21ye_4311"
+     "says": "Hit a tanker in Jizan port, Jeddah port, Abha airport and a Riyadh power station.",
+     "source": "tg_army21ye_4316"
     }
    ],
    "points": [
@@ -15042,10 +15443,15 @@
   {
    "label": "Gaza: killed since Oct 2023",
    "category": "casualties",
-   "asOf": "2026-12-29",
-   "asOfNote": "Dec 29, 2026",
+   "asOf": "2026-12-30",
+   "asOfNote": "Dec 30, 2026",
    "status": "DISPUTED",
    "rows": [
+    {
+     "who": "Gaza health ministry (Telegram, Dec 30)",
+     "value": "75,004 killed, 176,828 injured (does not separate fighters)",
+     "source": "tg_mohgaza_7871"
+    },
     {
      "who": "Gaza health ministry (Telegram, Dec 29)",
      "value": "75,002 killed, 176,817 injured (does not separate fighters); the ministry said on Dec 28 the toll had reached 75,000",
@@ -15069,14 +15475,11 @@
     {
      "who": "Israeli military",
      "value": "No comparable total; says many killed were fighters"
-    },
-    {
-     "who": "Israeli military",
-     "value": "No comparable total; says many killed were fighters"
     }
    ],
-   "note": "Figure was 74,999 on Dec 28, 74,993 on Dec 27 and 74,982 on Dec 26. Cumulative total as posted by the ministry on Dec 29.",
+   "note": "Figure was 75,002 on Dec 29, 74,999 on Dec 28 and 74,993 on Dec 27. Cumulative total as posted by the ministry on Dec 30.",
    "sources": [
+    "tg_mohgaza_7871",
     "tg_mohgaza_7870",
     "tg_mohgaza_7869",
     "tg_mohgaza_7868",
@@ -15094,10 +15497,15 @@
   {
    "label": "Gaza: killed since the Oct 10, 2025 ceasefire",
    "category": "casualties",
-   "asOf": "2026-12-29",
-   "asOfNote": "Dec 29, 2026 (Gaza health ministry Telegram; OCHA to Dec 14)",
+   "asOf": "2026-12-30",
+   "asOfNote": "Dec 30, 2026 (Gaza health ministry Telegram; OCHA to Dec 14)",
    "status": "DISPUTED",
    "rows": [
+    {
+     "who": "Gaza health ministry (Telegram, Dec 30)",
+     "value": "1,853 killed, 6,676 injured since the ceasefire; 862 bodies recovered; 2 deaths from earlier injuries and 11 injuries reached hospitals in the 24 hours to Dec 30; 75,004 killed overall",
+     "source": "tg_mohgaza_7871"
+    },
     {
      "who": "Gaza health ministry (Telegram, Dec 29)",
      "value": "1,851 killed, 6,666 injured since the ceasefire; 862 bodies recovered; 3 deaths (2 new, 1 recovered body) and 7 injuries reached hospitals in the 24 hours to Dec 29; 75,002 killed overall",
@@ -15170,6 +15578,7 @@
    ],
    "note": "UN verification lags; counts cover different periods. The MoH post dates the ceasefire to Oct 11; the map keeps the Oct 10 label. The Israeli military row dates from Nov 11 (Reuters).",
    "sources": [
+    "tg_mohgaza_7871",
     "tg_mohgaza_7870",
     "tg_mohgaza_7868",
     "tg_mohgaza_7862",
@@ -19558,6 +19967,106 @@
    "id": "tg_irna_43791",
    "title": "IRNA English Telegram: Iran will keep Hormuz closed and break blockade, Leader's adviser says (Dec 30)",
    "url": "https://t.me/Irna_en/43791"
+  },
+  {
+   "id": "am_1230_tripoli",
+   "title": "Al-Monitor: Israel says Hezbollah arms shipment hit in rare strike on Lebanon’s Tripoli (Dec 30)",
+   "url": "https://www.al-monitor.com/originals/2026/12/israel-says-hezbollah-arms-shipment-hit-rare-strike-lebanons-tripoli"
+  },
+  {
+   "id": "tg_idf_19685",
+   "title": "IDF Telegram: IDF struck a weapons shipment in the Tripoli area (Dec 30)",
+   "url": "https://t.me/idfofficial/19685"
+  },
+  {
+   "id": "mee_1230_busdeny",
+   "title": "Middle East Eye live blog: Hezbollah denies arms on bus hit by Israel (Dec 30)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-denies-arms-bus-hit-israel"
+  },
+  {
+   "id": "mee_1230_riyadh",
+   "title": "Middle East Eye live blog: Explosion heard in Riyadh after Houthis threaten to target commercial tower (Dec 30)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/explosion-heard-riyadh-after-houthis-threaten-target-commercial-tower"
+  },
+  {
+   "id": "am_1231_iranwar",
+   "title": "Al-Monitor (Reuters): Iran warns it is ready for return to war as Trump said to mull resuming strikes (Dec 31)",
+   "url": "https://www.al-monitor.com/originals/2026/12/iran-warns-it-ready-return-war-trump-said-mull-resuming-strikes"
+  },
+  {
+   "id": "mee_1230_jazan",
+   "title": "Middle East Eye live blog: Yemen’s Houthis say they struck tanker at Saudi port (Dec 30)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-they-struck-tanker-saudi-port"
+  },
+  {
+   "id": "tg_army21ye_4316",
+   "title": "Houthi military spokesman Telegram: four operations in Saudi Arabia (Dec 30)",
+   "url": "https://t.me/army21ye/4316"
+  },
+  {
+   "id": "mee_1230_taiz",
+   "title": "Middle East Eye live blog: One killed and dozens wounded in Houthi missile attack on Taiz, local authorities say (Dec 30)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/one-killed-and-dozens-wounded-houthi-missile-attack-taiz-local"
+  },
+  {
+   "id": "tg_army21ye_4313",
+   "title": "Houthi military spokesman Telegram: denies firing a ballistic missile at Taiz (Dec 30)",
+   "url": "https://t.me/army21ye/4313"
+  },
+  {
+   "id": "mee_1230_bureij",
+   "title": "Middle East Eye live blog: Two Palestinians killed, nine wounded in Israeli helicopter strike on central Gaza house (Dec 30)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-palestinians-killed-nine-wounded-israeli-helicopter-strike-central"
+  },
+  {
+   "id": "mee_1230_daraa",
+   "title": "Middle East Eye live blog: Israeli helicopter fire wounds civilian in Syria’s Daraa (Dec 30)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-helicopter-fire-wounds-civilian-syrias-daraa"
+  },
+  {
+   "id": "tg_idf_19686",
+   "title": "IDF Telegram: fire directed at IDF soldiers in the southern Syria security zone (Dec 30)",
+   "url": "https://t.me/idfofficial/19686"
+  },
+  {
+   "id": "am_1231_mines",
+   "title": "Al-Monitor (Reuters): Iran says seven tankers caught fire after hitting naval mines in Hormuz (Dec 31)",
+   "url": "https://www.al-monitor.com/originals/2026/12/iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-hormuz"
+  },
+  {
+   "id": "tg_irna_43811",
+   "title": "IRNA English Telegram: Iranian Navy says seven tankers caught fire after striking mines (Dec 31)",
+   "url": "https://t.me/Irna_en/43811"
+  },
+  {
+   "id": "aj_1231_oil",
+   "title": "Al Jazeera: Oil prices spike after reports Trump considering new strikes on Iran (Dec 31)",
+   "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran"
+  },
+  {
+   "id": "aj_1231_bank",
+   "title": "Al Jazeera: Hezbollah protesters block roads near Lebanon’s central bank (Dec 31)",
+   "url": "https://www.aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank"
+  },
+  {
+   "id": "tg_idf_19687",
+   "title": "IDF Telegram: IDF struck a Hezbollah underground shaft in the Zibqin area (Dec 30)",
+   "url": "https://t.me/idfofficial/19687"
+  },
+  {
+   "id": "mee_1230_bodies",
+   "title": "Middle East Eye live blog: Syria receives bodies of six men killed by Israel near Golan Heights (Dec 30)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/syria-receives-bodies-six-men-killed-israel-near-golan-heights"
+  },
+  {
+   "id": "ct_1230",
+   "title": "Critical Threats / ISW: Iran Update, December 30, 2026",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-december-30-2026"
+  },
+  {
+   "id": "tg_mohgaza_7871",
+   "title": "Gaza Ministry of Health Telegram, daily statistical report (Dec 30)",
+   "url": "https://t.me/MOHMediaGaza/7871"
   }
  ]
 }

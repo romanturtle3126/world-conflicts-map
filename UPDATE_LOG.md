@@ -2,6 +2,25 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-31 06:37 Toronto — Middle East — OK
+- Added 11 event(s):
+  - `tripoli-1230` 2026-12-30 [DISPUTED] Israel says it hit a Hezbollah arms shipment on a bus in Tripoli; Hezbollah and the Lebanese army say no weapons were aboard
+  - `riyadh-1230` 2026-12-30 [ONE_PARTY] Saudi Arabia says it destroyed a Houthi ballistic missile fired at a Riyadh tower after Houthi evacuation warning
+  - `jazan-1230` 2026-12-30 [CONFIRMED] UKMTO: tanker struck by unknown projectile at Jazan refinery; Houthis claim four attacks on Saudi targets
+  - `taiz-1230` 2026-12-30 [DISPUTED] Taiz authorities say a Houthi missile killed one and wounded 52 in Wadi al-Qadi; Houthis deny firing any missile at Taiz
+  - `bureij-1230` 2026-12-30 [ONE_PARTY] Wafa: Israeli helicopter strike on a house in Bureij camp kills two and wounds nine
+  - `daraa-1230` 2026-12-30 [ONE_PARTY] IDF says fire hit its troops in southern Syria; Syrian state media say Israeli helicopter fire wounded a civilian in Abdin
+  - `zibqin-1230` 2026-12-30 [ONE_PARTY] IDF says it struck a Hezbollah underground shaft near a mosque in the Zibqin area of south Lebanon
+  - `khasab-1231` 2026-12-31 [ONE_PARTY] Iran’s army says seven more tankers caught fire after hitting mines east of Hormuz, 13 in two days
+  - `tehran-1231` 2026-12-31 [UNVERIFIED] Reports Trump weighs resuming Iran strikes; Araghchi says Iran is ready for war; Brent tops $88
+  - `beirut-1231` 2026-12-31 [CONFIRMED] Hezbollah supporters block roads near Lebanon’s central bank in Beirut
+  - `quneitra-1230` 2026-12-30 [CONFIRMED] Israel hands Syria bodies of six men killed in its southern Syria “security zone” operation
+- Stats: 2 updated, 0 added
+- Lanes: 2 updated
+- 20 new source link(s)
+- Totals: 445 events, 18 stats, 823 sources; coverage 2026-10-06 to 2026-12-31
+- warning: source "ct_1230" is not used by any event or stat
+
 ## 2026-12-31 06:04 Toronto — Ukraine — OK
 - Added 6 event(s):
   - `lgov-1230` 2026-12-30 [ONE_PARTY] Russian governor says Ukrainian attack on Lgov killed 18 and injured 40 hours before the truce
