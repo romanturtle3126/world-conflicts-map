@@ -2,6 +2,17 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2026-12-31 12:42 Toronto — Sudan — OK
+- Added 5 event(s):
+  - `al-qadarif-1231` 2026-12-31 [CONFIRMED] Drone strike on Gedaref hotel kills Al Jazeera cameraman; three civilians dead, Sudan Doctors Network says
+  - `al-qadarif-1230` 2026-12-30 [CONFIRMED] Drones target Gedaref city, El Showak airport and Khashm El Girba, Radio Dabanga reports
+  - `al-qadarif-1230-2` 2026-12-30 [CONFIRMED] UK and Germany voice alarm at RSF attack on El Gedaref from Ethiopia
+  - `abu-qumai-1228` 2026-12-28 [UNVERIFIED] Artillery shelling of Abu Qumai in Blue Nile kills one and injures seven, civil society initiative says
+  - `um-rakuba-1230` 2026-12-30 [CONFIRMED] MSF scales back to emergency-only care at Um Rakuba camp as insecurity intensifies in eastern Sudan
+- Stats: 2 updated, 0 added
+- 8 new source link(s)
+- Totals: 76 events, 4 stats, 102 sources; coverage 2026-10-19 to 2026-12-31
+
 ## 2026-12-31 06:37 Toronto — Middle East — OK
 - Added 11 event(s):
   - `tripoli-1230` 2026-12-30 [DISPUTED] Israel says it hit a Hezbollah arms shipment on a bus in Tripoli; Hezbollah and the Lebanese army say no weapons were aboard

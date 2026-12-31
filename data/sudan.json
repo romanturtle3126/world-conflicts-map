@@ -2,11 +2,16 @@
  "schemaVersion": 1,
  "map": "sudan",
  "meta": {
-  "lastUpdated": "2026-12-30T07:21:37-05:00",
-  "coverage": "2026-10-19 to 2026-12-29",
+  "lastUpdated": "2026-12-31T12:42:52-05:00",
+  "coverage": "2026-10-19 to 2026-12-31",
   "notes": [
-   "Refreshed Dec 30, 2026 (morning, Toronto) from Sudan War Monitor (Arabic, read in full) and the Sudan INGO Forum statement via ReliefWeb (read in full).",
-   "Scheduled run was blocked at the clone step; landed by main-agent rescue under Aaron's Dec 12 standing approval."
+   "Prepared Dec 31, 2026 (07:20-07:35 Toronto) from Radio Dabanga (3 articles, read in full via live browser), BBC News Africa and Al Jazeera (read in full via live browser), UN News (read in full), and MSF/ACTED-REACH-Save the Children via ReliefWeb (read in full). Research window: Dec 29, 2026 07:21 Toronto (24h before meta.lastUpdated Dec 30 07:21) to Dec 31 07:20 Toronto, plus one gap item published Dec 30 about a Dec 28 event (abu-qumai-1228) not in the current data.",
+   "Abu Qumai is obscure: if scripts/place.mjs does not find it, fall back to Geissan (the locality town named in the source) and report the substitution.",
+   "Um Rakuba is a refugee camp in Gedaref state: if scripts/place.mjs does not find it, fall back to Al Qadarif and report the substitution.",
+   "The Dec 31 Gedaref hotel strike (al-qadarif-1231) is a new, later strike in the same city as the Dec 30 drone attacks (al-qadarif-1230) - they are separate events on separate days.",
+   "MSF's conclusion of support at Bashair Teaching Hospital, Khartoum (Dec 31, hospital stays open under the Ministry of Health) was read and deliberately not added: no attack or battlefield content.",
+   "Feed health: all 7 sources ok:true in data/sudan-feed.json fetched Dec 31 (feed lastUpdated 2026-12-31T11:05:49Z); no source failing, no consecutive-day failure to flag.",
+   "Main-agent merge half (Dec 31): Al Qadarif resolved in the gazetteer (14.0349, 35.3834). Abu Qumai NOT FOUND — placed at its locality town, gazetteer spelling 'Qeissan' (Qaysān, 11.0667, 34.6667), precision lowered to approx. Um Rakuba NOT FOUND under any spelling — placed at Al Qadarif, approx, per the payload's pre-flagged fallback."
   ]
  },
  "events": [
@@ -2135,6 +2140,29 @@
    "read": "full"
   },
   {
+   "id": "abu-qumai-1228",
+   "date": "2026-12-28",
+   "region": "blue-nile",
+   "oblast": "Blue Nile",
+   "front": "Blue Nile & the south",
+   "type": "artillery",
+   "status": "UNVERIFIED",
+   "title": "Artillery shelling of Abu Qumai in Blue Nile kills one and injures seven, civil society initiative says",
+   "caption": "The Blue Nile Civil Society Initiative said SAF artillery shelling hit Abu Qumai in Geissan locality on Monday morning, Dec 28, killing a 21-year-old man and injuring seven people, most of them women and children\nThe initiative said six shells were fired from the eastern side of Wad El Mahi locality and landed in residential neighbourhoods, the football field and the school, damaging homes\nThe initiative said the areas hit were civilian, with no known RSF or SPLM-N presence, held the SAF responsible and called for the shelling to stop immediately\nThe initiative said there is no health unit or medical facility in Abu Qumai or the surrounding area to treat the injured, some of whom were seriously hurt\nIt said the Nile-shore settlement areas of Geissan locality host more than 40,000 residents and displaced people facing severe shortages of food, shelter and basic health services",
+   "coordPrecision": "approx",
+   "place": "Qeissan",
+   "sources": [
+    {
+     "id": "dabanga_1230_bluenile",
+     "title": "Radio Dabanga: One killed and seven injured in artillery shelling in Sudan's Blue Nile state, Dec 30",
+     "url": "https://www.dabangasudan.org/en/all-news/article/one-killed-and-seven-injured-in-aartillery-shelling-in-sudans-blue-nile-state"
+    }
+   ],
+   "read": "full",
+   "lat": 11.0667,
+   "lon": 34.6667
+  },
+  {
    "id": "ad-al-khair-1229",
    "title": "Joint Force says it recaptured Ad al-Khair in North Darfur after two days of battles with the RSF",
    "date": "2026-12-29",
@@ -2156,16 +2184,120 @@
     }
    ],
    "read": "full"
+  },
+  {
+   "id": "al-qadarif-1230",
+   "date": "2026-12-30",
+   "region": "east",
+   "oblast": "Gedaref",
+   "front": "East & Port Sudan",
+   "type": "drone",
+   "status": "CONFIRMED",
+   "title": "Drones target Gedaref city, El Showak airport and Khashm El Girba, Radio Dabanga reports",
+   "caption": "Radio Dabanga reported RSF drone attacks early on Wednesday, Dec 30 against Gedaref city, El Showak in Gedaref state and Khashm El Girba in Kassala state\nEyewitnesses told Radio Dabanga more than 10 drones targeted Gedaref between 03:00 and 05:00, and the armed forces fired ground-based anti-aircraft weapons\nEyewitnesses said Wad Zayed airport in El Showak was damaged, and anti-aircraft weapons were also fired at drones over Khashm El Girba\nRadio Dabanga said it could not obtain confirmed information about casualties or the scale of damage in Sudan\nVolunteers told Radio Dabanga 44 displaced families from border areas were received at the Abu El Naga camp and 45 at Rashid schools in Gedaref, and 305 families arrived in Abu Shaaran village in Qala El Nahl locality\nGedaref state government spokesperson Fateh El Safi Hamza said drone targeting of civilians was meant to spread fear and force people to flee, and urged residents to rely on official information",
+   "coordPrecision": "city",
+   "place": "Al Qadarif",
+   "sources": [
+    {
+     "id": "dabanga_1230_drones",
+     "title": "Radio Dabanga: Drone attacks target El Gedaref, El Showak and Khashm El Girba as sites in Ethiopia also struck, Dec 30",
+     "url": "https://www.dabangasudan.org/en/all-news/article/drone-attacks-target-gedaref-el-showak-and-khashm-el-girba-as-sites-in-ethiopia-also-struck"
+    }
+   ],
+   "read": "full",
+   "lat": 14.0349,
+   "lon": 35.3834
+  },
+  {
+   "id": "al-qadarif-1230-2",
+   "date": "2026-12-30",
+   "region": "east",
+   "oblast": "Gedaref",
+   "front": "East & Port Sudan",
+   "type": "diplomacy",
+   "status": "CONFIRMED",
+   "title": "UK and Germany voice alarm at RSF attack on El Gedaref from Ethiopia",
+   "caption": "British Foreign Secretary Ed Miliband said on Dec 30 he was deeply concerned by the ongoing RSF attack on Sudan's El Gedaref state from Ethiopian territory, saying it threatened regional stability and put civilians in increasing danger\nMiliband said the attack came despite Ethiopian PM Abiy Ahmed's commitment that attacks on Sudan would not be launched from his country\nThe UK called at a closed UN Security Council meeting for an immediate halt to the RSF attack and an end to external support for Sudan's warring parties\nGermany's foreign ministry called for an immediate end to RSF attacks in El Gedaref and to all external logistical, financial and military support, citing severe consequences for civilians and rising famine risk",
+   "coordPrecision": "city",
+   "place": "Al Qadarif",
+   "sources": [
+    {
+     "id": "dabanga_1230_ukgermany",
+     "title": "Radio Dabanga: UK, Germany alarm at RSF attack on Sudan's El Gedaref from Ethiopia, Dec 30",
+     "url": "https://www.dabangasudan.org/en/all-news/article/uk-germany-alarm-at-rsf-attack-on-sudans-el-gedaref-from-ethiopia"
+    }
+   ],
+   "read": "full",
+   "lat": 14.0349,
+   "lon": 35.3834
+  },
+  {
+   "id": "um-rakuba-1230",
+   "date": "2026-12-30",
+   "region": "east",
+   "oblast": "Gedaref",
+   "front": "East & Port Sudan",
+   "type": "other",
+   "status": "CONFIRMED",
+   "title": "MSF scales back to emergency-only care at Um Rakuba camp as insecurity intensifies in eastern Sudan",
+   "caption": "MSF said on Dec 30 it is adapting its activities at Um Rakuba refugee camp in El-Gedaref state to focus on emergency, life-saving care, as insecurity intensifies and frontlines shift in eastern Sudan\nIts hospital in the camp remains operational, including for maternity care and deliveries, but routine outpatient consultations are temporarily paused and staffing is reduced\nMSF said patient numbers have fallen considerably because many people from surrounding Sudanese communities have fled the escalating violence, while refugees remain in the camp\nThe camp hosts around 15,000 Ethiopian refugees, most of them women and children who fled Tigray in 2020, according to UNHCR figures cited by MSF; Sudanese patients account for around 60 per cent of the hospital's patients\nMSF called on all parties to protect civilians, including refugees, patients and medical personnel, and to ensure safe and unhindered access to healthcare",
+   "coordPrecision": "approx",
+   "place": "Al Qadarif",
+   "sources": [
+    {
+     "id": "msf_1230_umrakuba",
+     "title": "MSF Sudan: Teams adapt medical activities as insecurity intensifies in eastern Sudan, Dec 30 (via ReliefWeb)",
+     "url": "https://reliefweb.int/report/sudan/msf-sudan-teams-adapt-medical-activities-insecurity-intensifies-eastern-sudan"
+    }
+   ],
+   "read": "full",
+   "lat": 14.0349,
+   "lon": 35.3834
+  },
+  {
+   "id": "al-qadarif-1231",
+   "date": "2026-12-31",
+   "region": "east",
+   "oblast": "Gedaref",
+   "front": "East & Port Sudan",
+   "type": "drone",
+   "status": "CONFIRMED",
+   "title": "Drone strike on Gedaref hotel kills Al Jazeera cameraman; three civilians dead, Sudan Doctors Network says",
+   "caption": "A drone strike hit the Al-Rabwa hotel in Gedaref city on Thursday morning, Dec 31, amid multiple explosions reported across the city\nAl Jazeera cameraman Eltayib Hassan was killed; Al Jazeera said he was its first journalist killed in Sudan\nSudan Doctors Network said three civilians, including Hassan, were killed in the attack and 18 others injured\nAl Jazeera said other rooms occupied by its staff were damaged but no other team members were injured; several other hotel guests were reportedly wounded\nSudanese military sources cited by Al Jazeera said the one-way attack drone belonged to the RSF; the BBC said the RSF had not commented",
+   "coordPrecision": "city",
+   "place": "Al Qadarif",
+   "sources": [
+    {
+     "id": "bbc_1231_gedaref",
+     "title": "BBC News Africa: Al Jazeera cameraman killed in drone strike on hotel in Sudan, Dec 31",
+     "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o"
+    },
+    {
+     "id": "aj_1231_hassan",
+     "title": "Al Jazeera: Al Jazeera journalist killed in Sudan — remembering 25 fallen colleagues, Dec 31",
+     "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-journalist-killed-in-sudan-remembering-25-fallen-colleagues"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Sudanese military sources (via Al Jazeera)",
+     "says": "The one-way attack drone that killed Hassan belonged to the RSF, and there were indications the Al Jazeera team was deliberately targeted.",
+     "source": "aj_1231_hassan"
+    }
+   ],
+   "read": "full",
+   "lat": 14.0349,
+   "lon": 35.3834
   }
  ],
  "lanes": [],
  "stats": [
   {
-   "asOf": "2026-12-15",
-   "asOfNote": "Dec 15, 2026",
+   "asOf": "2026-12-29",
+   "asOfNote": "Dec 29, 2026",
    "category": "humanitarian",
    "label": "Sudan: people in need of aid",
-   "note": "UN experts warned on Dec 15 that the risk of famine is rising faster than humanitarian assistance can reach people, with Greater Darfur and Greater Kordofan driving rising acute food insecurity; households headed by women are reportedly three times more likely to face extreme hunger than those headed by men. OCHA figures as reported by Sudan War Monitor on Nov 30. The appeal was also described by UN News on Nov 5 as less than half funded.",
+   "note": "UN experts warned on Dec 15 that the risk of famine is rising faster than humanitarian assistance can reach people, with Greater Darfur and Greater Kordofan driving rising acute food insecurity; households headed by women are reportedly three times more likely to face extreme hunger than those headed by men. OCHA figures as reported by Sudan War Monitor on Nov 30. The appeal was also described by UN News on Nov 5 as less than half funded. UN News reported on Dec 29 that WFP's November reach fell to 1.1 million people, its lowest monthly reach in 2026, after funding shortfalls forced cuts to 900,000 people.",
    "rows": [
     {
      "source": "ohchr_1215_famine",
@@ -2186,11 +2318,17 @@
      "source": "swm_1130_ocha",
      "value": "14.7 million people reached by October 2026, but only about 2.4 million received multi-sector assistance",
      "who": "Aid organisations (reach)"
+    },
+    {
+     "who": "UN World Food Programme (via UN News, Dec 29)",
+     "value": "Funding shortfalls forced WFP to cut assistance to 900,000 people in November; it reached 1.1 million people with food assistance that month, its lowest monthly reach in 2026, down from 3.4 million in October; UN News put the number of people requiring life-saving assistance at more than 34 million",
+     "source": "unnews_1229_wfp"
     }
    ],
    "sources": [
     "ohchr_1215_famine",
-    "swm_1130_ocha"
+    "swm_1130_ocha",
+    "unnews_1229_wfp"
    ],
    "status": "CONFIRMED"
   },
@@ -2224,11 +2362,11 @@
    ]
   },
   {
-   "asOf": "2026-12-28",
-   "asOfNote": "Dec 23, 2026",
+   "asOf": "2026-12-30",
+   "asOfNote": "Data as of Dec 17-27, 2026",
    "category": "humanitarian",
    "label": "Blue Nile: displaced people",
-   "note": "Displacement spread from four localities in October to ten by late November as RSF and SPLM-N forces advanced in Blue Nile. Save the Children highlighted the pace of the crisis on Dec 1, noting 53% of those displaced are now sheltering in Damazin and Roseires localities. OCHA's Dec 2 flash update added that 10,000 people have crossed into South Sudan in the past two months. UNICEF's Dec 14 update added that since mid-October at least 10 children were reportedly killed in Blue Nile, drone strikes destroyed at least four health facilities, and at least eight health facilities in Baw locality suspended operations because of insecurity. The Emergency Room's 261,000 figure covers a different period, since May. UN News reported on Dec 23 that in just six weeks some 150,000 people have taken refuge at the Damazine displacement camp, and that 98 per cent of the state's displaced (about 370,000 people) remain inside Blue Nile.",
+   "note": "Displacement spread from four localities in October to ten by late November as RSF and SPLM-N forces advanced in Blue Nile. Save the Children highlighted the pace of the crisis on Dec 1, noting 53% of those displaced are now sheltering in Damazin and Roseires localities. OCHA's Dec 2 flash update added that 10,000 people have crossed into South Sudan in the past two months. UNICEF's Dec 14 update added that since mid-October at least 10 children were reportedly killed in Blue Nile, drone strikes destroyed at least four health facilities, and at least eight health facilities in Baw locality suspended operations because of insecurity. The Emergency Room's 261,000 figure covers a different period, since May. UN News reported on Dec 23 that in just six weeks some 150,000 people have taken refuge at the Damazine displacement camp, and that 98 per cent of the state's displaced (about 370,000 people) remain inside Blue Nile. An ACTED/REACH/Save the Children infographic published Dec 30 (data Dec 17-27) put total displaced people in Blue Nile at 553,190, with 378,439 newly displaced since mid-October.",
    "rows": [
     {
      "source": "swm_1129_bluenile",
@@ -2263,6 +2401,11 @@
     {
      "who": "IOM via MSF (statement, Dec 28)",
      "value": "At least 258,657 people displaced in Blue Nile between mid-October and Dec 12, 2026; more than half a million people are now displaced within the state in total."
+    },
+    {
+     "who": "IOM DTM via ACTED, REACH and Save the Children infographic (ReliefWeb, Dec 30)",
+     "value": "378,439 people newly displaced by insecurity in Blue Nile between mid-October and December, 51 per cent more than on Nov 25; 553,190 displaced people in total in the state; 11 IDP sites in Baw, Ed Damazine and Ar Rusayris localities host 65,229 households, about 30,000 of them with no shelter of their own",
+     "source": "reliefweb_1230_bluenile_idp"
     }
    ],
    "sources": [
@@ -2270,7 +2413,8 @@
     "stc_1201",
     "ocha_1202",
     "unicef_1214_bluenile",
-    "unnews_1223_bluenile"
+    "unnews_1223_bluenile",
+    "reliefweb_1230_bluenile_idp"
    ],
    "status": "CONFIRMED"
   },
@@ -2759,6 +2903,46 @@
    "id": "ingoforum_1228",
    "title": "Statement: INGOs Alarmed by Regional Escalation & Displacement in Gedaref State",
    "url": "https://reliefweb.int/report/sudan/statement-ingos-alarmed-regional-escalation-displacement-gedaref-state"
+  },
+  {
+   "id": "bbc_1231_gedaref",
+   "title": "BBC News Africa: Al Jazeera cameraman killed in drone strike on hotel in Sudan, Dec 31",
+   "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o"
+  },
+  {
+   "id": "aj_1231_hassan",
+   "title": "Al Jazeera: Al Jazeera journalist killed in Sudan — remembering 25 fallen colleagues, Dec 31",
+   "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-journalist-killed-in-sudan-remembering-25-fallen-colleagues"
+  },
+  {
+   "id": "dabanga_1230_drones",
+   "title": "Radio Dabanga: Drone attacks target El Gedaref, El Showak and Khashm El Girba as sites in Ethiopia also struck, Dec 30",
+   "url": "https://www.dabangasudan.org/en/all-news/article/drone-attacks-target-gedaref-el-showak-and-khashm-el-girba-as-sites-in-ethiopia-also-struck"
+  },
+  {
+   "id": "dabanga_1230_bluenile",
+   "title": "Radio Dabanga: One killed and seven injured in artillery shelling in Sudan's Blue Nile state, Dec 30",
+   "url": "https://www.dabangasudan.org/en/all-news/article/one-killed-and-seven-injured-in-aartillery-shelling-in-sudans-blue-nile-state"
+  },
+  {
+   "id": "dabanga_1230_ukgermany",
+   "title": "Radio Dabanga: UK, Germany alarm at RSF attack on Sudan's El Gedaref from Ethiopia, Dec 30",
+   "url": "https://www.dabangasudan.org/en/all-news/article/uk-germany-alarm-at-rsf-attack-on-sudans-el-gedaref-from-ethiopia"
+  },
+  {
+   "id": "msf_1230_umrakuba",
+   "title": "MSF Sudan: Teams adapt medical activities as insecurity intensifies in eastern Sudan, Dec 30 (via ReliefWeb)",
+   "url": "https://reliefweb.int/report/sudan/msf-sudan-teams-adapt-medical-activities-insecurity-intensifies-eastern-sudan"
+  },
+  {
+   "id": "reliefweb_1230_bluenile_idp",
+   "title": "ReliefWeb / ACTED, REACH, Save the Children: Blue Nile — Displacement to IDP sites, Baw, Ed Damazine and Ar Rusayris localities, data Dec 17-27, Dec 30",
+   "url": "https://reliefweb.int/report/sudan/blue-nile-displacement-idp-sites-baw-ed-damazine-and-ar-rusayris-localities-december-2026-data-17-27-dec-2026"
+  },
+  {
+   "id": "unnews_1229_wfp",
+   "title": "UN News: Sudan — WFP reaches fewer people as funding falls short, Dec 29",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1169086"
   }
  ]
 }
