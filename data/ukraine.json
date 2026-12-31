@@ -2,11 +2,11 @@
  "schemaVersion": 1,
  "map": "ukraine",
  "meta": {
-  "lastUpdated": "2026-12-30T06:04:33-05:00",
-  "coverage": "2026-10-10 to 2026-12-30",
+  "lastUpdated": "2026-12-31T06:04:56-05:00",
+  "coverage": "2026-10-10 to 2026-12-31",
   "notes": [
-   "Refreshed Dec 30, 2026 (about 6am Eastern Time) from the headline leads, Telegram previews (kpszsu, GeneralStaffZSU, mod_russia), and Kyiv Independent and Ukrinform articles.",
-   "Not read: X posts (no X search run); ISW assessment (understandingwar.org returned 403); Ukrainska Pravda articles. The Dec 30 overnight attack was read from a Kyiv Independent article that was still being updated, so tolls may change.",
+   "Refreshed Dec 31, 2026 (06:00 Eastern Time) from Kyiv Independent, BBC, Telegram channels of Ukraine's General Staff and Russia's MoD, and Air Force channel kpszsu.",
+   "ISW assessment for Dec 29-31 was not yet published or indexed; X posts could not be read (searches returned no posts).",
    "Coordinates are city-level or approximate (see coordPrecision); markers flagged 'oblast' are not geolocated.",
    "Casualty figures are as reported by the cited outlet at time of writing and may have been revised."
   ]
@@ -10540,17 +10540,209 @@
     }
    ],
    "read": "full"
+  },
+  {
+   "id": "lgov-1230",
+   "date": "2026-12-30",
+   "region": "russia",
+   "oblast": "Kursk Oblast, Russia",
+   "front": "Russia (rear)",
+   "type": "strike",
+   "status": "ONE_PARTY",
+   "title": "Russian governor says Ukrainian attack on Lgov killed 18 and injured 40 hours before the truce",
+   "caption": "Kursk Governor Alexander Khinshtein says Ukrainian drones hit a grocery store, a bus station and two police facilities in Lgov on Dec 30.\nHe reports 18 dead, including a four-year-old girl and her mother, and 40 injured; more people may be under rubble.\nRussian Foreign Ministry spokesperson Maria Zakharova accused Kyiv of trying to undermine the New Year ceasefire.\nKyiv Independent could not verify the toll and says Ukraine has not commented publicly; BBC relays the governor's figures.\nUnverified Ukrainian monitoring channels claim a local official was killed and a Russian special forces commander seriously hurt.",
+   "lat": 51.6893,
+   "lon": 35.2845,
+   "coordPrecision": "city",
+   "place": "L’gov",
+   "sources": [
+    {
+     "id": "ki_lgov_1230",
+     "title": "Kyiv Independent: Ukrainian attack on Kursk Oblast kills 18, injures 40, Russian official claims",
+     "url": "https://kyivindependent.com/russian-governor-claims-ukrainian-attack-on-kursk-oblast-killed-18-injured-40/"
+    },
+    {
+     "id": "bbc_truce_1231",
+     "title": "BBC: New year ceasefire between Russia and Ukraine appears to be holding",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Kursk Oblast Governor Khinshtein",
+     "says": "Ukrainian drone attack on Lgov killed 18 and injured 40, hitting a shop, bus station and police buildings",
+     "source": "ki_lgov_1230"
+    }
+   ]
+  },
+  {
+   "id": "pow-swap-1230",
+   "date": "2026-12-30",
+   "region": "rear",
+   "oblast": "Kyiv",
+   "front": "Rear (Kyiv)",
+   "type": "ceasefire",
+   "status": "CONFIRMED",
+   "title": "New Year POW exchange begins: 350 for 350; Russia's MoD reports a further 350 returned on Dec 31",
+   "caption": "Ukraine and Russia exchanged 350 prisoners each on Dec 30 at the Belarus-Ukraine border, Belarus' BelTA reported via Kyiv Independent.\nUkraine's General Staff says another 350 Ukrainians came home that day.\nRussia's MoD says a further 350 for 350 swap took place on Dec 31, 700 Russian servicemen in total over the two days, with UAE and US mediation.\nUkrainian official David Arakhamia says a further 500-for-500 exchange is tentatively set for Jan 7.\nThe marker is at Kyiv for the announcement only; the handover was at the Belarus border.",
+   "lat": 50.4547,
+   "lon": 30.5238,
+   "coordPrecision": "oblast",
+   "place": "Kyiv",
+   "sources": [
+    {
+     "id": "ki_pow_1230",
+     "title": "Kyiv Independent: Ukraine, Russia swap 350 POWs each in first stage of New Year's exchange",
+     "url": "https://kyivindependent.com/ukraine-russia-swap-350-pows-each-in-first-stage-of-new-years-exchange/"
+    },
+    {
+     "id": "gs_pow_1230",
+     "title": "General Staff of Ukraine (Telegram): third stage of the large exchange, 350 Ukrainians return (Dec 30)",
+     "url": "https://t.me/GeneralStaffZSU/43323"
+    },
+    {
+     "id": "mod_pow_1231",
+     "title": "Russian Defence Ministry (Telegram): 350 Russian servicemen returned, 700 over Dec 30-31",
+     "url": "https://t.me/mod_russia/70444"
+    },
+    {
+     "id": "bbc_truce_1231",
+     "title": "BBC: New year ceasefire between Russia and Ukraine appears to be holding",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "kherson-1230",
+   "date": "2026-12-30",
+   "region": "south",
+   "oblast": "Kherson",
+   "front": "Kherson",
+   "type": "drone",
+   "status": "ONE_PARTY",
+   "title": "Russian drone hits Kherson apartment, critically injuring 12-day-old baby",
+   "caption": "Kherson Oblast Governor Oleksandr Prokudin says a Russian drone struck an apartment in central Kherson on Dec 30.\nA 12-day-old girl is in critical condition with a blast injury and open traumatic brain injury.\nThe attack came hours before the New Year ceasefire took effect.",
+   "lat": 46.637,
+   "lon": 32.6146,
+   "coordPrecision": "city",
+   "place": "Kherson",
+   "sources": [
+    {
+     "id": "ki_kherson_1230",
+     "title": "Kyiv Independent: Russian drone attack critically injures 12-day-old baby in Kherson hours before New Year's ceasefire",
+     "url": "https://kyivindependent.com/russian-drone-attack-critically-injures-12-day-old-baby-in-kherson-hours-before-new-years-ceasefire/"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "zaporizhzhia-1230",
+   "date": "2026-12-30",
+   "region": "south",
+   "oblast": "Zaporizhzhia",
+   "front": "Zaporizhzhia",
+   "type": "strike",
+   "status": "ONE_PARTY",
+   "title": "Russian attacks on Zaporizhzhia and its district kill 5 and injure 24 on Dec 30",
+   "caption": "Zaporizhzhia Oblast military administration head Ivan Fedorov reports 5 killed and 24 injured, including two children, in attacks on the city and surrounding district.\nKyiv Independent places the attacks among strikes in the day before the New Year truce.\nPer Ukrinform, a recreation complex in the city was destroyed and one person injured.",
+   "lat": 47.8517,
+   "lon": 35.1171,
+   "coordPrecision": "approx",
+   "place": "Zaporizhzhya",
+   "sources": [
+    {
+     "id": "ki_summary_1230",
+     "title": "Kyiv Independent: Russian attacks cut power, heating and water hours before New Year's ceasefire, as 8 killed, 56 injured across Ukraine",
+     "url": "https://kyivindependent.com/russian-attacks-cut-power-heating-and-water-hours-before-new-years-ceasefire-as-8-killed-56-injured-across-ukraine/"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "henichesk-1230",
+   "date": "2026-12-30",
+   "region": "south",
+   "oblast": "Kherson (occupied)",
+   "front": "Kherson",
+   "type": "strike",
+   "status": "ONE_PARTY",
+   "title": "Ukraine's General Staff says it hit a railway bridge near Henichesk and 10 other targets in occupied areas",
+   "caption": "The General Staff says Defence Forces hit 11 military targets in occupied Kherson, Zaporizhzhia, Donetsk and Luhansk oblasts overnight on Dec 30.\nIt says a railway bridge over the Velike Girlo strait near Henichesk, used for supply, was struck.\nDepots near Trudove, Kyrylivka and Smile, a repair unit near Semenivka and MESH relays are also claimed hit.\nNo independent confirmation or Russian comment was found.",
+   "lat": 46.1682,
+   "lon": 34.8086,
+   "coordPrecision": "approx",
+   "place": "Henichesk",
+   "sources": [
+    {
+     "id": "gs_bridge_1230",
+     "title": "General Staff of Ukraine (Telegram): railway bridge near Henichesk, depots and relays hit (night of Dec 30)",
+     "url": "https://t.me/GeneralStaffZSU/43328"
+    }
+   ],
+   "read": "full"
+  },
+  {
+   "id": "kyiv-1231",
+   "date": "2026-12-31",
+   "region": "rear",
+   "oblast": "Kyiv",
+   "front": "Rear (Kyiv)",
+   "type": "claim",
+   "status": "DISPUTED",
+   "title": "New Year ceasefire holds overnight; Russia's MoD alleges 420 Ukrainian violations",
+   "caption": "The second 48-hour truce began at 23:01 Kyiv time on Dec 30 and runs to 23:01 on Jan 1; Ukraine's General Staff says it will observe it.\nBBC reports a peaceful night in Kyiv and across Ukraine, with no air raid sirens or reports of frontline confrontation.\nRussia's MoD says its forces observe the ceasefire and alleges 420 Ukrainian violations, including 407 drones (257 FPV), 79 munition drops and 13 shellings.\nUkraine's General Staff says Russia kept up assaults and shelling until the truce began, reporting 114 clashes on Dec 30.\nThe marker is placed in Kyiv as a nationwide item.",
+   "lat": 50.4547,
+   "lon": 30.5238,
+   "coordPrecision": "city",
+   "place": "Kyiv",
+   "sources": [
+    {
+     "id": "mod_truce_1231",
+     "title": "Russian MoD (Telegram): summary Dec 31, 420 alleged Ukrainian ceasefire violations",
+     "url": "https://t.me/mod_russia/70441"
+    },
+    {
+     "id": "bbc_truce_1231",
+     "title": "BBC: New year ceasefire between Russia and Ukraine appears to be holding",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"
+    },
+    {
+     "id": "gs_truce_1230",
+     "title": "General Staff of Ukraine (Telegram): second ceasefire period begins 23:01 Dec 30",
+     "url": "https://t.me/GeneralStaffZSU/43329"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Russia's MoD",
+     "says": "Its forces observe the ceasefire; Ukraine committed 420 violations, with all drones destroyed",
+     "source": "mod_truce_1231"
+    },
+    {
+     "who": "Ukraine's General Staff",
+     "says": "Defence Forces will strictly observe the ceasefire",
+     "source": "gs_truce_1230"
+    },
+    {
+     "who": "BBC",
+     "says": "The truce appears to be holding, with no air raid sirens overnight",
+     "source": "bbc_truce_1231"
+    }
+   ]
   }
  ],
  "stats": [
   {
    "label": "Russian military personnel losses (cumulative, since Feb 24, 2022)",
    "category": "casualties",
-   "asOf": "2026-12-30",
+   "asOf": "2026-12-31",
    "status": "ONE_PARTY",
    "ukraine": {
-    "value": "About 1,713,144 (+2,144 in the past day), General Staff, Dec 30",
-    "source": "gs_loss_1230"
+    "value": "About 1,715,077 (+1,933 in the past day), General Staff, Dec 31",
+    "source": "gs_loss_1231"
    },
    "russia": {
     "value": "No official figure published",
@@ -12568,6 +12760,26 @@
     "source": "mod_pvo_1230"
    },
    "independent": []
+  },
+  {
+   "label": "Russian drones and missiles launched at Ukraine (night of Dec 30-31)",
+   "category": "shootdowns",
+   "asOf": "2026-12-31",
+   "status": "ONE_PARTY",
+   "ukraine": {
+    "value": "No launch tally published; the truce began at 23:01 on Dec 30 and the General Staff reports no new strikes after it",
+    "source": "gs_truce_1230"
+   },
+   "russia": {
+    "value": "MoD says its forces observe the truce and alleges 420 Ukrainian violations, including 407 drones, all destroyed",
+    "source": "mod_truce_1231"
+   },
+   "independent": [
+    {
+     "value": "BBC: peaceful night with no air raid sirens in Kyiv or across Ukraine",
+     "source": "bbc_truce_1231"
+    }
+   ]
   }
  ],
  "sources": [
@@ -15870,6 +16082,61 @@
    "id": "ki_khanskaya_1230",
    "title": "Kyiv Independent: Ukrainian missile reportedly strikes southern Russian air base",
    "url": "https://kyivindependent.com/ukrainian-missiles-reportedly-strike-southern-russian-air-base/"
+  },
+  {
+   "id": "gs_loss_1231",
+   "title": "General Staff of Ukraine (Telegram): enemy losses as of Dec 31, 2026",
+   "url": "https://t.me/GeneralStaffZSU/43331"
+  },
+  {
+   "id": "gs_truce_1230",
+   "title": "General Staff of Ukraine (Telegram): second ceasefire period begins 23:01 Dec 30",
+   "url": "https://t.me/GeneralStaffZSU/43329"
+  },
+  {
+   "id": "mod_truce_1231",
+   "title": "Russian MoD (Telegram): summary Dec 31, 420 alleged Ukrainian ceasefire violations",
+   "url": "https://t.me/mod_russia/70441"
+  },
+  {
+   "id": "bbc_truce_1231",
+   "title": "BBC: New year ceasefire between Russia and Ukraine appears to be holding",
+   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"
+  },
+  {
+   "id": "ki_lgov_1230",
+   "title": "Kyiv Independent: Ukrainian attack on Kursk Oblast kills 18, injures 40, Russian official claims",
+   "url": "https://kyivindependent.com/russian-governor-claims-ukrainian-attack-on-kursk-oblast-killed-18-injured-40/"
+  },
+  {
+   "id": "ki_pow_1230",
+   "title": "Kyiv Independent: Ukraine, Russia swap 350 POWs each in first stage of New Year's exchange",
+   "url": "https://kyivindependent.com/ukraine-russia-swap-350-pows-each-in-first-stage-of-new-years-exchange/"
+  },
+  {
+   "id": "gs_pow_1230",
+   "title": "General Staff of Ukraine (Telegram): third stage of the large exchange, 350 Ukrainians return (Dec 30)",
+   "url": "https://t.me/GeneralStaffZSU/43323"
+  },
+  {
+   "id": "mod_pow_1231",
+   "title": "Russian Defence Ministry (Telegram): 350 Russian servicemen returned, 700 over Dec 30-31",
+   "url": "https://t.me/mod_russia/70444"
+  },
+  {
+   "id": "ki_kherson_1230",
+   "title": "Kyiv Independent: Russian drone attack critically injures 12-day-old baby in Kherson hours before New Year's ceasefire",
+   "url": "https://kyivindependent.com/russian-drone-attack-critically-injures-12-day-old-baby-in-kherson-hours-before-new-years-ceasefire/"
+  },
+  {
+   "id": "ki_summary_1230",
+   "title": "Kyiv Independent: Russian attacks cut power, heating and water hours before New Year's ceasefire, as 8 killed, 56 injured across Ukraine",
+   "url": "https://kyivindependent.com/russian-attacks-cut-power-heating-and-water-hours-before-new-years-ceasefire-as-8-killed-56-injured-across-ukraine/"
+  },
+  {
+   "id": "gs_bridge_1230",
+   "title": "General Staff of Ukraine (Telegram): railway bridge near Henichesk, depots and relays hit (night of Dec 30)",
+   "url": "https://t.me/GeneralStaffZSU/43328"
   }
  ]
 }
