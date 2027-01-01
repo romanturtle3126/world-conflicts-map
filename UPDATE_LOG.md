@@ -2,6 +2,13 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2027-01-01 06:03 Toronto — Ukraine — OK
+- Added 1 event(s):
+  - `kharkiv-1231` 2026-12-31 [CONFIRMED] Drone strike on a car in Kharkiv kills a child during the New Year ceasefire
+- Stats: 2 updated, 1 added
+- 4 new source link(s)
+- Totals: 362 events, 128 stats, 675 sources; coverage 2026-10-10 to 2026-12-31
+
 ## 2026-12-31 12:42 Toronto — Sudan — OK
 - Added 5 event(s):
   - `al-qadarif-1231` 2026-12-31 [CONFIRMED] Drone strike on Gedaref hotel kills Al Jazeera cameraman; three civilians dead, Sudan Doctors Network says
