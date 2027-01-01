@@ -2,6 +2,23 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2027-01-01 06:36 Toronto — Middle East — OK
+- Added 10 event(s):
+  - `gaza-city-0101` 2027-01-01 [ONE_PARTY] Palestinian officials say Israeli shelling of a Tuffah family home in Gaza City killed seven, including two children
+  - `nuseirat-0101` 2027-01-01 [ONE_PARTY] Medical sources say an Israeli drone strike on a vehicle in Nuseirat camp killed three
+  - `nuseirat-1230` 2026-12-30 [ONE_PARTY] IDF and Shin Bet say a Wednesday strike in central Gaza killed a Hamas Nukhba commander and another member
+  - `gaza-1231` 2026-12-31 [CONFIRMED] UN OCHA: 67 killed in Gaza Dec 15-28 per health ministry; West Bank: two boys killed, 100+ hurt in two weeks
+  - `khasab-0101` 2027-01-01 [ONE_PARTY] IRGC Navy says two supertankers exploded after hitting mines in and north of Hormuz on Jan 1
+  - `tehran-0101` 2027-01-01 [CONFIRMED] Trump says 'nothing imminent' on Iran strikes; Iran to host five regional foreign ministers, reportedly Sunday
+  - `riyadh-1231` 2026-12-31 [ONE_PARTY] Saudi-led coalition says it downed a Houthi cruise missile, two drones and an explosive boat; Tasnim reports Riyadh missile attack
+  - `mocha-1231` 2026-12-31 [ONE_PARTY] Saudi-led coalition says it found and removed 26 drifting naval mines it blames on the Houthis in the southern Red Sea
+  - `sanaa-1231` 2026-12-31 [ONE_PARTY] Houthi spokesman claims 206 Saudi air raids in 24 hours on Sanaa and eight other provinces
+  - `nablus-1231` 2026-12-31 [ONE_PARTY] IDF says hundreds of Israeli rioters attacked vehicles and blocked roads after security forces cleared a Samaria outpost
+- Stats: 2 updated, 0 added
+- Lanes: 2 updated
+- 14 new source link(s)
+- Totals: 455 events, 18 stats, 837 sources; coverage 2026-10-06 to 2027-01-01
+
 ## 2027-01-01 06:03 Toronto — Ukraine — OK
 - Added 1 event(s):
   - `kharkiv-1231` 2026-12-31 [CONFIRMED] Drone strike on a car in Kharkiv kills a child during the New Year ceasefire
