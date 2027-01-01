@@ -2,11 +2,11 @@
  "schemaVersion": 1,
  "map": "ukraine",
  "meta": {
-  "lastUpdated": "2026-12-31T06:04:56-05:00",
+  "lastUpdated": "2027-01-01T06:03:39-05:00",
   "coverage": "2026-10-10 to 2026-12-31",
   "notes": [
-   "Refreshed Dec 31, 2026 (06:00 Eastern Time) from Kyiv Independent, BBC, Telegram channels of Ukraine's General Staff and Russia's MoD, and Air Force channel kpszsu.",
-   "ISW assessment for Dec 29-31 was not yet published or indexed; X posts could not be read (searches returned no posts).",
+   "Refreshed Jan 1, 2027 (06:00 Eastern Time) from Kyiv Independent, BBC, Ukrinform, and the Telegram channels of Ukraine's General Staff, Russia's MoD and the Air Force (kpszsu).",
+   "ISW assessment could not be read (understandingwar.org returned no usable content); X posts could not be read (the embed service returned no post text).",
    "Coordinates are city-level or approximate (see coordPrecision); markers flagged 'oblast' are not geolocated.",
    "Casualty figures are as reported by the cited outlet at time of writing and may have been revised."
   ]
@@ -10732,17 +10732,50 @@
      "source": "bbc_truce_1231"
     }
    ]
+  },
+  {
+   "id": "kharkiv-1231",
+   "date": "2026-12-31",
+   "region": "north",
+   "oblast": "Kharkiv",
+   "front": "North (Kharkiv)",
+   "type": "drone",
+   "status": "CONFIRMED",
+   "title": "Drone strike on a car in Kharkiv kills a child during the New Year ceasefire",
+   "caption": "Mayor Ihor Terekhov says a Russian Molniya drone struck a car in Kharkiv's Nemyshlianskyi district around 13:00 on Dec 31, killing a child and injuring the child's father and another child.\nA second drone hit the same location at about 13:51.\nBBC says the boy was 16 and reports air-raid sirens sounding several times in Kharkiv during the day.\nThe strike came after the ceasefire took effect at 23:01 Kyiv time on Dec 30; Ukraine's General Staff counts 6 civilians killed and 15 injured by Russian violations through 08:00 on Jan 1.",
+   "lat": 49.9818,
+   "lon": 36.2548,
+   "coordPrecision": "city",
+   "place": "Kharkiv",
+   "sources": [
+    {
+     "id": "ki_kharkiv_1231",
+     "title": "Kyiv Independent: Child killed, 2 other people injured in Kharkiv as Russia violates New Year's ceasefire (Dec 31)",
+     "url": "https://kyivindependent.com/child-killed-2-other-people-injured-in-kharkiv-as-russia-violates-new-years-ceasefire/"
+    },
+    {
+     "id": "bbc_truce_1231",
+     "title": "BBC: New year ceasefire between Russia and Ukraine appears to be holding",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"
+    },
+    {
+     "id": "gs_truce_0101",
+     "title": "General Staff of Ukraine (Telegram): operational update 08:00 Jan 1, ceasefire violations",
+     "url": "https://t.me/GeneralStaffZSU/43351"
+    }
+   ],
+   "read": "full"
   }
  ],
  "stats": [
   {
    "label": "Russian military personnel losses (cumulative, since Feb 24, 2022)",
    "category": "casualties",
-   "asOf": "2026-12-31",
+   "asOf": "2027-01-01",
    "status": "ONE_PARTY",
    "ukraine": {
-    "value": "About 1,715,077 (+1,933 in the past day), General Staff, Dec 31",
-    "source": "gs_loss_1231"
+    "value": "About 1,715,836 (+759 in the past day), General Staff, Jan 1",
+    "source": "gs_loss_0101"
    },
    "russia": {
     "value": "No official figure published",
@@ -10767,11 +10800,11 @@
   {
    "label": "Russian equipment losses (cumulative)",
    "category": "equipment",
-   "asOf": "2026-12-29",
+   "asOf": "2027-01-01",
    "status": "ONE_PARTY",
    "ukraine": {
-    "value": "12,628 tanks; 26,606 AFVs; 53,968 artillery; 2,363 MLRS; 1,827 air defence; 457 aircraft; 356 helicopters; 657,263 operational-tactical UAVs (General Staff, Dec 29)",
-    "source": "gs_loss_1229"
+    "value": "12,630 tanks; 26,635 AFVs; 54,031 artillery; 2,370 MLRS; 1,827 air defence; 458 aircraft; 356 helicopters; 660,385 operational-tactical UAVs (General Staff, Jan 1)",
+    "source": "gs_loss_0101"
    },
    "russia": {
     "value": "No official figure published",
@@ -12777,6 +12810,26 @@
    "independent": [
     {
      "value": "BBC: peaceful night with no air raid sirens in Kyiv or across Ukraine",
+     "source": "bbc_truce_1231"
+    }
+   ]
+  },
+  {
+   "label": "Alleged ceasefire violations, New Year truce (from 23:01 Dec 30)",
+   "category": "other",
+   "asOf": "2027-01-01",
+   "status": "DISPUTED",
+   "ukraine": {
+    "value": "5,726 Russian violations by 08:00 Jan 1 (4,681 drone strikes, 990 shellings, 55 assaults); 6 civilians killed, 15 injured (General Staff)",
+    "source": "gs_truce_0101"
+   },
+   "russia": {
+    "value": "4,007 Ukrainian violations as of Jan 1 (3,840 drones incl. 2,982 FPV, 431 munition drops, 162 shellings, 4 attacks) (MoD)",
+    "source": "mod_truce_0101"
+   },
+   "independent": [
+    {
+     "value": "BBC (Dec 31): ceasefire 'largely holding' despite claims of violations from both sides; Moscow itself says fire intensity has decreased",
      "source": "bbc_truce_1231"
     }
    ]
@@ -16137,6 +16190,26 @@
    "id": "gs_bridge_1230",
    "title": "General Staff of Ukraine (Telegram): railway bridge near Henichesk, depots and relays hit (night of Dec 30)",
    "url": "https://t.me/GeneralStaffZSU/43328"
+  },
+  {
+   "id": "gs_truce_0101",
+   "title": "General Staff of Ukraine (Telegram): operational update 08:00 Jan 1, ceasefire violations",
+   "url": "https://t.me/GeneralStaffZSU/43351"
+  },
+  {
+   "id": "mod_truce_0101",
+   "title": "Russian MoD (Telegram): summary Dec 26-Jan 1, alleged Ukrainian ceasefire violations",
+   "url": "https://t.me/mod_russia/70474"
+  },
+  {
+   "id": "gs_loss_0101",
+   "title": "General Staff of Ukraine (Telegram): enemy losses as of Jan 1, 2027",
+   "url": "https://t.me/GeneralStaffZSU/43350"
+  },
+  {
+   "id": "ki_kharkiv_1231",
+   "title": "Kyiv Independent: Child killed, 2 other people injured in Kharkiv as Russia violates New Year's ceasefire (Dec 31)",
+   "url": "https://kyivindependent.com/child-killed-2-other-people-injured-in-kharkiv-as-russia-violates-new-years-ceasefire/"
   }
  ]
 }
