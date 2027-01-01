@@ -2,11 +2,11 @@
  "schemaVersion": 1,
  "map": "middle-east",
  "meta": {
-  "lastUpdated": "2026-12-31T06:37:25-05:00",
-  "coverage": "2026-10-06 to 2026-12-31",
+  "lastUpdated": "2027-01-01T06:36:35-05:00",
+  "coverage": "2026-10-06 to 2027-01-01",
   "notes": [
-   "Refreshed Dec 31, 2026 (about 6:45 AM Eastern Time) from the headline leads file and the official items in it (IDF, Gaza MoH, Houthi spokesman, IRNA, Tasnim), Al-Monitor (Reuters), Al Jazeera, Middle East Eye live blog and Critical Threats/ISW Iran Update of Dec 30 (headline only).",
-   "Not read: UKMTO site (403; its Jazan advisory was read through Middle East Eye), CENTCOM press page (403; no new CENTCOM item in the leads file), UN OCHA oPt latest report (not opened this run), X posts directly. Brent stat not refreshed: only an intraday level (above $88) was found, no settle. Houthi, Iranian and IDF claims come from their Telegram channels and are that party’s claim only.",
+   "Refreshed Jan 1, 2027 (about 6:45 AM Eastern Time) from the headline leads file and its official items (IDF, Gaza MoH, Houthi spokesman, IRNA, Tasnim), Al Jazeera, Al-Monitor (Reuters), Middle East Eye live blog, UN OCHA oPt situation report of Dec 31 and the CTP-ISW Iran Update of Dec 30.",
+   "Not read: UKMTO (site 403; no new advisory found through other routes), CENTCOM (no new item besides a crypto seizure), the Dec 31 ISW update, X posts directly, Lebanese Ministry of Public Health. Brent stat not refreshed: no settle price found. Houthi, Iranian and IDF claims come from their Telegram channels and are that party's claim only.",
    "Marker positions are approximate (see coordPrecision)."
   ]
  },
@@ -15183,6 +15183,41 @@
    ]
   },
   {
+   "read": "full",
+   "id": "nuseirat-1230",
+   "date": "2026-12-30",
+   "region": "gaza",
+   "oblast": "Central Gaza",
+   "front": "Gaza & West Bank",
+   "type": "airstrike",
+   "status": "ONE_PARTY",
+   "title": "IDF and Shin Bet say a Wednesday strike in central Gaza killed a Hamas Nukhba commander and another member",
+   "caption": "- The IDF and ISA say they struck in central Gaza on Wednesday, Dec 30, killing Nukhba cell commander Baraa Hassan Muhammad Taha and Nukhba member Bilal Radwan Muhammad Sharif; other Hamas members present were also hit.\n- They say the two were advancing plots against troops and civilians and violating the ceasefire, and that precision munitions and aerial surveillance were used to reduce harm to civilians.\n- Hamas does not disclose its fatalities; Reuters could not verify identities of militants named by Israel. The exact site is not given; the marker is approximate.",
+   "lat": 31.4486,
+   "lon": 34.3925,
+   "coordPrecision": "oblast",
+   "place": "Nuseirat",
+   "sources": [
+    {
+     "id": "tg_idf_19692",
+     "title": "IDF Telegram: IDF and ISA killed two Hamas members in a central Gaza strike (Jan 1)",
+     "url": "https://t.me/idfofficial/19692"
+    },
+    {
+     "id": "am_0101_gaza",
+     "title": "Al-Monitor (Reuters): Israeli strikes kill 12 people in Gaza, Palestinian officials say (Jan 1)",
+     "url": "https://www.al-monitor.com/originals/2027/01/israeli-strikes-kill-12-people-gaza-palestinian-officials-say"
+    }
+   ],
+   "claims": [
+    {
+     "who": "IDF / Shin Bet (ISA)",
+     "says": "Killed two Hamas Nukhba members in a central Gaza strike, in response to ceasefire violations and plots against troops.",
+     "source": "tg_idf_19692"
+    }
+   ]
+  },
+  {
    "id": "khasab-1231",
    "date": "2026-12-31",
    "region": "gulf",
@@ -15279,6 +15314,304 @@
      "url": "https://www.aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank"
     }
    ]
+  },
+  {
+   "read": "full",
+   "id": "gaza-1231",
+   "date": "2026-12-31",
+   "region": "gaza",
+   "oblast": "Gaza Strip",
+   "front": "Gaza & West Bank",
+   "type": "other",
+   "status": "CONFIRMED",
+   "title": "UN OCHA: 67 killed in Gaza Dec 15-28 per health ministry; West Bank: two boys killed, 100+ hurt in two weeks",
+   "caption": "- OCHA's two-week report says the Gaza health ministry reported 67 deaths and 234 injuries between Dec 15 and 28, with 29 more deaths added retroactively.\n- Since the Oct 2025 ceasefire the ministry reports 1,849 killed, 6,659 injured and 861 bodies retrieved; about 7,900 households were hit by flooding across 63 displacement sites on Dec 16-17.\n- In the West Bank, OCHA says Israeli forces killed two Palestinian boys and over 100 were injured (over half in settler attacks) between Dec 15 and 28; 65 people were displaced by demolitions.\n- No party claim found.",
+   "lat": 31.5016,
+   "lon": 34.4667,
+   "coordPrecision": "oblast",
+   "place": "Gaza",
+   "sources": [
+    {
+     "id": "ocha_1231",
+     "title": "UN OCHA oPt: Humanitarian Situation Report, 31 December 2026",
+     "url": "https://www.ochaopt.org/content/humanitarian-situation-report-31-december-2026"
+    }
+   ]
+  },
+  {
+   "read": "full",
+   "id": "riyadh-1231",
+   "date": "2026-12-31",
+   "region": "yemen",
+   "oblast": "Saudi Arabia",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "missile",
+   "status": "ONE_PARTY",
+   "title": "Saudi-led coalition says it downed a Houthi cruise missile, two drones and an explosive boat; Tasnim reports Riyadh missile attack",
+   "caption": "- Coalition spokesman Turki al-Maliki says air defences destroyed a cruise missile and a drone fired toward the Riyadh region and a drone toward western Saudi Arabia, and naval forces destroyed an explosive boat in the southern Red Sea.\n- Tasnim, relaying 'news sources', reported a Yemeni missile attack on Riyadh; no Houthi statement claiming it was read.\n- No independent confirmation or damage report was found.",
+   "lat": 24.6877,
+   "lon": 46.7219,
+   "coordPrecision": "oblast",
+   "place": "Riyadh",
+   "sources": [
+    {
+     "id": "mee_1231_coalition",
+     "title": "Middle East Eye live blog: Saudi-led coalition says it intercepted Houthi cruise missile, two drones and explosive boat (Dec 31)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-houthi-cruise-missile-two-drones"
+    },
+    {
+     "id": "tg_tasnim_56787",
+     "title": "Tasnim English Telegram: news sources report Yemeni missile attack on Riyadh (Dec 31)",
+     "url": "https://t.me/Tasnimnews_en/56787"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Saudi-led coalition",
+     "says": "Intercepted and destroyed a Houthi cruise missile, two drones and an explosive boat.",
+     "source": "mee_1231_coalition"
+    },
+    {
+     "who": "Iranian outlet Tasnim (relaying news sources)",
+     "says": "Yemeni armed forces carried out a missile attack on Riyadh.",
+     "source": "tg_tasnim_56787"
+    }
+   ]
+  },
+  {
+   "read": "full",
+   "id": "mocha-1231",
+   "date": "2026-12-31",
+   "region": "yemen",
+   "oblast": "Red Sea",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "naval",
+   "status": "ONE_PARTY",
+   "title": "Saudi-led coalition says it found and removed 26 drifting naval mines it blames on the Houthis in the southern Red Sea",
+   "caption": "- Coalition spokesman Turki al-Maliki says 26 drifting naval mines were detected and removed in the southern Red Sea and calls their deployment 'maritime terrorism'.\n- He says mine clearance will continue. No Houthi response or independent check was found. No party claim found from the Houthis.",
+   "lat": 13.3181,
+   "lon": 43.2499,
+   "coordPrecision": "oblast",
+   "place": "Mocha",
+   "sources": [
+    {
+     "id": "mee_1231_mines",
+     "title": "Middle East Eye live blog: Saudi-led coalition accuses Houthis of deploying mines in Red Sea (Dec 31)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-accuses-houthis-deploying-mines-red-sea"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Saudi-led coalition",
+     "says": "Houthis deployed drifting mines; 26 were detected and removed.",
+     "source": "mee_1231_mines"
+    }
+   ]
+  },
+  {
+   "read": "full",
+   "id": "sanaa-1231",
+   "date": "2026-12-31",
+   "region": "yemen",
+   "oblast": "Yemen",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "airstrike",
+   "status": "ONE_PARTY",
+   "title": "Houthi spokesman claims 206 Saudi air raids in 24 hours on Sanaa and eight other provinces",
+   "caption": "- The Houthi military spokesman says Saudi aircraft from Khamis Mushait and Taif bases carried out 206 raids in 24 hours on civilian sites in Sanaa, Taiz, Lahij, Saada, Hajjah, al-Bayda, al-Dhale, al-Jawf and Amran, with dozens of dead and wounded including women and children.\n- He puts the total since the escalation at 10,522 raids and missiles (post read in Arabic).\n- No Saudi or coalition statement on these figures and no independent count were found.",
+   "lat": 15.3545,
+   "lon": 44.2065,
+   "coordPrecision": "oblast",
+   "place": "Sanaa",
+   "sources": [
+    {
+     "id": "tg_houthi_4324",
+     "title": "Houthi military spokesman Telegram: 206 Saudi air raids in 24 hours (Dec 31)",
+     "url": "https://t.me/army21ye/4324"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Houthi military spokesman",
+     "says": "206 Saudi air raids in 24 hours hit civilian sites in nine provinces; 10,522 since the escalation.",
+     "source": "tg_houthi_4324"
+    }
+   ]
+  },
+  {
+   "read": "full",
+   "id": "nablus-1231",
+   "date": "2026-12-31",
+   "region": "westbank",
+   "oblast": "West Bank",
+   "front": "Gaza & West Bank",
+   "type": "unrest",
+   "status": "ONE_PARTY",
+   "title": "IDF says hundreds of Israeli rioters attacked vehicles and blocked roads after security forces cleared a Samaria outpost",
+   "caption": "- The IDF says a task force led by the Border Police evacuated an illegal outpost in the Samaria Brigade sector; in response hundreds of Israeli rioters blocked roads, threw stones and vandalised dozens of Palestinian and security-force vehicles.\n- Forces dispersed the riot at Tapuach Junction and detained several suspects.\n- The outpost location and the settlers' account were not found; the marker is approximate. No Palestinian or settler statement found.",
+   "lat": 32.2211,
+   "lon": 35.2544,
+   "coordPrecision": "approx",
+   "place": "Nablus",
+   "sources": [
+    {
+     "id": "tg_idf_19691",
+     "title": "IDF Telegram: task force evacuates illegal outpost in Samaria; rioters block roads and vandalise vehicles (Dec 31)",
+     "url": "https://t.me/idfofficial/19691"
+    }
+   ],
+   "claims": [
+    {
+     "who": "IDF",
+     "says": "Evacuated an illegal outpost; hundreds of Israeli rioters attacked vehicles and blocked roads; several detained.",
+     "source": "tg_idf_19691"
+    }
+   ]
+  },
+  {
+   "read": "full",
+   "id": "gaza-city-0101",
+   "date": "2027-01-01",
+   "region": "gaza",
+   "oblast": "Gaza City",
+   "front": "Gaza & West Bank",
+   "type": "artillery",
+   "status": "ONE_PARTY",
+   "title": "Palestinian officials say Israeli shelling of a Tuffah family home in Gaza City killed seven, including two children",
+   "caption": "- Palestinian officials say Israeli artillery hit a family home in the Tuffah neighbourhood of Gaza City minutes before midnight, killing seven people including two children and a woman (Reuters, Al Jazeera).\n- Al Jazeera says the dead were cousins of its Gaza correspondent Ibrahim el-Khalili, and that quadcopter drones kept rescuers from reaching a four-year-old boy, later found dead.\n- The Israeli military did not immediately respond to Reuters' request for comment. No other Israeli account was found.",
+   "lat": 31.5016,
+   "lon": 34.4667,
+   "coordPrecision": "approx",
+   "place": "Gaza",
+   "sources": [
+    {
+     "id": "am_0101_gaza",
+     "title": "Al-Monitor (Reuters): Israeli strikes kill 12 people in Gaza, Palestinian officials say (Jan 1)",
+     "url": "https://www.al-monitor.com/originals/2027/01/israeli-strikes-kill-12-people-gaza-palestinian-officials-say"
+    },
+    {
+     "id": "aj_0101_gaza",
+     "title": "Al Jazeera: Israeli attacks in Gaza kill 15, including two children (Jan 1)",
+     "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Palestinian officials / health ministry",
+     "says": "Artillery shelling hit a family home in Gaza City, killing seven including two children and a woman.",
+     "source": "am_0101_gaza"
+    },
+    {
+     "who": "Israeli military",
+     "says": "Did not respond to Reuters' request for comment; no statement on this strike found.",
+     "source": "am_0101_gaza"
+    }
+   ]
+  },
+  {
+   "read": "full",
+   "id": "nuseirat-0101",
+   "date": "2027-01-01",
+   "region": "gaza",
+   "oblast": "Central Gaza",
+   "front": "Gaza & West Bank",
+   "type": "drone",
+   "status": "ONE_PARTY",
+   "title": "Medical sources say an Israeli drone strike on a vehicle in Nuseirat camp killed three",
+   "caption": "- Al Jazeera, citing medical sources, says a drone strike on a vehicle in the southern part of Nuseirat camp killed three people on Friday morning.\n- Reuters quotes the Palestinian Civil Defence as saying three people were killed in a strike on a vehicle; Al Jazeera also reports the son of the Deir al-Balah mayor was killed in a drone strike on another vehicle southeast of that city.\n- Al Jazeera adds Israeli troops shot dead a Palestinian in Jabalia camp. Israel gave no comment in the sources read. No party claim found from Israel.",
+   "lat": 31.4486,
+   "lon": 34.3925,
+   "coordPrecision": "city",
+   "place": "Nuseirat",
+   "sources": [
+    {
+     "id": "aj_0101_gaza",
+     "title": "Al Jazeera: Israeli attacks in Gaza kill 15, including two children (Jan 1)",
+     "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children"
+    },
+    {
+     "id": "am_0101_gaza",
+     "title": "Al-Monitor (Reuters): Israeli strikes kill 12 people in Gaza, Palestinian officials say (Jan 1)",
+     "url": "https://www.al-monitor.com/originals/2027/01/israeli-strikes-kill-12-people-gaza-palestinian-officials-say"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Palestinian medical sources / Civil Defence",
+     "says": "A drone strike on a vehicle in Nuseirat killed three people.",
+     "source": "aj_0101_gaza"
+    }
+   ]
+  },
+  {
+   "read": "full",
+   "id": "khasab-0101",
+   "date": "2027-01-01",
+   "region": "gulf",
+   "oblast": "Strait of Hormuz",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "naval",
+   "status": "ONE_PARTY",
+   "title": "IRGC Navy says two supertankers exploded after hitting mines in and north of Hormuz on Jan 1",
+   "caption": "- The IRGC Navy's public relations office says two supertankers, one east of the Strait of Hormuz and one north of Qeshm Island, suffered massive explosions and fires after hitting naval mines; it says both were in ship-to-ship oil transfers.\n- It warns owners that US promises of safe passage do not match reality in the strait.\n- This is Iran's claim only; no independent confirmation, UKMTO notice or CENTCOM comment on these two ships was found.",
+   "lat": 26.1799,
+   "lon": 56.2477,
+   "coordPrecision": "oblast",
+   "place": "Khasab",
+   "sources": [
+    {
+     "id": "tg_tasnim_56870",
+     "title": "Tasnim English Telegram: IRGC Navy says two supertankers exploded after hitting mines (Jan 1)",
+     "url": "https://t.me/Tasnimnews_en/56870"
+    }
+   ],
+   "claims": [
+    {
+     "who": "IRGC Navy",
+     "says": "Two 'rogue' supertankers hit naval mines and caught fire; warns owners about US security promises.",
+     "source": "tg_tasnim_56870"
+    }
+   ]
+  },
+  {
+   "read": "full",
+   "id": "tehran-0101",
+   "date": "2027-01-01",
+   "region": "iran-war",
+   "oblast": "Iran",
+   "front": "Iran war / Gulf / Yemen",
+   "type": "diplomacy",
+   "status": "CONFIRMED",
+   "title": "Trump says 'nothing imminent' on Iran strikes; Iran to host five regional foreign ministers, reportedly Sunday",
+   "caption": "- Trump told reporters at Mar-a-Lago there was 'nothing imminent' on new strikes but that Iran is 'misbehaving' (Reuters); Axios reported US officials discussed options on Wednesday.\n- Iran's foreign ministry says Tehran will host foreign ministers of Turkiye, Pakistan, Egypt, Saudi Arabia and Qatar; Axios reported the meeting for Sunday, Iran gave no date.\n- Qatar's emir and Trump spoke by phone about de-escalation and freedom of navigation, per the emir's office.\n- Iran's foreign minister said Iran is 'ready for war'.",
+   "lat": 35.6944,
+   "lon": 51.4215,
+   "coordPrecision": "city",
+   "place": "Tehran",
+   "sources": [
+    {
+     "id": "am_0101_trump",
+     "title": "Al-Monitor (Reuters): Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks (Dec 31)",
+     "url": "https://www.al-monitor.com/originals/2026/12/trump-says-nothing-imminent-iran-strikes-tehran-seeks-regional-talks"
+    },
+    {
+     "id": "aj_0101_talks",
+     "title": "Al Jazeera: Iran to host foreign ministers of five nations for regional security talks (Jan 1)",
+     "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks"
+    }
+   ],
+   "claims": [
+    {
+     "who": "US President Trump",
+     "says": "Nothing imminent on Iran strikes, but Iran is misbehaving.",
+     "source": "am_0101_trump"
+    },
+    {
+     "who": "Iran (foreign ministry)",
+     "says": "Tehran will host regional foreign ministers to build trust and regional security.",
+     "source": "aj_0101_talks"
+    }
+   ]
   }
  ],
  "lanes": [
@@ -15286,29 +15619,24 @@
    "id": "hormuz-lane",
    "name": "Strait of Hormuz",
    "status": "DISPUTED",
-   "text": "Dec 31: Iran’s army says seven more tankers caught fire after hitting mines east of Hormuz, 13 in two days; Reuters could not verify it and CENTCOM has earlier disputed similar claims. Iran says the strait stays under its full control while reports say Trump is weighing renewed strikes.",
+   "text": "Jan 1: the IRGC Navy says two more supertankers exploded after hitting mines, east of the strait and north of Qeshm; this is Iran's claim and was not independently confirmed. CTP-ISW assesses Iran is using measured force against shipping to pressure the US while avoiding a full return to war.",
    "sources": [
     {
-     "id": "am_1231_mines",
-     "title": "Al-Monitor (Reuters): Iran says seven tankers caught fire after hitting naval mines in Hormuz (Dec 31)",
-     "url": "https://www.al-monitor.com/originals/2026/12/iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-hormuz"
+     "id": "tg_tasnim_56870",
+     "title": "Tasnim English Telegram: IRGC Navy says two supertankers exploded after hitting mines (Jan 1)",
+     "url": "https://t.me/Tasnimnews_en/56870"
     },
     {
-     "id": "am_1231_iranwar",
-     "title": "Al-Monitor (Reuters): Iran warns it is ready for return to war as Trump said to mull resuming strikes (Dec 31)",
-     "url": "https://www.al-monitor.com/originals/2026/12/iran-warns-it-ready-return-war-trump-said-mull-resuming-strikes"
+     "id": "ctp_1230",
+     "title": "CTP-ISW Iran Update, December 30, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-30-2026"
     }
    ],
    "claims": [
     {
-     "who": "Iran’s army / Navy",
-     "says": "Seven tankers hit mines east of Hormuz; 13 in two days.",
-     "source": "tg_irna_43811"
-    },
-    {
-     "who": "Reuters",
-     "says": "Could not verify the Iranian report; CENTCOM has previously disputed similar claims.",
-     "source": "am_1231_mines"
+     "who": "IRGC Navy",
+     "says": "Two supertankers hit mines and burned; US security promises to owners are empty.",
+     "source": "tg_tasnim_56870"
     }
    ],
    "points": [
@@ -15347,29 +15675,24 @@
    "id": "red-sea-lane",
    "name": "Red Sea / Bab el-Mandeb",
    "status": "DISPUTED",
-   "text": "Dec 30: UKMTO reported a tanker struck by an unknown projectile at the Jazan refinery on Saudi Arabia’s Red Sea coast, and the Houthis claim attacks on Jeddah and Jizan ports, Abha airport and a Riyadh power station. Saudi Arabia has not confirmed the Houthi claims.",
+   "text": "Dec 31: the Saudi-led coalition says it removed 26 drifting mines it blames on the Houthis and destroyed an explosive boat in the southern Red Sea; the Houthis have not been read responding. The Houthis separately claim 206 Saudi air raids in 24 hours.",
    "sources": [
     {
-     "id": "mee_1230_jazan",
-     "title": "Middle East Eye live blog: Yemen’s Houthis say they struck tanker at Saudi port (Dec 30)",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-they-struck-tanker-saudi-port"
+     "id": "mee_1231_mines",
+     "title": "Middle East Eye live blog: Saudi-led coalition accuses Houthis of deploying mines in Red Sea (Dec 31)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-accuses-houthis-deploying-mines-red-sea"
     },
     {
-     "id": "tg_army21ye_4316",
-     "title": "Houthi military spokesman Telegram: four operations in Saudi Arabia (Dec 30)",
-     "url": "https://t.me/army21ye/4316"
+     "id": "mee_1231_coalition",
+     "title": "Middle East Eye live blog: Saudi-led coalition says it intercepted Houthi cruise missile, two drones and explosive boat (Dec 31)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-houthi-cruise-missile-two-drones"
     }
    ],
    "claims": [
     {
-     "who": "UKMTO",
-     "says": "Tanker struck by an unknown projectile at Jazan refinery; crew safe.",
-     "source": "mee_1230_jazan"
-    },
-    {
-     "who": "Houthi military spokesman",
-     "says": "Hit a tanker in Jizan port, Jeddah port, Abha airport and a Riyadh power station.",
-     "source": "tg_army21ye_4316"
+     "who": "Saudi-led coalition",
+     "says": "Houthis deployed drifting mines; 26 removed and an explosive boat destroyed.",
+     "source": "mee_1231_mines"
     }
    ],
    "points": [
@@ -15443,10 +15766,15 @@
   {
    "label": "Gaza: killed since Oct 2023",
    "category": "casualties",
-   "asOf": "2026-12-30",
-   "asOfNote": "Dec 30, 2026",
+   "asOf": "2026-12-31",
+   "asOfNote": "Dec 31, 2026",
    "status": "DISPUTED",
    "rows": [
+    {
+     "who": "Gaza health ministry (Telegram, Dec 31)",
+     "value": "75,009 killed, 176,849 injured (does not separate fighters)",
+     "source": "tg_mohgaza_7872"
+    },
     {
      "who": "Gaza health ministry (Telegram, Dec 30)",
      "value": "75,004 killed, 176,828 injured (does not separate fighters)",
@@ -15477,8 +15805,9 @@
      "value": "No comparable total; says many killed were fighters"
     }
    ],
-   "note": "Figure was 75,002 on Dec 29, 74,999 on Dec 28 and 74,993 on Dec 27. Cumulative total as posted by the ministry on Dec 30.",
+   "note": "Figure was 75,004 on Dec 30 and 75,002 on Dec 29. Cumulative total as posted by the ministry on Dec 31.",
    "sources": [
+    "tg_mohgaza_7872",
     "tg_mohgaza_7871",
     "tg_mohgaza_7870",
     "tg_mohgaza_7869",
@@ -15497,10 +15826,15 @@
   {
    "label": "Gaza: killed since the Oct 10, 2025 ceasefire",
    "category": "casualties",
-   "asOf": "2026-12-30",
-   "asOfNote": "Dec 30, 2026 (Gaza health ministry Telegram; OCHA to Dec 14)",
+   "asOf": "2026-12-31",
+   "asOfNote": "Dec 31, 2026 (Gaza health ministry Telegram; OCHA to Dec 28)",
    "status": "DISPUTED",
    "rows": [
+    {
+     "who": "Gaza health ministry (Telegram, Dec 31)",
+     "value": "1,856 killed, 6,697 injured since the ceasefire; 864 bodies recovered; 5 deaths (1 new, 2 from earlier injuries, 2 recovered bodies) and 21 injuries reached hospitals in the 24 hours to Dec 31; 75,009 killed overall. (Al Jazeera cites 1,866 killed and 6,697 wounded on Jan 1.)",
+     "source": "tg_mohgaza_7872"
+    },
     {
      "who": "Gaza health ministry (Telegram, Dec 30)",
      "value": "1,853 killed, 6,676 injured since the ceasefire; 862 bodies recovered; 2 deaths from earlier injuries and 11 injuries reached hospitals in the 24 hours to Dec 30; 75,004 killed overall",
@@ -15578,6 +15912,7 @@
    ],
    "note": "UN verification lags; counts cover different periods. The MoH post dates the ceasefire to Oct 11; the map keeps the Oct 10 label. The Israeli military row dates from Nov 11 (Reuters).",
    "sources": [
+    "tg_mohgaza_7872",
     "tg_mohgaza_7871",
     "tg_mohgaza_7870",
     "tg_mohgaza_7868",
@@ -20067,6 +20402,76 @@
    "id": "tg_mohgaza_7871",
    "title": "Gaza Ministry of Health Telegram, daily statistical report (Dec 30)",
    "url": "https://t.me/MOHMediaGaza/7871"
+  },
+  {
+   "id": "aj_0101_gaza",
+   "title": "Al Jazeera: Israeli attacks in Gaza kill 15, including two children (Jan 1)",
+   "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children"
+  },
+  {
+   "id": "am_0101_gaza",
+   "title": "Al-Monitor (Reuters): Israeli strikes kill 12 people in Gaza, Palestinian officials say (Jan 1)",
+   "url": "https://www.al-monitor.com/originals/2027/01/israeli-strikes-kill-12-people-gaza-palestinian-officials-say"
+  },
+  {
+   "id": "tg_idf_19692",
+   "title": "IDF Telegram: IDF and ISA killed two Hamas members in a central Gaza strike (Jan 1)",
+   "url": "https://t.me/idfofficial/19692"
+  },
+  {
+   "id": "tg_tasnim_56870",
+   "title": "Tasnim English Telegram: IRGC Navy says two supertankers exploded after hitting mines (Jan 1)",
+   "url": "https://t.me/Tasnimnews_en/56870"
+  },
+  {
+   "id": "am_0101_trump",
+   "title": "Al-Monitor (Reuters): Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks (Dec 31)",
+   "url": "https://www.al-monitor.com/originals/2026/12/trump-says-nothing-imminent-iran-strikes-tehran-seeks-regional-talks"
+  },
+  {
+   "id": "aj_0101_talks",
+   "title": "Al Jazeera: Iran to host foreign ministers of five nations for regional security talks (Jan 1)",
+   "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks"
+  },
+  {
+   "id": "mee_1231_coalition",
+   "title": "Middle East Eye live blog: Saudi-led coalition says it intercepted Houthi cruise missile, two drones and explosive boat (Dec 31)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-houthi-cruise-missile-two-drones"
+  },
+  {
+   "id": "tg_tasnim_56787",
+   "title": "Tasnim English Telegram: news sources report Yemeni missile attack on Riyadh (Dec 31)",
+   "url": "https://t.me/Tasnimnews_en/56787"
+  },
+  {
+   "id": "mee_1231_mines",
+   "title": "Middle East Eye live blog: Saudi-led coalition accuses Houthis of deploying mines in Red Sea (Dec 31)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-accuses-houthis-deploying-mines-red-sea"
+  },
+  {
+   "id": "tg_houthi_4324",
+   "title": "Houthi military spokesman Telegram: 206 Saudi air raids in 24 hours (Dec 31)",
+   "url": "https://t.me/army21ye/4324"
+  },
+  {
+   "id": "tg_idf_19691",
+   "title": "IDF Telegram: task force evacuates illegal outpost in Samaria; rioters block roads and vandalise vehicles (Dec 31)",
+   "url": "https://t.me/idfofficial/19691"
+  },
+  {
+   "id": "ocha_1231",
+   "title": "UN OCHA oPt: Humanitarian Situation Report, 31 December 2026",
+   "url": "https://www.ochaopt.org/content/humanitarian-situation-report-31-december-2026"
+  },
+  {
+   "id": "tg_mohgaza_7872",
+   "title": "Gaza Ministry of Health Telegram: daily statistical report (Dec 31)",
+   "url": "https://t.me/MOHMediaGaza/7872"
+  },
+  {
+   "id": "ctp_1230",
+   "title": "CTP-ISW Iran Update, December 30, 2026",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-december-30-2026"
   }
  ]
 }
