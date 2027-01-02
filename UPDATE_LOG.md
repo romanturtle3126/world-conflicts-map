@@ -2,6 +2,23 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2027-01-02 06:36 Toronto — Middle East — OK
+- Added 9 event(s):
+  - `tehran-0102` 2027-01-02 [CONFIRMED] US and Israel resume strikes across Iran; Iran fires missiles and drones at Israel and Gulf states
+  - `mashhad-0102` 2027-01-02 [ONE_PARTY] Iranian state TV says strike on Mashhad killed eight and injured 68; four civilians reported dead in Bandar Abbas
+  - `bushehr-0102` 2027-01-02 [ONE_PARTY] CENTCOM says a GBU-43 "Mother of All Bombs" was dropped on Iran's Farsi Island naval base
+  - `qom-0102` 2027-01-02 [CONFIRMED] IAEA says Iran notified it of aerial and missile attacks on the Fordow nuclear facility; no off-site radiation rise
+  - `tel-aviv-0102` 2027-01-02 [CONFIRMED] Iranian missile waves trigger sirens across Israel; MDA treats 108 for minor injuries, two hurt in Jerusalem area
+  - `dubai-0102` 2027-01-02 [ONE_PARTY] Dubai authorities say debris from an air-defence interception killed one person; Iran claims strikes on US bases in the UAE
+  - `al-kharj-0102` 2027-01-02 [DISPUTED] Saudi Arabia says it intercepted five Iranian ballistic missiles over Al-Kharj; IRGC claims a hit on Prince Sultan Air Base
+  - `baghdad-0102` 2027-01-02 [ONE_PARTY] Iraq's Popular Mobilisation Forces say strikes killed at least 10, including an attack on their HQ in Baghdad's Green Zone
+  - `amran-0101` 2027-01-01 [ONE_PARTY] Houthi-run Al Masirah TV says a Saudi airstrike on housing at a cement factory in Amran killed 11 and wounded 17
+- Stats: 2 updated, 0 added
+- Lanes: 1 updated
+- 16 new source link(s)
+- Totals: 464 events, 18 stats, 853 sources; coverage 2026-10-06 to 2027-01-02
+- warning: link https://www.bbc.co.uk/news/articles/ck9ddqxx042do returned 403 (site may block bots)
+
 ## 2027-01-02 06:04 Toronto — Ukraine — OK
 - Added 1 event(s):
   - `kyiv-0101` 2027-01-01 [DISPUTED] Second New Year ceasefire ends at 23:01; both sides accuse each other of thousands of violations
