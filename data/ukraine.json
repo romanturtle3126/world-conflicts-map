@@ -2,11 +2,11 @@
  "schemaVersion": 1,
  "map": "ukraine",
  "meta": {
-  "lastUpdated": "2027-01-01T06:03:39-05:00",
-  "coverage": "2026-10-10 to 2026-12-31",
+  "lastUpdated": "2027-01-02T06:04:08-05:00",
+  "coverage": "2026-10-10 to 2027-01-01",
   "notes": [
-   "Refreshed Jan 1, 2027 (06:00 Eastern Time) from Kyiv Independent, BBC, Ukrinform, and the Telegram channels of Ukraine's General Staff, Russia's MoD and the Air Force (kpszsu).",
-   "ISW assessment could not be read (understandingwar.org returned no usable content); X posts could not be read (the embed service returned no post text).",
+   "Refreshed Jan 2, 2027 (06:00 Eastern Time) from the headline leads, Kyiv Independent, Al Jazeera and the Telegram channels of Ukraine's General Staff, Russia's MoD and the Air Force (kpszsu).",
+   "ISW assessment and X posts were not read; Ukrainska Pravda pages returned 403; no overnight Jan 1-2 launch/interception totals from the Air Force were found, so no nationwide attack stat was added.",
    "Coordinates are city-level or approximate (see coordPrecision); markers flagged 'oblast' are not geolocated.",
    "Casualty figures are as reported by the cited outlet at time of writing and may have been revised."
   ]
@@ -10765,17 +10765,62 @@
     }
    ],
    "read": "full"
+  },
+  {
+   "id": "kyiv-0101",
+   "date": "2027-01-01",
+   "region": "rear",
+   "oblast": "Kyiv",
+   "front": "Rear (Kyiv)",
+   "type": "claim",
+   "status": "DISPUTED",
+   "title": "Second New Year ceasefire ends at 23:01; both sides accuse each other of thousands of violations",
+   "caption": "The 48-hour US-brokered truce ended at 23:01 Kyiv time on Jan 1; air-raid alerts followed across northern and central Ukraine, Al Jazeera reported.\nUkraine's General Staff says Russia committed 9,775 violations (8,068 drone strikes, 1,615 shellings, 92 assaults), killing 16 civilians and injuring 44, with no Russian missile strikes or glide bombs during the truce.\nRussia's MoD says Ukraine committed 6,770 violations, including 6,531 drones, 232 shellings and 7 attacks, and that Russian forces responded 'adequately'.\nThe Kyiv Independent reports regional authorities confirmed 4 killed and 12 injured on the day to 8am Jan 1, fewer than the General Staff's 6 and 15.\nRussia's MoD says its forces resumed operations once the truce ended; a third truce is planned for Jan 5-7.\nThe marker is placed in Kyiv as a nationwide item.",
+   "lat": 50.4547,
+   "lon": 30.5238,
+   "coordPrecision": "city",
+   "place": "Kyiv",
+   "sources": [
+    {
+     "id": "gs_truce_0102",
+     "title": "General Staff of Ukraine (Telegram): results of the second ceasefire stage, 9,775 alleged Russian violations",
+     "url": "https://t.me/GeneralStaffZSU/43354"
+    },
+    {
+     "id": "mod_truce_0102",
+     "title": "Russian MoD (Telegram): ceasefire summary Dec 31-Jan 2, 6,770 alleged Ukrainian violations",
+     "url": "https://t.me/mod_russia/70490"
+    },
+    {
+     "id": "ki_truce_0101",
+     "title": "Kyiv Independent: Moscow violates New Year ceasefire over 5,000 times as Russian attacks kill at least 6",
+     "url": "https://kyivindependent.com/moscow-violates-new-year-ceasefire-over-5-000-times-as-russian-attacks-kill-at-least-6-injure-15-across-ukraine-over-past-day/"
+    }
+   ],
+   "read": "full",
+   "claims": [
+    {
+     "who": "Ukraine's General Staff",
+     "says": "Russia committed 9,775 violations; 16 civilians killed, 44 injured; Ukraine only responded in kind",
+     "source": "gs_truce_0102"
+    },
+    {
+     "who": "Russia's MoD",
+     "says": "Ukraine committed 6,770 violations incl. 6,531 drones; Russia observed the ceasefire",
+     "source": "mod_truce_0102"
+    }
+   ]
   }
  ],
  "stats": [
   {
    "label": "Russian military personnel losses (cumulative, since Feb 24, 2022)",
    "category": "casualties",
-   "asOf": "2027-01-01",
+   "asOf": "2027-01-02",
    "status": "ONE_PARTY",
    "ukraine": {
-    "value": "About 1,715,836 (+759 in the past day), General Staff, Jan 1",
-    "source": "gs_loss_0101"
+    "value": "About 1,716,529 (+693 in the past day), General Staff, Jan 2",
+    "source": "gs_loss_0102"
    },
    "russia": {
     "value": "No official figure published",
@@ -10800,11 +10845,11 @@
   {
    "label": "Russian equipment losses (cumulative)",
    "category": "equipment",
-   "asOf": "2027-01-01",
+   "asOf": "2027-01-02",
    "status": "ONE_PARTY",
    "ukraine": {
-    "value": "12,630 tanks; 26,635 AFVs; 54,031 artillery; 2,370 MLRS; 1,827 air defence; 458 aircraft; 356 helicopters; 660,385 operational-tactical UAVs (General Staff, Jan 1)",
-    "source": "gs_loss_0101"
+    "value": "12,630 tanks; 26,635 AFVs; 54,047 artillery; 2,370 MLRS; 1,827 air defence; 458 aircraft; 356 helicopters; 661,602 operational-tactical UAVs (General Staff, Jan 2)",
+    "source": "gs_loss_0102"
    },
    "russia": {
     "value": "No official figure published",
@@ -16210,6 +16255,26 @@
    "id": "ki_kharkiv_1231",
    "title": "Kyiv Independent: Child killed, 2 other people injured in Kharkiv as Russia violates New Year's ceasefire (Dec 31)",
    "url": "https://kyivindependent.com/child-killed-2-other-people-injured-in-kharkiv-as-russia-violates-new-years-ceasefire/"
+  },
+  {
+   "id": "gs_loss_0102",
+   "title": "General Staff of Ukraine (Telegram): enemy losses as of Jan 2, 2027",
+   "url": "https://t.me/GeneralStaffZSU/43355"
+  },
+  {
+   "id": "gs_truce_0102",
+   "title": "General Staff of Ukraine (Telegram): results of the second ceasefire stage, 9,775 alleged Russian violations",
+   "url": "https://t.me/GeneralStaffZSU/43354"
+  },
+  {
+   "id": "mod_truce_0102",
+   "title": "Russian MoD (Telegram): ceasefire summary Dec 31-Jan 2, 6,770 alleged Ukrainian violations",
+   "url": "https://t.me/mod_russia/70490"
+  },
+  {
+   "id": "ki_truce_0101",
+   "title": "Kyiv Independent: Moscow violates New Year ceasefire over 5,000 times as Russian attacks kill at least 6",
+   "url": "https://kyivindependent.com/moscow-violates-new-year-ceasefire-over-5-000-times-as-russian-attacks-kill-at-least-6-injure-15-across-ukraine-over-past-day/"
   }
  ]
 }

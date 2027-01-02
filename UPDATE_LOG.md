@@ -2,6 +2,13 @@
 
 Newest first. Written by scripts/merge-update.mjs on every daily run.
 
+## 2027-01-02 06:04 Toronto — Ukraine — OK
+- Added 1 event(s):
+  - `kyiv-0101` 2027-01-01 [DISPUTED] Second New Year ceasefire ends at 23:01; both sides accuse each other of thousands of violations
+- Stats: 2 updated, 0 added
+- 4 new source link(s)
+- Totals: 363 events, 128 stats, 679 sources; coverage 2026-10-10 to 2027-01-01
+
 ## 2027-01-01 06:36 Toronto — Middle East — OK
 - Added 10 event(s):
   - `gaza-city-0101` 2027-01-01 [ONE_PARTY] Palestinian officials say Israeli shelling of a Tuffah family home in Gaza City killed seven, including two children
