@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastUpdated": "2027-01-02T02:49:51+00:00",
+  "lastUpdated": "2027-01-02T11:04:46+00:00",
   "note": "Auto-pulled headlines. Unverified until reviewed.",
   "feeds": [
    {
@@ -15,8 +15,8 @@
    },
    {
     "source": "ReliefWeb Sudan",
-    "ok": false,
-    "error": "HTTP 406"
+    "ok": true,
+    "count": 20
    },
    {
     "source": "BBC News Africa",
@@ -36,22 +36,58 @@
    {
     "source": "Al Jazeera",
     "ok": true,
-    "count": 1
+    "count": 0
    }
   ]
  },
  "items": [
   {
-   "headline": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
-   "source": "Al Jazeera",
-   "link": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
-   "date": "2027-01-01T19:59:05.000Z"
+   "headline": "Field Marshal El Burhan says Sudan has evidence attacks on El Gedaref and Blue Nile came from Ethiopia",
+   "source": "Radio Dabanga",
+   "link": "https://www.dabangasudan.org/en/all-news/article/field-marshal-el-burhan-says-sudan-has-evidence-attacks-on-el-gedaref-and-blue-nile-came-from-ethiopia",
+   "date": "2027-01-02T08:31:22.000Z"
+  },
+  {
+   "headline": "Hemedti denies Ethiopian involvement in Sudan conflict and rejects Tigrayan fighters",
+   "source": "Radio Dabanga",
+   "link": "https://www.dabangasudan.org/en/all-news/article/hemedti-denies-ethiopian-involvement-in-sudan-conflict-and-rejects-tigrayan-fighters",
+   "date": "2027-01-02T08:25:13.000Z"
+  },
+  {
+   "headline": "Ethiopian PM Abiy urges Arab League to conduct independent assessment of Sudan crisis",
+   "source": "Radio Dabanga",
+   "link": "https://www.dabangasudan.org/en/all-news/article/ethiopian-pm-abiy-urges-arab-league-to-conduct-independent-assessment-of-sudan-crisis",
+   "date": "2027-01-02T08:16:34.000Z"
+  },
+  {
+   "headline": "Security restrictions imposed in Nyala and Kalma camp in South Darfur",
+   "source": "Radio Dabanga",
+   "link": "https://www.dabangasudan.org/en/all-news/article/security-restrictions-imposed-in-nyala-and-kalma-camp-in-south-darfur",
+   "date": "2027-01-02T08:11:16.000Z"
+  },
+  {
+   "headline": "36 journalists killed since Sudan war began",
+   "source": "Radio Dabanga",
+   "link": "https://www.dabangasudan.org/en/all-news/article/36-journalists-killed-since-sudan-war-began",
+   "date": "2027-01-01T22:02:00.000Z"
+  },
+  {
+   "headline": "960 more people displaced from Basunda locality in Sudan’s El Gedaref state",
+   "source": "Radio Dabanga",
+   "link": "https://www.dabangasudan.org/en/all-news/article/960-more-people-displaced-from-basunda-locality-in-sudans-el-gedaref-state",
+   "date": "2027-01-01T21:57:00.000Z"
+  },
+  {
+   "headline": "Displaced people in Sudan’s Jebel Marra celebrate Radio Dabanga’s 18th anniversary",
+   "source": "Radio Dabanga",
+   "link": "https://www.dabangasudan.org/en/all-news/article/displaced-people-in-sudans-jebel-marra-celebrate-radio-dabangas-18th-anniversary",
+   "date": "2027-01-01T20:34:00.000Z"
   },
   {
    "headline": "Happy New Year 2027!",
    "source": "Radio Dabanga",
    "link": "https://www.dabangasudan.org/en/all-news/article/happy-new-year-2027",
-   "date": "2026-12-31T22:19:14.000Z"
+   "date": "2026-12-31T23:00:00.000Z"
   },
   {
    "headline": "ملف انتهاكات حقوق الانسان شهر نوفمبر 2026",
@@ -60,10 +96,28 @@
    "date": "2026-12-31T22:02:43.000Z"
   },
   {
+   "headline": "Sudan Protection Cluster Flash Alert on Gedaref",
+   "source": "ReliefWeb Sudan",
+   "link": "https://reliefweb.int/report/sudan/sudan-protection-cluster-flash-alert-gedaref",
+   "date": "2026-12-31T14:34:24.000Z"
+  },
+  {
    "headline": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
    "source": "BBC News Africa",
    "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-31T10:52:37.000Z"
+  },
+  {
+   "headline": "Sudan: MSF concludes activities at Bashair teaching hospital in Khartoum",
+   "source": "ReliefWeb Sudan",
+   "link": "https://reliefweb.int/report/sudan/sudan-msf-concludes-activities-bashair-teaching-hospital-khartoum",
+   "date": "2026-12-31T03:56:18.000Z"
+  },
+  {
+   "headline": "MSF Sudan: Teams adapt medical activities as insecurity intensifies in eastern Sudan",
+   "source": "ReliefWeb Sudan",
+   "link": "https://reliefweb.int/report/sudan/msf-sudan-teams-adapt-medical-activities-insecurity-intensifies-eastern-sudan",
+   "date": "2026-12-31T02:05:19.000Z"
   },
   {
    "headline": "From Kordofan to New Halfa and Port Sudan: testimonies show impact of Radio Dabanga’s reporting",
@@ -90,10 +144,16 @@
    "date": "2026-12-30T14:29:00.000Z"
   },
   {
-   "headline": "El Badawi: Sudan’s announced ‘war budget’ lacks realism",
-   "source": "Radio Dabanga",
-   "link": "https://www.dabangasudan.org/en/all-news/article/el-badawi-sudans-announced-war-budget-lacks-realism",
-   "date": "2026-12-30T11:17:00.000Z"
+   "headline": "Sudan: Blue Nile: Displacement to IDP Sites - Baw, Ed Damazine and Ar Rusayris localities December 2026 (Data as of 17–27 Dec 2026)",
+   "source": "ReliefWeb Sudan",
+   "link": "https://reliefweb.int/report/sudan/blue-nile-displacement-idp-sites-baw-ed-damazine-and-ar-rusayris-localities-december-2026-data-17-27-dec-2026",
+   "date": "2026-12-30T12:59:25.000Z"
+  },
+  {
+   "headline": "Sudan: Livelihoods, Labour and Market Integration Snapshot - North and South Kordofan States, December 2026",
+   "source": "ReliefWeb Sudan",
+   "link": "https://reliefweb.int/report/sudan/sudan-livelihoods-labour-and-market-integration-snapshot-north-and-south-kordofan-states-december-2026",
+   "date": "2026-12-30T12:33:07.000Z"
   },
   {
    "headline": "القوات المشتركة تعلن إستعادة منطقة عد الخير بشمال دارفور",
@@ -102,22 +162,58 @@
    "date": "2026-12-30T10:34:51.000Z"
   },
   {
-   "headline": "Sudan war: Drone attacks target El Gedaref, El Showak, and Khashm El Girba as sites in Ethiopia also struck",
-   "source": "Radio Dabanga",
-   "link": "https://www.dabangasudan.org/en/all-news/article/drone-attacks-target-gedaref-el-showak-and-khashm-el-girba-as-sites-in-ethiopia-also-struck",
-   "date": "2026-12-30T09:19:00.000Z"
+   "headline": "Sudan: Regional Dashboard RBESA: Refugees and asylum-seekers by country of asylum as of 30 November 2026",
+   "source": "ReliefWeb Sudan",
+   "link": "https://reliefweb.int/report/sudan/regional-dashboard-rbesa-refugees-and-asylum-seekers-country-asylum-30-november-2026",
+   "date": "2026-12-30T09:04:56.000Z"
   },
   {
-   "headline": "One killed, seven injured in artillery shelling in Sudan’s Blue Nile state",
-   "source": "Radio Dabanga",
-   "link": "https://www.dabangasudan.org/en/all-news/article/one-killed-and-seven-injured-in-aartillery-shelling-in-sudans-blue-nile-state",
-   "date": "2026-12-30T08:32:00.000Z"
+   "headline": "Sudan: RBESA: EAC region - Population of Concern to UNHCR - 30 November 2026",
+   "source": "ReliefWeb Sudan",
+   "link": "https://reliefweb.int/report/sudan/rbesa-eac-region-population-concern-unhcr-30-november-2026",
+   "date": "2026-12-30T09:04:17.000Z"
   },
   {
-   "headline": "18 years on air: leaders, activists hail Radio Dabanga as ‘a voice for women in Sudan’",
-   "source": "Radio Dabanga",
-   "link": "https://www.dabangasudan.org/en/all-news/article/18-years-on-air-leaders-activists-hail-radio-dabanga-as-a-voice-for-women-in-sudan",
-   "date": "2026-12-30T06:49:00.000Z"
+   "headline": "Sudan: RBESA: IGAD region - Population of Concern to UNHCR - 30 November 2026",
+   "source": "ReliefWeb Sudan",
+   "link": "https://reliefweb.int/report/sudan/rbesa-igad-region-population-concern-unhcr-30-november-2026",
+   "date": "2026-12-30T09:04:06.000Z"
+  },
+  {
+   "headline": "Sudan: RBESA: SADC region - Population of Concern to UNHCR - 30 November 2026",
+   "source": "ReliefWeb Sudan",
+   "link": "https://reliefweb.int/report/sudan/rbesa-sadc-region-population-concern-unhcr-30-november-2026",
+   "date": "2026-12-30T09:03:38.000Z"
+  },
+  {
+   "headline": "Sudan: Regional Dashboard RBESA: Refugees, asylum-seekers, returnees and IDPs - 30 November 2026",
+   "source": "ReliefWeb Sudan",
+   "link": "https://reliefweb.int/report/sudan/regional-dashboard-rbesa-refugees-asylum-seekers-returnees-and-idps-30-november-2026",
+   "date": "2026-12-30T09:03:28.000Z"
+  },
+  {
+   "headline": "Sudan: Regional Dashboard RBESA: IDPs Dashboard - 30 November 2026",
+   "source": "ReliefWeb Sudan",
+   "link": "https://reliefweb.int/report/sudan/regional-dashboard-rbesa-idps-dashboard-30-november-2026",
+   "date": "2026-12-30T09:03:19.000Z"
+  },
+  {
+   "headline": "Sudan: Statement: INGOs Alarmed by Regional Escalation & Displacement in Gedaref State",
+   "source": "ReliefWeb Sudan",
+   "link": "https://reliefweb.int/report/sudan/statement-ingos-alarmed-regional-escalation-displacement-gedaref-state",
+   "date": "2026-12-30T01:41:29.000Z"
+  },
+  {
+   "headline": "WFP Sudan Market Monitor - December 2026",
+   "source": "ReliefWeb Sudan",
+   "link": "https://reliefweb.int/report/sudan/wfp-sudan-market-monitor-december-2026",
+   "date": "2026-12-29T12:55:28.000Z"
+  },
+  {
+   "headline": "El Niño-related Drought Assessment June-August 2026 | Sudan",
+   "source": "ReliefWeb Sudan",
+   "link": "https://reliefweb.int/report/sudan/el-nino-related-drought-assessment-june-august-2026-sudan",
+   "date": "2026-12-29T12:33:06.000Z"
   },
   {
    "headline": "Sudan: WFP reaches fewer people as funding falls short",
@@ -126,22 +222,28 @@
    "date": "2026-12-29T12:00:00.000Z"
   },
   {
-   "headline": "Blue Nile testimonies: Radio Dabanga, the voice that reached people and the eye that recorded the truth in Sudan",
-   "source": "Radio Dabanga",
-   "link": "https://www.dabangasudan.org/en/all-news/article/blue-nile-testimonies-radio-dabanga-the-voice-that-reached-people-and-the-eye-that-recorded-the-truth-in-sudan",
-   "date": "2026-12-28T17:09:33.000Z"
+   "headline": "WFP Sudan Country Brief - December 2026",
+   "source": "ReliefWeb Sudan",
+   "link": "https://reliefweb.int/report/sudan/wfp-sudan-country-brief-december-2026",
+   "date": "2026-12-29T08:19:20.000Z"
   },
   {
-   "headline": "Political and civil forces: Scope of Sudan-Ethiopia fighting could widen",
-   "source": "Radio Dabanga",
-   "link": "https://www.dabangasudan.org/en/all-news/article/political-and-civil-forces-scope-of-sudan-ethiopia-fighting-could-widen",
-   "date": "2026-12-28T16:37:38.000Z"
+   "headline": "WFP Sudan Monthly Snapshot - November 2026",
+   "source": "ReliefWeb Sudan",
+   "link": "https://reliefweb.int/report/sudan/wfp-sudan-monthly-snapshot-november-2026",
+   "date": "2026-12-29T08:16:39.000Z"
   },
   {
-   "headline": "African Union urges Sudan and Ethiopia to address security concerns through dialogue",
-   "source": "Radio Dabanga",
-   "link": "https://www.dabangasudan.org/en/all-news/article/african-union-urges-sudan-and-ethiopia-to-address-security-concerns-through-dialogue",
-   "date": "2026-12-28T16:03:16.000Z"
+   "headline": "MSF Sudan: Teams respond to Christmas Day drone strikes in Blue Nile State",
+   "source": "ReliefWeb Sudan",
+   "link": "https://reliefweb.int/report/sudan/msf-sudan-teams-respond-christmas-day-drone-strikes-blue-nile-state",
+   "date": "2026-12-28T14:27:53.000Z"
+  },
+  {
+   "headline": "Sudan Situation Analysis: (13/11/2026 - 29/11/2026)",
+   "source": "ReliefWeb Sudan",
+   "link": "https://reliefweb.int/report/sudan/sudan-situation-analysis-13112026-29112026",
+   "date": "2026-12-28T12:13:09.000Z"
   },
   {
    "headline": "إستمرار المعارك بشرق السودان وقوات تأسيس تسيطر على القلابات وعدد من المناطق",
@@ -160,6 +262,18 @@
    "source": "UN News Africa",
    "link": "https://news.un.org/feed/view/en/story/2026/12/1169072",
    "date": "2026-12-27T12:00:00.000Z"
+  },
+  {
+   "headline": "Statement by the United Nations Resident and Humanitarian Coordinator in Sudan, Denise Brown, on escalation of conflict in Gedaref",
+   "source": "ReliefWeb Sudan",
+   "link": "https://reliefweb.int/report/sudan/statement-united-nations-resident-and-humanitarian-coordinator-sudan-denise-brown-escalation-conflict-gedaref",
+   "date": "2026-12-27T11:15:11.000Z"
+  },
+  {
+   "headline": "UNHCR Sudan Flash Update #3 – Blue Nile State",
+   "source": "ReliefWeb Sudan",
+   "link": "https://reliefweb.int/report/sudan/unhcr-sudan-flash-update-3-blue-nile-state",
+   "date": "2026-12-27T08:03:11.000Z"
   },
   {
    "headline": "War-torn Sudan launches polio vaccine drive in 12 states",
