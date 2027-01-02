@@ -2,12 +2,12 @@
  "schemaVersion": 1,
  "map": "middle-east",
  "meta": {
-  "lastUpdated": "2027-01-01T06:36:35-05:00",
-  "coverage": "2026-10-06 to 2027-01-01",
+  "lastUpdated": "2027-01-02T06:36:59-05:00",
+  "coverage": "2026-10-06 to 2027-01-02",
   "notes": [
-   "Refreshed Jan 1, 2027 (about 6:45 AM Eastern Time) from the headline leads file and its official items (IDF, Gaza MoH, Houthi spokesman, IRNA, Tasnim), Al Jazeera, Al-Monitor (Reuters), Middle East Eye live blog, UN OCHA oPt situation report of Dec 31 and the CTP-ISW Iran Update of Dec 30.",
-   "Not read: UKMTO (site 403; no new advisory found through other routes), CENTCOM (no new item besides a crypto seizure), the Dec 31 ISW update, X posts directly, Lebanese Ministry of Public Health. Brent stat not refreshed: no settle price found. Houthi, Iranian and IDF claims come from their Telegram channels and are that party's claim only.",
-   "Marker positions are approximate (see coordPrecision)."
+   "Refreshed Jan 2, 2027 (about 6:45 AM Eastern Time) from the headline leads file and its official items (IDF, State of Israel/PMO, Gaza MoH, Houthi spokesman, IRNA, Tasnim), BBC, Al Jazeera, Al-Monitor (Reuters/AFP) and France 24.",
+   "Not read: UKMTO (site 403), ISW/CTP (site 403; no Jan 1 or Jan 2 update found in search), CENTCOM site (403; CENTCOM statement reached only through BBC), X posts directly (search returned nothing), OCHA beyond the Dec 31 report already used, Lebanese Ministry of Public Health. Brent stat not refreshed: no settle price found. Lebanon, Syria, West Bank and Gaza strike events for Jan 2 were not researched in depth because of the Iran escalation.",
+   "Iranian, Israeli, US, Houthi and Saudi statements are that party's claim only. Marker positions are approximate (see coordPrecision)."
   ]
  },
  "events": [
@@ -15612,6 +15612,376 @@
      "source": "aj_0101_talks"
     }
    ]
+  },
+  {
+   "read": "full",
+   "front": "Iran war / Gulf / Yemen",
+   "id": "amran-0101",
+   "date": "2027-01-01",
+   "region": "yemen",
+   "oblast": "Yemen",
+   "type": "airstrike",
+   "status": "ONE_PARTY",
+   "title": "Houthi-run Al Masirah TV says a Saudi airstrike on housing at a cement factory in Amran killed 11 and wounded 17",
+   "caption": "- Al Masirah TV says 11 people were killed and 17 wounded in a Saudi airstrike on housing at a cement factory north of Sanaa (Reuters).\n- Reuters verified the location of the Al Masirah video as Amran but could not verify when it was filmed; the Saudi government media office did not respond.\n- The Houthi military spokesman separately claims 163 Saudi air raids and missiles in 24 hours and says it downed a fifth Saudi reconnaissance drone over Hajjah.",
+   "lat": 15.6594,
+   "lon": 43.9439,
+   "coordPrecision": "approx",
+   "place": "Amran",
+   "sources": [
+    {
+     "id": "am_0101_amran",
+     "title": "Al-Monitor (Reuters): Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa (Jan 1)",
+     "url": "https://www.al-monitor.com/originals/2027/01/yemens-houthi-run-al-masirah-tv-says-11-killed-saudi-airstrike-north-sanaa"
+    },
+    {
+     "id": "tg_houthi_4325",
+     "title": "Houthi military spokesman Telegram: 163 Saudi raids in 24 hours (Jan 1)",
+     "url": "https://t.me/army21ye/4325"
+    },
+    {
+     "id": "tg_houthi_4326",
+     "title": "Houthi military spokesman Telegram: Saudi Karrar-type reconnaissance drone shot down over Hajjah (Jan 1)",
+     "url": "https://t.me/army21ye/4326"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Houthi-run Al Masirah TV",
+     "says": "Saudi airstrike on housing at a cement factory killed 11 and wounded 17.",
+     "source": "am_0101_amran"
+    },
+    {
+     "who": "Houthi military spokesman",
+     "says": "163 Saudi air raids and missiles in 24 hours; a Saudi reconnaissance drone shot down over Hajjah.",
+     "source": "tg_houthi_4325"
+    },
+    {
+     "who": "Saudi government",
+     "says": "Did not respond to Reuters' request for comment.",
+     "source": "am_0101_amran"
+    }
+   ]
+  },
+  {
+   "read": "full",
+   "front": "Iran war / Gulf / Yemen",
+   "id": "tehran-0102",
+   "date": "2027-01-02",
+   "region": "iran-war",
+   "oblast": "Iran",
+   "type": "airstrike",
+   "status": "CONFIRMED",
+   "title": "US and Israel resume strikes across Iran; Iran fires missiles and drones at Israel and Gulf states",
+   "caption": "- The US and Israel began a joint wave of air, missile and drone strikes on Iran from about 22:15 GMT on Jan 1; explosions were reported in Tehran, Mashhad and Isfahan (BBC).\n- CENTCOM says it began major combat operations against the IRGC; the IDF says over 200 aircraft struck missile launch sites, air defences and commanders in western and central Iran and later Natanz.\n- Iranian state media say former nuclear negotiator Saeed Jalili and deputy security council secretary Ali Bagheri Kani were killed; Trump told the New York Times there is a \"50-50, maybe 70-30\" chance that Supreme Leader Mojtaba Khamenei is dead, and the IDF says he was a target. None of these deaths is independently confirmed.\n- Iranian state media report two bridges near Tabriz damaged and an attack on the Abadan refinery; Iran says it began a \"crushing\" response and asked for an emergency UN Security Council meeting.\n- Israeli PM Eisenkot calls it a possibly prolonged effort; Trump calls the strikes \"very successful\". Marker is the capital; strikes hit many cities.",
+   "lat": 35.6944,
+   "lon": 51.4215,
+   "coordPrecision": "oblast",
+   "place": "Tehran",
+   "sources": [
+    {
+     "id": "bbc_0102_strikes",
+     "title": "BBC: Iran war: What we know about US and Israel's latest strikes (Jan 2)",
+     "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do"
+    },
+    {
+     "id": "tg_state_6433",
+     "title": "State of Israel Telegram: Operation True Alliance, joint IDF-US operation against Iran (Jan 2)",
+     "url": "https://t.me/StateofIsraelOfficial/6433"
+    },
+    {
+     "id": "tg_idf_19724",
+     "title": "IDF Telegram: over 200 aircraft complete wave of strikes in western and central Iran (Jan 2)",
+     "url": "https://t.me/idfofficial/19724"
+    },
+    {
+     "id": "tg_state_6434",
+     "title": "State of Israel Telegram: PM Eisenkot statement on the joint operation (Jan 2)",
+     "url": "https://t.me/StateofIsraelOfficial/6434"
+    },
+    {
+     "id": "tg_irna_43870",
+     "title": "IRNA Telegram: IRGC says it will respond without geographical restrictions (Jan 2)",
+     "url": "https://t.me/Irna_en/43870"
+    }
+   ],
+   "claims": [
+    {
+     "who": "US (Trump, CENTCOM)",
+     "says": "CENTCOM began major combat operations against the IRGC; Trump confirmed a missile, aerial and drone attack and called it very successful.",
+     "source": "bbc_0102_strikes"
+    },
+    {
+     "who": "Israel (IDF, PM Eisenkot)",
+     "says": "Joint Operation True Alliance; over 200 aircraft hit missile sites, air defences and commanders; the effort may be prolonged.",
+     "source": "tg_idf_19724"
+    },
+    {
+     "who": "Iran (IRGC, officials)",
+     "says": "US-Israeli aggression; response will come without geographical restrictions; Jalili and Bagheri Kani killed.",
+     "source": "tg_irna_43870"
+    }
+   ]
+  },
+  {
+   "read": "full",
+   "front": "Iran war / Gulf / Yemen",
+   "id": "mashhad-0102",
+   "date": "2027-01-02",
+   "region": "iran-war",
+   "oblast": "Iran",
+   "type": "airstrike",
+   "status": "ONE_PARTY",
+   "title": "Iranian state TV says strike on Mashhad killed eight and injured 68; four civilians reported dead in Bandar Abbas",
+   "caption": "- Iran's state broadcaster IRIB says eight people were killed and 68 injured in a strike on Mashhad, and earlier reported four civilians including two children killed in Bandar Abbas (BBC).\n- BBC Verify verified video showing a large smoke cloud in Mashhad.\n- The casualty figures are Iranian state media claims; no independent count was found. The US and Israeli militaries have not commented on civilian casualties in the sources read.",
+   "lat": 36.2981,
+   "lon": 59.6057,
+   "coordPrecision": "city",
+   "place": "Mashhad",
+   "sources": [
+    {
+     "id": "bbc_0102_strikes",
+     "title": "BBC: Iran war: What we know about US and Israel's latest strikes (Jan 2)",
+     "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Iranian state broadcaster IRIB",
+     "says": "Eight killed and 68 injured in Mashhad; four civilians killed in Bandar Abbas.",
+     "source": "bbc_0102_strikes"
+    }
+   ]
+  },
+  {
+   "read": "full",
+   "front": "Iran war / Gulf / Yemen",
+   "id": "bushehr-0102",
+   "date": "2027-01-02",
+   "region": "gulf",
+   "oblast": "Strait of Hormuz",
+   "type": "airstrike",
+   "status": "ONE_PARTY",
+   "title": "CENTCOM says a GBU-43 \"Mother of All Bombs\" was dropped on Iran's Farsi Island naval base",
+   "caption": "- CENTCOM says a GBU-43 Massive Ordnance Air Blast bomb was dropped on Farsi Island in the first hour of the attack; the island hosts a key Iranian naval installation (BBC).\n- Damage and casualties are not reported in the sources read; Iran has not been read responding to this specific strike.\n- Marker is at Bushehr, the nearest town with a lookup entry; the island lies in the Gulf within about 200 km.",
+   "lat": 28.9689,
+   "lon": 50.8366,
+   "coordPrecision": "oblast",
+   "place": "Bushehr",
+   "sources": [
+    {
+     "id": "bbc_0102_strikes",
+     "title": "BBC: Iran war: What we know about US and Israel's latest strikes (Jan 2)",
+     "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do"
+    }
+   ],
+   "claims": [
+    {
+     "who": "US CENTCOM",
+     "says": "A GBU-43 bomb was dropped on Farsi Island in the first hour of the attack.",
+     "source": "bbc_0102_strikes"
+    },
+    {
+     "who": "Iran",
+     "says": "No statement on this strike found in the sources read.",
+     "source": "bbc_0102_strikes"
+    }
+   ]
+  },
+  {
+   "read": "full",
+   "front": "Iran war / Gulf / Yemen",
+   "id": "qom-0102",
+   "date": "2027-01-02",
+   "region": "iran-war",
+   "oblast": "Iran",
+   "type": "airstrike",
+   "status": "CONFIRMED",
+   "title": "IAEA says Iran notified it of aerial and missile attacks on the Fordow nuclear facility; no off-site radiation rise",
+   "caption": "- The IAEA says Iran's nuclear regulator officially notified it of aerial and missile attacks on the Fordow facility (Reuters).\n- The agency says no increase in off-site radiation levels has been reported and it is monitoring closely.\n- The IDF separately says it conducted an extensive strike on Natanz (BBC). Marker is Qom, about 30 km from Fordow.",
+   "lat": 34.6401,
+   "lon": 50.8764,
+   "coordPrecision": "approx",
+   "place": "Qom",
+   "sources": [
+    {
+     "id": "am_0102_fordow",
+     "title": "Al-Monitor (Reuters): UN watchdog IAEA says Iran confirms attacks on Fordow nuclear facility (Jan 2)",
+     "url": "https://www.al-monitor.com/originals/2027/01/un-watchdog-iaea-says-iran-confirms-attacks-fordow-nuclear-facility"
+    },
+    {
+     "id": "bbc_0102_strikes",
+     "title": "BBC: Iran war: What we know about US and Israel's latest strikes (Jan 2)",
+     "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do"
+    }
+   ],
+   "claims": [
+    {
+     "who": "IAEA",
+     "says": "Iran notified it of attacks on Fordow; no off-site radiation increase reported.",
+     "source": "am_0102_fordow"
+    },
+    {
+     "who": "Israel (IDF)",
+     "says": "Conducting an extensive strike on Natanz.",
+     "source": "bbc_0102_strikes"
+    }
+   ]
+  },
+  {
+   "read": "full",
+   "front": "Iran war / Gulf / Yemen",
+   "id": "tel-aviv-0102",
+   "date": "2027-01-02",
+   "region": "israel",
+   "oblast": "Israel",
+   "type": "missile",
+   "status": "CONFIRMED",
+   "title": "Iranian missile waves trigger sirens across Israel; MDA treats 108 for minor injuries, two hurt in Jerusalem area",
+   "caption": "- Sirens and phone alerts sounded across Israel after the initial strikes; the IDF repeatedly reported missiles launched from Iran and says defensive systems are intercepting (BBC, IDF Telegram).\n- Magen David Adom says that by 08:00 local time it had treated 108 people with minor injuries on the way to shelter, 67 taken to hospital, and two men hurt in the Jerusalem area, one moderately and one seriously.\n- The IRGC claims it destroyed Israel's Defence Ministry and hit Palmachim and Haifa bases; the US and Israeli militaries have not commented on those claims. Independent confirmation of damage was not found.",
+   "lat": 32.0809,
+   "lon": 34.7806,
+   "coordPrecision": "oblast",
+   "place": "Tel Aviv",
+   "sources": [
+    {
+     "id": "bbc_0102_strikes",
+     "title": "BBC: Iran war: What we know about US and Israel's latest strikes (Jan 2)",
+     "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do"
+    },
+    {
+     "id": "tg_irna_43859",
+     "title": "IRNA Telegram: IRGC announces fourth wave of Operation Fath al-Mubin (Jan 2)",
+     "url": "https://t.me/Irna_en/43859"
+    }
+   ],
+   "claims": [
+    {
+     "who": "IDF",
+     "says": "Identified missiles launched from Iran; interception under way.",
+     "source": "bbc_0102_strikes"
+    },
+    {
+     "who": "IRGC",
+     "says": "Destroyed Israel's Defence Ministry and struck Palmachim and Haifa bases; Haifa military industries hit in a fourth wave.",
+     "source": "tg_irna_43859"
+    }
+   ]
+  },
+  {
+   "read": "full",
+   "front": "Iran war / Gulf / Yemen",
+   "id": "dubai-0102",
+   "date": "2027-01-02",
+   "region": "gulf",
+   "oblast": "UAE",
+   "type": "missile",
+   "status": "ONE_PARTY",
+   "title": "Dubai authorities say debris from an air-defence interception killed one person; Iran claims strikes on US bases in the UAE",
+   "caption": "- The Dubai Media Office says an Indian national was killed and 12 others wounded when debris from an interception hit a building in Nad Al Sheba (Al Jazeera); BBC initially reported two wounded.\n- The Abu Dhabi Media Office says one person was injured by debris in Sweihan.\n- The IRGC says it hit US facilities at Al Dhafra and Liwa air bases and Al Minhad; the UAE condemned the attack as unprovoked Iranian aggression (France 24).",
+   "lat": 25.0773,
+   "lon": 55.3093,
+   "coordPrecision": "approx",
+   "place": "Dubai",
+   "sources": [
+    {
+     "id": "aj_0102_gulf",
+     "title": "Al Jazeera: Alerts issued as Iran attacks Gulf nations in response to US-Israel strikes (Jan 2)",
+     "url": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes"
+    },
+    {
+     "id": "bbc_0102_strikes",
+     "title": "BBC: Iran war: What we know about US and Israel's latest strikes (Jan 2)",
+     "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do"
+    },
+    {
+     "id": "tg_irna_43860",
+     "title": "IRNA Telegram: IRGC confirms attacks on US military facilities in region (Jan 2)",
+     "url": "https://t.me/Irna_en/43860"
+    }
+   ],
+   "claims": [
+    {
+     "who": "UAE authorities",
+     "says": "Debris from an air-defence interception killed an Indian national and wounded others in Dubai; one injured in Sweihan.",
+     "source": "aj_0102_gulf"
+    },
+    {
+     "who": "IRGC",
+     "says": "Struck US military facilities in the UAE including Liwa air base electronic warfare infrastructure.",
+     "source": "tg_irna_43859"
+    }
+   ]
+  },
+  {
+   "read": "full",
+   "front": "Iran war / Gulf / Yemen",
+   "id": "al-kharj-0102",
+   "date": "2027-01-02",
+   "region": "gulf",
+   "oblast": "Saudi Arabia",
+   "type": "missile",
+   "status": "DISPUTED",
+   "title": "Saudi Arabia says it intercepted five Iranian ballistic missiles over Al-Kharj; IRGC claims a hit on Prince Sultan Air Base",
+   "caption": "- Saudi Arabia's defence ministry says five ballistic missiles fired from Iran toward Al-Kharj governorate were intercepted and destroyed; civil defence issued alerts for Al-Kharj and Riyadh.\n- The IRGC says its fourth wave destroyed US military infrastructure at Prince Sultan Air Base in Al-Kharj.\n- Jordan says it intercepted seven Iranian ballistic missiles; Kuwait, Qatar and Bahrain also reported intercepts or explosions, and Qatar reports drone damage at a logistics area with no injuries (Al Jazeera). Damage claims are not independently confirmed.",
+   "lat": 24.1554,
+   "lon": 47.3346,
+   "coordPrecision": "city",
+   "place": "Al Kharj",
+   "sources": [
+    {
+     "id": "aj_0102_gulf",
+     "title": "Al Jazeera: Alerts issued as Iran attacks Gulf nations in response to US-Israel strikes (Jan 2)",
+     "url": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes"
+    },
+    {
+     "id": "tg_irna_43859",
+     "title": "IRNA Telegram: IRGC announces fourth wave of Operation Fath al-Mubin (Jan 2)",
+     "url": "https://t.me/Irna_en/43859"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Saudi defence ministry",
+     "says": "Five ballistic missiles from Iran intercepted and destroyed over Al-Kharj.",
+     "source": "aj_0102_gulf"
+    },
+    {
+     "who": "IRGC",
+     "says": "Destroyed US military infrastructure at Prince Sultan Air Base.",
+     "source": "tg_irna_43859"
+    }
+   ]
+  },
+  {
+   "read": "full",
+   "front": "Iraq & Iran internal",
+   "id": "baghdad-0102",
+   "date": "2027-01-02",
+   "region": "iraq",
+   "oblast": "Iraq",
+   "type": "airstrike",
+   "status": "ONE_PARTY",
+   "title": "Iraq's Popular Mobilisation Forces say strikes killed at least 10, including an attack on their HQ in Baghdad's Green Zone",
+   "caption": "- The PMF says at least 10 people were killed and 10 wounded in strikes early on Saturday; one hit the PMF Chief of Staff headquarters in the Green Zone (Reuters).\n- The PMF did not say who was responsible, and no US or Israeli statement on these strikes was found.",
+   "lat": 33.3406,
+   "lon": 44.4009,
+   "coordPrecision": "city",
+   "place": "Baghdad",
+   "sources": [
+    {
+     "id": "am_0102_pmf",
+     "title": "Al-Monitor (Reuters): At least 10 killed in strikes on Iraq's Popular Mobilisation Forces (Jan 2)",
+     "url": "https://www.al-monitor.com/originals/2027/01/least-10-killed-strikes-iraqs-popular-mobilisation-forces"
+    }
+   ],
+   "claims": [
+    {
+     "who": "Popular Mobilisation Forces",
+     "says": "At least 10 killed and 10 wounded; one attack hit the PMF Chief of Staff HQ in Baghdad; no attacker named.",
+     "source": "am_0102_pmf"
+    }
+   ]
   }
  ],
  "lanes": [
@@ -15619,24 +15989,29 @@
    "id": "hormuz-lane",
    "name": "Strait of Hormuz",
    "status": "DISPUTED",
-   "text": "Jan 1: the IRGC Navy says two more supertankers exploded after hitting mines, east of the strait and north of Qeshm; this is Iran's claim and was not independently confirmed. CTP-ISW assesses Iran is using measured force against shipping to pressure the US while avoiding a full return to war.",
+   "text": "Jan 2: after US-Israeli strikes on Iran, the US military reportedly suspended security support for Hormuz transits and advised against crossing (Bloomberg via Reuters); the IRGC says oil tankers may not berth at Gulf and Sea of Oman terminals from 17:00 Tehran time and threatens violators' terminals.",
    "sources": [
     {
-     "id": "tg_tasnim_56870",
-     "title": "Tasnim English Telegram: IRGC Navy says two supertankers exploded after hitting mines (Jan 1)",
-     "url": "https://t.me/Tasnimnews_en/56870"
+     "id": "am_0102_hormuz",
+     "title": "Al-Monitor (Reuters): US military suspends Hormuz transit support for shipping companies, Bloomberg reports (Jan 2)",
+     "url": "https://www.al-monitor.com/originals/2027/01/us-military-suspends-hormuz-transit-support-shipping-companies-bloomberg-news"
     },
     {
-     "id": "ctp_1230",
-     "title": "CTP-ISW Iran Update, December 30, 2026",
-     "url": "https://www.criticalthreats.org/analysis/iran-update-december-30-2026"
+     "id": "tg_irna_43856",
+     "title": "IRNA Telegram: IRGC bans oil tanker docking in Persian Gulf and Sea of Oman (Jan 2)",
+     "url": "https://t.me/Irna_en/43856"
     }
    ],
    "claims": [
     {
-     "who": "IRGC Navy",
-     "says": "Two supertankers hit mines and burned; US security promises to owners are empty.",
-     "source": "tg_tasnim_56870"
+     "who": "IRGC",
+     "says": "Oil tankers prohibited from berthing at Persian Gulf and Sea of Oman terminals; violating terminals are legitimate targets.",
+     "source": "tg_irna_43856"
+    },
+    {
+     "who": "US military (per Bloomberg)",
+     "says": "Suspended transit security support and advised against Hormuz transit.",
+     "source": "am_0102_hormuz"
     }
    ],
    "points": [
@@ -15766,10 +16141,15 @@
   {
    "label": "Gaza: killed since Oct 2023",
    "category": "casualties",
-   "asOf": "2026-12-31",
-   "asOfNote": "Dec 31, 2026",
+   "asOf": "2027-01-02",
+   "asOfNote": "Jan 2, 2027",
    "status": "DISPUTED",
    "rows": [
+    {
+     "who": "Gaza health ministry (Telegram, Jan 2, 48-hour report)",
+     "value": "75,032 killed, 176,889 injured (does not separate fighters)",
+     "source": "tg_mohgaza_7876"
+    },
     {
      "who": "Gaza health ministry (Telegram, Dec 31)",
      "value": "75,009 killed, 176,849 injured (does not separate fighters)",
@@ -15805,8 +16185,9 @@
      "value": "No comparable total; says many killed were fighters"
     }
    ],
-   "note": "Figure was 75,004 on Dec 30 and 75,002 on Dec 29. Cumulative total as posted by the ministry on Dec 31.",
+   "note": "Figure was 75,009 on Dec 31. Cumulative total as posted by the ministry on Jan 2.",
    "sources": [
+    "tg_mohgaza_7876",
     "tg_mohgaza_7872",
     "tg_mohgaza_7871",
     "tg_mohgaza_7870",
@@ -15826,10 +16207,15 @@
   {
    "label": "Gaza: killed since the Oct 10, 2025 ceasefire",
    "category": "casualties",
-   "asOf": "2026-12-31",
-   "asOfNote": "Dec 31, 2026 (Gaza health ministry Telegram; OCHA to Dec 28)",
+   "asOf": "2027-01-02",
+   "asOfNote": "Jan 2, 2027 (Gaza health ministry Telegram)",
    "status": "DISPUTED",
    "rows": [
+    {
+     "who": "Gaza health ministry (Telegram, Jan 2, 48-hour report)",
+     "value": "1,879 killed, 6,736 injured since the ceasefire; 864 bodies recovered; 23 deaths (21 new, 2 from earlier injuries) and 40 injuries reached hospitals in the 48 hours to Jan 2; 75,032 killed overall",
+     "source": "tg_mohgaza_7876"
+    },
     {
      "who": "Gaza health ministry (Telegram, Dec 31)",
      "value": "1,856 killed, 6,697 injured since the ceasefire; 864 bodies recovered; 5 deaths (1 new, 2 from earlier injuries, 2 recovered bodies) and 21 injuries reached hospitals in the 24 hours to Dec 31; 75,009 killed overall. (Al Jazeera cites 1,866 killed and 6,697 wounded on Jan 1.)",
@@ -15912,6 +16298,7 @@
    ],
    "note": "UN verification lags; counts cover different periods. The MoH post dates the ceasefire to Oct 11; the map keeps the Oct 10 label. The Israeli military row dates from Nov 11 (Reuters).",
    "sources": [
+    "tg_mohgaza_7876",
     "tg_mohgaza_7872",
     "tg_mohgaza_7871",
     "tg_mohgaza_7870",
@@ -20472,6 +20859,86 @@
    "id": "ctp_1230",
    "title": "CTP-ISW Iran Update, December 30, 2026",
    "url": "https://www.criticalthreats.org/analysis/iran-update-december-30-2026"
+  },
+  {
+   "id": "tg_mohgaza_7876",
+   "title": "Gaza Ministry of Health Telegram: daily statistical report, 48 hours (Jan 2)",
+   "url": "https://t.me/MOHMediaGaza/7876"
+  },
+  {
+   "id": "am_0102_hormuz",
+   "title": "Al-Monitor (Reuters): US military suspends Hormuz transit support for shipping companies, Bloomberg reports (Jan 2)",
+   "url": "https://www.al-monitor.com/originals/2027/01/us-military-suspends-hormuz-transit-support-shipping-companies-bloomberg-news"
+  },
+  {
+   "id": "tg_irna_43856",
+   "title": "IRNA Telegram: IRGC bans oil tanker docking in Persian Gulf and Sea of Oman (Jan 2)",
+   "url": "https://t.me/Irna_en/43856"
+  },
+  {
+   "id": "bbc_0102_strikes",
+   "title": "BBC: Iran war: What we know about US and Israel's latest strikes (Jan 2)",
+   "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do"
+  },
+  {
+   "id": "tg_state_6433",
+   "title": "State of Israel Telegram: Operation True Alliance, joint IDF-US operation against Iran (Jan 2)",
+   "url": "https://t.me/StateofIsraelOfficial/6433"
+  },
+  {
+   "id": "tg_idf_19724",
+   "title": "IDF Telegram: over 200 aircraft complete wave of strikes in western and central Iran (Jan 2)",
+   "url": "https://t.me/idfofficial/19724"
+  },
+  {
+   "id": "tg_state_6434",
+   "title": "State of Israel Telegram: PM Eisenkot statement on the joint operation (Jan 2)",
+   "url": "https://t.me/StateofIsraelOfficial/6434"
+  },
+  {
+   "id": "tg_irna_43870",
+   "title": "IRNA Telegram: IRGC says it will respond without geographical restrictions (Jan 2)",
+   "url": "https://t.me/Irna_en/43870"
+  },
+  {
+   "id": "am_0102_fordow",
+   "title": "Al-Monitor (Reuters): UN watchdog IAEA says Iran confirms attacks on Fordow nuclear facility (Jan 2)",
+   "url": "https://www.al-monitor.com/originals/2027/01/un-watchdog-iaea-says-iran-confirms-attacks-fordow-nuclear-facility"
+  },
+  {
+   "id": "tg_irna_43859",
+   "title": "IRNA Telegram: IRGC announces fourth wave of Operation Fath al-Mubin (Jan 2)",
+   "url": "https://t.me/Irna_en/43859"
+  },
+  {
+   "id": "aj_0102_gulf",
+   "title": "Al Jazeera: Alerts issued as Iran attacks Gulf nations in response to US-Israel strikes (Jan 2)",
+   "url": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes"
+  },
+  {
+   "id": "tg_irna_43860",
+   "title": "IRNA Telegram: IRGC confirms attacks on US military facilities in region (Jan 2)",
+   "url": "https://t.me/Irna_en/43860"
+  },
+  {
+   "id": "am_0102_pmf",
+   "title": "Al-Monitor (Reuters): At least 10 killed in strikes on Iraq's Popular Mobilisation Forces (Jan 2)",
+   "url": "https://www.al-monitor.com/originals/2027/01/least-10-killed-strikes-iraqs-popular-mobilisation-forces"
+  },
+  {
+   "id": "am_0101_amran",
+   "title": "Al-Monitor (Reuters): Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa (Jan 1)",
+   "url": "https://www.al-monitor.com/originals/2027/01/yemens-houthi-run-al-masirah-tv-says-11-killed-saudi-airstrike-north-sanaa"
+  },
+  {
+   "id": "tg_houthi_4325",
+   "title": "Houthi military spokesman Telegram: 163 Saudi raids in 24 hours (Jan 1)",
+   "url": "https://t.me/army21ye/4325"
+  },
+  {
+   "id": "tg_houthi_4326",
+   "title": "Houthi military spokesman Telegram: Saudi Karrar-type reconnaissance drone shot down over Hajjah (Jan 1)",
+   "url": "https://t.me/army21ye/4326"
   }
  ]
 }
